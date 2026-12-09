@@ -2,38 +2,68 @@
 //
 // Déroulement d'un tour :
 //   choose  → l'équipe active choisit un thème (prochain niveau disponible) ou passe la main ;
-//   ask     → elle répond ; la solution n'est jamais montrée à ce stade ;
+//   ask     → elle répond ; la solution n'est jamais montrée à ce stade
+//             (chrono facultatif, géré par l'interface) ;
 //   arbitrage → réponse douteuse : les deux équipes tranchent, décision enregistrée d'abord ;
 //   ask (interception) → en cas d'erreur, l'adversaire répond gratuitement pour le double des points ;
-//   reveal  → question définitivement résolue : réponse + « Le saviez-vous ? » ;
+//   reveal  → question résolue : réponse + « Le saviez-vous ? » ; une réponse refusée pour une faute
+//             d'orthographe peut encore y être contestée et validée de force ;
 //   turnEnd → résumé du tour, puis la main passe à l'autre équipe.
 
 import { CATEGORY_IDS, CLASSIQUES, MIN_CATEGORIES, LEVELS, pointsFor } from './categories.js';
 import { validate } from './validation.js';
 
-export const SCHEMA = 2; // 2 : thèmes choisis par partie (state.categories)
+// 2 : thèmes choisis par partie (state.categories)
+// 3 : thèmes par tour limités (maxThemes), chrono (timer), contestations
+export const SCHEMA = 3;
+
+// Nombre de thèmes différents qu'une équipe peut jouer pendant un même tour (0 = illimité).
+export const DEFAULT_MAX_THEMES = 3;
 
 const clone = (o) => JSON.parse(JSON.stringify(o));
 const other = (team) => 1 - team;
 
 // ------------------------------------------------------------------ création
 
-// Tire une question par thème et par niveau, en évitant celles déjà vues dans les parties précédentes.
+// Historique des questions déjà posées : { games, ids: { <id>: { n: fois posée, g: partie de la dernière fois } } }.
+// Accepte aussi l'ancien format (simple liste d'identifiants).
+export function normalizeSeen(seen) {
+  if (Array.isArray(seen)) return { games: 1, ids: Object.fromEntries(seen.map((id) => [id, { n: 1, g: 0 }])) };
+  if (seen && typeof seen === 'object' && seen.ids) return { games: seen.games | 0, ids: seen.ids };
+  return { games: 0, ids: {} };
+}
+
+// Poids d'une question au tirage : 1 si jamais posée ; sinon nettement plus faible, d'autant plus
+// qu'elle a été posée souvent et récemment (elle retrouve peu à peu sa chance au fil des parties).
+export function drawWeight(info, games) {
+  if (!info) return 1;
+  const ago = Math.max(0, games - (info.g | 0));
+  const recency = Math.min(1, (ago + 1) / 10);
+  return (0.15 * recency) / Math.max(1, info.n | 0);
+}
+
+function weightedPick(ids, weightOf, rng) {
+  const weights = ids.map(weightOf);
+  const total = weights.reduce((a, b) => a + b, 0);
+  let r = rng() * total;
+  for (let i = 0; i < ids.length; i++) {
+    r -= weights[i];
+    if (r < 0) return ids[i];
+  }
+  return ids[ids.length - 1];
+}
+
+// Tire une question par thème et par niveau ; les questions déjà vues ont moins de chances de revenir.
 function drawQuestions(bank, categories, seen, rng) {
-  const seenSet = new Set(seen);
+  const { games, ids: info } = normalizeSeen(seen);
   const draw = {};
   for (const cat of categories) {
-    draw[cat] = bank.grid[cat].map((ids) => {
-      if (!ids.length) return null;
-      const fresh = ids.filter((id) => !seenSet.has(id));
-      const pool = fresh.length ? fresh : ids;
-      return pool[Math.floor(rng() * pool.length)];
-    });
+    draw[cat] = bank.grid[cat].map((ids) => (ids.length ? weightedPick(ids, (id) => drawWeight(info[id], games), rng) : null));
   }
   return draw;
 }
 
-export function createGame(config, bank, { seen = [], rng = Math.random, now = Date.now() } = {}) {
+export function createGame(config, bank, { seen = null, rng = Math.random, now = Date.now() } = {}) {
   const names = (config.teams || []).map((t, i) => String(t || '').trim() || `Équipe ${i + 1}`);
   if (names.length !== 2) throw new Error('Il faut deux équipes.');
   const starter = config.starter === 1 ? 1 : 0;
@@ -49,6 +79,8 @@ export function createGame(config, bank, { seen = [], rng = Math.random, now = D
     createdAt: now,
     teams: names.map((name) => ({ name, score: 0 })),
     manches: Math.max(0, config.manches | 0), // 0 = jusqu'à épuisement du plateau
+    maxThemes: config.maxThemes == null ? DEFAULT_MAX_THEMES : Math.max(0, config.maxThemes | 0), // 0 = illimité
+    timer: Math.max(0, config.timer | 0), // secondes par question, 0 = sans chrono
     manche: 1,
     starter,
     active: starter,
@@ -59,14 +91,18 @@ export function createGame(config, bank, { seen = [], rng = Math.random, now = D
     step: { kind: 'choose' },
     history: [],
     arbitrages: [],
+    contestations: [],
   };
 }
 
 // Reprise d'une partie sauvegardée par une version précédente de l'application.
 export function upgrade(state) {
   if (!state || !state.step) return null;
-  if (state.schema === 1) return { ...state, schema: SCHEMA, categories: CLASSIQUES.slice() };
-  return state.schema === SCHEMA && Array.isArray(state.categories) ? state : null;
+  let s = state;
+  if (s.schema === 1) s = { ...s, schema: 2, categories: CLASSIQUES.slice() };
+  // Les parties commencées avant la limite de thèmes la gardent illimitée, sans chrono.
+  if (s.schema === 2) s = { ...s, schema: 3, maxThemes: 0, timer: 0, contestations: [] };
+  return s.schema === SCHEMA && Array.isArray(s.categories) ? s : null;
 }
 
 function freshTurn(team) {
@@ -79,9 +115,18 @@ export const nextLevel = (state, cat) => state.board[cat].length + 1;
 export const exhausted = (state, cat) => nextLevel(state, cat) > LEVELS || !state.draw[cat][nextLevel(state, cat) - 1];
 export const boardDone = (state) => state.categories.every((cat) => exhausted(state, cat));
 
-// Thèmes jouables par l'équipe active : ni épuisés, ni quittés pendant ce tour.
+// Thèmes déjà ouverts par l'équipe active pendant ce tour.
+export const themesUsed = (state) => state.turn.left.length + (state.turn.current ? 1 : 0);
+
+// Thèmes qu'elle peut encore ouvrir ce tour (Infinity si illimité).
+export const themesLeft = (state) => (state.maxThemes ? Math.max(0, state.maxThemes - themesUsed(state)) : Infinity);
+
+// Thèmes jouables par l'équipe active : ni épuisés, ni quittés pendant ce tour ; une fois la limite
+// de thèmes atteinte, seul le thème en cours reste jouable.
 export function available(state) {
-  return state.categories.filter((cat) => !exhausted(state, cat) && !state.turn.left.includes(cat));
+  const open = state.categories.filter((cat) => !exhausted(state, cat) && !state.turn.left.includes(cat));
+  if (themesLeft(state) === 0) return open.filter((cat) => cat === state.turn.current);
+  return open;
 }
 
 export const questionOf = (state, bank) => (state.step.qid ? bank.byId.get(state.step.qid) : null);
@@ -177,6 +222,28 @@ export function dispatch(state, action, bank) {
       throw new Error('Rien à continuer.');
     }
 
+    case 'contest': {
+      // Une réponse refusée (faute d'orthographe, arbitrage trop sévère…) est validée de force,
+      // une fois la solution révélée. Une seule contestation par question.
+      if (step.kind !== 'reveal') throw new Error('Rien à contester.');
+      if (step.contested) throw new Error('Cette question a déjà été contestée.');
+      const target = contestable(s).find((c) => c.who === action.who);
+      if (!target) throw new Error('Cette réponse ne peut pas être contestée.');
+      const base = pointsFor(step.level);
+      const points = target.who === 'first' ? base : base * 2;
+      const outcome = target.who === 'first' ? 'correct' : 'vol';
+      if (step.winner != null) s.teams[step.winner].score -= step.points;
+      s.teams[target.team].score += points;
+      const last = (list) => list[list.length - 1];
+      Object.assign(last(s.board[step.cat]), { winner: target.team, steal: outcome === 'vol' });
+      Object.assign(last(s.turn.log), { outcome, team: target.team, points });
+      Object.assign(last(s.history), { outcome, winner: target.team, points });
+      s.contestations.push({ qid: step.qid, team: target.team, saisie: target.saisie, avant: step.outcome });
+      s.step = { ...step, outcome, winner: target.team, points, saisie: target.saisie, contested: true };
+      if (outcome === 'correct') delete s.step.missed;
+      return s;
+    }
+
     case 'finish': {
       s.step = { kind: 'over', reason: 'manuel' };
       return s;
@@ -214,14 +281,26 @@ function resolve(s, correct, text) {
     s.board[step.cat].push({ ...entry, winner: step.team, steal: true });
     s.turn.log.push({ ...entry, outcome: 'vol', team: step.team, points: pts });
     s.history.push({ ...entry, by, outcome: 'vol', winner: step.team, points: pts });
-    s.step = { kind: 'reveal', ...entry, outcome: 'vol', winner: step.team, points: pts, saisie: text, missed: step.missed };
+    s.step = { kind: 'reveal', ...entry, outcome: 'vol', winner: step.team, points: pts, saisie: text, missed: step.missed, first: by, stealer: step.team };
     return s;
   }
   s.board[step.cat].push({ ...entry, winner: null, steal: false });
   s.turn.log.push({ ...entry, outcome: 'perdu', team: null, points: 0 });
   s.history.push({ ...entry, by, outcome: 'perdu', winner: null, points: 0 });
-  s.step = { kind: 'reveal', ...entry, outcome: 'perdu', winner: null, points: 0, saisie: text, missed: step.missed };
+  s.step = { kind: 'reveal', ...entry, outcome: 'perdu', winner: null, points: 0, saisie: text, missed: step.missed, first: by, stealer: step.team };
   return s;
+}
+
+// Réponses refusées qu'on peut encore faire valider de force sur l'écran de révélation :
+// celle de l'équipe qui a répondu en premier, et celle de l'interception si elle a aussi échoué.
+// (Une question passée, sans réponse saisie, ne se conteste pas.)
+export function contestable(state) {
+  const st = state.step;
+  if (st.kind !== 'reveal' || st.contested || st.outcome === 'correct' || st.first == null) return [];
+  const out = [];
+  if (st.missed && String(st.missed).trim()) out.push({ who: 'first', team: st.first, saisie: st.missed });
+  if (st.outcome === 'perdu' && st.saisie && String(st.saisie).trim()) out.push({ who: 'steal', team: st.stealer, saisie: st.saisie });
+  return out;
 }
 
 // ------------------------------------------------------------------ bilans
@@ -252,5 +331,5 @@ export function recap(state) {
     }
     return top;
   });
-  return { perCat, steals, best, favorite, played: state.history.length };
+  return { perCat, steals, best, favorite, played: state.history.length, contests: (state.contestations || []).length };
 }

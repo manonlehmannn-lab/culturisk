@@ -1795,6 +1795,1094 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "lan-01-9",
+      "categorie": "langue",
+      "niveau": 1,
+      "question": "Selon l'expression, que faut-il tourner sept fois dans sa bouche avant de parler ?",
+      "reponse": "Langue",
+      "variantes": [
+        "Sa langue"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dents",
+          "Salive",
+          "Mots",
+          "Lèvres",
+          "Pouce"
+        ]
+      },
+      "explication": "Tourner sept fois sa langue dans sa bouche, c'est prendre le temps de réfléchir avant de dire une bêtise ou une parole blessante. Le mot « langue » vient du latin lingua et désigne à la fois l'organe et le système de communication d'un peuple, un double sens que l'on retrouve dans beaucoup d'autres langues. On parle aussi de « langue de vipère » pour une personne médisante.",
+      "source": "Alain Rey et Sophie Chantreau, « Dictionnaire des expressions et locutions » (Le Robert)",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-01-10",
+      "categorie": "langue",
+      "niveau": 1,
+      "question": "À quel animal « donne-t-on sa langue » quand on renonce à trouver la réponse à une devinette ?",
+      "reponse": "Chat",
+      "variantes": [
+        "Au chat",
+        "Chats"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chien",
+          "Chiens",
+          "Rat",
+          "Souris",
+          "Loup",
+          "Chas"
+        ]
+      },
+      "explication": "Au XVIIe siècle, on disait plutôt « jeter sa langue aux chiens », une formule que l'on trouve chez Madame de Sévigné : on abandonnait la recherche comme on jette aux chiens un reste sans valeur. Le chat a pris la place du chien au XIXe siècle, peut-être parce qu'il passait pour un animal mystérieux, gardien des secrets. L'expression s'emploie surtout pour les énigmes et les devinettes.",
+      "source": "Alain Rey et Sophie Chantreau, « Dictionnaire des expressions et locutions » (Le Robert)",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-01-11",
+      "categorie": "langue",
+      "niveau": 1,
+      "question": "Comment qualifie-t-on une personne qui parle couramment deux langues ?",
+      "reponse": "Bilingue",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Trilingue",
+          "Polyglotte",
+          "Multilingue",
+          "Monolingue",
+          "Bilatéral"
+        ]
+      },
+      "explication": "Le mot « bilingue » vient du latin bilinguis, « qui a deux langues », mot qui pouvait aussi signifier « hypocrite », comme on dit d'une personne qu'elle a une langue fourchue. Au-delà de deux, on parle de trilingue, puis de polyglotte. Une grande partie de l'humanité grandit en utilisant plusieurs langues au quotidien : le monolinguisme est loin d'être la règle sur la planète.",
+      "source": "Wikipédia (fr) — « Bilinguisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-01-12",
+      "categorie": "langue",
+      "niveau": 1,
+      "question": "Quel signe de ponctuation termine une phrase qui pose une question ?",
+      "reponse": "Point d'interrogation",
+      "variantes": [
+        "Point interrogatif"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Point d'exclamation",
+          "Point-virgule",
+          "Points de suspension",
+          "Deux-points",
+          "Point"
+        ]
+      },
+      "explication": "En typographie française, on place une espace insécable avant le point d'interrogation, comme avant le point d'exclamation, le point-virgule et les deux-points, alors que l'anglais n'en met pas. L'espagnol encadre la question avec un point d'interrogation renversé au début : « ¿ Qué tal ? ». En grec, c'est le signe qui ressemble à notre point-virgule qui marque l'interrogation.",
+      "source": "Wikipédia (fr) — « Point d'interrogation »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-02-9",
+      "categorie": "langue",
+      "niveau": 2,
+      "question": "Comment appelle-t-on des mots qui se prononcent de la même façon mais s'écrivent différemment, comme « vert », « verre » et « vers » ?",
+      "reponse": "Homophones",
+      "variantes": [
+        "Homophone",
+        "Homonymes",
+        "Homonyme"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Synonymes",
+          "Paronymes",
+          "Antonymes",
+          "Homographes",
+          "Homogrammes"
+        ]
+      },
+      "explication": "Le mot vient du grec homos, « semblable », et phônê, « son ». Les homophones font le bonheur des calembours et le malheur des dictées. Quand deux mots s'écrivent de la même manière, comme « la livre » et « le livre », on parle d'homographes. Les paronymes, eux, se ressemblent sans être identiques, comme « conjecture » et « conjoncture », et sont souvent confondus.",
+      "anecdote": "On débat depuis longtemps de la pantoufle de Cendrillon : Perrault a écrit « verre », mais certains ont soutenu qu'il s'agissait de « vair », une fourrure.",
+      "source": "Wikipédia (fr) — « Homophonie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-02-10",
+      "categorie": "langue",
+      "niveau": 2,
+      "question": "Comment s'appelle le signe formé de deux points placés sur une voyelle, comme dans « maïs » ou « Noël » ?",
+      "reponse": "Tréma",
+      "variantes": [
+        "Trema"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cédille",
+          "Umlaut",
+          "Accent circonflexe",
+          "Diérèse",
+          "Accent aigu"
+        ]
+      },
+      "explication": "Le tréma indique que la voyelle doit se prononcer séparément de celle qui la précède : sans lui, « maïs » se lirait comme la conjonction « mais ». Son nom vient du grec trêma, qui désignait un trou ou le point marqué sur un dé. En allemand, deux points semblables, l'umlaut, n'ont pas la même fonction : ils modifient le son de la voyelle elle-même, comme dans « Müller ».",
+      "source": "Wikipédia (fr) — « Tréma »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-02-11",
+      "categorie": "langue",
+      "niveau": 2,
+      "question": "Quel est le pluriel du mot « bijou » ?",
+      "reponse": "Bijoux",
+      "variantes": [
+        "Des bijoux"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bijous",
+          "Bijou",
+          "Bijouxs"
+        ]
+      },
+      "explication": "La plupart des noms en -ou prennent un s au pluriel, comme « fous » ou « clous ». Sept exceptions prennent un x, que des générations d'écoliers ont apprises par cœur : bijou, caillou, chou, genou, hibou, joujou et pou. « Bijou » vient du breton bizou, l'anneau que l'on porte au doigt, lui-même dérivé de biz, « doigt ».",
+      "source": "Wikipédia (fr) — « Pluriels irréguliers en français »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-02-12",
+      "categorie": "langue",
+      "niveau": 2,
+      "question": "Quelle expression de deux mots désigne les heures nocturnes passées sans fermer l'œil ?",
+      "reponse": "Nuit blanche",
+      "variantes": [
+        "Une nuit blanche"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nuit noire",
+          "Nuit rouge",
+          "Nuit bleue",
+          "Nuit grise",
+          "Grasse matinée"
+        ]
+      },
+      "explication": "Dans cette expression, l'adjectif « blanche » garde un sens ancien de « vide », comme dans « page blanche » ou « voix blanche » : une nuit sans sommeil. Une autre explication, moins sûre, évoque la veillée d'armes des futurs chevaliers, passée en prière avant leur adoubement. Depuis 2002, Paris organise chaque automne une « Nuit blanche », où musées et lieux insolites restent ouverts jusqu'au matin.",
+      "anecdote": "Les « nuits blanches » de Saint-Pétersbourg sont tout autre chose : ce sont les nuits claires du début de l'été, où le soleil se couche à peine.",
+      "source": "Wikipédia (fr) — « Nuit blanche »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-03-9",
+      "categorie": "langue",
+      "niveau": 3,
+      "question": "Quel lexicographe né en Algérie a donné son nom au grand concurrent du Larousse, dont l'édition « Petit » a paru en 1967 ?",
+      "reponse": "Paul Robert",
+      "variantes": [
+        "Robert"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Pierre Larousse",
+          "Émile Littré",
+          "Alain Rey",
+          "Paul Larousse",
+          "Antoine Furetière"
+        ]
+      },
+      "explication": "Né en 1910 à Orléansville, en Algérie, Paul Robert se lance seul dans un dictionnaire analogique, qui renvoie d'un mot à ses synonymes et à ses idées voisines. Il fonde en 1951 la Société du Nouveau Littré, devenue les Dictionnaires Le Robert. Le Petit Robert, publié en 1967, doit beaucoup à ses collaborateurs Alain Rey et Josette Rey-Debove, qui ont ensuite dirigé les éditions suivantes.",
+      "source": "Wikipédia (fr) — « Le Petit Robert »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-03-10",
+      "categorie": "langue",
+      "niveau": 3,
+      "question": "Quelle figure de style rapproche deux réalités sans mot de comparaison, comme dans « cet homme est un lion » ?",
+      "reponse": "Métaphore",
+      "variantes": [
+        "Metaphore"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Comparaison",
+          "Métonymie",
+          "Allégorie",
+          "Personnification",
+          "Hyperbole"
+        ]
+      },
+      "explication": "La métaphore, du grec metaphora, « transport », fait passer le sens d'un mot vers un autre domaine. Avec un outil comme « comme » ou « tel », on parle de comparaison : « La terre est bleue comme une orange », écrit Paul Éluard. Lorsque l'image se prolonge sur plusieurs phrases ou vers, on parle de métaphore filée. Le langage courant en est rempli : on « dévore » un livre, on « brûle » d'impatience.",
+      "source": "Wikipédia (fr) — « Métaphore »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-03-11",
+      "categorie": "langue",
+      "niveau": 3,
+      "question": "Comment appelle-t-on un sigle qui se prononce comme un mot ordinaire, tel « ovni » ou « Unesco » ?",
+      "reponse": "Acronyme",
+      "variantes": [
+        "Acronymes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sigle",
+          "Abréviation",
+          "Apocope",
+          "Mot-valise",
+          "Initiale",
+          "Anagramme"
+        ]
+      },
+      "explication": "Un sigle comme « SNCF » s'épelle lettre par lettre ; un acronyme, comme « Otan » ou « sida », se lit d'une traite. À force d'usage, certains perdent leurs majuscules et deviennent des noms communs à part entière, qui prennent même la marque du pluriel : on écrit « des ovnis ». Beaucoup de lecteurs ignorent ainsi que « radar » ou « laser » sont, à l'origine, des acronymes anglais.",
+      "source": "Wikipédia (fr) — « Sigle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-03-12",
+      "categorie": "langue",
+      "niveau": 3,
+      "question": "À quel mode est conjugué le verbe dans « Range ta chambre ! » ?",
+      "reponse": "Impératif",
+      "variantes": [
+        "Imperatif",
+        "Impératif présent",
+        "Mode impératif"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Indicatif",
+          "Subjonctif",
+          "Infinitif",
+          "Conditionnel",
+          "Participe"
+        ]
+      },
+      "explication": "L'impératif sert à donner un ordre, un conseil ou une prière. Il s'emploie sans sujet exprimé et ne connaît que trois personnes : « range », « rangeons », « rangez ». Les verbes en -er n'ont pas de s à la deuxième personne du singulier, sauf devant « en » et « y », pour faciliter la liaison : « manges-en », « vas-y ». Il existe aussi un impératif passé, rare : « aie fini avant midi ».",
+      "source": "Wikipédia (fr) — « Impératif en français »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-04-9",
+      "categorie": "langue",
+      "niveau": 4,
+      "question": "Quel personnage de Molière, avare obsédé par sa cassette, a donné un nom commun synonyme de grippe-sou ?",
+      "reponse": "Harpagon",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tartuffe",
+          "Alceste",
+          "Argan",
+          "Grandet",
+          "Shylock",
+          "Euclion"
+        ]
+      },
+      "explication": "Le héros de « L'Avare » porte un nom tiré du latin harpago, le grappin, qui évoque des mains crochues prêtes à tout saisir. Molière s'est inspiré de « La Marmite » de Plaute, dont l'avare s'appelle Euclion. Le personnage est devenu un type : on dit d'un homme pingre que c'est « un harpagon », avec une minuscule, comme on dit « un tartuffe » d'un hypocrite.",
+      "anecdote": "Pour marier sa fille à un riche barbon, Harpagon répète sans fin le même argument : « Sans dot ! »",
+      "source": "Wikipédia (fr) — « Harpagon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-04-10",
+      "categorie": "langue",
+      "niveau": 4,
+      "question": "Quelle figure de style prête des sentiments ou des comportements humains à une chose ou à un animal, comme dans « le vent hurle » ?",
+      "reponse": "Personnification",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Allégorie",
+          "Métaphore",
+          "Prosopopée",
+          "Anthropomorphisme",
+          "Comparaison"
+        ]
+      },
+      "explication": "La personnification anime le monde : la ville « s'éveille », la mer « gronde », le temps « s'enfuit ». Elle abonde dans les fables de La Fontaine, où les animaux parlent et raisonnent comme des hommes. Elle se distingue de l'allégorie, qui donne un corps à une idée abstraite, comme la Mort armée de sa faux, et de la prosopopée, qui fait parler un absent, un mort ou une chose.",
+      "source": "Wikipédia (fr) — « Personnification »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-04-11",
+      "categorie": "langue",
+      "niveau": 4,
+      "question": "Avec le français, quelle langue est officielle en Haïti ?",
+      "reponse": "Créole haïtien",
+      "variantes": [
+        "Créole",
+        "Kreyòl",
+        "Kreyol",
+        "Kreyòl ayisyen",
+        "Creole"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Espagnol",
+          "Anglais",
+          "Wolof",
+          "Portugais",
+          "Néerlandais"
+        ]
+      },
+      "explication": "La Constitution haïtienne de 1987 a fait du créole une langue officielle, aux côtés du français. C'est la langue maternelle de la quasi-totalité des Haïtiens, alors que le français, langue de l'école et de l'administration, n'est maîtrisé que par une minorité. Le créole haïtien tire l'essentiel de son vocabulaire du français, mais sa grammaire porte la trace de langues d'Afrique de l'Ouest.",
+      "anecdote": "Une Académie du créole haïtien a été inaugurée en 2014 pour accompagner l'usage écrit de la langue.",
+      "source": "Wikipédia (fr) — « Créole haïtien »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-04-12",
+      "categorie": "langue",
+      "niveau": 4,
+      "question": "En Belgique, en Suisse et au Québec, comment appelle-t-on traditionnellement le repas de midi ?",
+      "reponse": "Dîner",
+      "variantes": [
+        "Diner",
+        "Le dîner"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Déjeuner",
+          "Souper",
+          "Lunch",
+          "Petit-déjeuner",
+          "Goûter"
+        ]
+      },
+      "explication": "Ces régions ont conservé l'ancien usage du français : le déjeuner le matin, le dîner à midi et le souper le soir. En France, les repas ont glissé vers des heures plus tardives au XIXe siècle, surtout dans la bourgeoisie parisienne, et les noms ont suivi. Paradoxe : « déjeuner » et « dîner » viennent tous deux du même verbe latin, disjejunare, « rompre le jeûne ».",
+      "source": "Wikipédia (fr) — « Dîner »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-05-9",
+      "categorie": "langue",
+      "niveau": 5,
+      "question": "Quel animal, que les bateleurs faisaient danser pour s'acquitter du péage du Petit-Pont à Paris, a donné son nom à une monnaie sans valeur ?",
+      "reponse": "Singe",
+      "variantes": [
+        "Singes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ours",
+          "Chèvre",
+          "Chien",
+          "Perroquet",
+          "Âne"
+        ]
+      },
+      "explication": "Sous Saint Louis, le « Livre des métiers » d'Étienne Boileau, prévôt de Paris, fixe les péages perçus à l'entrée de l'île de la Cité. Les montreurs d'animaux en sont dispensés si leur singe fait quelques tours devant le péager. Payer « en monnaie de singe », c'est donc payer en grimaces et en cabrioles, autrement dit ne pas payer du tout, ou se moquer de son créancier.",
+      "source": "Wikipédia (fr) — « Livre des métiers »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-05-10",
+      "categorie": "langue",
+      "niveau": 5,
+      "question": "Quelle figure de style désigne une chose par une autre qui lui est liée, comme « boire un verre » pour boire son contenu ?",
+      "reponse": "Métonymie",
+      "variantes": [
+        "Metonymie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Synecdoque",
+          "Métaphore",
+          "Périphrase",
+          "Litote",
+          "Antonomase"
+        ]
+      },
+      "explication": "La métonymie, du grec metônumia, « changement de nom », remplace un mot par un autre qui lui est associé dans la réalité : le contenant pour le contenu, le lieu pour l'institution (« l'Élysée a annoncé »), l'auteur pour l'œuvre (« lire un Zola »), le symbole pour la chose (« la couronne » pour la monarchie). La synecdoque, qui prend la partie pour le tout, en est une forme voisine.",
+      "source": "Wikipédia (fr) — « Métonymie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-05-11",
+      "categorie": "langue",
+      "niveau": 5,
+      "question": "Combien de « l » le mot « développement » compte-t-il ?",
+      "reponse": "1",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1,
+        "tolerance": 0
+      },
+      "explication": "« Développement » s'écrit avec un seul l et deux p, comme « développer » et « enveloppe », avec lesquels il partage une même racine médiévale : développer, c'est à l'origine défaire ce qui était enveloppé. Écrire « dévelloppement » est l'une des fautes les plus courantes. L'anglais « development », avec un seul p, ajoute encore à la confusion de ceux qui pratiquent les deux langues.",
+      "source": "Le Petit Robert de la langue française, article « développement »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-05-12",
+      "categorie": "langue",
+      "niveau": 5,
+      "question": "Au Québec, que désigne familièrement le mot « char » ?",
+      "reponse": "Voiture",
+      "variantes": [
+        "Automobile",
+        "Auto",
+        "Une voiture",
+        "Bagnole"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Camion",
+          "Tracteur",
+          "Charrette",
+          "Tank",
+          "Vélo",
+          "Autobus"
+        ]
+      },
+      "explication": "Le français du Québec a conservé de nombreux mots anciens ou détournés de leur sens. « Char » désignait une voiture tirée par des chevaux, puis s'est appliqué à l'automobile, peut-être aussi sous l'influence de l'anglais « car ». Les Québécois disent encore « magasiner » pour faire les courses ou du lèche-vitrines, et « blonde » pour désigner une petite amie, quelle que soit la couleur de ses cheveux.",
+      "source": "Wikipédia (fr) — « Français québécois »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-06-9",
+      "categorie": "langue",
+      "niveau": 6,
+      "question": "Quelle figure de style répète un même mot ou groupe de mots en tête de plusieurs phrases ou vers successifs ?",
+      "reponse": "Anaphore",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Épiphore",
+          "Anadiplose",
+          "Allitération",
+          "Assonance",
+          "Chiasme",
+          "Épanalepse"
+        ]
+      },
+      "explication": "L'anaphore martèle une idée et donne du rythme. Dans « Horace » de Corneille, Camille lance ses imprécations en commençant quatre vers de suite par « Rome ». Les orateurs l'affectionnent : lors du débat de l'élection présidentielle de 2012, François Hollande a ainsi enchaîné une longue série de phrases ouvertes par « Moi président de la République ». En grammaire, le mot désigne aussi un pronom qui reprend un mot déjà cité.",
+      "source": "Wikipédia (fr) — « Anaphore (rhétorique) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-06-10",
+      "categorie": "langue",
+      "niveau": 6,
+      "question": "En Belgique et dans le nord de la France, quel légume appelle-t-on « chicon » ?",
+      "reponse": "Endive",
+      "variantes": [
+        "Endives",
+        "Witloof",
+        "Chicorée witloof",
+        "Chicorée de Bruxelles"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Poireau",
+          "Chou de Bruxelles",
+          "Scarole",
+          "Frisée",
+          "Salsifis",
+          "Céleri"
+        ]
+      },
+      "explication": "Le chicon est le bourgeon blanc obtenu en faisant repousser dans l'obscurité la racine d'une chicorée, pour que ses feuilles restent pâles et tendres. Cette culture a été mise au point en Belgique au XIXe siècle, près de Bruxelles. Son nom flamand, witloof, signifie « feuille blanche ». Paradoxalement, les botanistes réservent le nom d'endive à une autre espèce, celle de la frisée et de la scarole.",
+      "anecdote": "Les chicons au gratin, roulés dans une tranche de jambon et nappés de béchamel, sont un grand classique de la cuisine belge.",
+      "source": "Wikipédia (fr) — « Endive »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-06-11",
+      "categorie": "langue",
+      "niveau": 6,
+      "question": "De quel petit animal le mot « muscle » tire-t-il son origine, par le latin musculus ?",
+      "reponse": "Souris",
+      "variantes": [
+        "Petite souris"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rat",
+          "Mulot",
+          "Lézard",
+          "Serpent",
+          "Ver",
+          "Moule"
+        ]
+      },
+      "explication": "En latin, musculus est le diminutif de mus, la souris : les Romains comparaient le mouvement d'un muscle qui se contracte sous la peau à celui d'une petite souris qui court. Le même mot latin désignait aussi un coquillage et a donné le français « moule ». L'image existait déjà en grec ancien, où le mot mys signifie à la fois la souris et le muscle.",
+      "source": "Wikipédia (fr) — « Muscle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-06-12",
+      "categorie": "langue",
+      "niveau": 6,
+      "question": "Comment appelle-t-on un poème dont les premières lettres des vers, lues de haut en bas, forment un mot ou un nom ?",
+      "reponse": "Acrostiche",
+      "variantes": [
+        "Acrostiches"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Calligramme",
+          "Anagramme",
+          "Lipogramme",
+          "Palindrome",
+          "Tautogramme",
+          "Sonnet"
+        ]
+      },
+      "explication": "Le mot vient du grec akros, « extrémité », et stikhos, « vers ». Le procédé permettait de signer discrètement un texte : François Villon a glissé son nom en acrostiche dans plusieurs ballades. Les premiers chrétiens utilisaient le mot grec ichthus, « poisson », comme acrostiche de la formule « Jésus-Christ, fils de Dieu, Sauveur », d'où le poisson devenu symbole chrétien. Il sert aussi de jeu dans les déclarations d'amour.",
+      "source": "Wikipédia (fr) — « Acrostiche »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-07-9",
+      "categorie": "langue",
+      "niveau": 7,
+      "question": "Quelle figure consiste à dire le contraire de ce que l'on pense, par ironie, comme « Bravo ! » après une maladresse ?",
+      "reponse": "Antiphrase",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Antithèse",
+          "Litote",
+          "Euphémisme",
+          "Oxymore",
+          "Prétérition",
+          "Paradoxe"
+        ]
+      },
+      "explication": "L'antiphrase, du grec anti, « contre », et phrasis, « expression », repose sur le ton et le contexte : « Quel temps magnifique ! » sous une averse, « C'est malin ! » devant une bêtise. Elle est l'un des ressorts de l'ironie. Elle peut aussi servir à conjurer le sort : les Grecs appelaient les terribles Érinyes, déesses de la vengeance, les Euménides, c'est-à-dire « les Bienveillantes ».",
+      "source": "Wikipédia (fr) — « Antiphrase »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-07-10",
+      "categorie": "langue",
+      "niveau": 7,
+      "question": "En Suisse romande, que désigne couramment le mot « natel » ?",
+      "reponse": "Téléphone portable",
+      "variantes": [
+        "Portable",
+        "Téléphone mobile",
+        "Mobile",
+        "Cellulaire",
+        "Smartphone",
+        "Téléphone",
+        "Téléphone cellulaire"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ordinateur",
+          "Télévision",
+          "Tablette",
+          "Répondeur",
+          "Radio",
+          "Annuaire"
+        ]
+      },
+      "explication": "À l'origine, Natel était le nom du réseau de téléphonie mobile lancé en 1978 par les PTT suisses, abréviation de l'allemand « Nationales Autotelefonnetz », le réseau national de téléphones de voiture. Le nom est passé dans la langue courante pour désigner l'appareil lui-même. Chaque pays francophone a son mot : « portable » en France, « GSM » en Belgique, « cellulaire » ou « cell » au Québec.",
+      "source": "Wikipédia (fr) — « Natel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-07-11",
+      "categorie": "langue",
+      "niveau": 7,
+      "question": "Avec « amour » et « délice », quel nom d'instrument est masculin au singulier mais féminin au pluriel dans certains emplois ?",
+      "reponse": "Orgue",
+      "variantes": [
+        "Orgues",
+        "Les orgues"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Piano",
+          "Harpe",
+          "Violon",
+          "Clavecin",
+          "Harmonium"
+        ]
+      },
+      "explication": "On dit « un orgue puissant », mais on parle des « grandes orgues » d'une cathédrale, un pluriel emphatique qui désigne souvent un seul instrument. De même, on écrit « un amour fou » mais, en langue littéraire, « de folles amours », et « un délice » mais « des délices infinies ». Ces trois mots forment un trio célèbre des grammaires, mais l'usage tolère souvent le masculin dans tous les cas.",
+      "source": "Wikipédia (fr) — « Genre grammatical en français »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-07-12",
+      "categorie": "langue",
+      "niveau": 7,
+      "question": "Dans quelle comédie de Molière, créée en 1668, le dieu Mercure prend-il l'apparence du valet Sosie, dont le nom est devenu commun ?",
+      "reponse": "Amphitryon",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "L'Avare",
+          "Dom Juan",
+          "George Dandin",
+          "Les Fourberies de Scapin",
+          "Le Misanthrope",
+          "Psyché"
+        ]
+      },
+      "explication": "Inspirée de Plaute, la pièce montre Jupiter prenant les traits du général Amphitryon pour séduire sa femme, Alcmène, pendant que Mercure se fait passer pour le valet Sosie, qui finit par douter de sa propre identité. Le nom de Sosie a donné « sosie », une personne parfaitement ressemblante. Celui du héros désigne un hôte qui reçoit à sa table, d'après le vers : « Le véritable Amphitryon est l'Amphitryon où l'on dîne. »",
+      "source": "Wikipédia (fr) — « Amphitryon (Molière) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-08-9",
+      "categorie": "langue",
+      "niveau": 8,
+      "question": "Quelle figure emploie un nom propre comme nom commun, comme lorsqu'on appelle « un mécène » un protecteur des arts ?",
+      "reponse": "Antonomase",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Métonymie",
+          "Synecdoque",
+          "Périphrase",
+          "Éponyme",
+          "Antonyme",
+          "Catachrèse"
+        ]
+      },
+      "explication": "Mécène, ami et conseiller de l'empereur Auguste, protégea les poètes Virgile et Horace : son nom est devenu celui de tout protecteur généreux des artistes. L'antonomase, du grec « désigner par un autre nom », fonctionne aussi dans l'autre sens, quand un nom commun ou une périphrase désigne une personne célèbre : « le Poète » pour Homère, « l'Empereur » pour Napoléon.",
+      "source": "Wikipédia (fr) — « Antonomase »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-08-10",
+      "categorie": "langue",
+      "niveau": 8,
+      "question": "Comment appelle-t-on le petit embout rigide qui termine un lacet et facilite son passage dans les œillets ?",
+      "reponse": "Ferret",
+      "variantes": [
+        "Ferrets"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Furet",
+          "Œillet",
+          "Aiguillette",
+          "Agrafe",
+          "Passant",
+          "Fermoir"
+        ]
+      },
+      "explication": "Le mot « ferret » dérive de « fer », car ces embouts étaient autrefois en métal ; ils sont le plus souvent en plastique de nos jours. Aux XVIe et XVIIe siècles, les vêtements se fermaient par des aiguillettes, des cordons dont les ferrets pouvaient être de véritables bijoux d'orfèvrerie. Le mot est resté célèbre grâce aux « Trois Mousquetaires » d'Alexandre Dumas.",
+      "anecdote": "Dans le roman, d'Artagnan court à Londres récupérer les ferrets de diamants que la reine Anne d'Autriche avait offerts au duc de Buckingham.",
+      "source": "Wikipédia (fr) — « Ferret »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-08-11",
+      "categorie": "langue",
+      "niveau": 8,
+      "question": "Quel ancien secrétaire général de l'ONU est devenu en 1997 le premier secrétaire général de la Francophonie ?",
+      "reponse": "Boutros Boutros-Ghali",
+      "variantes": [
+        "Boutros-Ghali",
+        "Boutros Ghali"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Abdou Diouf",
+          "Kofi Annan",
+          "Michaëlle Jean",
+          "Louise Mushikiwabo",
+          "Javier Pérez de Cuéllar"
+        ]
+      },
+      "explication": "Diplomate égyptien et juriste formé à Paris, Boutros Boutros-Ghali a dirigé l'ONU de 1992 à 1996. Élu au sommet de Hanoï en 1997, il donne un visage politique à la Francophonie, qui devient en 2005 l'Organisation internationale de la Francophonie. L'ancien président sénégalais Abdou Diouf lui succède en 2003, suivi de la Canadienne Michaëlle Jean puis de la Rwandaise Louise Mushikiwabo.",
+      "source": "Wikipédia (fr) — « Boutros Boutros-Ghali »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-08-12",
+      "categorie": "langue",
+      "niveau": 8,
+      "question": "Que signifiait le mot grec « scholê », ancêtre du mot « école » ?",
+      "reponse": "Loisir",
+      "variantes": [
+        "Temps libre",
+        "Repos",
+        "Loisirs"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Travail",
+          "Savoir",
+          "Leçon",
+          "Maître",
+          "Enfance",
+          "Discipline"
+        ]
+      },
+      "explication": "Pour les Grecs de l'Antiquité, l'étude et la discussion philosophique étaient l'occupation du temps libre, celui dont disposaient les citoyens dégagés des tâches pratiques. La scholê désigna ensuite le lieu où l'on s'adonnait à ces activités. Passé en latin sous la forme schola, le mot a donné « école », mais aussi « scolaire » et l'anglais « school ». L'idée de corvée scolaire est donc venue bien plus tard.",
+      "source": "Wikipédia (fr) — « École »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-09-9",
+      "categorie": "langue",
+      "niveau": 9,
+      "question": "Quelle figure consiste à parler d'une chose tout en déclarant qu'on n'en parlera pas, comme « Je ne dirai pas qu'il a menti » ?",
+      "reponse": "Prétérition",
+      "variantes": [
+        "Pretérition",
+        "Paralipse",
+        "Prétermission"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Antiphrase",
+          "Litote",
+          "Euphémisme",
+          "Réticence",
+          "Aposiopèse",
+          "Prolepse"
+        ]
+      },
+      "explication": "La prétérition, du latin praeteritio, « action de passer sous silence », attire l'attention sur ce que l'orateur prétend taire. Cicéron en usait volontiers dans ses plaidoiries, et elle reste un procédé apprécié des débats politiques : « Je ne reviendrai pas sur vos échecs… ». Elle permet d'insinuer sans avoir l'air d'accuser, tout en se donnant une apparence de modération ou de délicatesse.",
+      "source": "Wikipédia (fr) — « Prétérition »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-09-10",
+      "categorie": "langue",
+      "niveau": 9,
+      "question": "Quel mot savant désigne la peur superstitieuse du nombre 13 ?",
+      "reponse": "Triskaïdékaphobie",
+      "variantes": [
+        "Triskaidekaphobie",
+        "Triskaïdekaphobie",
+        "Triscaïdécaphobie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Paraskevidékatriaphobie",
+          "Arithmophobie",
+          "Numérophobie",
+          "Hexakosioihexekontahexaphobie"
+        ]
+      },
+      "explication": "Le mot assemble le grec triskaideka, « treize », et phobos, « peur ». Cette crainte explique que certains immeubles n'aient pas de treizième étage, ou que des compagnies aériennes sautent la rangée 13 dans leurs avions. En France, beaucoup évitent d'être treize à table, en souvenir de la Cène. La peur particulière du vendredi 13 porte un nom encore plus long : la paraskevidékatriaphobie.",
+      "source": "Wikipédia (fr) — « Triskaïdékaphobie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-09-11",
+      "categorie": "langue",
+      "niveau": 9,
+      "question": "Comment appelle-t-on le temps de « quand il a eu fini », formé avec un auxiliaire lui-même conjugué à un temps composé ?",
+      "reponse": "Passé surcomposé",
+      "variantes": [
+        "Surcomposé",
+        "Temps surcomposé",
+        "Passe surcompose"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Passé antérieur",
+          "Plus-que-parfait",
+          "Passé composé",
+          "Futur antérieur",
+          "Plus-que-parfait surcomposé"
+        ]
+      },
+      "explication": "Le passé surcomposé ajoute un degré d'antériorité au passé composé : « quand il a eu fini, il est parti ». À l'oral, il remplace le passé antérieur, réservé à l'écrit soutenu. Les grammairiens l'ont longtemps jugé lourd, mais il est bien attesté chez de bons auteurs. Dans certaines régions, notamment dans le Sud de la France et en Suisse romande, il exprime aussi une expérience passée : « j'ai eu habité là ».",
+      "source": "Wikipédia (fr) — « Passé surcomposé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-09-12",
+      "categorie": "langue",
+      "niveau": 9,
+      "question": "Quel linguiste genevois, dont le « Cours de linguistique générale » parut à titre posthume en 1916, a distingué le signifiant et le signifié ?",
+      "reponse": "Ferdinand de Saussure",
+      "variantes": [
+        "Saussure",
+        "De Saussure"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Noam Chomsky",
+          "Roman Jakobson",
+          "Émile Benveniste",
+          "Claude Lévi-Strauss",
+          "Horace-Bénédict de Saussure"
+        ]
+      },
+      "explication": "Ferdinand de Saussure (1857-1913) n'a jamais publié son cours : ce sont ses élèves Charles Bally et Albert Sechehaye qui l'ont reconstitué à partir de notes d'étudiants. Il y définit le signe linguistique comme l'union d'un signifiant, l'image acoustique, et d'un signifié, le concept, liés de façon arbitraire. Il distingue aussi la langue, système partagé, de la parole individuelle. L'ouvrage a fondé le structuralisme.",
+      "source": "Wikipédia (fr) — « Ferdinand de Saussure »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-10-9",
+      "categorie": "langue",
+      "niveau": 10,
+      "question": "Quel court poème, composé vers 880 en l'honneur d'une martyre espagnole, passe pour le plus ancien texte littéraire en français ?",
+      "reponse": "Séquence de sainte Eulalie",
+      "variantes": [
+        "Cantilène de sainte Eulalie",
+        "Sainte Eulalie",
+        "Eulalie",
+        "Séquence d'Eulalie",
+        "Cantilène d'Eulalie",
+        "Séquence de Sainte-Eulalie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Serments de Strasbourg",
+          "Chanson de Roland",
+          "Vie de saint Alexis",
+          "Vie de saint Léger",
+          "Passion de Clermont"
+        ]
+      },
+      "explication": "En vingt-neuf vers, ce poème raconte le martyre d'Eulalie de Mérida, jeune chrétienne qui refusa de renier sa foi et fut condamnée à mort. Il est conservé dans un manuscrit de l'abbaye de Saint-Amand, gardé à la bibliothèque de Valenciennes, où le philologue allemand Hoffmann von Fallersleben l'a découvert en 1837. Les Serments de Strasbourg sont plus anciens, mais ce sont un texte juridique et non littéraire.",
+      "source": "Wikipédia (fr) — « Séquence de sainte Eulalie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-10-10",
+      "categorie": "langue",
+      "niveau": 10,
+      "question": "Quel grammairien publia en 1647 des « Remarques sur la langue françoise » qui fixaient le « bon usage » d'après la cour ?",
+      "reponse": "Vaugelas",
+      "variantes": [
+        "Claude Favre de Vaugelas",
+        "Claude de Vaugelas",
+        "Favre de Vaugelas"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Malherbe",
+          "Ménage",
+          "Furetière",
+          "Richelet",
+          "Bouhours",
+          "Littré"
+        ]
+      },
+      "explication": "Membre de l'Académie française dès sa fondation, Claude Favre de Vaugelas définit le bon usage comme la façon de parler de « la plus saine partie de la Cour », conforme à la façon d'écrire des meilleurs auteurs. Ses remarques, sans plan d'ensemble, tranchent des centaines de questions de vocabulaire et de syntaxe. Il consacra aussi ses dernières années au dictionnaire de l'Académie.",
+      "anecdote": "Dans « Les Femmes savantes » de Molière, la servante Martine est chassée pour un mot « qu'en termes décisifs condamne Vaugelas ».",
+      "source": "Wikipédia (fr) — « Claude Favre de Vaugelas »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-10-11",
+      "categorie": "langue",
+      "niveau": 10,
+      "question": "Comment appelle-t-on un mot qui possède deux sens opposés, comme « hôte », qui désigne celui qui reçoit ou celui qui est reçu ?",
+      "reponse": "Énantiosème",
+      "variantes": [
+        "Enantiosème",
+        "Énantiosèmes",
+        "Auto-antonyme",
+        "Autoantonyme",
+        "Énantionyme"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Antonyme",
+          "Homonyme",
+          "Polysème",
+          "Paronyme",
+          "Oxymore",
+          "Synonyme"
+        ]
+      },
+      "explication": "Le mot associe le grec enantios, « opposé », et sêma, « signe ». Le français en compte plusieurs : « louer » signifie donner ou prendre en location, « apprendre » veut dire enseigner ou acquérir un savoir, « personne » peut désigner quelqu'un ou au contraire nul individu. Le contexte suffit en général à lever l'ambiguïté, mais ces mots font le régal des amateurs de paradoxes linguistiques.",
+      "anecdote": "« Sanctionner » est un autre exemple : le mot signifie aussi bien approuver officiellement une loi que punir une faute.",
+      "source": "Wikipédia (fr) — « Énantiosémie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lan-10-12",
+      "categorie": "langue",
+      "niveau": 10,
+      "question": "Quelle figure désigne une métaphore si usée qu'elle n'est plus perçue comme telle, comme « les pieds d'une table » ?",
+      "reponse": "Catachrèse",
+      "variantes": [
+        "Catachrese"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Métaphore",
+          "Cliché",
+          "Synecdoque",
+          "Hypallage",
+          "Périphrase",
+          "Lexie"
+        ]
+      },
+      "explication": "La catachrèse, du grec katakhrêsis, « emploi abusif », comble un manque du vocabulaire : faute de mot propre, on a emprunté une image qui s'est figée. On parle ainsi de l'aile d'un bâtiment, du bras d'un fauteuil, des dents d'une scie ou d'une feuille de papier. Plus personne ne remarque l'image, ce qui distingue la catachrèse d'une métaphore vivante, choisie pour frapper l'esprit.",
+      "source": "Wikipédia (fr) — « Catachrèse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

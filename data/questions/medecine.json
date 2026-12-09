@@ -1,0 +1,2448 @@
+{
+  "categorie": "medecine",
+  "questions": [
+    {
+      "id": "med-01-1",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "Quels organes, au nombre de deux dans la cage thoracique, assurent la respiration ?",
+      "reponse": "Poumons",
+      "variantes": [
+        "Poumon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bronches",
+          "Cœur",
+          "Reins"
+        ]
+      },
+      "explication": "Les poumons conduisent l'air jusqu'à des centaines de millions d'alvéoles minuscules, où l'oxygène passe dans le sang tandis que le gaz carbonique en ressort. Ils ne sont pas symétriques : le poumon droit compte trois lobes, le gauche seulement deux, car il laisse de la place au cœur. Au repos, un adulte respire en général de 12 à 20 fois par minute.",
+      "anecdote": "Déplié, l'ensemble des alvéoles pulmonaires offrirait une surface d'échange de plusieurs dizaines de mètres carrés.",
+      "source": "Wikipédia (fr) — « Poumon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-01-2",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "Quelle structure osseuse de la tête, formée de plusieurs os soudés, protège l'encéphale ?",
+      "reponse": "Crâne",
+      "variantes": [
+        "Boîte crânienne"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cerveau",
+          "Thorax",
+          "Bassin",
+          "Mâchoire"
+        ]
+      },
+      "explication": "Le crâne adulte réunit huit os qui forment la boîte crânienne et quatorze os de la face. Parmi eux, seule la mâchoire inférieure, ou mandibule, peut bouger. Chez le nouveau-né, les os ne sont pas encore soudés : ils sont séparés par des zones souples, les fontanelles, qui permettent à la tête de se mouler lors de l'accouchement et au cerveau de grandir.",
+      "source": "Wikipédia (fr) — « Crâne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-01-3",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "Quel sens perçoit le sucré, le salé, l'acide et l'amer grâce aux papilles de la langue ?",
+      "reponse": "Goût",
+      "variantes": [
+        "Gustation",
+        "Le goût"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Odorat",
+          "Toucher",
+          "Ouïe"
+        ]
+      },
+      "explication": "Les saveurs sont détectées par les bourgeons du goût, logés surtout dans les papilles et renouvelés en une à deux semaines. L'ancienne « carte de la langue », qui attribuait chaque saveur à une zone précise, est une idée reçue : toutes les zones perçoivent toutes les saveurs. Une grande partie de ce que l'on appelle le goût d'un aliment vient en réalité de l'odorat, d'où la fadeur des repas quand on est enrhumé.",
+      "source": "Wikipédia (fr) — « Goût »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-01-4",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "Quelle articulation relie le bras à l'avant-bras ?",
+      "reponse": "Coude",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Poignet",
+          "Genou",
+          "Épaule"
+        ]
+      },
+      "explication": "Le coude unit l'humérus, l'os du bras, aux deux os de l'avant-bras : le radius et l'ulna, autrefois appelé cubitus. Il permet de plier le bras, mais aussi de tourner la paume vers le haut ou vers le bas. La décharge électrique ressentie quand on s'y cogne vient du nerf ulnaire, qui passe à cet endroit presque sous la peau, sans protection osseuse ni musculaire.",
+      "anecdote": "En anglais, ce point sensible du coude est surnommé « funny bone », littéralement « l'os rigolo ».",
+      "source": "Wikipédia (fr) — « Coude »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-01-5",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "Quelle maladie contagieuse, fréquente chez l'enfant, couvre la peau de petites cloques qui démangent puis forment des croûtes ?",
+      "reponse": "Varicelle",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rougeole",
+          "Rubéole",
+          "Zona",
+          "Variole",
+          "Scarlatine"
+        ]
+      },
+      "explication": "La varicelle est due au virus varicelle-zona, de la famille des herpès. Après la guérison, le virus ne disparaît pas : il reste endormi dans des ganglions nerveux et peut se réveiller des années plus tard sous la forme d'un zona, une éruption douloureuse qui suit le trajet d'un nerf. Une première varicelle protège en général à vie contre une nouvelle varicelle.",
+      "source": "Wikipédia (fr) — « Varicelle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-01-6",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "Quel organe en forme de poche, situé sous le diaphragme, brasse les aliments avec des sucs digestifs ?",
+      "reponse": "Estomac",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Intestin",
+          "Foie",
+          "Pancréas",
+          "Vésicule"
+        ]
+      },
+      "explication": "L'estomac malaxe les aliments pendant plusieurs heures et les transforme en une bouillie, le chyme, qu'il libère peu à peu vers l'intestin grêle. Vide, il est assez petit, mais ses parois plissées lui permettent de se distendre pour accueillir plus d'un litre de nourriture. Les gargouillis que l'on entend quand on a faim viennent des contractions de l'estomac et de l'intestin, qui brassent de l'air et du liquide.",
+      "source": "Wikipédia (fr) — « Estomac »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-01-7",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "Combien de sens l'être humain possède-t-il selon la liste traditionnelle héritée d'Aristote ?",
+      "reponse": "5",
+      "variantes": [
+        "Cinq"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 5
+      },
+      "explication": "La vue, l'ouïe, l'odorat, le goût et le toucher forment la liste classique établie par Aristote dans son traité « De l'âme ». Les physiologistes en distinguent pourtant bien d'autres : l'équilibre, géré par l'oreille interne, la perception de la chaleur et du froid, la douleur, ou encore la proprioception, qui renseigne en permanence le cerveau sur la position des membres, même les yeux fermés.",
+      "source": "Wikipédia (fr) — « Sens (physiologie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-01-8",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "Comment appelle-t-on la cassure d'un os ?",
+      "reponse": "Fracture",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Entorse",
+          "Luxation",
+          "Foulure",
+          "Fêlure"
+        ]
+      },
+      "explication": "Un os cassé se répare de lui-même : un caillot se forme, puis un tissu provisoire, le cal, relie les fragments avant d'être remplacé par de l'os solide. Le plâtre ou l'attelle sert surtout à maintenir les morceaux bien alignés pendant ce travail, qui prend souvent six semaines environ chez l'adulte. Chez l'enfant, les os encore souples peuvent plier sans se rompre net : on parle de fracture « en bois vert ».",
+      "source": "Wikipédia (fr) — « Fracture osseuse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-01-9",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "En France, quel numéro de téléphone permet de joindre le SAMU ?",
+      "reponse": "15",
+      "variantes": [
+        "Quinze"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 15
+      },
+      "explication": "Le 15 aboutit à un centre de régulation où un médecin évalue la situation et décide de la réponse : simple conseil, visite d'un médecin, envoi d'une ambulance ou d'une équipe du SMUR. Le 18 joint les pompiers, le 17 la police, et le 112 est le numéro d'urgence européen, valable dans tous les pays de l'Union. SAMU signifie service d'aide médicale urgente.",
+      "source": "Wikipédia (fr) — « Service d'aide médicale urgente »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-01-10",
+      "categorie": "medecine",
+      "niveau": 1,
+      "question": "De quelle couleur est la croix lumineuse qui signale les pharmacies en France ?",
+      "reponse": "Verte",
+      "variantes": [
+        "Vert"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rouge",
+          "Bleue",
+          "Blanche",
+          "Jaune"
+        ]
+      },
+      "explication": "La croix rouge sur fond blanc est un emblème protégé par les conventions de Genève : il est réservé aux services de santé des armées et au mouvement de la Croix-Rouge, et les pharmacies n'ont pas le droit de l'utiliser. En France, c'est donc la croix verte qui signale les officines. Les usages varient selon les pays : en Allemagne, les pharmacies affichent un grand « A » gothique rouge, pour « Apotheke ».",
+      "source": "Wikipédia (fr) — « Pharmacie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-1",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Comment appelle-t-on le médecin spécialiste des enfants ?",
+      "reponse": "Pédiatre",
+      "variantes": [
+        "Pédiatrie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gériatre",
+          "Podologue",
+          "Pédicure",
+          "Pédopsychiatre"
+        ]
+      },
+      "explication": "Le mot vient du grec « pais, paidos », l'enfant, et « iatros », le médecin, que l'on retrouve aussi dans psychiatre ou gériatre. Le pédiatre suit l'enfant de la naissance à l'adolescence : croissance, vaccinations, développement. La pédiatrie s'est individualisée au XIXe siècle ; l'hôpital des Enfants-Malades, ouvert à Paris en 1802, est souvent présenté comme le premier hôpital réservé aux enfants.",
+      "source": "Wikipédia (fr) — « Pédiatrie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-2",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Quel os de la cuisse est le plus long du corps humain ?",
+      "reponse": "Fémur",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tibia",
+          "Humérus",
+          "Péroné",
+          "Fibula"
+        ]
+      },
+      "explication": "Le fémur mesure environ un quart de la taille d'une personne, ce qui permet aux anthropologues d'estimer la stature d'un individu à partir d'un squelette incomplet. Sa tête arrondie s'emboîte dans le bassin pour former la hanche. C'est aussi l'un des os les plus solides du corps : le casser demande en général un choc violent, sauf chez les personnes âgées atteintes d'ostéoporose, dont le col du fémur cède facilement.",
+      "source": "Wikipédia (fr) — « Fémur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-3",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Comment appelle-t-on les cellules du sang qui transportent l'oxygène ?",
+      "reponse": "Globules rouges",
+      "variantes": [
+        "Globule rouge",
+        "Hématies",
+        "Hématie",
+        "Érythrocytes",
+        "Érythrocyte"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Globules blancs",
+          "Plaquettes",
+          "Leucocytes",
+          "Lymphocytes"
+        ]
+      },
+      "explication": "Un microlitre de sang contient environ cinq millions de globules rouges. Chez l'être humain, ils perdent leur noyau en mûrissant, ce qui laisse plus de place à l'hémoglobine. Leur forme de disque creusé sur les deux faces augmente leur surface et leur permet de se plier pour passer dans les capillaires les plus fins. Fabriqués dans la moelle osseuse, ils vivent environ 120 jours avant d'être détruits, surtout dans la rate.",
+      "source": "Wikipédia (fr) — « Globule rouge »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-4",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Quelle partie colorée de l'œil entoure la pupille ?",
+      "reponse": "Iris",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cornée",
+          "Rétine",
+          "Cristallin",
+          "Sclérotique"
+        ]
+      },
+      "explication": "L'iris est un muscle circulaire qui règle la quantité de lumière entrant dans l'œil, comme le diaphragme d'un appareil photo : il rétrécit la pupille en plein soleil et l'élargit dans l'obscurité. Sa couleur dépend surtout de la quantité de mélanine : beaucoup pour les yeux marron, peu pour les yeux bleus, dont la teinte vient de la diffusion de la lumière. Son nom évoque Iris, déesse grecque de l'arc-en-ciel.",
+      "source": "Wikipédia (fr) — « Iris (anatomie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-5",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Arrondie au degré, quelle est la température normale du corps humain, en degrés Celsius ?",
+      "reponse": "37 °C",
+      "variantes": [
+        "37",
+        "37 degrés"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 37
+      },
+      "explication": "La température interne varie légèrement au cours de la journée, plus basse au petit matin et plus haute en fin d'après-midi, et selon l'endroit où on la mesure. On parle en général de fièvre au-delà de 38 °C. La référence de 37 °C remonte aux mesures publiées en 1868 par le médecin allemand Carl Wunderlich ; plusieurs études du XXIe siècle suggèrent une moyenne un peu plus basse.",
+      "source": "Wikipédia (fr) — « Fièvre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-6",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Quelle maladie, due au coronavirus SARS-CoV-2, a été qualifiée de pandémie par l'OMS en mars 2020 ?",
+      "reponse": "Covid-19",
+      "variantes": [
+        "Covid",
+        "Covid 19",
+        "Coronavirus disease 2019"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "SRAS",
+          "Grippe",
+          "MERS",
+          "H1N1"
+        ]
+      },
+      "explication": "Le nom Covid-19 abrège l'anglais « coronavirus disease 2019 », car les premiers cas ont été identifiés fin 2019 à Wuhan, en Chine. L'OMS a qualifié l'épidémie de pandémie le 11 mars 2020. La crise a entraîné des confinements dans de nombreux pays et la mise au point de vaccins en moins d'un an, dont plusieurs reposaient sur une technique alors inédite, l'ARN messager.",
+      "source": "Wikipédia (fr) — « Maladie à coronavirus 2019 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-7",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Quel petit os plat et mobile se trouve à l'avant du genou ?",
+      "reponse": "Rotule",
+      "variantes": [
+        "Patella"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ménisque",
+          "Tibia",
+          "Péroné",
+          "Fémur"
+        ]
+      },
+      "explication": "La rotule, appelée patella dans la nomenclature anatomique, est un os sésamoïde : elle se développe à l'intérieur d'un tendon, celui du quadriceps, le grand muscle de l'avant de la cuisse. Elle fonctionne comme une poulie qui augmente l'efficacité de ce muscle quand on tend la jambe. Chez le nourrisson, elle est encore faite de cartilage et ne s'ossifie qu'au cours de l'enfance.",
+      "source": "Wikipédia (fr) — « Patella »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-8",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Comment appelle-t-on la réaction excessive du système immunitaire contre une substance d'ordinaire inoffensive, comme le pollen ?",
+      "reponse": "Allergie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Intolérance",
+          "Infection",
+          "Asthme",
+          "Inflammation"
+        ]
+      },
+      "explication": "Le mot a été forgé en 1906 par le pédiatre autrichien Clemens von Pirquet, à partir du grec « allos », autre, et « ergon », action. Lors d'une allergie, l'organisme fabrique des anticorps particuliers, les IgE, qui déclenchent la libération d'histamine, responsable des éternuements, des démangeaisons ou des yeux qui piquent. La forme la plus grave, le choc anaphylactique, constitue une urgence vitale.",
+      "source": "Wikipédia (fr) — « Allergie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-9",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Quel muscle du bras gonfle à l'avant quand on plie le coude en serrant le poing ?",
+      "reponse": "Biceps",
+      "variantes": [
+        "Biceps brachial"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Triceps",
+          "Deltoïde",
+          "Pectoraux",
+          "Trapèze"
+        ]
+      },
+      "explication": "Le biceps doit son nom à ses deux « têtes », deux faisceaux qui s'attachent sur l'omoplate avant de se rejoindre pour s'insérer sur le radius. Il plie le coude, mais fait aussi tourner l'avant-bras pour amener la paume vers le haut, comme lorsqu'on visse un tire-bouchon. Son opposé, le triceps, situé à l'arrière du bras, possède trois têtes et sert à tendre le bras.",
+      "source": "Wikipédia (fr) — « Muscle biceps brachial »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-02-10",
+      "categorie": "medecine",
+      "niveau": 2,
+      "question": "Quel minéral, très présent dans les produits laitiers, est le plus abondant du corps humain et se concentre dans les os et les dents ?",
+      "reponse": "Calcium",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fer",
+          "Magnésium",
+          "Phosphore",
+          "Potassium",
+          "Sodium"
+        ]
+      },
+      "explication": "Un adulte en contient environ un kilogramme, stocké à 99 % dans le squelette et les dents. Le reste circule dans le sang, où il joue un rôle vital dans la contraction des muscles, cœur compris, dans la coagulation et dans la transmission de l'influx nerveux. Quand l'alimentation en apporte trop peu, l'organisme puise dans les os pour maintenir ce taux sanguin, au risque de les fragiliser.",
+      "source": "Wikipédia (fr) — « Calcium »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-1",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Quel médecin grec de l'Antiquité, né sur l'île de Cos, est considéré comme le père de la médecine ?",
+      "reponse": "Hippocrate",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Galien",
+          "Aristote",
+          "Asclépios",
+          "Socrate"
+        ]
+      },
+      "explication": "Hippocrate, qui vécut aux Ve et IVe siècles avant notre ère, a contribué à détacher la médecine de la religion en cherchant aux maladies des causes naturelles. On lui attribue un vaste ensemble de traités, la « Collection hippocratique », rédigés en réalité par plusieurs auteurs. Le serment qui porte son nom inspire encore celui que prêtent les médecins à la fin de leurs études.",
+      "anecdote": "La théorie des quatre humeurs, sang, phlegme, bile jaune et bile noire, exposée dans les textes hippocratiques, a dominé la médecine occidentale pendant plus de deux millénaires.",
+      "source": "Wikipédia (fr) — « Hippocrate »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-2",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Quel organe, le plus volumineux à l'intérieur du corps, fabrique la bile ?",
+      "reponse": "Foie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pancréas",
+          "Rate",
+          "Vésicule biliaire",
+          "Estomac",
+          "Reins"
+        ]
+      },
+      "explication": "Situé sous le diaphragme, à droite, le foie pèse environ 1,5 kg chez l'adulte. Il assure des centaines de fonctions : stocker le sucre sous forme de glycogène, fabriquer des protéines du sang, éliminer des substances toxiques comme l'alcool. La bile qu'il produit est stockée dans la vésicule biliaire puis déversée dans l'intestin, où elle aide à digérer les graisses.",
+      "anecdote": "Il se régénère de façon remarquable : après l'ablation d'une partie, le reste grossit jusqu'à retrouver un volume proche de l'original, ce qui permet les greffes à partir de donneurs vivants.",
+      "source": "Wikipédia (fr) — « Foie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-3",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Quel conduit musculaire relie la gorge à l'estomac ?",
+      "reponse": "Œsophage",
+      "variantes": [
+        "Oesophage"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Trachée",
+          "Pharynx",
+          "Larynx",
+          "Duodénum"
+        ]
+      },
+      "explication": "Long d'environ 25 centimètres, l'œsophage passe derrière la trachée et traverse le diaphragme pour rejoindre l'estomac. Les aliments n'y tombent pas simplement par gravité : ils sont poussés par des vagues de contraction, le péristaltisme, ce qui permet d'avaler même la tête en bas. À sa base, un anneau musculaire, le sphincter, empêche normalement l'acide de l'estomac de remonter.",
+      "source": "Wikipédia (fr) — « Œsophage »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-4",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Comment appelle-t-on le médecin spécialiste des yeux ?",
+      "reponse": "Ophtalmologue",
+      "variantes": [
+        "Ophtalmologiste",
+        "Ophtalmo",
+        "Oculiste"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Opticien",
+          "Orthoptiste",
+          "Optométriste",
+          "Orthophoniste"
+        ]
+      },
+      "explication": "Le mot vient du grec « ophthalmos », l'œil. L'ophtalmologue est un médecin : il diagnostique et soigne les maladies de l'œil, et opère par exemple la cataracte. Il ne faut pas le confondre avec l'opticien, qui fabrique et vend les lunettes, ni avec l'orthoptiste, qui rééduque la vision. L'orthographe piège souvent : il y a bien un « h » après le « t ».",
+      "source": "Wikipédia (fr) — « Ophtalmologie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-5",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Combien de cavités compte le cœur humain ?",
+      "reponse": "4",
+      "variantes": [
+        "Quatre"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 4
+      },
+      "explication": "Le cœur est divisé en deux moitiés qui ne communiquent pas : chacune comprend une oreillette, qui reçoit le sang, et un ventricule, qui l'expulse. Le cœur droit envoie le sang vers les poumons, le cœur gauche le propulse dans tout le corps, ce qui explique que la paroi du ventricule gauche soit nettement plus épaisse. Des valves empêchent le sang de refluer : leur fermeture produit les bruits du cœur.",
+      "source": "Wikipédia (fr) — « Cœur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-6",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Quelle vitamine la peau fabrique-t-elle sous l'effet des rayons ultraviolets du soleil ?",
+      "reponse": "Vitamine D",
+      "variantes": [
+        "D",
+        "Vitamine D3",
+        "Cholécalciférol"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Vitamine C",
+          "Vitamine A",
+          "Vitamine B12",
+          "Vitamine K",
+          "Vitamine E"
+        ]
+      },
+      "explication": "La vitamine D permet à l'intestin d'absorber le calcium et le phosphore nécessaires aux os. Sa carence provoque chez l'enfant le rachitisme, une maladie qui déforme le squelette et qui fut très répandue dans les villes industrielles enfumées du XIXe siècle. On la trouve aussi dans quelques aliments, comme les poissons gras ou l'huile de foie de morue, longtemps donnée aux enfants.",
+      "source": "Wikipédia (fr) — « Vitamine D »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-7",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Quel tendon, le plus puissant du corps, relie les muscles du mollet à l'os du talon ?",
+      "reponse": "Tendon d'Achille",
+      "variantes": [
+        "Achille",
+        "Tendon calcanéen"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tendon rotulien",
+          "Ménisque",
+          "Ligament croisé"
+        ]
+      },
+      "explication": "Ce tendon doit son nom au héros grec Achille : selon une version tardive du mythe, sa mère Thétis l'aurait plongé dans le Styx pour le rendre invulnérable, en le tenant par le talon, resté sa seule partie vulnérable. C'est là qu'une flèche de Pâris l'aurait mortellement blessé. Son nom anatomique officiel est tendon calcanéen, du calcanéum, l'os du talon.",
+      "source": "Wikipédia (fr) — « Tendon calcanéen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-8",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Comment appelle-t-on les vaisseaux qui ramènent le sang vers le cœur ?",
+      "reponse": "Veines",
+      "variantes": [
+        "Veine"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Artères",
+          "Capillaires",
+          "Aortes"
+        ]
+      },
+      "explication": "Les artères partent du cœur, les veines y reviennent : la distinction ne tient pas à la richesse en oxygène, puisque l'artère pulmonaire transporte du sang pauvre en oxygène vers les poumons. Dans les veines, la pression est faible ; dans les jambes, de petites valvules et la contraction des muscles du mollet aident le sang à remonter contre la pesanteur. Quand ces valvules fonctionnent mal, apparaissent les varices.",
+      "source": "Wikipédia (fr) — « Veine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-9",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Quel sigle de trois lettres désigne le médecin spécialiste des oreilles, du nez et de la gorge ?",
+      "reponse": "ORL",
+      "variantes": [
+        "Oto-rhino-laryngologiste",
+        "Oto-rhino-laryngologue",
+        "Oto-rhino"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "ORT",
+          "OPH"
+        ]
+      },
+      "explication": "Derrière le sigle se cache l'un des noms de spécialités les plus longs : oto-rhino-laryngologiste, du grec « ous, ôtos », l'oreille, « rhis, rhinos », le nez, et « larunx », le larynx. Ces trois organes sont regroupés car ils communiquent entre eux : l'oreille moyenne est reliée à l'arrière du nez par la trompe d'Eustache, ce qui explique qu'un rhume puisse se compliquer d'une otite.",
+      "source": "Wikipédia (fr) — « Oto-rhino-laryngologie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-03-10",
+      "categorie": "medecine",
+      "niveau": 3,
+      "question": "Quel sigle désigne le virus responsable du sida ?",
+      "reponse": "VIH",
+      "variantes": [
+        "HIV",
+        "Virus de l'immunodéficience humaine"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "VHI",
+          "VHC",
+          "VHB",
+          "HPV"
+        ]
+      },
+      "explication": "Le virus de l'immunodéficience humaine s'attaque à des globules blancs essentiels à la défense de l'organisme, les lymphocytes T CD4. Sans traitement, leur destruction progressive conduit au sida, stade où surviennent des infections dites opportunistes. Depuis le milieu des années 1990, des associations d'antirétroviraux permettent de contrôler le virus ; une personne traitée dont la charge virale est indétectable ne le transmet pas par voie sexuelle.",
+      "source": "Wikipédia (fr) — « Virus de l'immunodéficience humaine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-1",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Quel groupe sanguin, dit « donneur universel », peut être transfusé en urgence à presque tous les receveurs ?",
+      "reponse": "O négatif",
+      "variantes": [
+        "O-",
+        "O Rh-",
+        "O rhésus négatif"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "O positif",
+          "AB positif",
+          "AB négatif",
+          "A négatif",
+          "B négatif"
+        ]
+      },
+      "explication": "Les globules rouges du groupe O ne portent ni l'antigène A ni l'antigène B, et ceux de rhésus négatif n'ont pas l'antigène D : le système immunitaire du receveur ne trouve donc rien à attaquer. Ces poches sont précieuses en urgence, quand on ne connaît pas encore le groupe du blessé. À l'inverse, les personnes du groupe AB positif sont dites « receveurs universels » pour les globules rouges.",
+      "source": "Wikipédia (fr) — « Groupe sanguin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-2",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Quel muscle en forme de coupole, situé sous les poumons, est le principal muscle de la respiration ?",
+      "reponse": "Diaphragme",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Abdominaux",
+          "Intercostaux",
+          "Plèvre",
+          "Péritoine"
+        ]
+      },
+      "explication": "En se contractant, le diaphragme s'abaisse et agrandit la cage thoracique, ce qui fait entrer l'air dans les poumons ; en se relâchant, il remonte et l'air ressort. Il sépare le thorax de l'abdomen et laisse passer l'œsophage, l'aorte et la veine cave. Le hoquet est dû à des contractions brusques et involontaires de ce muscle, suivies de la fermeture soudaine des cordes vocales, qui produit le « hic ».",
+      "source": "Wikipédia (fr) — « Diaphragme (anatomie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-3",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Quelle hormone, sécrétée par les glandes surrénales, accélère le cœur face à un danger ?",
+      "reponse": "Adrénaline",
+      "variantes": [
+        "Épinéphrine"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Noradrénaline",
+          "Cortisol",
+          "Dopamine",
+          "Insuline",
+          "Testostérone"
+        ]
+      },
+      "explication": "L'adrénaline prépare l'organisme à « combattre ou fuir » : elle accélère le cœur, dilate les bronches et les pupilles, et libère du sucre dans le sang pour fournir de l'énergie aux muscles. Elle a été isolée en 1901 par le chimiste japonais Jokichi Takamine, qui travaillait aux États-Unis. Administrée en injection, elle est le traitement d'urgence du choc anaphylactique, la forme la plus grave d'allergie.",
+      "source": "Wikipédia (fr) — « Adrénaline »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-4",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Quelle fine membrane du fond de l'œil contient les cellules sensibles à la lumière ?",
+      "reponse": "Rétine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cornée",
+          "Iris",
+          "Cristallin",
+          "Choroïde",
+          "Sclérotique"
+        ]
+      },
+      "explication": "La rétine transforme la lumière en signaux électriques, transmis au cerveau par le nerf optique. Elle compte deux sortes de photorécepteurs : les bâtonnets, très sensibles, qui servent à voir dans la pénombre, et les cônes, qui perçoivent les couleurs et les détails. L'image qui s'y forme est inversée, et c'est le cerveau qui la remet à l'endroit. Là où part le nerf optique, il n'y a aucun récepteur : c'est la tache aveugle.",
+      "source": "Wikipédia (fr) — « Rétine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-5",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Quelle glande en forme de papillon, située à l'avant du cou, règle le métabolisme grâce à ses hormones ?",
+      "reponse": "Thyroïde",
+      "variantes": [
+        "Glande thyroïde"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Parathyroïde",
+          "Hypophyse",
+          "Thymus",
+          "Surrénale",
+          "Amygdale"
+        ]
+      },
+      "explication": "Les hormones thyroïdiennes, la T3 et la T4, sont fabriquées à partir de l'iode apporté par l'alimentation ; elles règlent la vitesse à laquelle les cellules consomment l'énergie. Un excès accélère le cœur et fait maigrir, un manque fatigue et ralentit l'organisme. Dans les régions pauvres en iode, la glande grossissait souvent jusqu'à former un goitre, problème que l'ajout d'iode au sel de table a fortement réduit.",
+      "source": "Wikipédia (fr) — « Thyroïde »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-6",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Quel examen d'imagerie, désigné par un sigle, utilise un puissant aimant et des ondes radio plutôt que des rayons X ?",
+      "reponse": "IRM",
+      "variantes": [
+        "Imagerie par résonance magnétique",
+        "MRI"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Scanner",
+          "Radiographie",
+          "Échographie",
+          "TEP"
+        ]
+      },
+      "explication": "L'imagerie par résonance magnétique exploite le comportement des noyaux d'hydrogène, très abondants dans l'eau du corps, placés dans un champ magnétique intense. Elle montre particulièrement bien les tissus mous, comme le cerveau, la moelle épinière ou les ligaments. Le prix Nobel de médecine 2003 a récompensé Paul Lauterbur et Peter Mansfield pour les découvertes qui ont rendu cette technique possible.",
+      "anecdote": "Le vacarme de l'appareil vient de ses bobines, qui vibrent sous l'effet des courants rapides qui les parcourent.",
+      "source": "Wikipédia (fr) — « Imagerie par résonance magnétique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-7",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Combien de dents de lait compte la première dentition complète d'un enfant ?",
+      "reponse": "20",
+      "variantes": [
+        "Vingt"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 20
+      },
+      "explication": "Les dents de lait commencent en général à percer vers six mois, et la dentition est complète vers deux ou trois ans. Elles tombent ensuite peu à peu à partir de six ans environ, remplacées par les dents définitives, qui sont 32 chez l'adulte en comptant les dents de sagesse. La première molaire définitive pousse vers six ans derrière les dents de lait, sans en remplacer aucune.",
+      "anecdote": "En France, c'est la petite souris qui échange la dent tombée contre une pièce ; dans les pays anglo-saxons, c'est la fée des dents.",
+      "source": "Wikipédia (fr) — « Dent de lait »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-8",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Quel nerf, le plus long et le plus gros du corps, descend du bas du dos jusqu'au pied ?",
+      "reponse": "Nerf sciatique",
+      "variantes": [
+        "Sciatique"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nerf fémoral",
+          "Nerf crural",
+          "Nerf vague",
+          "Nerf tibial"
+        ]
+      },
+      "explication": "Le nerf sciatique naît de racines nerveuses issues des dernières vertèbres lombaires et du sacrum, passe dans la fesse puis à l'arrière de la cuisse, et se divise au-dessus du genou pour innerver la jambe et le pied. À son origine, il est presque aussi large qu'un pouce. Sa compression, souvent par une hernie discale, provoque la sciatique, une douleur qui irradie le long de la jambe.",
+      "source": "Wikipédia (fr) — « Nerf sciatique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-9",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Quelle maladie due au manque de vitamine C décimait les équipages lors des longs voyages en mer ?",
+      "reponse": "Scorbut",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Béribéri",
+          "Rachitisme",
+          "Pellagre",
+          "Peste",
+          "Typhus"
+        ]
+      },
+      "explication": "Sans vitamine C, l'organisme ne fabrique plus correctement le collagène : les gencives saignent, les dents se déchaussent et les plaies ne cicatrisent plus. En 1747, le chirurgien de marine écossais James Lind montra, par un essai comparatif, que les marins nourris d'oranges et de citrons guérissaient rapidement. La Royal Navy finit par distribuer systématiquement du jus de citron à la fin du XVIIIe siècle.",
+      "anecdote": "Les marins britanniques, plus tard abreuvés de jus de citron vert, y gagnèrent le surnom de « limeys ».",
+      "source": "Wikipédia (fr) — « Scorbut »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-04-10",
+      "categorie": "medecine",
+      "niveau": 4,
+      "question": "Comment appelle-t-on une préparation sans principe actif qui peut pourtant améliorer l'état d'un patient persuadé d'être soigné ?",
+      "reponse": "Placebo",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nocebo",
+          "Homéopathie",
+          "Générique",
+          "Excipient"
+        ]
+      },
+      "explication": "Le mot latin signifie « je plairai ». Les essais cliniques comparent souvent un médicament à un placebo en « double aveugle » : ni le patient ni le médecin ne savent qui reçoit quoi, afin que les attentes de chacun ne faussent pas les résultats. L'effet inverse existe aussi : on parle d'effet nocebo quand la simple crainte d'effets indésirables suffit à provoquer des symptômes.",
+      "source": "Wikipédia (fr) — « Placebo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-1",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Quelle partie de l'encéphale, située à l'arrière sous le cerveau, coordonne les mouvements et l'équilibre ?",
+      "reponse": "Cervelet",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cervelle",
+          "Bulbe rachidien",
+          "Hypothalamus",
+          "Tronc cérébral",
+          "Hippocampe"
+        ]
+      },
+      "explication": "Le cervelet ne représente qu'environ un dixième du volume de l'encéphale, mais il concentre la majorité de ses neurones. Il compare en permanence le mouvement prévu et le mouvement réalisé pour le corriger, ce qui rend nos gestes fluides et précis. Il joue aussi un rôle dans l'apprentissage des gestes automatiques, comme faire du vélo. L'alcool perturbe fortement son fonctionnement, d'où la démarche hésitante de l'ivresse.",
+      "source": "Wikipédia (fr) — « Cervelet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-2",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Quel psychiatre allemand a décrit en 1906 la maladie neurodégénérative qui porte son nom, première cause de démence ?",
+      "reponse": "Alois Alzheimer",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Parkinson",
+          "Huntington",
+          "Emil Kraepelin"
+        ]
+      },
+      "explication": "Alois Alzheimer présenta en 1906 le cas d'Auguste Deter, une patiente admise à 51 ans pour des troubles de la mémoire et du comportement. En examinant son cerveau après sa mort, il observa au microscope des plaques et des enchevêtrements de fibres anormaux, qui restent les marques caractéristiques de la maladie. C'est son collègue Emil Kraepelin qui donna le nom d'Alzheimer à cette affection, dans son traité de psychiatrie de 1910.",
+      "source": "Wikipédia (fr) — « Alois Alzheimer »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-3",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Quelle infirmière britannique, surnommée « la dame à la lampe », a réorganisé les soins aux blessés pendant la guerre de Crimée ?",
+      "reponse": "Florence Nightingale",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Clara Barton",
+          "Edith Cavell",
+          "Mary Seacole"
+        ]
+      },
+      "explication": "Arrivée en 1854 à l'hôpital de Scutari, près de Constantinople, Florence Nightingale y améliora l'hygiène, l'alimentation et l'organisation des soins. Elle fut aussi une pionnière des statistiques : ses diagrammes en forme de rose montraient que les soldats mouraient bien davantage de maladies que de blessures. En 1860, elle fonda à Londres, au St Thomas' Hospital, une école d'infirmières qui servit de modèle dans le monde entier.",
+      "anecdote": "Le jour de sa naissance, le 12 mai, a été choisi pour la Journée internationale des infirmières.",
+      "source": "Wikipédia (fr) — « Florence Nightingale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-4",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Quel virus, identifié en 1976 au Zaïre, doit son nom à une rivière proche du premier foyer ?",
+      "reponse": "Ebola",
+      "variantes": [
+        "Virus Ebola"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Marburg",
+          "Lassa",
+          "Zika",
+          "Congo",
+          "Dengue"
+        ]
+      },
+      "explication": "Le virus a été découvert en 1976, lors d'une épidémie près de Yambuku, dans le nord du Zaïre, devenu depuis la République démocratique du Congo. Les chercheurs choisirent le nom d'une rivière voisine plutôt que celui du village, pour ne pas le stigmatiser. Il provoque une fièvre hémorragique souvent mortelle. La plus grande épidémie connue a frappé l'Afrique de l'Ouest entre 2013 et 2016, faisant plus de 11 000 morts.",
+      "source": "Wikipédia (fr) — « Virus Ebola »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-5",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Quel puissant antidouleur, extrait de l'opium, doit son nom au dieu grec des songes ?",
+      "reponse": "Morphine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Codéine",
+          "Héroïne",
+          "Opium",
+          "Morphée",
+          "Méthadone"
+        ]
+      },
+      "explication": "La morphine a été isolée au début du XIXe siècle par le pharmacien allemand Friedrich Sertürner : on la présente souvent comme le premier alcaloïde extrait d'une plante. Elle provient du latex du pavot somnifère, dont on tire l'opium. Elle reste une référence pour soulager les douleurs intenses, mais son usage est strictement encadré, car elle entraîne une dépendance. L'invention de la seringue, au milieu du XIXe siècle, a répandu son injection.",
+      "source": "Wikipédia (fr) — « Morphine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-6",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Comment appelle-t-on la technique qui filtre artificiellement le sang quand les reins ne fonctionnent plus ?",
+      "reponse": "Dialyse",
+      "variantes": [
+        "Hémodialyse"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Transfusion",
+          "Perfusion",
+          "Plasmaphérèse",
+          "Diurèse"
+        ]
+      },
+      "explication": "Le patient est relié à une machine qui fait passer son sang à travers une membrane filtrante, le débarrassant des déchets et de l'excès d'eau que les reins n'éliminent plus. Les séances durent souvent quatre heures, trois fois par semaine. Pendant la Seconde Guerre mondiale, le médecin néerlandais Willem Kolff construisit l'un des premiers reins artificiels avec des boyaux de saucisse en cellophane et des boîtes de conserve.",
+      "source": "Wikipédia (fr) — « Hémodialyse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-7",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Quel acide puissant est sécrété par l'estomac pour digérer les aliments ?",
+      "reponse": "Acide chlorhydrique",
+      "variantes": [
+        "Chlorhydrique",
+        "HCl"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Acide sulfurique",
+          "Acide lactique",
+          "Acide citrique",
+          "Acide acétique"
+        ]
+      },
+      "explication": "Le suc gastrique est si acide que son pH descend autour de 1 à 3, assez pour tuer la plupart des microbes avalés avec la nourriture. Cet acide active aussi la pepsine, une enzyme qui découpe les protéines. L'estomac se protège de sa propre sécrétion grâce à une épaisse couche de mucus, renouvelée en permanence ; lorsque cette protection est débordée, l'acide peut creuser un ulcère.",
+      "source": "Wikipédia (fr) — « Suc gastrique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-8",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Quelle lentille naturelle de l'œil s'opacifie en cas de cataracte ?",
+      "reponse": "Cristallin",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cornée",
+          "Rétine",
+          "Iris",
+          "Vitré",
+          "Pupille"
+        ]
+      },
+      "explication": "Situé derrière l'iris, le cristallin change de forme pour faire la mise au point : il s'arrondit pour voir de près. Avec l'âge, il perd sa souplesse, ce qui explique la presbytie, puis peut devenir opaque. L'opération de la cataracte, l'une des plus pratiquées au monde, consiste à le retirer pour le remplacer par une lentille artificielle, un implant posé le plus souvent sous anesthésie locale.",
+      "source": "Wikipédia (fr) — « Cristallin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-9",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Quel pigment, produit par certaines cellules de la peau, la fait brunir au soleil ?",
+      "reponse": "Mélanine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mélatonine",
+          "Kératine",
+          "Carotène",
+          "Hémoglobine",
+          "Chlorophylle"
+        ]
+      },
+      "explication": "La mélanine est fabriquée par les mélanocytes, des cellules de la couche profonde de l'épiderme, puis transmise aux cellules voisines, où elle forme un écran au-dessus du noyau pour protéger l'ADN des ultraviolets. Le bronzage est donc une réaction de défense. Toutes les populations ont à peu près le même nombre de mélanocytes : c'est la quantité et le type de mélanine produits qui expliquent les différences de couleur de peau.",
+      "anecdote": "L'albinisme est dû à une anomalie génétique qui empêche la production de mélanine.",
+      "source": "Wikipédia (fr) — « Mélanine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-05-10",
+      "categorie": "medecine",
+      "niveau": 5,
+      "question": "Quel est le plus petit os du corps humain, situé dans l'oreille moyenne ?",
+      "reponse": "Étrier",
+      "variantes": [
+        "Stapes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Marteau",
+          "Enclume",
+          "Osselet",
+          "Tympan"
+        ]
+      },
+      "explication": "L'étrier mesure environ trois millimètres. Avec le marteau et l'enclume, il forme la chaîne des osselets, qui transmet les vibrations du tympan à l'oreille interne en les amplifiant. Il doit son nom à sa forme, qui rappelle l'étrier d'un cavalier. Un minuscule muscle qui s'y attache, le muscle stapédien, se contracte face aux sons très forts pour limiter les vibrations et protéger l'oreille.",
+      "source": "Wikipédia (fr) — « Étrier (anatomie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-1",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Quel anatomiste né à Bruxelles a publié en 1543 le traité illustré « De humani corporis fabrica » ?",
+      "reponse": "André Vésale",
+      "variantes": [
+        "Andreas Vesalius",
+        "Vesalius"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Galien",
+          "Gabriel Fallope",
+          "Léonard de Vinci"
+        ]
+      },
+      "explication": "En disséquant lui-même des cadavres humains, Vésale corrigea de nombreuses erreurs héritées de Galien, qui avait surtout étudié des animaux. Son ouvrage, imprimé à Bâle alors qu'il enseignait à Padoue, frappa par la précision de ses gravures sur bois, souvent attribuées à l'entourage du Titien. Il devint ensuite médecin de Charles Quint. L'année 1543 est aussi celle où Copernic publia son traité plaçant le Soleil au centre du monde.",
+      "source": "Wikipédia (fr) — « André Vésale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-2",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Quel médecin anglais a démontré en 1628 que le sang circule en circuit fermé, propulsé par le cœur ?",
+      "reponse": "William Harvey",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Thomas Willis",
+          "Thomas Sydenham",
+          "Edward Jenner"
+        ]
+      },
+      "explication": "Dans son traité « De motu cordis », Harvey calcula que la quantité de sang éjectée par le cœur en une heure dépassait de loin le poids du corps : le sang ne pouvait donc pas être sans cesse fabriqué par le foie, comme on le croyait depuis Galien. Il devait forcément circuler en boucle. Ce n'est qu'après sa mort que l'Italien Marcello Malpighi observa au microscope les capillaires qui relient artères et veines.",
+      "source": "Wikipédia (fr) — « William Harvey »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-3",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Quel chirurgien français du XVIe siècle a remplacé la cautérisation au fer rouge des amputations par la ligature des artères ?",
+      "reponse": "Ambroise Paré",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Guy de Chauliac",
+          "Dominique Larrey"
+        ]
+      },
+      "explication": "Barbier-chirurgien de formation, Ambroise Paré servit quatre rois de France successifs. Sur les champs de bataille, il renonça aussi à verser de l'huile bouillante dans les plaies par arme à feu, après avoir constaté que les blessés soignés avec un simple onguent se portaient mieux. Il écrivait en français et non en latin, ce qui lui valut l'hostilité de la Faculté de médecine de Paris.",
+      "anecdote": "On lui prête la formule restée célèbre : « Je le pansai, Dieu le guérit. »",
+      "source": "Wikipédia (fr) — « Ambroise Paré »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-4",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Quel virologue américain a mis au point le premier vaccin efficace contre la poliomyélite, annoncé en 1955 ?",
+      "reponse": "Jonas Salk",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Albert Sabin"
+        ]
+      },
+      "explication": "Le vaccin de Jonas Salk, injectable, utilisait des virus inactivés. Il fut testé en 1954 sur plus d'un million d'enfants américains, l'un des plus grands essais médicaux de l'histoire, avant d'être déclaré sûr et efficace le 12 avril 1955. Interrogé à la télévision sur le propriétaire du brevet, Salk répondit : « Le peuple, je dirais. Pourriez-vous breveter le soleil ? » Albert Sabin mit ensuite au point un vaccin oral.",
+      "source": "Wikipédia (fr) — « Jonas Salk »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-5",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Quel alcaloïde, extrait de l'écorce du quinquina, a longtemps été le principal remède contre le paludisme ?",
+      "reponse": "Quinine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chloroquine",
+          "Quinquina",
+          "Artémisinine",
+          "Aspirine",
+          "Cocaïne"
+        ]
+      },
+      "explication": "Les vertus de l'écorce de quinquina, arbre des Andes, contre les fièvres furent connues en Europe au XVIIe siècle grâce aux jésuites, d'où son surnom de « poudre des jésuites ». En 1820, les pharmaciens français Pierre Joseph Pelletier et Joseph Bienaimé Caventou en isolèrent le principe actif. Son goût amer est à l'origine du « tonic » : les Britanniques des Indes la buvaient diluée dans de l'eau gazeuse, souvent avec du gin.",
+      "source": "Wikipédia (fr) — « Quinine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-6",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Quelle petite glande, logée sous le cerveau, commande la plupart des autres glandes hormonales ?",
+      "reponse": "Hypophyse",
+      "variantes": [
+        "Glande pituitaire",
+        "Pituitaire"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hypothalamus",
+          "Épiphyse",
+          "Thyroïde",
+          "Thymus",
+          "Glande pinéale"
+        ]
+      },
+      "explication": "Pas plus grosse qu'un petit pois, l'hypophyse est logée dans une cavité de l'os sphénoïde, la selle turcique. Elle sécrète notamment l'hormone de croissance ainsi que des hormones qui stimulent la thyroïde, les surrénales et les glandes sexuelles. Elle obéit elle-même à l'hypothalamus, une région du cerveau située juste au-dessus. Un excès d'hormone de croissance pendant l'enfance provoque le gigantisme.",
+      "source": "Wikipédia (fr) — « Hypophyse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-7",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Quel organe de l'oreille interne, enroulé comme une coquille d'escargot, transforme les sons en influx nerveux ?",
+      "reponse": "Cochlée",
+      "variantes": [
+        "Limaçon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tympan",
+          "Vestibule",
+          "Étrier",
+          "Trompe d'Eustache",
+          "Pavillon"
+        ]
+      },
+      "explication": "Le nom vient du latin « cochlea », l'escargot. La cochlée est remplie de liquide et tapissée de cellules ciliées : les sons aigus les font vibrer près de sa base, les graves vers son sommet. Ces cellules ne se renouvellent pas chez l'être humain, si bien que l'exposition répétée à des bruits forts provoque des pertes auditives définitives. En 1957, les Français André Djourno et Charles Eyriès posèrent l'un des premiers implants auditifs stimulant directement le nerf.",
+      "source": "Wikipédia (fr) — « Cochlée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-8",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Quel adjectif qualifie une infection contractée lors d'un séjour à l'hôpital ?",
+      "reponse": "Nosocomiale",
+      "variantes": [
+        "Nosocomial"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Endémique",
+          "Opportuniste",
+          "Contagieuse",
+          "Congénitale"
+        ]
+      },
+      "explication": "Le mot vient du grec « nosos », la maladie, et « komein », soigner : le « nosokomeion » désignait l'hôpital. Les bactéries en cause sont souvent résistantes aux antibiotiques, car elles ont été sélectionnées dans un milieu où ces médicaments sont très utilisés. L'hygiène des mains, notamment avec les solutions hydroalcooliques, reste la mesure de prévention la plus efficace contre ces infections, qui touchent surtout les patients fragiles ou opérés.",
+      "source": "Wikipédia (fr) — « Infection nosocomiale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-9",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Quel muscle triangulaire qui arrondit l'épaule doit son nom à une lettre grecque ?",
+      "reponse": "Deltoïde",
+      "variantes": [
+        "Muscle deltoïde"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Trapèze",
+          "Biceps",
+          "Pectoral",
+          "Delta",
+          "Dorsal"
+        ]
+      },
+      "explication": "Le deltoïde rappelle la forme d'un delta majuscule renversé. Il coiffe l'articulation de l'épaule, reliant la clavicule et l'omoplate à l'humérus, et permet surtout de lever le bras sur le côté, vers l'avant ou vers l'arrière. Facile d'accès et bien vascularisé, c'est aussi l'un des sites les plus utilisés pour les injections intramusculaires, notamment pour les vaccins chez l'adulte.",
+      "source": "Wikipédia (fr) — « Muscle deltoïde »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-06-10",
+      "categorie": "medecine",
+      "niveau": 6,
+      "question": "Comment appelle-t-on l'opération, pratiquée dès le Néolithique, qui consiste à percer un orifice dans le crâne ?",
+      "reponse": "Trépanation",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lobotomie",
+          "Scarification",
+          "Momification",
+          "Amputation"
+        ]
+      },
+      "explication": "Des crânes néolithiques trépanés ont été retrouvés en grand nombre, notamment en France, et beaucoup présentent des bords d'os cicatrisés : les patients avaient donc survécu, parfois des années. On ignore les raisons exactes de ces interventions, qui pouvaient être médicales, par exemple après un traumatisme, ou rituelles. La pratique a perduré dans de nombreuses civilisations, des Incas jusqu'à la chirurgie européenne de l'époque moderne.",
+      "source": "Wikipédia (fr) — « Trépanation »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-1",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "Quel médecin grec né à Pergame, actif à Rome au IIe siècle, a dominé la médecine européenne pendant plus d'un millénaire ?",
+      "reponse": "Galien",
+      "variantes": [
+        "Claude Galien",
+        "Galenus",
+        "Galen"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hippocrate",
+          "Avicenne",
+          "Celse",
+          "Pline"
+        ]
+      },
+      "explication": "Médecin des gladiateurs de Pergame puis de l'empereur Marc Aurèle, Galien a laissé une œuvre immense. Il démontra que les artères contiennent du sang et non de l'air. Mais la dissection humaine étant interdite à Rome, il étudia surtout des singes et des porcs, d'où des erreurs que personne n'osa corriger avant Vésale. Les « préparations galéniques » des pharmaciens portent encore son nom.",
+      "source": "Wikipédia (fr) — « Galien »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-2",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "Quel savant persan, mort en 1037, est l'auteur du « Canon de la médecine », enseigné en Europe jusqu'au XVIIe siècle ?",
+      "reponse": "Avicenne",
+      "variantes": [
+        "Ibn Sina",
+        "Ibn Sīnā"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Averroès",
+          "Rhazès",
+          "Al-Razi",
+          "Maïmonide"
+        ]
+      },
+      "explication": "Né près de Boukhara vers 980, Ibn Sina fut à la fois médecin, philosophe et homme d'État. Son « Canon de la médecine » réunit en cinq livres le savoir médical grec et arabe, enrichi de ses propres observations, notamment sur la contagion de certaines maladies et l'essai méthodique des remèdes. Traduit en latin au XIIe siècle par Gérard de Crémone, il servit de manuel dans les universités européennes, notamment à Montpellier.",
+      "source": "Wikipédia (fr) — « Avicenne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-3",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "Quel médecin autrichien a découvert en 1901 les groupes sanguins A, B et O ?",
+      "reponse": "Karl Landsteiner",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Alexander Wiener",
+          "Jan Janský"
+        ]
+      },
+      "explication": "En mélangeant le sérum et les globules rouges de ses collaborateurs, Landsteiner observa que certains mélanges s'agglutinaient et d'autres non, et en déduisit l'existence de plusieurs groupes. Sa découverte rendit les transfusions sûres, alors qu'elles tournaient souvent au drame. Il reçut le prix Nobel de médecine en 1930. Le jour de sa naissance, le 14 juin, a été retenu pour la Journée mondiale du don de sang.",
+      "source": "Wikipédia (fr) — « Karl Landsteiner »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-4",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "Quel médecin français a identifié en 1861 une zone du lobe frontal gauche indispensable à la production du langage ?",
+      "reponse": "Paul Broca",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Carl Wernicke",
+          "Jean-Martin Charcot"
+        ]
+      },
+      "explication": "Broca étudia le cerveau d'un patient surnommé « Tan », qui comprenait ce qu'on lui disait mais ne pouvait prononcer que cette syllabe. L'autopsie révéla une lésion dans le lobe frontal gauche. Ce fut l'une des premières démonstrations qu'une fonction précise dépend d'une région précise du cerveau. Quelques années plus tard, l'Allemand Carl Wernicke décrivit une autre zone, liée à la compréhension du langage.",
+      "source": "Wikipédia (fr) — « Paul Broca »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-5",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "Quel agent infectieux, formé d'une simple protéine mal repliée, sans ADN ni ARN, provoque la maladie de Creutzfeldt-Jakob ?",
+      "reponse": "Prion",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Virus",
+          "Viroïde",
+          "Bactérie",
+          "Rétrovirus"
+        ]
+      },
+      "explication": "Le prion est une forme anormale d'une protéine naturellement présente dans le cerveau. Au contact de la forme normale, il la force à adopter sa propre configuration, d'où une réaction en chaîne qui détruit les neurones. Le biochimiste américain Stanley Prusiner, qui forgea le mot en 1982, reçut le prix Nobel de médecine en 1997. Les prions causent aussi l'encéphalopathie spongiforme bovine, dite maladie de la vache folle.",
+      "source": "Wikipédia (fr) — « Prion »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-6",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "Quel liquide volatil, utilisé en 1846 à Boston par le dentiste William Morton, a lancé l'essor de l'anesthésie générale ?",
+      "reponse": "Éther",
+      "variantes": [
+        "Éther diéthylique",
+        "Éther éthylique"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chloroforme",
+          "Protoxyde d'azote",
+          "Morphine",
+          "Alcool"
+        ]
+      },
+      "explication": "Le 16 octobre 1846, au Massachusetts General Hospital, William Morton endormit un patient à l'éther pendant que le chirurgien John Collins Warren lui retirait une tumeur sous la mâchoire. La démonstration publique fit le tour du monde en quelques mois. L'amphithéâtre où elle eut lieu a été baptisé « Ether Dome ». Le chloroforme, introduit l'année suivante en Écosse, lui fit rapidement concurrence.",
+      "source": "Wikipédia (fr) — « William Thomas Green Morton »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-7",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "Quelle enzyme de la salive commence dans la bouche la digestion de l'amidon ?",
+      "reponse": "Amylase",
+      "variantes": [
+        "Amylase salivaire",
+        "Ptyaline"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lipase",
+          "Pepsine",
+          "Lactase",
+          "Trypsine",
+          "Maltase"
+        ]
+      },
+      "explication": "L'amylase découpe les longues chaînes d'amidon en sucres plus simples : c'est pourquoi un morceau de pain longuement mâché finit par prendre un goût légèrement sucré. Le pancréas en produit aussi, qui poursuit le travail dans l'intestin. La toute première enzyme découverte, la diastase isolée du malt en 1833 par les chimistes français Anselme Payen et Jean-François Persoz, était d'ailleurs une amylase.",
+      "source": "Wikipédia (fr) — « Amylase »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-8",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "Quelle hormone du pancréas fait remonter le taux de sucre dans le sang, à l'inverse de l'insuline ?",
+      "reponse": "Glucagon",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Glycogène",
+          "Glucose",
+          "Adrénaline",
+          "Cortisol"
+        ]
+      },
+      "explication": "Quand la glycémie baisse, par exemple entre deux repas, le pancréas libère du glucagon, qui pousse le foie à transformer ses réserves de glycogène en glucose. L'insuline fait l'inverse après un repas : les deux hormones forment un couple qui maintient le sucre sanguin dans une fourchette étroite. Le glucagon injectable sert de traitement d'urgence des hypoglycémies sévères chez les personnes diabétiques.",
+      "source": "Wikipédia (fr) — « Glucagon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-9",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "De quel singe le facteur Rhésus des groupes sanguins tire-t-il son nom ?",
+      "reponse": "Macaque",
+      "variantes": [
+        "Macaque rhésus",
+        "Macaca mulatta"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Babouin",
+          "Chimpanzé",
+          "Gorille",
+          "Ouistiti",
+          "Capucin"
+        ]
+      },
+      "explication": "En 1940, Karl Landsteiner et Alexander Wiener injectèrent des globules rouges de macaque rhésus à des lapins ; le sérum obtenu agglutinait aussi les globules d'une majorité d'humains, dits depuis « rhésus positif ». On sait désormais que l'antigène humain n'est pas identique à celui du singe, mais le nom est resté. L'incompatibilité rhésus entre une mère et son fœtus peut provoquer une grave anémie chez l'enfant.",
+      "source": "Wikipédia (fr) — « Système Rhésus »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-07-10",
+      "categorie": "medecine",
+      "niveau": 7,
+      "question": "Combien de kilocalories apporte en moyenne un gramme de lipides ?",
+      "reponse": "9",
+      "variantes": [
+        "Neuf",
+        "9 kcal"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 9
+      },
+      "explication": "Les valeurs utilisées pour les étiquettes, dites coefficients d'Atwater, du nom du chimiste américain Wilbur Atwater, attribuent environ 9 kcal par gramme aux lipides, 4 aux glucides et aux protéines, et 7 à l'alcool. Les graisses sont donc le nutriment le plus concentré en énergie, ce qui explique que l'organisme stocke ses réserves surtout sous forme de tissu adipeux. Une kilocalorie suffit à réchauffer d'un degré un litre d'eau.",
+      "source": "Wikipédia (fr) — « Calorie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-1",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Sous le nom de quel neurologue français la sclérose latérale amyotrophique est-elle souvent désignée en France ?",
+      "reponse": "Jean-Martin Charcot",
+      "variantes": [
+        "Charcot",
+        "Maladie de Charcot"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean-Baptiste Charcot",
+          "Paul Broca",
+          "Lou Gehrig"
+        ]
+      },
+      "explication": "Jean-Martin Charcot décrivit cette maladie vers 1869 : elle détruit progressivement les neurones qui commandent les muscles volontaires, conduisant à une paralysie. Patron de la Salpêtrière, il fit de cet hôpital parisien un haut lieu mondial de la neurologie, où ses leçons sur l'hystérie furent suivies notamment par le jeune Sigmund Freud. Aux États-Unis, la maladie porte le nom du joueur de baseball Lou Gehrig, mort en 1941.",
+      "anecdote": "Son fils, Jean-Baptiste Charcot, médecin lui aussi, devint un célèbre explorateur des régions polaires.",
+      "source": "Wikipédia (fr) — « Jean-Martin Charcot »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-2",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Quelle virologue française a partagé avec Luc Montagnier le prix Nobel de médecine 2008 pour la découverte du VIH ?",
+      "reponse": "Françoise Barré-Sinoussi",
+      "variantes": [
+        "Barré-Sinoussi"
+      ],
+      "validation": {
+        "type": "personne",
+        "nom": "Barré-Sinoussi",
+        "pieges": [
+          "Marie Curie",
+          "Christine Rouzioux",
+          "Irène Joliot-Curie"
+        ]
+      },
+      "explication": "En 1983, à l'Institut Pasteur, l'équipe de Luc Montagnier, au sein de laquelle Françoise Barré-Sinoussi a mené les expériences clés, isola un nouveau rétrovirus à partir du ganglion d'un patient. Ce virus, d'abord baptisé LAV, reçut en 1986 son nom international. Le prix Nobel 2008 fut partagé avec l'Allemand Harald zur Hausen, récompensé pour avoir établi le lien entre papillomavirus et cancer du col de l'utérus.",
+      "source": "Wikipédia (fr) — « Françoise Barré-Sinoussi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-3",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Avec Albert Calmette, quel vétérinaire français a donné son initiale au vaccin BCG ?",
+      "reponse": "Camille Guérin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Albert Calmette",
+          "Émile Roux",
+          "Gaston Ramon"
+        ]
+      },
+      "explication": "BCG signifie « bacille de Calmette et Guérin ». À l'Institut Pasteur de Lille, les deux chercheurs cultivèrent pendant treize ans une souche de bacille tuberculeux bovin, la repiquant plus de 200 fois sur un milieu à base de pomme de terre et de bile de bœuf, jusqu'à la rendre inoffensive tout en la gardant protectrice. Le vaccin contre la tuberculose fut administré pour la première fois à un nouveau-né en 1921.",
+      "source": "Wikipédia (fr) — « Camille Guérin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-4",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Quel médecin londonien a montré en 1854, autour d'une pompe de Broad Street, que le choléra se transmettait par l'eau ?",
+      "reponse": "John Snow",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "William Farr",
+          "Edwin Chadwick"
+        ]
+      },
+      "explication": "En reportant sur une carte les décès d'une épidémie dans le quartier de Soho, John Snow constata qu'ils se regroupaient autour d'une pompe publique, dont il obtint qu'on retire la poignée. On croyait alors que le choléra se propageait par les « miasmes » de l'air vicié : sa démarche fait de lui l'un des pères de l'épidémiologie. Pionnier de l'anesthésie, il administra aussi du chloroforme à la reine Victoria lors d'un accouchement.",
+      "anecdote": "Une réplique de la pompe, sans poignée, se dresse à Londres, non loin d'un pub qui porte son nom.",
+      "source": "Wikipédia (fr) — « John Snow (médecin) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-5",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Quelle anesthésiste américaine a créé en 1952 le score qui évalue l'état d'un nouveau-né juste après sa naissance ?",
+      "reponse": "Virginia Apgar",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": []
+      },
+      "explication": "Le score d'Apgar note de 0 à 2 cinq critères, fréquence cardiaque, respiration, tonus musculaire, réactivité et coloration de la peau, une minute puis cinq minutes après la naissance. Simple et rapide, il s'est imposé dans les maternités du monde entier. Virginia Apgar avait été en 1949 la première femme nommée professeure titulaire à la faculté de médecine de l'université Columbia, à New York.",
+      "anecdote": "Son nom a ensuite servi de moyen mnémotechnique en anglais : Appearance, Pulse, Grimace, Activity, Respiration.",
+      "source": "Wikipédia (fr) — « Virginia Apgar »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-6",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Quelle valve du cœur sépare l'oreillette et le ventricule gauches, et doit son nom à la coiffe des évêques ?",
+      "reponse": "Valve mitrale",
+      "variantes": [
+        "Mitrale",
+        "Valvule mitrale",
+        "Valve bicuspide"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Valve tricuspide",
+          "Tricuspide",
+          "Valve aortique",
+          "Valve pulmonaire"
+        ]
+      },
+      "explication": "Formée de deux feuillets, la valve mitrale évoque la mitre des évêques ; ce nom lui aurait été donné par Vésale. Elle s'ouvre pour laisser passer le sang de l'oreillette vers le ventricule, puis se ferme quand celui-ci se contracte, empêchant le sang de refluer vers les poumons. Du côté droit, la valve équivalente possède trois feuillets : c'est la tricuspide.",
+      "source": "Wikipédia (fr) — « Valve mitrale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-7",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Quel pigment jaune, issu de la dégradation de l'hémoglobine, s'accumule dans le sang en cas de jaunisse ?",
+      "reponse": "Bilirubine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Biliverdine",
+          "Bile",
+          "Mélanine",
+          "Carotène",
+          "Urobiline"
+        ]
+      },
+      "explication": "Quand les globules rouges usés sont détruits, leur hémoglobine est transformée en bilirubine, que le foie élimine dans la bile. Si le foie est malade ou si les voies biliaires sont bouchées, elle s'accumule et colore en jaune la peau et le blanc des yeux : c'est l'ictère, nom médical de la jaunisse. Beaucoup de nouveau-nés présentent une jaunisse passagère, parfois traitée par des lampes à lumière bleue.",
+      "source": "Wikipédia (fr) — « Bilirubine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-8",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Dans quelle glande, située derrière le sternum, mûrissent les lymphocytes T ?",
+      "reponse": "Thymus",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Thyroïde",
+          "Rate",
+          "Moelle osseuse",
+          "Hypophyse"
+        ]
+      },
+      "explication": "Le « T » des lymphocytes T vient justement du nom de cette glande. C'est là que ces globules blancs apprennent à reconnaître les intrus sans s'en prendre aux cellules de l'organisme : ceux qui réagissent contre le corps sont éliminés. Très actif pendant l'enfance, le thymus régresse après la puberté et se trouve peu à peu remplacé par de la graisse. Chez le veau, il est consommé sous le nom de ris.",
+      "source": "Wikipédia (fr) — « Thymus »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-9",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Quel médecin suisse de la Renaissance est connu pour l'idée que « c'est la dose qui fait le poison » ?",
+      "reponse": "Paracelse",
+      "variantes": [
+        "Paracelsus",
+        "Theophrastus von Hohenheim"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vésale",
+          "Nostradamus",
+          "Galien",
+          "Avicenne"
+        ]
+      },
+      "explication": "De son vrai nom Theophrastus von Hohenheim, Paracelse rompit avec l'enseignement traditionnel : à Bâle, en 1527, il jeta au feu un exemplaire du Canon d'Avicenne et enseigna en allemand plutôt qu'en latin. Il introduisit des remèdes d'origine minérale, comme le mercure ou l'antimoine, ouvrant la voie à la chimie médicale. Sa célèbre formule fonde la toxicologie : toute substance peut être remède ou poison selon la quantité.",
+      "source": "Wikipédia (fr) — « Paracelse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-08-10",
+      "categorie": "medecine",
+      "niveau": 8,
+      "question": "Quel architecte de la pyramide de Djéser, en Égypte, a été vénéré après sa mort comme un dieu guérisseur ?",
+      "reponse": "Imhotep",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Thot",
+          "Khéops",
+          "Anubis",
+          "Akhenaton",
+          "Ptah"
+        ]
+      },
+      "explication": "Vizir du pharaon Djéser vers 2650 avant notre ère, Imhotep est réputé avoir conçu la première pyramide à degrés, à Saqqarah. Des siècles plus tard, les Égyptiens le divinisèrent comme guérisseur, et les Grecs l'assimilèrent à Asclépios, leur dieu de la médecine. Son activité réelle de médecin reste incertaine, mais il est souvent présenté comme l'un des premiers médecins dont le nom nous soit parvenu.",
+      "source": "Wikipédia (fr) — « Imhotep »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-1",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Quel médecin allemand, prix Nobel 1908, a lancé en 1910 le Salvarsan, souvent considéré comme le premier médicament de chimiothérapie moderne ?",
+      "reponse": "Paul Ehrlich",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Robert Koch",
+          "Emil von Behring",
+          "Paul Erdős"
+        ]
+      },
+      "explication": "Paul Ehrlich rêvait de « balles magiques », des molécules capables de viser un microbe sans nuire au patient. Avec son équipe, il testa des centaines de composés de l'arsenic ; le numéro 606, baptisé Salvarsan, se révéla efficace contre la syphilis, traitée jusque-là par le mercure, toxique et peu efficace. Son prix Nobel, partagé avec le Russe Élie Metchnikoff, récompensait cependant ses travaux sur l'immunité.",
+      "source": "Wikipédia (fr) — « Paul Ehrlich »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-2",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Quel médecin allemand a reçu en 1901 le tout premier prix Nobel de médecine, pour la sérothérapie contre la diphtérie ?",
+      "reponse": "Emil von Behring",
+      "variantes": [
+        "Emil Behring",
+        "Behring"
+      ],
+      "validation": {
+        "type": "personne",
+        "nom": "von Behring",
+        "pieges": [
+          "Robert Koch",
+          "Paul Ehrlich",
+          "Émile Roux"
+        ]
+      },
+      "explication": "Avec le Japonais Shibasaburo Kitasato, Behring montra en 1890 que le sang d'animaux immunisés contient des « antitoxines » capables de neutraliser les toxines du tétanos et de la diphtérie. Injecté aux malades, ce sérum fit chuter la mortalité de la diphtérie, alors grande tueuse d'enfants. En France, Émile Roux en organisa dès 1894 la production à grande échelle à partir de chevaux, à l'Institut Pasteur.",
+      "source": "Wikipédia (fr) — « Emil von Behring »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-3",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Quel histologiste espagnol, prix Nobel 1906, a montré que le système nerveux est formé de cellules distinctes, les neurones ?",
+      "reponse": "Santiago Ramón y Cajal",
+      "variantes": [
+        "Ramón y Cajal",
+        "Cajal"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Camillo Golgi",
+          "Severo Ochoa"
+        ]
+      },
+      "explication": "Grâce à une méthode de coloration à l'argent inventée par l'Italien Camillo Golgi, Santiago Ramón y Cajal observa que le système nerveux n'est pas un réseau continu, mais un ensemble de cellules distinctes qui communiquent par contact. Ironie de l'histoire, Golgi défendait la théorie inverse lorsqu'ils partagèrent le prix Nobel. Cajal a laissé des milliers de dessins d'une grande beauté, toujours reproduits dans les manuels de neurosciences.",
+      "source": "Wikipédia (fr) — « Santiago Ramón y Cajal »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-4",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Quelle femme est devenue en 1849 la première diplômée en médecine des États-Unis ?",
+      "reponse": "Elizabeth Blackwell",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Elizabeth Garrett Anderson",
+          "Florence Nightingale",
+          "Clara Barton"
+        ]
+      },
+      "explication": "Née en Angleterre, Elizabeth Blackwell essuya de nombreux refus avant d'être admise au Geneva Medical College, dans l'État de New York : les étudiants, consultés, auraient voté son admission en croyant à une plaisanterie. Diplômée en tête de sa promotion, elle se perfectionna à Paris, à la Maternité, où une infection lui fit perdre un œil et renoncer à la chirurgie. Elle fonda ensuite à New York un hôpital tenu par des femmes.",
+      "source": "Wikipédia (fr) — « Elizabeth Blackwell »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-5",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Quelle bactérie de l'estomac, cause de la plupart des ulcères, a valu le prix Nobel 2005 à Barry Marshall et Robin Warren ?",
+      "reponse": "Helicobacter pylori",
+      "variantes": [
+        "H. pylori",
+        "Helicobacter",
+        "H pylori"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Escherichia coli",
+          "Salmonelle",
+          "Staphylocoque",
+          "Streptocoque"
+        ]
+      },
+      "explication": "En 1982, les Australiens Robin Warren et Barry Marshall parvinrent à cultiver cette bactérie en spirale, capable de survivre dans l'acidité de l'estomac. Les médecins pensaient alors que les ulcères étaient dus au stress et à l'excès d'acide. Pour convaincre ses confrères sceptiques, Marshall avala en 1984 une culture de la bactérie et développa une gastrite. Les ulcères se soignent depuis en grande partie par des antibiotiques.",
+      "source": "Wikipédia (fr) — « Helicobacter pylori »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-6",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Comment s'appelle le petit groupe de cellules de l'oreillette droite qui donne naturellement le rythme du cœur ?",
+      "reponse": "Nœud sinusal",
+      "variantes": [
+        "Noeud sinusal",
+        "Nœud sino-auriculaire",
+        "Nœud sino-atrial",
+        "Nœud de Keith et Flack"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nœud auriculo-ventriculaire",
+          "Faisceau de His",
+          "Pacemaker",
+          "Myocarde"
+        ]
+      },
+      "explication": "Décrit en 1907 par les Britanniques Arthur Keith et Martin Flack, le nœud sinusal produit spontanément des impulsions électriques, de 60 à 100 fois par minute au repos chez l'adulte. Elles se propagent aux oreillettes puis aux ventricules par le nœud auriculo-ventriculaire et le faisceau de His. Quand ce chef d'orchestre défaille, on peut implanter un stimulateur cardiaque, ou « pacemaker », qui prend le relais.",
+      "source": "Wikipédia (fr) — « Nœud sinusal »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-7",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Quel muscle de la cuisse, le plus long du corps humain, doit son nom au geste des tailleurs qui cousaient assis jambes croisées ?",
+      "reponse": "Couturier",
+      "variantes": [
+        "Muscle couturier",
+        "Sartorius",
+        "Muscle sartorius"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Quadriceps",
+          "Droit fémoral",
+          "Gracile",
+          "Adducteur",
+          "Tenseur du fascia lata"
+        ]
+      },
+      "explication": "Le couturier part de la hanche, croise l'avant de la cuisse en diagonale et s'attache sous le genou, du côté interne. Il permet de plier la hanche et le genou tout en faisant pivoter la cuisse vers l'extérieur : c'est exactement le mouvement qui permet de poser une cheville sur le genou opposé. Son nom latin, sartorius, vient de « sartor », le tailleur, et a été traduit en français par couturier.",
+      "source": "Wikipédia (fr) — « Muscle sartorius »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-8",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Quel os en forme de U, situé à la base de la langue, est le seul du squelette à ne s'articuler avec aucun autre os ?",
+      "reponse": "Os hyoïde",
+      "variantes": [
+        "Hyoïde"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mandibule",
+          "Atlas",
+          "Larynx",
+          "Sternum"
+        ]
+      },
+      "explication": "L'os hyoïde est suspendu par des muscles et des ligaments entre la mandibule et le larynx. Il sert d'ancrage à la langue et intervient dans la déglutition et la parole. Sa fracture, rare, peut trahir une strangulation, d'où son intérêt en médecine légale. La découverte en 1983, dans la grotte de Kebara en Israël, d'un hyoïde de Néandertal très semblable au nôtre a relancé le débat sur les capacités de langage de cette espèce.",
+      "source": "Wikipédia (fr) — « Os hyoïde »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-9",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Quel adjectif qualifie un trouble provoqué par un traitement ou un acte médical lui-même ?",
+      "reponse": "Iatrogène",
+      "variantes": [
+        "Iatrogénique"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nosocomial",
+          "Idiopathique",
+          "Congénital",
+          "Endogène",
+          "Psychogène"
+        ]
+      },
+      "explication": "Le mot associe le grec « iatros », le médecin, et « genês », qui engendre. Un effet indésirable de médicament, une complication chirurgicale ou une erreur de prescription relèvent de l'iatrogénie. La préoccupation est ancienne : la maxime « d'abord, ne pas nuire », souvent rattachée à Hippocrate, en exprime l'esprit. Les personnes âgées qui prennent de nombreux médicaments sont particulièrement exposées, notamment aux interactions entre eux.",
+      "source": "Wikipédia (fr) — « Iatrogenèse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-09-10",
+      "categorie": "medecine",
+      "niveau": 9,
+      "question": "Quel anatomiste italien du XVIe siècle a laissé son nom aux trompes qui relient les ovaires à l'utérus ?",
+      "reponse": "Gabriel Fallope",
+      "variantes": [
+        "Gabriele Falloppio",
+        "Falloppio",
+        "Fallopio"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Bartolomeo Eustachi",
+          "Eustache",
+          "André Vésale",
+          "Malpighi"
+        ]
+      },
+      "explication": "Professeur d'anatomie à Padoue, Gabriele Falloppio décrivit avec précision ces conduits, qu'il comparait au pavillon évasé d'une trompette, en latin « tuba ». Le terme anatomique officiel est désormais trompe utérine. Il étudia aussi l'oreille interne et les os du crâne. Dans un traité posthume sur la syphilis, il décrivit l'un des premiers préservatifs connus, un fourreau de lin destiné à protéger de la maladie.",
+      "source": "Wikipédia (fr) — « Gabriel Fallope »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-1",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "Quel chirurgien américain a réussi en 1954 à Boston la première greffe de rein durable, entre deux jumeaux identiques ?",
+      "reponse": "Joseph Murray",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Christiaan Barnard",
+          "Thomas Starzl",
+          "Norman Shumway",
+          "Jean Hamburger"
+        ]
+      },
+      "explication": "Le 23 décembre 1954, Joseph Murray transplanta un rein de Ronald Herrick à son jumeau Richard, atteint d'insuffisance rénale. Les jumeaux étant génétiquement identiques, le rejet ne pouvait pas se produire. Richard vécut encore huit ans. Murray reçut le prix Nobel de médecine en 1990, avec Edward Donnall Thomas, pionnier de la greffe de moelle osseuse.",
+      "source": "Wikipédia (fr) — « Joseph Murray »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-2",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "Quel médecin cubain a soutenu dès 1881 que la fièvre jaune était transmise par un moustique ?",
+      "reponse": "Carlos Finlay",
+      "variantes": [
+        "Carlos Juan Finlay"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Walter Reed",
+          "Ronald Ross",
+          "Patrick Manson"
+        ]
+      },
+      "explication": "Carlos Finlay présenta son hypothèse en 1881 à La Havane, en désignant le moustique connu sous le nom d'Aedes aegypti. Ignorée pendant près de vingt ans, elle fut confirmée en 1900 par une commission militaire américaine dirigée par Walter Reed, ce qui permit d'assainir La Havane puis le chantier du canal de Panama. Le 3 décembre, jour de sa naissance, est célébré comme Journée de la médecine latino-américaine.",
+      "source": "Wikipédia (fr) — « Carlos Finlay »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-3",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "Quel médecin allemand a découvert en 1932 l'effet antibactérien du Prontosil, premier sulfamide utilisé en médecine ?",
+      "reponse": "Gerhard Domagk",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paul Ehrlich",
+          "Fritz Haber",
+          "Ernst Chain"
+        ]
+      },
+      "explication": "Chez Bayer, Gerhard Domagk montra qu'un colorant rouge, le Prontosil, guérissait des souris infectées par des streptocoques. Des chercheurs de l'Institut Pasteur découvrirent en 1935 que la partie active de la molécule était le sulfanilamide, ouvrant la voie à toute une famille de médicaments. Lauréat du prix Nobel en 1939, Domagk dut le refuser sur ordre du régime nazi et ne reçut sa médaille qu'en 1947.",
+      "anecdote": "Il aurait utilisé le Prontosil pour sauver sa propre fille d'une grave infection, avant même la publication de ses résultats.",
+      "source": "Wikipédia (fr) — « Gerhard Domagk »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-4",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "Quelle femme est devenue en 1875 la première Française docteure en médecine ?",
+      "reponse": "Madeleine Brès",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Blanche Edwards",
+          "Augusta Klumpke",
+          "Elizabeth Garrett Anderson"
+        ]
+      },
+      "explication": "Madeleine Brès obtint en 1868, avec l'appui de l'impératrice Eugénie, l'autorisation de s'inscrire à la faculté de médecine de Paris. Elle soutint en 1875 une thèse consacrée à l'allaitement, puis se consacra à la santé des jeunes enfants. Avant elle, l'Anglaise Elizabeth Garrett Anderson avait déjà obtenu un doctorat à Paris, en 1870. Les concours de l'internat des hôpitaux ne s'ouvrirent aux femmes qu'en 1885.",
+      "source": "Wikipédia (fr) — « Madeleine Brès »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-5",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "Quel terme désigne l'ensemble des renseignements que le médecin recueille auprès du patient sur ses antécédents et l'histoire de sa maladie ?",
+      "reponse": "Anamnèse",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Anamorphose",
+          "Amnésie",
+          "Diagnostic",
+          "Sémiologie",
+          "Anémie"
+        ]
+      },
+      "explication": "Du grec « anamnêsis », le souvenir, l'anamnèse constitue la première étape de la consultation, avant l'examen clinique : début des symptômes, antécédents personnels et familiaux, traitements, mode de vie. Elle oriente souvent davantage le diagnostic que les examens complémentaires. Le même mot désigne, dans la philosophie de Platon, la réminiscence, et dans la liturgie chrétienne la prière qui rappelle la passion et la résurrection du Christ.",
+      "source": "Wikipédia (fr) — « Anamnèse (médecine) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-6",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "Quel terme médical désigne le fait de cracher du sang en toussant ?",
+      "reponse": "Hémoptysie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hématémèse",
+          "Hématurie",
+          "Épistaxis",
+          "Hémorragie",
+          "Hémophilie"
+        ]
+      },
+      "explication": "Le mot vient du grec « haima », le sang, et « ptusis », l'action de cracher. Le sang provient alors des voies respiratoires, ce qui distingue l'hémoptysie de l'hématémèse, vomissement de sang d'origine digestive. Longtemps associée à la tuberculose, qu'elle a rendue tristement célèbre dans la littérature romantique, elle peut aussi révéler une infection, un cancer du poumon ou une embolie pulmonaire.",
+      "source": "Wikipédia (fr) — « Hémoptysie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-7",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "Quelle hormone, produite par le tissu adipeux et découverte en 1994, renseigne le cerveau sur l'état des réserves de graisse ?",
+      "reponse": "Leptine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ghréline",
+          "Insuline",
+          "Adiponectine",
+          "Mélatonine",
+          "Lipase"
+        ]
+      },
+      "explication": "L'équipe de Jeffrey Friedman, à l'université Rockefeller de New York, identifia la leptine en étudiant des souris obèses porteuses d'une mutation du gène dit « ob ». Privées de cette hormone, elles mangeaient sans jamais être rassasiées. Son nom vient du grec « leptos », mince. Chez la plupart des personnes obèses, le taux de leptine est pourtant élevé : le cerveau y devient moins sensible, ce qui a limité son intérêt comme traitement.",
+      "source": "Wikipédia (fr) — « Leptine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-8",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "Quelle vitamine manque dans le béribéri, maladie autrefois répandue chez les populations nourries de riz blanc ?",
+      "reponse": "Vitamine B1",
+      "variantes": [
+        "B1",
+        "Thiamine",
+        "Aneurine"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Vitamine B12",
+          "Vitamine B2",
+          "Vitamine B6",
+          "Vitamine C",
+          "Vitamine D",
+          "Vitamine B3"
+        ]
+      },
+      "explication": "À la fin du XIXe siècle, le médecin néerlandais Christiaan Eijkman, en poste à Java, remarqua que des poules nourries de riz poli développaient une paralysie proche du béribéri, qui disparaissait avec du riz complet. La substance protectrice, contenue dans l'enveloppe du grain, fut isolée plus tard : c'était la thiamine. Eijkman partagea en 1929 le prix Nobel de médecine avec Frederick Hopkins, pour leurs travaux fondateurs sur les vitamines.",
+      "source": "Wikipédia (fr) — « Thiamine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-9",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "Quel médecin anglais du XVIIe siècle a été surnommé « l'Hippocrate anglais » ?",
+      "reponse": "Thomas Sydenham",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "William Harvey",
+          "Thomas Willis",
+          "Edward Jenner",
+          "Richard Lower"
+        ]
+      },
+      "explication": "Thomas Sydenham privilégiait l'observation attentive des malades plutôt que les théories : il décrivit avec précision la goutte, dont il souffrait lui-même, la scarlatine, et la chorée qui porte son nom, une affection neurologique de l'enfant qui provoque des mouvements involontaires. Il fut aussi l'un des promoteurs du laudanum, une teinture d'opium, et de l'écorce de quinquina contre les fièvres.",
+      "source": "Wikipédia (fr) — « Thomas Sydenham »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "med-10-10",
+      "categorie": "medecine",
+      "niveau": 10,
+      "question": "De quelle plante, étudiée par le médecin anglais William Withering en 1785, tire-t-on un traitement des maladies du cœur ?",
+      "reponse": "Digitale",
+      "variantes": [
+        "Digitale pourpre",
+        "Digitalis"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Belladone",
+          "Pavot",
+          "Ciguë",
+          "Quinquina",
+          "Muguet"
+        ]
+      },
+      "explication": "Selon son propre récit, Withering s'intéressa à une recette familiale d'une vieille femme du Shropshire contre l'hydropisie, ces gonflements dus à l'accumulation d'eau dans le corps. Il identifia la digitale comme l'ingrédient actif et publia en 1785 le compte rendu de ses essais, en précisant soigneusement les doses, car la plante est très toxique. On en a tiré la digitaline et la digoxine, qui ralentissent et renforcent les battements du cœur.",
+      "source": "Wikipédia (fr) — « William Withering »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    }
+  ]
+}

@@ -2017,6 +2017,1032 @@
         "statut": "relue",
         "note": "Micro/macro formulé prudemment ; « forgé » le mot économétrie."
       }
+    },
+    {
+      "id": "mar-01-9",
+      "categorie": "marques",
+      "niveau": 1,
+      "question": "Quel animal orne l'emblème des automobiles Peugeot ?",
+      "reponse": "Lion",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tigre",
+          "Cheval",
+          "Aigle",
+          "Panthère",
+          "Léopard"
+        ]
+      },
+      "explication": "Le lion apparaît en 1858, bien avant les voitures : la famille Peugeot, installée dans la région de Montbéliard, l'utilise pour ses lames de scie, dont il doit évoquer la robustesse, la souplesse et la rapidité de coupe. Armand Peugeot construit ses premières automobiles à la fin des années 1880. Redessiné de nombreuses fois, le félin est resté sur toutes les calandres de la marque.",
+      "source": "Wikipédia (fr) — « Peugeot »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-01-10",
+      "categorie": "marques",
+      "niveau": 1,
+      "question": "Quelle chaîne de restauration rapide a pour emblème un colonel à barbiche blanche et à nœud papillon noir ?",
+      "reponse": "KFC",
+      "variantes": [
+        "Kentucky Fried Chicken"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "McDonald's",
+          "Burger King",
+          "Popeyes",
+          "Quick",
+          "Wendy's"
+        ]
+      },
+      "explication": "Le colonel est Harland Sanders, qui servait du poulet frit dans une station-service de Corbin, au Kentucky, dans les années 1930. Son grade n'avait rien de militaire : c'était un titre honorifique décerné par le gouverneur de l'État. Il commence à vendre sa recette en franchise en 1952, puis cède l'entreprise en 1964, tout en restant son visage publicitaire.",
+      "anecdote": "Sa recette, dite des « onze herbes et épices », est présentée par la marque comme un secret bien gardé.",
+      "source": "Wikipédia (fr) — « KFC »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-01-11",
+      "categorie": "marques",
+      "niveau": 1,
+      "question": "Comment appelle-t-on la journée de grosses promotions qui suit Thanksgiving, aux États-Unis ?",
+      "reponse": "Black Friday",
+      "variantes": [
+        "Vendredi noir"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cyber Monday",
+          "Thanksgiving",
+          "Soldes",
+          "Jeudi noir",
+          "Black Monday"
+        ]
+      },
+      "explication": "Thanksgiving tombant le quatrième jeudi de novembre, le lendemain ouvre traditionnellement la saison des achats de Noël. L'expression a été popularisée dans les années 1960 par la police de Philadelphie, qui redoutait ces journées de foule et d'embouteillages. Les commerçants l'ont ensuite expliquée autrement : ce serait le jour où leurs comptes passent du rouge au noir. La pratique s'est répandue en France dans les années 2010.",
+      "source": "Wikipédia (fr) — « Black Friday »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-01-12",
+      "categorie": "marques",
+      "niveau": 1,
+      "question": "Quelle monnaie utilise la Suisse, qui n'a pas adopté l'euro ?",
+      "reponse": "Franc suisse",
+      "variantes": [
+        "Franc",
+        "CHF"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Euro",
+          "Franc français",
+          "Couronne",
+          "Thaler",
+          "Florin"
+        ]
+      },
+      "explication": "Le franc devient la monnaie fédérale en 1850, deux ans après la création de l'État fédéral moderne, et remplace les nombreuses monnaies cantonales. Son code, CHF, vient du nom latin du pays, Confoederatio Helvetica. Émis par la Banque nationale suisse depuis 1907, il est réputé pour sa stabilité, au point de servir de valeur refuge en période de crise.",
+      "anecdote": "Le Liechtenstein, voisin de la Suisse, utilise lui aussi le franc suisse depuis 1924.",
+      "source": "Wikipédia (fr) — « Franc suisse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-02-9",
+      "categorie": "marques",
+      "niveau": 2,
+      "question": "Quelle marque automobile allemande porte un nom qui signifie « voiture du peuple » ?",
+      "reponse": "Volkswagen",
+      "variantes": [
+        "VW"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Opel",
+          "Audi",
+          "BMW",
+          "Trabant",
+          "Porsche"
+        ]
+      },
+      "explication": "L'entreprise est créée en 1937 par le régime nazi, qui veut une voiture bon marché pour les familles allemandes. Conçue par Ferdinand Porsche, la future Coccinelle n'est produite en série qu'après la guerre, sous contrôle britannique, dans l'usine de Wolfsburg. Elle dépasse ensuite les 21 millions d'exemplaires ; la dernière sort d'une usine mexicaine en 2003.",
+      "source": "Wikipédia (fr) — « Volkswagen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-02-10",
+      "categorie": "marques",
+      "niveau": 2,
+      "question": "Quel stylo à bille au corps hexagonal transparent, lancé en France en 1950, s'est vendu à des dizaines de milliards d'exemplaires ?",
+      "reponse": "Bic Cristal",
+      "variantes": [
+        "Bic",
+        "Cristal"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Parker",
+          "Stabilo",
+          "Waterman",
+          "Reynolds",
+          "Biro"
+        ]
+      },
+      "explication": "Le baron Marcel Bich, industriel né en Italie, fonde après la guerre avec Édouard Buffard une entreprise de pièces pour stylos à Clichy. Il mise sur un stylo à bille fiable, bon marché et jetable. Pour la marque, il retire le « h » de son nom, plus court et facile à prononcer dans toutes les langues. Bic applique ensuite la même recette aux briquets et aux rasoirs jetables.",
+      "source": "Wikipédia (fr) — « Bic Cristal »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-02-11",
+      "categorie": "marques",
+      "niveau": 2,
+      "question": "Comment appelle-t-on une situation de marché où une seule entreprise vend un produit ou un service ?",
+      "reponse": "Monopole",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Oligopole",
+          "Duopole",
+          "Monopsone",
+          "Cartel",
+          "Trust",
+          "Monopoly"
+        ]
+      },
+      "explication": "Le mot vient du grec « monos », seul, et « pôlein », vendre. Sans concurrent, l'entreprise peut fixer ses prix plus librement, ce qui justifie la surveillance des autorités de la concurrence. L'État s'en est aussi réservé : en France, Colbert instaure en 1674 un monopole sur la vente du tabac, et l'État a gardé celui de la radio et de la télévision jusqu'en 1982.",
+      "source": "Wikipédia (fr) — « Monopole »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-02-12",
+      "categorie": "marques",
+      "niveau": 2,
+      "question": "Quelle monnaie allemande, créée en 1948, a été remplacée par l'euro ?",
+      "reponse": "Deutsche Mark",
+      "variantes": [
+        "Mark",
+        "Deutschemark",
+        "DM",
+        "Mark allemand"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Reichsmark",
+          "Rentenmark",
+          "Thaler",
+          "Florin",
+          "Schilling"
+        ]
+      },
+      "explication": "Le Deutsche Mark naît le 20 juin 1948 dans les zones d'occupation occidentales, pour remplacer un Reichsmark ruiné par la guerre. La réforme, qui remplit les vitrines des magasins presque du jour au lendemain, pousse les Soviétiques à imposer le blocus de Berlin quelques jours plus tard. Devenu l'une des monnaies les plus solides du monde, il valait 1,95583 mark pour un euro.",
+      "source": "Wikipédia (fr) — « Deutsche Mark »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-03-9",
+      "categorie": "marques",
+      "niveau": 3,
+      "question": "Quelle enseigne française d'articles de sport a ouvert son premier magasin en 1976, à Englos, près de Lille ?",
+      "reponse": "Decathlon",
+      "variantes": [
+        "Décathlon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Intersport",
+          "Go Sport",
+          "Sport 2000",
+          "Quechua",
+          "Auchan"
+        ]
+      },
+      "explication": "Michel Leclercq, cousin de la famille Mulliez, fondatrice d'Auchan, imagine un grand magasin réunissant tous les sports sous un même toit, en libre-service et à petits prix. L'enseigne développe ensuite ses propres marques, conçues et vendues uniquement chez elle, comme Quechua pour la montagne, Kalenji pour la course à pied ou Domyos pour la remise en forme.",
+      "anecdote": "La tente Quechua « 2 secondes », qui se déplie d'un simple lancer, a été mise en vente en 2005.",
+      "source": "Wikipédia (fr) — « Decathlon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-03-10",
+      "categorie": "marques",
+      "niveau": 3,
+      "question": "Comment appelle-t-on la part des bénéfices d'une société versée à ses actionnaires ?",
+      "reponse": "Dividende",
+      "variantes": [
+        "Dividendes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Intérêt",
+          "Plus-value",
+          "Rente",
+          "Participation",
+          "Action"
+        ]
+      },
+      "explication": "Son montant est proposé par la direction et voté chaque année par l'assemblée générale des actionnaires. Une entreprise peut aussi garder ses bénéfices pour investir ou racheter ses propres actions. Autrefois, les actions étaient des titres en papier : pour toucher son dividende, l'actionnaire découpait un coupon imprimé sur le titre, d'où l'expression « détacher le coupon ».",
+      "source": "Wikipédia (fr) — « Dividende »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-03-11",
+      "categorie": "marques",
+      "niveau": 3,
+      "question": "Quelle est la monnaie de la Russie ?",
+      "reponse": "Rouble",
+      "variantes": [
+        "Ruble",
+        "Rouble russe"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Kopeck",
+          "Hryvnia",
+          "Zloty",
+          "Yuan",
+          "Tenge"
+        ]
+      },
+      "explication": "Le mot viendrait d'un verbe russe signifiant « couper » : au Moyen Âge, on taillait des morceaux dans des lingots d'argent. En 1704, Pierre le Grand divise le rouble en cent kopecks, ce qui en fait l'une des premières monnaies décimales du monde. Son symbole, ₽, inspiré de la lettre cyrillique correspondant à notre R, a été adopté en 2013.",
+      "source": "Wikipédia (fr) — « Rouble »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-03-12",
+      "categorie": "marques",
+      "niveau": 3,
+      "question": "En 2024, quel était en France le taux normal de TVA, en pour cent ?",
+      "reponse": "20",
+      "variantes": [
+        "Vingt"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 20
+      },
+      "explication": "Ce taux s'applique depuis le 1er janvier 2014 ; il était auparavant de 19,6 %. Des taux réduits de 10 %, 5,5 % et 2,1 % concernent notamment la restauration, l'alimentation ou les médicaments remboursables. Payée par le consommateur final mais collectée et reversée par les entreprises, la TVA est de loin la première recette fiscale de l'État français.",
+      "source": "Wikipédia (fr) — « Taxe sur la valeur ajoutée en France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-04-9",
+      "categorie": "marques",
+      "niveau": 4,
+      "question": "Quelle entreprise suisse a pour logo un nid d'oiseaux, clin d'œil au nom de son fondateur ?",
+      "reponse": "Nestlé",
+      "variantes": [
+        "Nestle"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lindt",
+          "Danone",
+          "Toblerone",
+          "Ovomaltine",
+          "Kraft"
+        ]
+      },
+      "explication": "Né à Francfort en 1814, Heinrich Nestle s'installe en Suisse, à Vevey, où il francise son prénom en Henri. Pharmacien de formation, il met au point en 1867 une farine lactée pour les nourrissons qui ne peuvent être allaités. En dialecte souabe, son nom signifie « petit nid », d'où le logo. L'entreprise est devenue l'un des premiers groupes agroalimentaires du monde.",
+      "source": "Wikipédia (fr) — « Nestlé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-04-10",
+      "categorie": "marques",
+      "niveau": 4,
+      "question": "Le 1er janvier 1960, combien d'anciens francs valait un « nouveau franc » ?",
+      "reponse": "100",
+      "variantes": [
+        "Cent"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 100
+      },
+      "explication": "Voulue par le général de Gaulle et préparée par le plan Pinay-Rueff de 1958, la réforme supprime deux zéros pour redonner du prestige à une monnaie usée par l'inflation : 1 000 francs deviennent 10 nouveaux francs. Pendant des décennies, beaucoup de Français ont pourtant continué à compter en anciens francs, surtout pour les grosses sommes comme le prix d'une maison.",
+      "source": "Wikipédia (fr) — « Nouveau franc »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-04-11",
+      "categorie": "marques",
+      "niveau": 4,
+      "question": "Quel nom donne-t-on au modèle industriel qui associe travail à la chaîne, production de masse et hausse des salaires ouvriers ?",
+      "reponse": "Fordisme",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Taylorisme",
+          "Toyotisme",
+          "Stakhanovisme",
+          "Keynésianisme",
+          "Colbertisme"
+        ]
+      },
+      "explication": "Le mot désigne le système mis en place par Henry Ford dans ses usines automobiles. En janvier 1914, il porte le salaire de ses ouvriers à cinq dollars par jour, environ le double de la norme, pour retenir une main-d'œuvre épuisée par les cadences et lui permettre d'acheter les voitures qu'elle fabrique. Production et consommation de masse progressent ensemble, un modèle qui s'essouffle dans les années 1970.",
+      "source": "Wikipédia (fr) — « Fordisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-04-12",
+      "categorie": "marques",
+      "niveau": 4,
+      "question": "Quel investisseur américain, à la tête de Berkshire Hathaway pendant six décennies, est surnommé « l'oracle d'Omaha » ?",
+      "reponse": "Warren Buffett",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Charlie Munger",
+          "George Soros",
+          "Bill Gates",
+          "Carl Icahn",
+          "Peter Lynch"
+        ]
+      },
+      "explication": "Disciple de l'économiste Benjamin Graham, Warren Buffett prend en 1965 le contrôle de Berkshire Hathaway, une entreprise textile en déclin, qu'il transforme en holding d'investissement, propriétaire de l'assureur Geico et actionnaire de grandes sociétés comme Coca-Cola. Il a toujours vécu à Omaha, dans le Nebraska. En mai 2025, il annonce qu'il cédera la direction du groupe à Greg Abel à la fin de l'année.",
+      "anecdote": "Un déjeuner avec lui était mis aux enchères chaque année au profit d'une association ; le record a atteint 19 millions de dollars en 2022.",
+      "source": "Wikipédia (fr) — « Warren Buffett »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-05-9",
+      "categorie": "marques",
+      "niveau": 5,
+      "question": "Quelle compagnie pétrolière doit son nom et son logo au commerce de coquillages de la famille de son fondateur ?",
+      "reponse": "Shell",
+      "variantes": [
+        "Royal Dutch Shell",
+        "Shell plc"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "BP",
+          "Total",
+          "Esso",
+          "Exxon",
+          "Chevron"
+        ]
+      },
+      "explication": "À Londres, le père de Marcus Samuel vendait des boîtes décorées de coquillages venus d'Orient. Son fils se lance dans le transport de pétrole et fait passer en 1892 le premier pétrolier par le canal de Suez. Sa société, la Shell Transport and Trading Company, s'allie en 1907 avec la Royal Dutch néerlandaise. La coquille Saint-Jacques du logo apparaît au début du XXe siècle.",
+      "source": "Wikipédia (fr) — « Shell (entreprise) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-05-10",
+      "categorie": "marques",
+      "niveau": 5,
+      "question": "Quelle monnaie a été introduite au Brésil en 1994 pour mettre fin à une hyperinflation chronique ?",
+      "reponse": "Real",
+      "variantes": [
+        "Real brésilien",
+        "Reais"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cruzeiro",
+          "Cruzado",
+          "Peso",
+          "Escudo",
+          "Rand"
+        ]
+      },
+      "explication": "Le plan Real est préparé par le ministre des Finances Fernando Henrique Cardoso, élu président de la République quelques mois plus tard. Une unité de compte transitoire, indexée sur le dollar, habitue d'abord les Brésiliens à des prix stables, avant la mise en circulation des nouveaux billets le 1er juillet 1994. L'inflation, qui avait dépassé 2 000 % sur l'année 1993, retombe rapidement.",
+      "anecdote": "Le pluriel de real, en portugais, est « reais ».",
+      "source": "Wikipédia (fr) — « Real brésilien »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-05-11",
+      "categorie": "marques",
+      "niveau": 5,
+      "question": "Comment appelle-t-on une jeune entreprise non cotée en Bourse valorisée à plus d'un milliard de dollars ?",
+      "reponse": "Licorne",
+      "variantes": [
+        "Unicorn"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Décacorne",
+          "Start-up",
+          "Gazelle",
+          "Pépite",
+          "Dragon"
+        ]
+      },
+      "explication": "Le terme a été proposé en 2013 par l'investisseuse américaine Aileen Lee, pour souligner la rareté de ces jeunes pousses à l'époque. On parle de « décacorne » au-delà de dix milliards. En 2019, le président Emmanuel Macron fixe l'objectif de 25 licornes françaises pour 2025 ; il est annoncé atteint dès janvier 2022.",
+      "source": "Wikipédia (fr) — « Licorne (économie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-05-12",
+      "categorie": "marques",
+      "niveau": 5,
+      "question": "Dans quelle ville du Finistère Édouard Leclerc a-t-il ouvert sa première épicerie à prix réduits, en 1949 ?",
+      "reponse": "Landerneau",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Brest",
+          "Quimper",
+          "Morlaix",
+          "Lorient",
+          "Rennes"
+        ]
+      },
+      "explication": "Ancien séminariste, Édouard Leclerc vend d'abord des biscuits au prix de gros dans un local de sa ville natale, en supprimant les marges des intermédiaires. Le succès attire d'autres commerçants, qui ouvrent des magasins sous son nom tout en restant propriétaires : le mouvement E.Leclerc est un groupement d'indépendants, et non une entreprise unique. Son fils Michel-Édouard en est devenu le porte-parole très médiatique.",
+      "source": "Wikipédia (fr) — « Édouard Leclerc »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-06-9",
+      "categorie": "marques",
+      "niveau": 6,
+      "question": "En 2024, quelle monnaie, créée en 1945, était utilisée par quatorze pays d'Afrique de l'Ouest et d'Afrique centrale ?",
+      "reponse": "Franc CFA",
+      "variantes": [
+        "CFA",
+        "FCFA"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Eco",
+          "Naira",
+          "Cedi",
+          "Dinar",
+          "Franc comorien"
+        ]
+      },
+      "explication": "Créé le 26 décembre 1945, son sigle désignait alors les « colonies françaises d'Afrique ». Il en existe deux versions, émises par deux banques centrales : l'une pour huit pays d'Afrique de l'Ouest, l'autre pour six pays d'Afrique centrale. Leur parité avec l'euro est fixe : 1 euro vaut 655,957 francs CFA. En 2019, une réforme annonce son remplacement par l'« eco » en Afrique de l'Ouest.",
+      "source": "Wikipédia (fr) — « Franc CFA »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-06-10",
+      "categorie": "marques",
+      "niveau": 6,
+      "question": "Quelle entreprise, fondée en 1939 dans un garage de Palo Alto, a tiré à pile ou face l'ordre des noms de ses deux fondateurs ?",
+      "reponse": "Hewlett-Packard",
+      "variantes": [
+        "HP",
+        "Hewlett Packard"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Apple",
+          "Intel",
+          "IBM",
+          "Packard Bell",
+          "Fairchild"
+        ]
+      },
+      "explication": "Bill Hewlett et David Packard, anciens étudiants de Stanford, vendent comme premier produit un oscillateur audio : les studios Disney en achètent huit pour préparer la bande sonore de « Fantasia ». Leur garage, au 367 Addison Avenue, a été classé en 1989 comme « berceau de la Silicon Valley ». L'entreprise s'impose ensuite dans les calculatrices, les ordinateurs et les imprimantes.",
+      "source": "Wikipédia (fr) — « Hewlett-Packard »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-06-11",
+      "categorie": "marques",
+      "niveau": 6,
+      "question": "Quel économiste d'origine autrichienne a popularisé l'expression « destruction créatrice » dans un livre de 1942 ?",
+      "reponse": "Joseph Schumpeter",
+      "variantes": [
+        "Joseph Alois Schumpeter"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Friedrich Hayek",
+          "Ludwig von Mises",
+          "Karl Marx",
+          "Werner Sombart",
+          "Carl Menger"
+        ]
+      },
+      "explication": "Dans « Capitalisme, socialisme et démocratie », Joseph Schumpeter décrit l'innovation comme le moteur du capitalisme : de nouveaux produits et procédés, portés par des entrepreneurs, détruisent les anciens et les entreprises qui en vivaient. Brièvement ministre des Finances de l'Autriche en 1919, il enseigne à Harvard à partir de 1932. Pour lui, l'entrepreneur, plus que le capitaliste, est le véritable acteur du changement.",
+      "anecdote": "Il est né en 1883, l'année de la naissance de Keynes et de la mort de Karl Marx.",
+      "source": "Wikipédia (fr) — « Joseph Schumpeter »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-06-12",
+      "categorie": "marques",
+      "niveau": 6,
+      "question": "Quelle marque automobile japonaise a pour logo six étoiles, celles d'un amas que son nom désigne en japonais ?",
+      "reponse": "Subaru",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mitsubishi",
+          "Mazda",
+          "Nissan",
+          "Suzuki",
+          "Isuzu"
+        ]
+      },
+      "explication": "« Subaru » est le nom japonais des Pléiades, un amas d'étoiles de la constellation du Taureau. La marque appartient à Fuji Heavy Industries, née en 1953 du regroupement de plusieurs entreprises issues de l'avionneur Nakajima : la plus grande étoile représenterait la société mère, les cinq autres les sociétés réunies. Le groupe a pris en 2017 le nom de Subaru Corporation.",
+      "source": "Wikipédia (fr) — « Subaru »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-07-9",
+      "categorie": "marques",
+      "niveau": 7,
+      "question": "Quelle monnaie hongroise, introduite en 1946, tire son nom du florin de Florence ?",
+      "reponse": "Forint",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pengő",
+          "Florin",
+          "Zloty",
+          "Leu",
+          "Couronne"
+        ]
+      },
+      "explication": "Le forint remplace le 1er août 1946 le pengő, emporté par la pire hyperinflation jamais enregistrée : en juillet 1946, les prix doublaient environ toutes les quinze heures. Son nom rappelle le fiorino d'oro, pièce d'or frappée à Florence à partir du XIIIe siècle et imitée dans toute l'Europe, y compris en Hongrie, où l'on frappait des florins dès le Moyen Âge.",
+      "source": "Wikipédia (fr) — « Forint »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-07-10",
+      "categorie": "marques",
+      "niveau": 7,
+      "question": "Quel animal fabuleux, surnommé « la crevette », a longtemps servi d'emblème à Air France ?",
+      "reponse": "Hippocampe ailé",
+      "variantes": [
+        "Hippocampe"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pégase",
+          "Griffon",
+          "Dragon",
+          "Sirène",
+          "Phénix"
+        ]
+      },
+      "explication": "Air France naît le 7 octobre 1933 de la fusion de plusieurs compagnies, dont Air Orient, qui apporte son emblème : un cheval marin ailé, à corps de cheval et à queue de poisson. La nouvelle compagnie reprend aussi l'Aéropostale, celle de Mermoz et de Saint-Exupéry. L'hippocampe, vite surnommé « la crevette » par le personnel, a longtemps orné les avions de la compagnie.",
+      "source": "Wikipédia (fr) — « Air France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-07-11",
+      "categorie": "marques",
+      "niveau": 7,
+      "question": "Quelle banque centrale est surnommée « la Vieille Dame de Threadneedle Street » ?",
+      "reponse": "Banque d'Angleterre",
+      "variantes": [
+        "Bank of England",
+        "BoE"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Banque de France",
+          "Banque d'Écosse",
+          "Royal Exchange",
+          "Lloyd's",
+          "Banque de Londres"
+        ]
+      },
+      "explication": "Fondée en 1694 pour financer la guerre du roi Guillaume III contre la France de Louis XIV, la banque s'installe en 1734 dans la rue Threadneedle, au cœur de la City. Son surnom vient d'une caricature de James Gillray publiée en 1797, alors qu'elle venait de suspendre la convertibilité de ses billets en or. Nationalisée en 1946, elle fixe librement ses taux depuis 1997.",
+      "source": "Wikipédia (fr) — « Banque d'Angleterre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-07-12",
+      "categorie": "marques",
+      "niveau": 7,
+      "question": "Quel économiste italien a donné son nom au principe selon lequel environ 20 % des causes produisent 80 % des effets ?",
+      "reponse": "Vilfredo Pareto",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Corrado Gini",
+          "Léon Walras",
+          "Joseph Juran",
+          "Enrico Barone"
+        ]
+      },
+      "explication": "Professeur à l'université de Lausanne, où il succède à Léon Walras, Vilfredo Pareto observe à la fin du XIXe siècle qu'une petite partie de la population détient l'essentiel des richesses, en Italie comme ailleurs. Dans les années 1940, l'ingénieur américain Joseph Juran généralise l'idée et la baptise « principe de Pareto ». L'économiste a aussi donné son nom à l'« optimum de Pareto ».",
+      "anecdote": "Né à Paris en 1848, il a d'abord été ingénieur dans les chemins de fer italiens.",
+      "source": "Wikipédia (fr) — « Principe de Pareto »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-08-9",
+      "categorie": "marques",
+      "niveau": 8,
+      "question": "Que signifie le sigle du groupe SEB, célèbre pour sa Cocotte-Minute ?",
+      "reponse": "Société d'emboutissage de Bourgogne",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Société d'électroménager de Bourgogne",
+          "Société d'emboutissage de Besançon",
+          "Société d'équipement de Bourgogne"
+        ]
+      },
+      "explication": "L'entreprise est née d'un atelier de ferblanterie fondé en 1857 par la famille Lescure à Selongey, en Côte-d'Or. En 1953, elle lance la Super-Cocotte, un autocuiseur en aluminium embouti qui connaît un immense succès. Le groupe rachète ensuite plusieurs marques d'électroménager, comme Tefal en 1968, Rowenta en 1988 et Moulinex en 2001.",
+      "source": "Wikipédia (fr) — « Groupe SEB »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-08-10",
+      "categorie": "marques",
+      "niveau": 8,
+      "question": "Quelle marque de crèmes glacées, créée dans le Bronx en 1960, porte un nom inventé pour sonner scandinave ?",
+      "reponse": "Häagen-Dazs",
+      "variantes": [
+        "Haagen-Dazs",
+        "Haagen Dazs"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ben & Jerry's",
+          "Carte d'Or",
+          "Magnum",
+          "Baskin-Robbins",
+          "Mövenpick"
+        ]
+      },
+      "explication": "Reuben Mattus, immigré juif arrivé enfant à New York, fabriquait des glaces avec sa mère depuis les années 1920. Pour donner à ses crèmes haut de gamme une allure européenne, il invente un nom sans signification, censé évoquer le Danemark, pays salué pour avoir protégé ses Juifs pendant la Seconde Guerre mondiale. Le tréma, pourtant, n'existe pas en danois.",
+      "source": "Wikipédia (fr) — « Häagen-Dazs »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-08-11",
+      "categorie": "marques",
+      "niveau": 8,
+      "question": "Quelle compagnie britannique a provoqué en 1720 une bulle spéculative dans laquelle Isaac Newton aurait perdu une fortune ?",
+      "reponse": "Compagnie des mers du Sud",
+      "variantes": [
+        "South Sea Company",
+        "Compagnie de la mer du Sud",
+        "Mers du Sud",
+        "Mer du Sud"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Compagnie des Indes orientales",
+          "Compagnie du Mississippi",
+          "Compagnie de la baie d'Hudson",
+          "East India Company"
+        ]
+      },
+      "explication": "Créée en 1711, la compagnie reprend une partie de la dette publique britannique en échange du monopole du commerce avec l'Amérique espagnole. En 1720, la spéculation fait passer son action d'environ 130 livres à près de 1 000 livres en quelques mois, avant un effondrement brutal. Pour la protéger de ses rivales, le Parlement avait voté en juin le « Bubble Act ».",
+      "anecdote": "Newton aurait déclaré pouvoir calculer le mouvement des astres, mais pas la folie des hommes ; la citation est sans doute apocryphe.",
+      "source": "Wikipédia (fr) — « Compagnie des mers du Sud »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-08-12",
+      "categorie": "marques",
+      "niveau": 8,
+      "question": "Quel économiste français a formulé la « loi des débouchés », selon laquelle les produits s'échangent contre des produits ?",
+      "reponse": "Jean-Baptiste Say",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Frédéric Bastiat",
+          "Léon Walras",
+          "Turgot",
+          "Adam Smith",
+          "Augustin Cournot"
+        ]
+      },
+      "explication": "Exposée dans son « Traité d'économie politique », paru en 1803, l'idée veut que toute production distribue des revenus qui permettent d'acheter d'autres productions : une surproduction générale durable serait donc impossible. Keynes la résumera plus tard par la formule « l'offre crée sa propre demande », pour mieux la contester. Say a aussi mis en valeur le rôle de l'entrepreneur.",
+      "anecdote": "Avant d'enseigner l'économie, il a dirigé une filature de coton dans le Pas-de-Calais.",
+      "source": "Wikipédia (fr) — « Jean-Baptiste Say »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-09-9",
+      "categorie": "marques",
+      "niveau": 9,
+      "question": "D'après quelle divinité bouddhique de la compassion la marque d'appareils photo Canon a-t-elle été baptisée ?",
+      "reponse": "Kannon",
+      "variantes": [
+        "Kwanon",
+        "Kwannon",
+        "Guanyin",
+        "Avalokiteshvara"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bouddha",
+          "Amaterasu",
+          "Benzaiten",
+          "Jizo"
+        ]
+      },
+      "explication": "En 1934, le petit laboratoire d'optique de précision qui deviendra Canon présente à Tokyo un prototype d'appareil photo 35 mm baptisé « Kwanon », du nom de la bodhisattva de la compassion, très vénérée au Japon. L'année suivante, la marque est déposée sous le nom de Canon, plus facile à exporter, et qui évoque aussi en anglais une norme, une règle.",
+      "source": "Wikipédia (fr) — « Canon (entreprise) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-09-10",
+      "categorie": "marques",
+      "niveau": 9,
+      "question": "Quel statisticien italien a donné son nom, en 1912, à un coefficient qui mesure les inégalités de revenus ?",
+      "reponse": "Corrado Gini",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Vilfredo Pareto",
+          "Max Lorenz",
+          "Simon Kuznets",
+          "Enrico Fermi"
+        ]
+      },
+      "explication": "Le coefficient varie de 0, quand tous les revenus sont égaux, à 1, quand une seule personne détient tout. Il se calcule à partir de la courbe de Lorenz, proposée en 1905 par l'Américain Max Lorenz. Très utilisé pour comparer les pays, il est par exemple bien plus élevé en Afrique du Sud ou au Brésil que dans les pays scandinaves.",
+      "anecdote": "Corrado Gini a présidé l'institut italien de statistique, créé en 1926, pendant ses premières années.",
+      "source": "Wikipédia (fr) — « Coefficient de Gini »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-09-11",
+      "categorie": "marques",
+      "niveau": 9,
+      "question": "Quel moine mathématicien italien a décrit en 1494 la comptabilité en partie double ?",
+      "reponse": "Luca Pacioli",
+      "variantes": [
+        "Luca Paciolo"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Leonardo Fibonacci",
+          "Léonard de Vinci",
+          "Jérôme Cardan",
+          "Niccolò Tartaglia"
+        ]
+      },
+      "explication": "Dans sa « Summa de arithmetica », imprimée à Venise, ce franciscain consacre un chapitre à la méthode des marchands vénitiens : chaque opération est inscrite deux fois, au débit d'un compte et au crédit d'un autre, si bien que les totaux doivent s'équilibrer. Il n'a pas inventé le procédé, déjà pratiqué au XIVe siècle, mais sa diffusion imprimée en fait le « père de la comptabilité ».",
+      "anecdote": "Ami de Léonard de Vinci, il publie en 1509 « De divina proportione », illustré par l'artiste.",
+      "source": "Wikipédia (fr) — « Luca Pacioli »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-09-12",
+      "categorie": "marques",
+      "niveau": 9,
+      "question": "Sous quel nom la boisson créée en 1893 par un pharmacien de New Bern, en Caroline du Nord, était-elle vendue avant de devenir Pepsi-Cola ?",
+      "reponse": "Brad's Drink",
+      "variantes": [
+        "Brads Drink",
+        "Brad Drink"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pepsi",
+          "Coca-Cola",
+          "Dr Pepper",
+          "Kola Drink",
+          "Caleb's Drink"
+        ]
+      },
+      "explication": "Le pharmacien Caleb Bradham sert sa boisson gazeuse au comptoir de son officine et lui donne d'abord son propre nom. En 1898, il la rebaptise Pepsi-Cola, un nom qui suggère une boisson facilitant la digestion. L'entreprise fait faillite en 1923, ruinée par la flambée puis l'effondrement du prix du sucre après la Première Guerre mondiale, avant d'être relancée par de nouveaux propriétaires.",
+      "source": "Wikipédia (fr) — « Pepsi-Cola »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-10-9",
+      "categorie": "marques",
+      "niveau": 10,
+      "question": "Quelle banque a émis en 1661 les premiers billets de banque d'Europe ?",
+      "reponse": "Stockholms Banco",
+      "variantes": [
+        "Banque de Stockholm",
+        "Stockholm Banco"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Riksbank",
+          "Banque d'Angleterre",
+          "Banque d'Amsterdam",
+          "Banque royale",
+          "Banque de Suède"
+        ]
+      },
+      "explication": "Fondée en 1657 par Johan Palmstruch, la banque remet à ses déposants des certificats en papier, bien plus pratiques que la monnaie suédoise de l'époque, faite de lourdes plaques de cuivre. Mais elle en émet beaucoup trop, ne peut plus les rembourser et s'effondre au bout de quelques années. Tenu pour responsable, Palmstruch est condamné à mort, avant d'être gracié.",
+      "source": "Wikipédia (fr) — « Stockholms Banco »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-10-10",
+      "categorie": "marques",
+      "niveau": 10,
+      "question": "Quel statisticien allemand a établi en 1857 que la part du budget consacrée à l'alimentation diminue quand le revenu augmente ?",
+      "reponse": "Ernst Engel",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Friedrich Engels",
+          "Engels",
+          "Max Weber",
+          "Adolph Wagner",
+          "Gustav Schmoller"
+        ]
+      },
+      "explication": "Ernst Engel tire sa loi de budgets de familles ouvrières belges, réunis par Édouard Ducpétiaux, pour une étude consacrée au royaume de Saxe. Les ménages modestes consacrent l'essentiel de leurs ressources à se nourrir ; quand le revenu progresse, la dépense alimentaire augmente moins vite que lui. Il dirige ensuite le bureau de statistique de Prusse de 1860 à 1882.",
+      "source": "Wikipédia (fr) — « Loi d'Engel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-10-11",
+      "categorie": "marques",
+      "niveau": 10,
+      "question": "Quel économiste américain a donné son nom, en 1962, à la relation entre la croissance du PIB et l'évolution du chômage ?",
+      "reponse": "Arthur Okun",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Bill Phillips",
+          "Paul Samuelson",
+          "Robert Solow",
+          "Milton Friedman",
+          "James Tobin"
+        ]
+      },
+      "explication": "Conseiller économique des présidents Kennedy et Johnson, Arthur Okun observe que le chômage ne recule que si la production progresse plus vite que sa tendance, et qu'il augmente au contraire quand la croissance est trop faible. Cette relation empirique, dont les chiffres varient selon les pays et les époques, est devenue un outil courant des prévisionnistes. Okun a aussi imaginé l'« indice de misère », somme de l'inflation et du chômage.",
+      "source": "Wikipédia (fr) — « Loi d'Okun »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mar-10-12",
+      "categorie": "marques",
+      "niveau": 10,
+      "question": "Comment s'appelaient les premiers billets émis par l'État chinois, au XIe siècle, dans la région du Sichuan ?",
+      "reponse": "Jiaozi",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Yuan",
+          "Renminbi",
+          "Sapèque",
+          "Huizi",
+          "Baochao"
+        ]
+      },
+      "explication": "Au Sichuan, la monnaie de fer était si lourde que des marchands de Chengdu ont pris l'habitude d'émettre des reçus de dépôt échangeables. Sous la dynastie des Song du Nord, l'État s'en réserve l'émission au début des années 1020, créant le premier papier-monnaie officiel connu. Deux siècles plus tard, Marco Polo s'étonnera de voir les Mongols payer avec du papier.",
+      "source": "Wikipédia (fr) — « Jiaozi (monnaie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

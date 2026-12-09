@@ -2011,6 +2011,1011 @@
         "statut": "relue",
         "note": "Source incertaine remplacée."
       }
+    },
+    {
+      "id": "art-01-9",
+      "categorie": "art",
+      "niveau": 1,
+      "question": "Sur quel support, souvent à trois pieds, le peintre pose-t-il sa toile pour travailler ?",
+      "reponse": "Chevalet",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Palette",
+          "Trépied",
+          "Lutrin",
+          "Cadre",
+          "Châssis"
+        ]
+      },
+      "explication": "Le chevalet doit son nom au cheval : il porte la toile comme une monture porte son cavalier. Il en existe de nombreuses sortes, des grands chevalets d'atelier à crémaillère, très stables, aux chevalets de campagne pliants, qui ont accompagné les paysagistes en plein air. On parle de « peinture de chevalet » pour désigner les tableaux mobiles, par opposition aux peintures murales et aux décors.",
+      "source": "Wikipédia (fr) — « Chevalet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-01-10",
+      "categorie": "art",
+      "niveau": 1,
+      "question": "Comment appelle-t-on l'art japonais du pliage du papier ?",
+      "reponse": "Origami",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ikebana",
+          "Kirigami",
+          "Bonsaï",
+          "Haïku",
+          "Manga"
+        ]
+      },
+      "explication": "Le mot associe les verbes japonais oru, « plier », et kami, « papier ». Longtemps réservé à des usages cérémoniels, car le papier était précieux, l'origami devient un loisir populaire au Japon à l'époque d'Edo. Son modèle le plus célèbre est la grue, symbole de longévité. Après le bombardement d'Hiroshima, une jeune malade, Sadako Sasaki, en plia des centaines dans l'espoir de guérir.",
+      "source": "Wikipédia (fr) — « Origami »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-01-11",
+      "categorie": "art",
+      "niveau": 1,
+      "question": "Quelle technique de peinture utilise des couleurs délayées dans l'eau, souvent transparentes, posées sur du papier ?",
+      "reponse": "Aquarelle",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gouache",
+          "Fresque",
+          "Huile",
+          "Acrylique",
+          "Pastel"
+        ]
+      },
+      "explication": "Les pigments de l'aquarelle sont liés par de la gomme arabique et posés en couches transparentes : c'est le blanc du papier, laissé en réserve, qui donne la lumière, et une erreur se corrige difficilement. Légère et rapide à sécher, la technique est appréciée des voyageurs. Elle devient aux XVIIIe et XIXe siècles une spécialité britannique, illustrée par William Turner, qui en peignit des milliers.",
+      "source": "Wikipédia (fr) — « Aquarelle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-01-12",
+      "categorie": "art",
+      "niveau": 1,
+      "question": "Quelle petite statue de bronze, figurant un garçonnet en train d'uriner, est l'un des symboles de Bruxelles ?",
+      "reponse": "Manneken-Pis",
+      "variantes": [
+        "Manneken Pis",
+        "Menneke Pis"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Jeanneke-Pis",
+          "Atomium",
+          "Zinneke"
+        ]
+      },
+      "explication": "La statuette, haute d'une cinquantaine de centimètres, a été réalisée en 1619 par le sculpteur Jérôme Duquesnoy l'Ancien pour remplacer une fontaine plus ancienne. Volée à plusieurs reprises, elle a été remplacée sur sa fontaine par une copie en 1965 ; l'original est conservé à la Maison du Roi, sur la Grand-Place. Le petit garçon possède une garde-robe de plus de mille costumes.",
+      "anecdote": "En 1987, une statue de fillette accroupie, la Jeanneke-Pis, lui a donné une petite sœur dans une impasse voisine.",
+      "source": "Wikipédia (fr) — « Manneken-Pis »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-02-9",
+      "categorie": "art",
+      "niveau": 2,
+      "question": "Comment appelle-t-on un tableau représentant des objets inanimés, comme des fruits, des fleurs ou de la vaisselle ?",
+      "reponse": "Nature morte",
+      "variantes": [
+        "Still life"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Paysage",
+          "Portrait",
+          "Marine",
+          "Scène de genre"
+        ]
+      },
+      "explication": "L'expression ne s'impose en français qu'au XVIIIe siècle ; on parlait auparavant de « vie coye », c'est-à-dire de vie silencieuse, comme dans le stilleven néerlandais ou le still life anglais. Le genre connaît un âge d'or aux Pays-Bas au XVIIe siècle. Dans la hiérarchie des genres défendue par l'Académie royale, il occupait pourtant le dernier rang, loin derrière la peinture d'histoire.",
+      "anecdote": "Les « vanités », natures mortes où figurent crânes, bougies éteintes ou sabliers, rappellent la brièveté de la vie.",
+      "source": "Wikipédia (fr) — « Nature morte »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-02-10",
+      "categorie": "art",
+      "niveau": 2,
+      "question": "Comment appelle-t-on une image composée de petits fragments de pierre, de verre ou de céramique assemblés ?",
+      "reponse": "Mosaïque",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vitrail",
+          "Marqueterie",
+          "Fresque",
+          "Puzzle",
+          "Patchwork"
+        ]
+      },
+      "explication": "Les petits cubes qui composent une mosaïque s'appellent des tesselles. Très répandue dans le monde romain pour orner les sols, la mosaïque gagne les murs et les voûtes avec l'art byzantin, qui multiplie les fonds d'or. À Pompéi, la maison du Faune abritait une immense mosaïque représentant la bataille d'Alexandre contre le roi perse Darius, faite de plus d'un million de tesselles.",
+      "source": "Wikipédia (fr) — « Mosaïque »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-02-11",
+      "categorie": "art",
+      "niveau": 2,
+      "question": "Comment appelle-t-on un dessin qui exagère les traits d'une personne pour s'en moquer ?",
+      "reponse": "Caricature",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Esquisse",
+          "Croquis",
+          "Portrait",
+          "Silhouette",
+          "Parodie"
+        ]
+      },
+      "explication": "Le mot vient de l'italien caricare, « charger » : la caricature charge les traits pour mieux les révéler. Sous la monarchie de Juillet, Charles Philipon popularise la poire pour moquer le roi Louis-Philippe, et Honoré Daumier est condamné en 1832 à six mois de prison pour avoir représenté le souverain en Gargantua dévorant les impôts du peuple. Le genre reste un pilier du dessin de presse.",
+      "source": "Wikipédia (fr) — « Caricature »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-02-12",
+      "categorie": "art",
+      "niveau": 2,
+      "question": "Comment appelle-t-on une sculpture représentant seulement la tête et le haut du corps d'une personne ?",
+      "reponse": "Buste",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Torse",
+          "Statue",
+          "Médaillon",
+          "Statuette",
+          "Effigie"
+        ]
+      },
+      "explication": "Le buste était très prisé des Romains, qui conservaient les portraits de leurs ancêtres et de leurs empereurs. L'un des plus célèbres est pourtant égyptien : le buste de Néfertiti, en calcaire peint, sculpté vers 1345 av. J.-C. dans l'atelier du sculpteur Thoutmôsis, à Amarna, et découvert en 1912 par une équipe d'archéologues allemands. Il est exposé au Neues Museum de Berlin.",
+      "source": "Wikipédia (fr) — « Buste de Néfertiti »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-03-9",
+      "categorie": "art",
+      "niveau": 3,
+      "question": "Quel peintre romantique a représenté La Liberté guidant le peuple, en souvenir des journées de juillet 1830 ?",
+      "reponse": "Eugène Delacroix",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Théodore Géricault",
+          "Jacques-Louis David",
+          "Gustave Courbet",
+          "Ingres"
+        ]
+      },
+      "explication": "Peinte à l'automne 1830, la toile célèbre les Trois Glorieuses, qui renversèrent Charles X. Coiffée d'un bonnet phrygien, une femme du peuple brandit le drapeau tricolore sur une barricade, entre un gamin armé de pistolets et un homme en haut-de-forme. Achetée par l'État en 1831, l'œuvre fut jugée trop séditieuse et longtemps soustraite au regard du public. Elle est conservée au Louvre.",
+      "anecdote": "Le gamin aux pistolets aurait inspiré à Victor Hugo le personnage de Gavroche, dans Les Misérables.",
+      "source": "Wikipédia (fr) — « La Liberté guidant le peuple »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-03-10",
+      "categorie": "art",
+      "niveau": 3,
+      "question": "Quel peintre néerlandais a réalisé en 1642 La Ronde de nuit ?",
+      "reponse": "Rembrandt",
+      "variantes": [
+        "Rembrandt van Rijn",
+        "Rembrandt Harmenszoon van Rijn"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vermeer",
+          "Frans Hals",
+          "Rubens",
+          "Van Dyck"
+        ]
+      },
+      "explication": "Le tableau représente la compagnie de milice du capitaine Frans Banninck Cocq. Malgré son titre, la scène se déroule de jour : c'est un vernis assombri qui lui a valu ce surnom, à la fin du XVIIIe siècle. Rembrandt y renouvelle le portrait de groupe en saisissant les miliciens en mouvement. En 1715, la toile fut rognée pour entrer dans l'hôtel de ville d'Amsterdam. Elle est au Rijksmuseum.",
+      "source": "Wikipédia (fr) — « La Ronde de nuit »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-03-11",
+      "categorie": "art",
+      "niveau": 3,
+      "question": "Comment appelle-t-on la technique qui consiste à fixer sur un support des papiers, des tissus ou des images découpés ?",
+      "reponse": "Collage",
+      "variantes": [
+        "Papier collé",
+        "Papiers collés"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mosaïque",
+          "Marqueterie",
+          "Pochoir",
+          "Frottage"
+        ]
+      },
+      "explication": "Le collage entre dans l'art moderne en 1912, quand Pablo Picasso intègre une toile cirée imitant le cannage dans sa Nature morte à la chaise cannée, et que Georges Braque invente le papier collé. Les dadaïstes et les surréalistes s'en emparent ensuite. À la fin de sa vie, Henri Matisse, affaibli par la maladie, compose de grandes œuvres en papiers gouachés et découpés.",
+      "source": "Wikipédia (fr) — « Collage »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-03-12",
+      "categorie": "art",
+      "niveau": 3,
+      "question": "Quel peintre impressionniste a peint en 1876 le Bal du moulin de la Galette, à Montmartre ?",
+      "reponse": "Pierre-Auguste Renoir",
+      "variantes": [
+        "Auguste Renoir"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Claude Monet",
+          "Edgar Degas",
+          "Henri de Toulouse-Lautrec",
+          "Camille Pissarro",
+          "Jean Renoir"
+        ],
+        "nomSeul": true
+      },
+      "explication": "Le tableau montre un dimanche après-midi dans une guinguette populaire de la butte Montmartre, où l'on danse sous les arbres. Renoir y fait poser plusieurs de ses amis et rend, par de petites touches, les taches de lumière qui filtrent à travers le feuillage. Présentée à la troisième exposition impressionniste, en 1877, la grande toile est conservée au musée d'Orsay.",
+      "anecdote": "Une version plus petite du tableau a été vendue 78 millions de dollars en 1990, l'un des prix les plus élevés jamais payés à l'époque pour une œuvre d'art.",
+      "source": "Wikipédia (fr) — « Bal du moulin de la Galette »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-04-9",
+      "categorie": "art",
+      "niveau": 4,
+      "question": "Comment s'appelle le célèbre dessin de Léonard de Vinci montrant un homme inscrit à la fois dans un cercle et dans un carré ?",
+      "reponse": "Homme de Vitruve",
+      "variantes": [
+        "Homme vitruvien"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Modulor",
+          "Joconde",
+          "Cène",
+          "Codex Leicester"
+        ]
+      },
+      "explication": "Dessinée vers 1490 à la plume et à l'encre, la feuille illustre un passage de l'architecte romain Vitruve, selon lequel un corps humain bien proportionné peut s'inscrire à la fois dans un cercle et dans un carré. Léonard y superpose deux positions des bras et des jambes. Fragile, le dessin est conservé à la Galleria dell'Accademia de Venise et n'est que rarement exposé.",
+      "anecdote": "Il figure sur la face nationale des pièces italiennes de 1 euro.",
+      "source": "Wikipédia (fr) — « L'Homme de Vitruve »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-04-10",
+      "categorie": "art",
+      "niveau": 4,
+      "question": "Quel peintre de la Renaissance a représenté Platon et Aristote au centre de L'École d'Athènes, au Vatican ?",
+      "reponse": "Raphaël",
+      "variantes": [
+        "Raffaello Sanzio",
+        "Raffaello",
+        "Raphael"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Michel-Ange",
+          "Léonard de Vinci",
+          "Titien",
+          "Le Pérugin",
+          "Botticelli"
+        ]
+      },
+      "explication": "Peinte à fresque entre 1509 et 1511 dans la chambre de la Signature, au palais du Vatican, l'œuvre réunit les grands penseurs de l'Antiquité sous une architecture monumentale. Platon y aurait les traits de Léonard de Vinci, et Héraclite, accoudé au premier plan, ceux de Michel-Ange. Raphaël s'est lui-même glissé parmi les personnages, sur la droite. Il mourut à Rome en 1520, à 37 ans.",
+      "source": "Wikipédia (fr) — « L'École d'Athènes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-04-11",
+      "categorie": "art",
+      "niveau": 4,
+      "question": "Quel musée de Londres conserve la pierre de Rosette ?",
+      "reponse": "British Museum",
+      "variantes": [
+        "Musée britannique"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "National Gallery",
+          "Louvre",
+          "Tate Modern",
+          "Victoria and Albert Museum"
+        ]
+      },
+      "explication": "Fondé en 1753 à partir des collections du médecin et naturaliste Hans Sloane, le British Museum a ouvert ses portes en 1759 : c'est l'un des premiers musées nationaux publics au monde. Il conserve aussi les sculptures du Parthénon rapportées d'Athènes par Lord Elgin au début du XIXe siècle, dont la Grèce réclame le retour depuis des décennies.",
+      "anecdote": "Découverte en 1799 par des soldats français lors de l'expédition d'Égypte, la pierre de Rosette passa aux Britanniques après la capitulation française de 1801.",
+      "source": "Wikipédia (fr) — « British Museum »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-04-12",
+      "categorie": "art",
+      "niveau": 4,
+      "question": "Quelle broderie médiévale de près de 70 mètres raconte la conquête de l'Angleterre par Guillaume le Conquérant ?",
+      "reponse": "Tapisserie de Bayeux",
+      "variantes": [
+        "Broderie de Bayeux",
+        "Tapisserie de la reine Mathilde"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dame à la licorne",
+          "Tenture de l'Apocalypse",
+          "Gobelins"
+        ]
+      },
+      "explication": "Malgré son nom, c'est une broderie de fils de laine sur une toile de lin, et non une tapisserie tissée. Réalisée vers 1070, probablement en Angleterre, elle raconte en une soixantaine de scènes les événements qui mènent à la bataille de Hastings, en 1066 ; on y voit même passer la comète de Halley. Elle est inscrite au registre Mémoire du monde de l'UNESCO depuis 2007.",
+      "anecdote": "La tradition l'attribue à la reine Mathilde, épouse de Guillaume, mais elle aurait été commandée par son demi-frère, l'évêque Odon de Bayeux.",
+      "source": "Wikipédia (fr) — « Tapisserie de Bayeux »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-05-9",
+      "categorie": "art",
+      "niveau": 5,
+      "question": "Quel peintre a réalisé Un dimanche après-midi à l'île de la Grande Jatte en juxtaposant de minuscules touches de couleur pure ?",
+      "reponse": "Georges Seurat",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paul Signac",
+          "Camille Pissarro",
+          "Paul Cézanne",
+          "Claude Monet"
+        ]
+      },
+      "explication": "Seurat a travaillé de 1884 à 1886 à cette grande toile de trois mètres de large, préparée par des dizaines d'études. Inspiré par les théories scientifiques de la couleur, notamment celles du chimiste Eugène Chevreul, il pose côte à côte des points de couleurs pures que l'œil du spectateur mélange à distance : c'est le pointillisme. Le tableau est conservé à l'Art Institute de Chicago.",
+      "anecdote": "Seurat est mort en 1891, à seulement trente et un ans.",
+      "source": "Wikipédia (fr) — « Un dimanche après-midi à l'Île de la Grande Jatte »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-05-10",
+      "categorie": "art",
+      "niveau": 5,
+      "question": "Quel peintre romantique a exposé au Salon de 1819 Le Radeau de la Méduse ?",
+      "reponse": "Théodore Géricault",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Eugène Delacroix",
+          "Jacques-Louis David",
+          "Antoine-Jean Gros",
+          "Ingres"
+        ]
+      },
+      "explication": "Le tableau s'inspire d'un fait divers : en 1816, la frégate La Méduse s'échoue au large de la Mauritanie, et quelque 150 personnes s'entassent sur un radeau de fortune. Après treize jours de dérive, de faim et de violences, une quinzaine seulement sont recueillies. Pour peindre cette toile immense, Géricault interroge des rescapés et étudie des cadavres à l'hôpital Beaujon. Elle est au Louvre.",
+      "source": "Wikipédia (fr) — « Le Radeau de La Méduse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-05-11",
+      "categorie": "art",
+      "niveau": 5,
+      "question": "Quel photographe français est associé à la notion d'« instant décisif » ?",
+      "reponse": "Henri Cartier-Bresson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Robert Doisneau",
+          "Willy Ronis",
+          "Brassaï",
+          "Robert Capa",
+          "Jacques Henri Lartigue"
+        ]
+      },
+      "explication": "L'expression vient du titre américain, The Decisive Moment, de son livre Images à la sauvette, paru en 1952. Muni d'un Leica discret, Cartier-Bresson cherchait à saisir l'instant où la forme et le sens coïncident, sans mise en scène ni recadrage. Sa photographie Derrière la gare Saint-Lazare, prise en 1932, montrant un homme qui saute au-dessus d'une flaque, en est devenue l'emblème.",
+      "source": "Wikipédia (fr) — « Henri Cartier-Bresson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-05-12",
+      "categorie": "art",
+      "niveau": 5,
+      "question": "Quel peintre néoclassique a peint Le Sacre de Napoléon, immense toile conservée au Louvre ?",
+      "reponse": "Jacques-Louis David",
+      "variantes": [
+        "Louis David"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Ingres",
+          "Antoine-Jean Gros",
+          "Eugène Delacroix",
+          "Théodore Géricault",
+          "François Gérard"
+        ]
+      },
+      "explication": "Le sacre a eu lieu le 2 décembre 1804 à Notre-Dame de Paris. Premier peintre de l'Empereur, David a choisi de représenter non le couronnement de Napoléon, mais le moment où celui-ci couronne lui-même Joséphine. Il a aussi pris quelques libertés : la mère de l'Empereur, absente de la cérémonie, trône dans une tribune. La toile mesure environ six mètres sur dix.",
+      "anecdote": "David a peint une seconde version du tableau, achevée en 1822, conservée au château de Versailles.",
+      "source": "Wikipédia (fr) — « Le Sacre de Napoléon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-06-9",
+      "categorie": "art",
+      "niveau": 6,
+      "question": "Quelle tenture de six tapisseries, tissée vers 1500 et exposée au musée de Cluny, illustre notamment les cinq sens ?",
+      "reponse": "La Dame à la licorne",
+      "variantes": [
+        "Dame à la licorne"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tapisserie de Bayeux",
+          "Tenture de l'Apocalypse",
+          "La Chasse à la licorne"
+        ]
+      },
+      "explication": "Sur un fond rouge semé de fleurs, une dame entourée d'un lion et d'une licorne illustre le toucher, le goût, l'odorat, l'ouïe et la vue. Le sens de la sixième pièce, qui porte la devise « À mon seul désir », reste débattu. Signalée en 1841 par Prosper Mérimée au château de Boussac, dans la Creuse, et célébrée par George Sand, la tenture fut achetée par l'État en 1882.",
+      "source": "Wikipédia (fr) — « La Dame à la licorne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-06-10",
+      "categorie": "art",
+      "niveau": 6,
+      "question": "Quel peintre de l'école de Barbizon a représenté un couple de paysans en prière dans un champ, dans L'Angélus ?",
+      "reponse": "Jean-François Millet",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Gustave Courbet",
+          "Camille Corot",
+          "Théodore Rousseau",
+          "Jules Breton"
+        ]
+      },
+      "explication": "Peint de 1857 à 1859, L'Angélus montre deux paysans qui interrompent leur récolte de pommes de terre pour réciter la prière du soir, au son des cloches d'un clocher lointain. Âprement disputé lors d'une vente aux enchères en 1889, le tableau partit pour les États-Unis, avant d'être racheté par le grand magasinier Alfred Chauchard, qui le légua à l'État. Il est au musée d'Orsay.",
+      "anecdote": "Fasciné par cette toile, Salvador Dalí lui consacra un livre, Le Mythe tragique de l'Angélus de Millet.",
+      "source": "Wikipédia (fr) — « L'Angélus (Millet) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-06-11",
+      "categorie": "art",
+      "niveau": 6,
+      "question": "Quel peintre néerlandais a peint vers 1500 Le Jardin des délices, triptyque peuplé de créatures fantastiques ?",
+      "reponse": "Jérôme Bosch",
+      "variantes": [
+        "Hieronymus Bosch",
+        "Jheronimus Bosch"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pieter Brueghel",
+          "Jan van Eyck",
+          "Hans Memling",
+          "Rogier van der Weyden"
+        ]
+      },
+      "explication": "Ouvert, le triptyque montre à gauche le paradis terrestre, au centre une foule de corps nus parmi des fruits géants et, à droite, un enfer peuplé de supplices cauchemardesques. Fermés, ses volets peints en grisaille figurent la création du monde. Le peintre vivait à Bois-le-Duc, 's-Hertogenbosch en néerlandais, dont il tira son nom. L'œuvre est conservée au musée du Prado, à Madrid.",
+      "source": "Wikipédia (fr) — « Le Jardin des délices »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-06-12",
+      "categorie": "art",
+      "niveau": 6,
+      "question": "Comment s'appelle la technique japonaise qui répare les céramiques brisées avec une laque saupoudrée d'or ?",
+      "reponse": "Kintsugi",
+      "variantes": [
+        "Kintsukuroi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Origami",
+          "Raku",
+          "Ikebana",
+          "Urushi",
+          "Wabi-sabi"
+        ]
+      },
+      "explication": "Son nom signifie « jointure d'or ». Les fragments sont recollés avec de l'urushi, une laque végétale, puis les fissures sont soulignées de poudre d'or ou d'argent. Loin de dissimuler la cassure, la réparation la met en valeur et intègre l'histoire de l'objet à sa beauté. Une tradition la fait naître au XVe siècle, quand le shogun Ashikaga Yoshimasa aurait jugé disgracieuses les agrafes d'un bol réparé en Chine.",
+      "source": "Wikipédia (fr) — « Kintsugi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-07-9",
+      "categorie": "art",
+      "niveau": 7,
+      "question": "Quel sculpteur français a conçu la statue du Christ Rédempteur qui domine Rio de Janeiro ?",
+      "reponse": "Paul Landowski",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Auguste Bartholdi",
+          "Auguste Rodin",
+          "Antoine Bourdelle",
+          "Aristide Maillol"
+        ]
+      },
+      "explication": "Inaugurée en 1931 au sommet du Corcovado, la statue mesure une trentaine de mètres, sans compter son socle. Paul Landowski en a créé le modèle, tandis que l'ingénieur brésilien Heitor da Silva Costa a dirigé la construction en béton armé, recouverte d'une mosaïque de stéatite. Le visage a été sculpté par le Roumain Gheorghe Leordeanu. Landowski a aussi réalisé, avec Henri Bouchard, le mur des Réformateurs, à Genève.",
+      "source": "Wikipédia (fr) — « Christ Rédempteur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-07-10",
+      "categorie": "art",
+      "niveau": 7,
+      "question": "Quelle photographe américaine a pris en 1936 Migrant Mother, portrait d'une mère pendant la Grande Dépression ?",
+      "reponse": "Dorothea Lange",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Diane Arbus",
+          "Margaret Bourke-White",
+          "Berenice Abbott",
+          "Vivian Maier",
+          "Walker Evans"
+        ]
+      },
+      "explication": "Envoyée par la Farm Security Administration pour documenter la misère rurale, Dorothea Lange photographie en Californie Florence Owens Thompson, une ouvrière agricole de 32 ans entourée de ses enfants, dans un campement de cueilleurs de pois. Publiée dans la presse, l'image provoqua l'envoi de vivres au camp. Elle est devenue le symbole de la Grande Dépression aux États-Unis.",
+      "anecdote": "Florence Owens Thompson ne fut identifiée qu'en 1978 ; elle regrettait de n'avoir jamais rien tiré de cette image célèbre.",
+      "source": "Wikipédia (fr) — « Migrant Mother »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-07-11",
+      "categorie": "art",
+      "niveau": 7,
+      "question": "Quel artiste allemand a gravé en 1515 un rhinocéros, sans jamais avoir vu l'animal ?",
+      "reponse": "Albrecht Dürer",
+      "variantes": [
+        "Albrecht Durer"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Lucas Cranach",
+          "Hans Holbein",
+          "Matthias Grünewald",
+          "Martin Schongauer"
+        ]
+      },
+      "explication": "Un rhinocéros indien, offert au roi Manuel Ier de Portugal, avait débarqué à Lisbonne en 1515 et fait sensation dans toute l'Europe. D'après un croquis et une description venus de Lisbonne, Dürer en tira une gravure sur bois, où l'animal porte une sorte d'armure et une petite corne sur le dos. Largement diffusée, cette image fit référence pendant plus de deux siècles.",
+      "anecdote": "Le véritable animal mourut en 1516 dans le naufrage du navire qui l'emmenait au pape Léon X.",
+      "source": "Wikipédia (fr) — « Rhinocéros de Dürer »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-07-12",
+      "categorie": "art",
+      "niveau": 7,
+      "question": "Quel peintre a créé le genre de la « fête galante » avec son Pèlerinage à l'île de Cythère, présenté à l'Académie en 1717 ?",
+      "reponse": "Antoine Watteau",
+      "variantes": [
+        "Jean-Antoine Watteau"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "François Boucher",
+          "Jean-Honoré Fragonard",
+          "Nicolas Lancret",
+          "Jean-Baptiste Pater"
+        ]
+      },
+      "explication": "Ne sachant comment classer ce morceau de réception, l'Académie royale créa pour Watteau une catégorie nouvelle : la « fête galante », où des couples élégants conversent dans des parcs. Né à Valenciennes, le peintre mourut de la tuberculose en 1721, à 36 ans. La toile de 1717 est au Louvre ; une seconde version, plus animée, se trouve au château de Charlottenbourg, à Berlin.",
+      "source": "Wikipédia (fr) — « Pèlerinage à l'île de Cythère »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-08-9",
+      "categorie": "art",
+      "niveau": 8,
+      "question": "Quel peintre a glissé un crâne en anamorphose au premier plan des Ambassadeurs, en 1533 ?",
+      "reponse": "Hans Holbein le Jeune",
+      "variantes": [
+        "Holbein le Jeune",
+        "Hans Holbein"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Albrecht Dürer",
+          "Lucas Cranach",
+          "Quentin Metsys",
+          "Jan Gossaert"
+        ],
+        "nom": "Holbein"
+      },
+      "explication": "Le tableau représente deux Français en mission à Londres, Jean de Dinteville et Georges de Selve, entourés d'instruments scientifiques, d'un luth et de livres. Au premier plan, une forme étirée ne devient un crâne que si l'on regarde la toile de biais : un rappel de la mort au milieu des savoirs. Peintre de la cour d'Henri VIII, Holbein l'a réalisé à Londres, où il est conservé à la National Gallery.",
+      "source": "Wikipédia (fr) — « Les Ambassadeurs (Holbein) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-08-10",
+      "categorie": "art",
+      "niveau": 8,
+      "question": "Quel photographe américain, célèbre pour ses paysages en noir et blanc du parc de Yosemite, a mis au point le « zone system » ?",
+      "reponse": "Ansel Adams",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Edward Weston",
+          "Alfred Stieglitz",
+          "Walker Evans",
+          "Edward Steichen"
+        ]
+      },
+      "explication": "Mis au point vers 1940 avec Fred Archer, le zone system répartit les tons, du noir profond au blanc pur, en onze zones, afin de régler l'exposition et le développement selon le résultat voulu. Défenseur passionné de la nature, Ansel Adams fut longtemps membre du Sierra Club. Son Moonrise, Hernandez, New Mexico, pris en 1941, compte parmi les photographies les plus célèbres du XXe siècle.",
+      "source": "Wikipédia (fr) — « Ansel Adams »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-08-11",
+      "categorie": "art",
+      "niveau": 8,
+      "question": "Quelle peintre italienne du XVIIe siècle, influencée par le Caravage, a peint Judith décapitant Holopherne ?",
+      "reponse": "Artemisia Gentileschi",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Orazio Gentileschi",
+          "Sofonisba Anguissola",
+          "Lavinia Fontana",
+          "Elisabetta Sirani"
+        ],
+        "prenomSeul": true
+      },
+      "explication": "Fille du peintre Orazio Gentileschi, Artemisia se forme dans l'atelier paternel à Rome. Sa version de l'épisode biblique, dont deux exemplaires sont conservés à Naples et à Florence, frappe par sa violence crue. En 1616, elle devient la première femme admise à l'Accademia delle Arti del Disegno de Florence. Longtemps oubliée, elle a été redécouverte au XXe siècle, notamment grâce aux historiennes de l'art féministes.",
+      "source": "Wikipédia (fr) — « Artemisia Gentileschi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-08-12",
+      "categorie": "art",
+      "niveau": 8,
+      "question": "Quel artiste japonais a réalisé la série d'estampes Les Cinquante-trois Stations du Tōkaidō ?",
+      "reponse": "Utagawa Hiroshige",
+      "variantes": [
+        "Hiroshige",
+        "Andō Hiroshige"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Katsushika Hokusai",
+          "Hokusai",
+          "Utamaro",
+          "Sharaku",
+          "Kuniyoshi"
+        ]
+      },
+      "explication": "Publiée vers 1833-1834, la série suit la route côtière qui reliait Edo, l'actuelle Tokyo, à Kyoto, avec ses relais de poste, ses voyageurs, la pluie et la neige. Son succès fit d'Hiroshige le grand rival de Hokusai dans l'estampe de paysage. Les peintres européens l'ont admiré : en 1887, Van Gogh a copié à l'huile l'une de ses estampes, un pont sous une averse soudaine.",
+      "source": "Wikipédia (fr) — « Hiroshige »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-09-9",
+      "categorie": "art",
+      "niveau": 9,
+      "question": "Dans quelle ville de Saxe fut fondée en 1710 la première manufacture européenne de porcelaine dure ?",
+      "reponse": "Meissen",
+      "variantes": [
+        "Meißen"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dresde",
+          "Sèvres",
+          "Limoges",
+          "Delft",
+          "Nymphenburg"
+        ]
+      },
+      "explication": "Le secret de la porcelaine dure, jusque-là importée de Chine et du Japon à prix d'or, fut percé vers 1708 par l'alchimiste Johann Friedrich Böttger, retenu par l'électeur Auguste le Fort, avec le savant Ehrenfried Walther von Tschirnhaus. La manufacture s'installa en 1710 dans le château de l'Albrechtsburg, à Meissen. Sa marque, deux épées croisées bleues, est l'une des plus anciennes au monde.",
+      "source": "Wikipédia (fr) — « Porcelaine de Meissen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-09-10",
+      "categorie": "art",
+      "niveau": 9,
+      "question": "Quel sculpteur grec du IVe siècle av. J.-C. a créé l'Aphrodite de Cnide, l'un des premiers grands nus féminins ?",
+      "reponse": "Praxitèle",
+      "variantes": [
+        "Praxiteles"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Phidias",
+          "Polyclète",
+          "Lysippe",
+          "Myron",
+          "Scopas"
+        ]
+      },
+      "explication": "Selon Pline l'Ancien, Praxitèle sculpta deux Aphrodite : l'une drapée, choisie par les habitants de Cos, l'autre nue, achetée par ceux de Cnide, en Asie Mineure. Cette dernière, visible de tous côtés dans un petit sanctuaire, attira les voyageurs de tout le monde grec. L'original est perdu, mais on le connaît par des copies romaines, comme la Vénus Colonna des musées du Vatican.",
+      "anecdote": "Son Hermès portant Dionysos enfant, retrouvé à Olympie en 1877, pourrait être un original, mais l'attribution reste débattue.",
+      "source": "Wikipédia (fr) — « Aphrodite de Cnide »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-09-11",
+      "categorie": "art",
+      "niveau": 9,
+      "question": "Quels frères enlumineurs ont peint les Très Riches Heures du duc de Berry, au début du XVe siècle ?",
+      "reponse": "Frères de Limbourg",
+      "variantes": [
+        "Limbourg",
+        "Les Limbourg",
+        "Frères Limbourg"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Frères van Eyck",
+          "Jean Fouquet",
+          "Frères Le Nain",
+          "Jean Pucelle"
+        ]
+      },
+      "explication": "Originaires de Nimègue, Paul, Jean et Herman de Limbourg travaillent pour Jean de Berry, frère du roi Charles V et grand bibliophile. Leur calendrier, où chaque mois s'illustre de travaux des champs ou de fêtes devant des châteaux, est un sommet de l'enluminure gothique. Les trois frères et leur commanditaire meurent en 1416, sans doute de la peste, laissant l'ouvrage inachevé. Il est conservé au musée Condé de Chantilly.",
+      "source": "Wikipédia (fr) — « Très Riches Heures du duc de Berry »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-09-12",
+      "categorie": "art",
+      "niveau": 9,
+      "question": "Quel peintre lorrain du XVIIe siècle, maître des scènes éclairées à la bougie, a peint Le Tricheur à l'as de carreau ?",
+      "reponse": "Georges de La Tour",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Louis Le Nain",
+          "Nicolas Poussin",
+          "Claude Lorrain",
+          "Valentin de Boulogne",
+          "Jacques Callot"
+        ],
+        "nom": "La Tour"
+      },
+      "explication": "Célèbre de son vivant, Georges de La Tour, actif à Lunéville, tomba ensuite dans un oubli presque total, ses tableaux étant attribués à d'autres. L'historien d'art allemand Hermann Voss commença à reconstituer son œuvre en 1915, et une exposition parisienne de 1934 le révéla au public. Ses nocturnes, comme La Madeleine à la veilleuse, baignent dans la lumière d'une flamme unique.",
+      "source": "Wikipédia (fr) — « Georges de La Tour »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-10-9",
+      "categorie": "art",
+      "niveau": 10,
+      "question": "Quel peintre du XVe siècle a donné à la Vierge les traits d'Agnès Sorel dans le Diptyque de Melun ?",
+      "reponse": "Jean Fouquet",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Enguerrand Quarton",
+          "Jean Clouet",
+          "Jean Bourdichon",
+          "Jean Perréal"
+        ]
+      },
+      "explication": "Le volet gauche montre Étienne Chevalier, trésorier du roi Charles VII, présenté par saint Étienne ; le volet droit, une Vierge au sein dénudé entourée d'anges rouges et bleus, dont le visage serait celui d'Agnès Sorel, favorite du roi, morte en 1450. Les deux volets sont désormais séparés, l'un à Berlin, l'autre à Anvers. Fouquet compte parmi les premiers peintres français à avoir séjourné en Italie.",
+      "anecdote": "Un médaillon en émail, autoportrait de Fouquet qui ornait le cadre du diptyque, est conservé au Louvre.",
+      "source": "Wikipédia (fr) — « Diptyque de Melun »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-10-10",
+      "categorie": "art",
+      "niveau": 10,
+      "question": "Quel sculpteur au service des ducs de Bourgogne a réalisé le Puits de Moïse, à la chartreuse de Champmol ?",
+      "reponse": "Claus Sluter",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Claus de Werve",
+          "Jean de Marville",
+          "André Beauneveu",
+          "Jean Goujon"
+        ]
+      },
+      "explication": "Commandé par le duc Philippe le Hardi pour la chartreuse de Champmol, près de Dijon, le Puits de Moïse servait de socle à un calvaire, presque entièrement disparu, dressé au milieu d'un bassin. Né à Haarlem, Sluter y a sculpté six prophètes de l'Ancien Testament d'un réalisme puissant. Il a aussi travaillé au tombeau de Philippe le Hardi, achevé par son neveu Claus de Werve.",
+      "source": "Wikipédia (fr) — « Puits de Moïse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-10-11",
+      "categorie": "art",
+      "niveau": 10,
+      "question": "Sur quel boulevard parisien Louis Daguerre a-t-il pris, vers 1838, la plus ancienne photographie connue montrant des êtres humains ?",
+      "reponse": "Boulevard du Temple",
+      "variantes": [
+        "Boulevard du Crime"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Boulevard Saint-Germain",
+          "Boulevard Haussmann",
+          "Boulevard Saint-Michel",
+          "Boulevard des Capucines"
+        ]
+      },
+      "explication": "Le daguerréotype exigeait alors une pose de plusieurs minutes : voitures et passants en mouvement n'ont laissé aucune trace, si bien que le boulevard paraît désert. Seul un homme immobile, en train de se faire cirer les chaussures, apparaît en bas à gauche, avec son cireur. Daguerre prit la vue depuis la fenêtre de son atelier, peu avant la présentation officielle de son procédé, en 1839.",
+      "source": "Wikipédia (fr) — « Louis Daguerre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "art-10-12",
+      "categorie": "art",
+      "niveau": 10,
+      "question": "Quel céramiste de la Renaissance, célèbre pour ses « rustiques figulines », aurait brûlé ses meubles pour alimenter son four ?",
+      "reponse": "Bernard Palissy",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Luca della Robbia",
+          "Masséot Abaquesne",
+          "Jean Goujon",
+          "Philibert Delorme"
+        ]
+      },
+      "explication": "Pendant des années, Bernard Palissy chercha le secret des émaux qui ornaient les céramiques venues d'Italie, au point, raconte-t-il lui-même, de brûler son plancher et ses meubles faute de bois. Il en tira des plats couverts de serpents, de lézards, de poissons et de coquillages moulés sur nature. Protestant, il fut emprisonné à la Bastille, où il mourut vers 1590.",
+      "anecdote": "Catherine de Médicis lui commanda une grotte en céramique pour le jardin de son palais des Tuileries.",
+      "source": "Wikipédia (fr) — « Bernard Palissy »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

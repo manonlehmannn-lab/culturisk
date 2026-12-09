@@ -4,7 +4,10 @@ La banque est entièrement générée et contrôlée **avant** l'installation. A
 ni aucun appel réseau n'a lieu pendant une partie.
 
 - Un fichier par thème : `data/questions/<categorie>.json`.
-- 18 thèmes, 10 niveaux de difficulté par thème, **8 questions par niveau** (au moins 4), tirées au hasard à chaque partie.
+- 26 thèmes, 10 niveaux de difficulté par thème, **8 à 12 questions par niveau** (au moins 4), tirées au hasard à chaque partie.
+  Les questions déjà posées lors des parties précédentes ont nettement moins de chances d'être tirées
+  (poids 1 pour une question inédite, au plus 0,15 pour une question déjà vue, d'autant moins qu'elle
+  a été posée souvent et récemment ; voir `drawWeight` dans `js/engine/game.js`).
 - Les joueurs choisissent les thèmes de leur partie (les 10 thèmes « classiques » par défaut).
 - Contrôle : `node tools/verifier.mjs` (ou `tools/verifier.html` dans un navigateur).
 
@@ -71,6 +74,14 @@ ni aucun appel réseau n'a lieu pendant une partie.
 | `inventions` | Inventions et techniques | `inv` |
 | `television` | Télévision et médias | `tel` |
 | `marques` | Marques et économie | `mar` |
+| `philosophie` | Philosophie | `phi` |
+| `geopolitique` | Géopolitique | `gpo` |
+| `politique` | Politique et institutions | `pol` |
+| `espace` | Astronomie et espace | `esp` |
+| `medecine` | Corps humain et médecine | `med` |
+| `mathematiques` | Mathématiques et logique | `mat` |
+| `architecture` | Architecture et patrimoine | `arc` |
+| `mode` | Mode et design | `mod` |
 
 Les 10 premiers thèmes sont les thèmes « classiques ». Pour éviter les doublons entre thèmes voisins :
 la gastronomie, la langue française et la bande dessinée relèvent désormais de leurs propres thèmes
@@ -78,6 +89,21 @@ la gastronomie, la langue française et la bande dessinée relèvent désormais 
 (et plus de « Internet et culture web ») ; les animaux de « Animaux » (« Sciences et nature » garde
 la biologie générale, les plantes, l'écologie) ; la télévision de « Télévision et médias »
 (« Cinéma et séries » garde le cinéma et les séries).
+
+Thèmes plus spécifiques ajoutés ensuite, avec leur frontière :
+- **Philosophie** : philosophes, courants, notions, œuvres ; la théologie reste dans « Religions et mythologies ».
+- **Géopolitique** : organisations internationales, traités, alliances, conflits, territoires disputés, ressources ;
+  les capitales et le relief restent en « Géographie ».
+- **Politique et institutions** : institutions françaises et étrangères, élections, droit, notions politiques ;
+  les relations internationales relèvent de « Géopolitique ».
+- **Astronomie et espace** : astronomie et conquête spatiale (et plus « Sciences et nature »).
+- **Corps humain et médecine** : anatomie, physiologie, maladies, histoire de la médecine
+  (« Sciences et nature » garde la biologie générale hors corps humain).
+- **Mathématiques et logique** : mathématiciens, théorèmes, nombres, géométrie, petits calculs.
+- **Architecture et patrimoine** : monuments, architectes, styles, vocabulaire, patrimoine mondial
+  (« Art et culture générale » garde peinture, sculpture, photographie, musées).
+- **Mode et design** : couturiers, créations, histoire du vêtement, design d'objet et graphisme
+  (« Marques et économie » garde l'histoire des entreprises et l'économie).
 
 ## Règles de validation (`validation`)
 

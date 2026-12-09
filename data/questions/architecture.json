@@ -1,0 +1,2501 @@
+{
+  "categorie": "architecture",
+  "questions": [
+    {
+      "id": "arc-01-1",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Dans quelle ville se dresse le Colisée, le plus grand amphithéâtre de l'Antiquité romaine ?",
+      "reponse": "Rome",
+      "variantes": [
+        "Roma"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Athènes",
+          "Naples",
+          "Pompéi",
+          "Vérone"
+        ]
+      },
+      "explication": "Appelé à l'origine amphithéâtre Flavien, le Colisée a été lancé par l'empereur Vespasien vers 70 et inauguré par son fils Titus en 80, avec cent jours de jeux. Il pouvait accueillir environ 50 000 spectateurs, venus assister à des combats de gladiateurs et à des chasses d'animaux sauvages. Son surnom viendrait d'une statue colossale de Néron qui se dressait tout près.",
+      "anecdote": "Un immense voile de toile, le velarium, manœuvré par des marins de la flotte impériale, protégeait les spectateurs du soleil.",
+      "source": "Wikipédia (fr) — « Colisée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-01-2",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Dans quel pays se trouvent les pyramides de Gizeh ?",
+      "reponse": "Égypte",
+      "variantes": [
+        "Egypte"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mexique",
+          "Soudan",
+          "Irak",
+          "Libye"
+        ]
+      },
+      "explication": "La plus grande, celle de Khéops, a été bâtie vers 2560 av. J.-C. et mesurait à l'origine environ 146 mètres. Elle est restée la construction humaine la plus haute du monde pendant plus de 3 800 ans. Seule des sept merveilles du monde antique encore debout, elle forme avec les pyramides de Khéphren et de Mykérinos un ensemble funéraire royal, aux portes du Caire.",
+      "source": "Wikipédia (fr) — « Pyramide de Khéops »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-01-3",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Dans quelle ville italienne se trouve la célèbre tour penchée, campanile de la cathédrale ?",
+      "reponse": "Pise",
+      "variantes": [
+        "Pisa"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Florence",
+          "Bologne",
+          "Sienne",
+          "Venise"
+        ]
+      },
+      "explication": "Commencée en 1173, la tour s'est mise à pencher dès la construction des premiers étages, son sol d'argile et de sable cédant d'un côté. Le chantier, plusieurs fois interrompu, s'est étalé sur près de deux siècles. Fermée au public en 1990, elle a été stabilisée par des travaux qui ont retiré de la terre sous le côté le plus haut et réduit son inclinaison d'une quarantaine de centimètres.",
+      "source": "Wikipédia (fr) — « Tour de Pise »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-01-4",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Dans quel pays la Grande Muraille serpente-t-elle sur des milliers de kilomètres ?",
+      "reponse": "Chine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Japon",
+          "Mongolie",
+          "Corée",
+          "Inde"
+        ]
+      },
+      "explication": "Il ne s'agit pas d'un mur unique mais d'un ensemble de fortifications élevées pendant près de deux mille ans pour protéger l'empire des peuples des steppes. Les tronçons les plus visités, en briques et en pierre, datent de la dynastie Ming (1368-1644). Contrairement à une légende tenace, la muraille n'est pas visible à l'œil nu depuis la Lune.",
+      "source": "Wikipédia (fr) — « Grande Muraille »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-01-5",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Dans quelle ville peut-on entendre sonner Big Ben ?",
+      "reponse": "Londres",
+      "variantes": [
+        "London"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Édimbourg",
+          "Manchester",
+          "Dublin",
+          "Oxford"
+        ]
+      },
+      "explication": "Big Ben est d'abord le surnom de la grosse cloche, de plus de 13 tonnes, logée dans la tour de l'horloge du palais de Westminster, siège du Parlement britannique. Le palais a été reconstruit en style néogothique par Charles Barry et Augustus Pugin après l'incendie de 1834. En 2012, la tour a été rebaptisée Elizabeth Tower pour le jubilé de diamant de la reine.",
+      "source": "Wikipédia (fr) — « Big Ben »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-01-6",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Dans quel château Louis XIV a-t-il installé la cour et le gouvernement en 1682 ?",
+      "reponse": "Versailles",
+      "variantes": [
+        "Château de Versailles"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fontainebleau",
+          "Louvre",
+          "Saint-Germain-en-Laye",
+          "Chambord",
+          "Vincennes"
+        ]
+      },
+      "explication": "Le pavillon de chasse de Louis XIII a été transformé en un immense palais, symbole de la monarchie absolue. Les architectes Louis Le Vau puis Jules Hardouin-Mansart, le peintre Charles Le Brun et le jardinier André Le Nôtre y ont travaillé. La galerie des Glaces, longue de 73 mètres, compte 357 miroirs. Le château est inscrit au patrimoine mondial depuis 1979.",
+      "source": "Wikipédia (fr) — « Château de Versailles »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-01-7",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Dans quelle ville le Christ Rédempteur domine-t-il la baie du haut du mont Corcovado ?",
+      "reponse": "Rio de Janeiro",
+      "variantes": [
+        "Rio"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "São Paulo",
+          "Brasilia",
+          "Salvador",
+          "Lisbonne"
+        ]
+      },
+      "explication": "Inaugurée en 1931, la statue mesure une trentaine de mètres sans son socle, et ses bras ouverts s'étendent sur environ 28 mètres. Elle a été conçue par l'ingénieur brésilien Heitor da Silva Costa, tandis que le sculpteur français Paul Landowski en a modelé la tête et les mains. Sa structure en béton armé est recouverte d'une mosaïque de petits triangles de stéatite.",
+      "source": "Wikipédia (fr) — « Christ Rédempteur (Rio de Janeiro) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-01-8",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Quelle ville est dominée par l'Acropole et son Parthénon ?",
+      "reponse": "Athènes",
+      "variantes": [
+        "Athenes",
+        "Athína"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sparte",
+          "Rome",
+          "Thèbes",
+          "Corinthe"
+        ]
+      },
+      "explication": "Construit entre 447 et 432 av. J.-C. à l'initiative de Périclès, le Parthénon était dédié à Athéna Parthénos, protectrice de la cité. Les architectes Ictinos et Callicratès l'ont bâti en marbre du Pentélique, sous la direction artistique du sculpteur Phidias. Devenu église, puis mosquée, il a été en grande partie détruit en 1687 par l'explosion d'une poudrière ottomane pendant un siège vénitien.",
+      "source": "Wikipédia (fr) — « Parthénon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-01-9",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Dans quel pays se trouve la cité inca du Machu Picchu ?",
+      "reponse": "Pérou",
+      "variantes": [
+        "Perou"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bolivie",
+          "Équateur",
+          "Chili",
+          "Mexique"
+        ]
+      },
+      "explication": "Perchée à environ 2 400 mètres d'altitude au-dessus de la vallée de l'Urubamba, la cité a été bâtie au XVe siècle, probablement pour l'empereur Pachacutec. Ses murs de granit, aux blocs ajustés sans mortier, ont bien résisté aux séismes. Épargnée par les conquistadors, elle a été révélée au monde en 1911 par l'explorateur américain Hiram Bingham et inscrite au patrimoine mondial en 1983.",
+      "source": "Wikipédia (fr) — « Machu Picchu »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-01-10",
+      "categorie": "architecture",
+      "niveau": 1,
+      "question": "Quelle abbaye, perchée sur un îlot rocheux battu par les marées, se trouve à la limite de la Normandie et de la Bretagne ?",
+      "reponse": "Mont-Saint-Michel",
+      "variantes": [
+        "Abbaye du Mont-Saint-Michel"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Saint-Malo",
+          "Fécamp",
+          "Jumièges",
+          "Étretat"
+        ]
+      },
+      "explication": "Le premier sanctuaire y a été fondé en 708 par Aubert, évêque d'Avranches, à qui l'archange saint Michel serait apparu. L'abbaye bénédictine s'est agrandie au fil des siècles, jusqu'à l'ensemble gothique surnommé « la Merveille », achevé au XIIIe siècle. Transformé en prison après la Révolution, le Mont est inscrit au patrimoine mondial depuis 1979, avec sa baie.",
+      "source": "Wikipédia (fr) — « Mont-Saint-Michel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-1",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Comment appelle-t-on la grande tour principale d'un château fort, dernier refuge en cas d'attaque ?",
+      "reponse": "Donjon",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Beffroi",
+          "Tourelle",
+          "Barbacane",
+          "Courtine",
+          "Campanile"
+        ]
+      },
+      "explication": "Le donjon abritait souvent les appartements du seigneur, une réserve de vivres et parfois un puits, afin de tenir un siège. Les premiers étaient en bois, dressés sur une butte de terre, la motte. À partir du XIe siècle, on les a bâtis en pierre, d'abord carrés puis circulaires, une forme qui résiste mieux aux sapes et aux projectiles. Celui de Vincennes, haut d'environ 50 mètres, compte parmi les plus hauts d'Europe.",
+      "anecdote": "Contrairement à une idée reçue, le mot « donjon » ne désignait pas une prison : il vient du latin « dominus », le seigneur.",
+      "source": "Wikipédia (fr) — « Donjon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-2",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Comment appelle-t-on l'église principale d'un diocèse, où l'évêque a son siège ?",
+      "reponse": "Cathédrale",
+      "variantes": [
+        "Cathedrale"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Basilique",
+          "Abbatiale",
+          "Collégiale",
+          "Chapelle"
+        ]
+      },
+      "explication": "Le mot vient de « cathedra », le siège réservé à l'évêque, symbole de son autorité. Une cathédrale n'est donc pas forcément immense : c'est sa fonction qui la définit, pas sa taille. À l'inverse, « basilique » est un titre honorifique accordé par le pape à certaines églises, comme Notre-Dame de Fourvière à Lyon ou la basilique Sainte-Thérèse de Lisieux.",
+      "source": "Wikipédia (fr) — « Cathédrale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-3",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Quelle statue géante à corps de lion et tête humaine veille sur le plateau de Gizeh ?",
+      "reponse": "Grand Sphinx",
+      "variantes": [
+        "Sphinx",
+        "Sphinx de Gizeh"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chimère",
+          "Griffon",
+          "Anubis",
+          "Méduse"
+        ]
+      },
+      "explication": "Long d'environ 73 mètres et haut d'une vingtaine, il a été taillé directement dans le calcaire du plateau, probablement sous le règne de Khéphren, vers 2500 av. J.-C. Son visage serait celui de ce pharaon. Une stèle placée entre ses pattes raconte que le futur Thoutmôsis IV l'aurait dégagé du sable après qu'il lui fut apparu en rêve.",
+      "source": "Wikipédia (fr) — « Sphinx de Gizeh »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-4",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Dans quelle ville se dresse la cathédrale Saint-Basile-le-Bienheureux, aux coupoles bariolées en forme de bulbe ?",
+      "reponse": "Moscou",
+      "variantes": [
+        "Moskva"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Saint-Pétersbourg",
+          "Kiev",
+          "Novgorod",
+          "Kazan"
+        ]
+      },
+      "explication": "Élevée sur la place Rouge entre 1555 et 1561 sur ordre d'Ivan le Terrible, elle célèbre la prise de Kazan. Elle réunit autour d'une église centrale huit chapelles, chacune coiffée de sa propre coupole ; une dixième a été ajoutée en 1588 pour abriter la tombe de Basile le Bienheureux. Ses couleurs vives datent pour l'essentiel du XVIIe siècle.",
+      "source": "Wikipédia (fr) — « Cathédrale Saint-Basile-le-Bienheureux »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-5",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Quelle ville italienne est bâtie sur des millions de pieux de bois plantés dans une lagune ?",
+      "reponse": "Venise",
+      "variantes": [
+        "Venezia"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Florence",
+          "Gênes",
+          "Naples",
+          "Vérone"
+        ]
+      },
+      "explication": "Les pieux, souvent en chêne ou en mélèze, ont été enfoncés dans la vase jusqu'à une couche d'argile compacte, puis recouverts de planches et de pierre d'Istrie, imperméable. Privé d'oxygène, le bois immergé pourrit très lentement. La ville s'étend sur plus d'une centaine d'îlots reliés par des centaines de ponts, et un système de digues mobiles, MOSE, la protège des hautes eaux depuis 2020.",
+      "source": "Wikipédia (fr) — « Venise »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-6",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Quel matériau de construction obtient-on en mélangeant ciment, sable, gravier et eau ?",
+      "reponse": "Béton",
+      "variantes": [
+        "Beton"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mortier",
+          "Ciment",
+          "Plâtre",
+          "Enduit",
+          "Bitume"
+        ]
+      },
+      "explication": "Les Romains employaient déjà un mélange à base de chaux, l'opus caementicium. Le béton moderne repose sur le ciment Portland, breveté en Angleterre en 1824. Il a pris son essor quand on l'a associé à des armatures d'acier : le béton armé résiste à la fois à la compression et à la traction. C'est aujourd'hui le matériau le plus consommé au monde après l'eau.",
+      "anecdote": "Le mortier, qui sert à lier les briques et les pierres, se distingue du béton par l'absence de gravier.",
+      "source": "Wikipédia (fr) — « Béton »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-7",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Comment appelle-t-on la tour d'une mosquée d'où est lancé l'appel à la prière ?",
+      "reponse": "Minaret",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Muezzin",
+          "Mihrab",
+          "Minbar",
+          "Coupole",
+          "Campanile"
+        ]
+      },
+      "explication": "L'appel, l'adhan, est traditionnellement lancé cinq fois par jour par le muezzin, souvent relayé aujourd'hui par des haut-parleurs. Le mot viendrait de l'arabe « manara », le lieu de la lumière, qui a aussi désigné les phares. Les formes varient selon les régions : tours carrées au Maghreb, fines flèches cylindriques en Turquie, minaret hélicoïdal de Samarra en Irak.",
+      "source": "Wikipédia (fr) — « Minaret »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-8",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Quel gratte-ciel de Dubaï, inauguré en 2010, culmine à 828 mètres ?",
+      "reponse": "Burj Khalifa",
+      "variantes": [
+        "Burj Dubaï"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Burj al-Arab",
+          "Jeddah Tower",
+          "Shanghai Tower",
+          "Taipei 101",
+          "Merdeka 118"
+        ]
+      },
+      "explication": "Conçue par l'agence américaine Skidmore, Owings & Merrill, la tour devait s'appeler Burj Dubaï. Elle a été rebaptisée à son inauguration en l'honneur de Khalifa ben Zayed Al Nahyane, président des Émirats arabes unis, dont l'émirat d'Abou Dhabi avait soutenu Dubaï pendant la crise financière. Son plan en forme d'Y s'inspire d'une fleur du désert, l'hyménocallis.",
+      "source": "Wikipédia (fr) — « Burj Khalifa »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-9",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Sur quelle butte parisienne se dresse la basilique du Sacré-Cœur ?",
+      "reponse": "Montmartre",
+      "variantes": [
+        "Butte Montmartre"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Belleville",
+          "Ménilmontant",
+          "Montparnasse",
+          "Buttes-Chaumont"
+        ]
+      },
+      "explication": "Décidée après la défaite de 1870, la basilique a été dessinée par Paul Abadie dans un style romano-byzantin. Les travaux ont débuté en 1875, mais elle n'a été consacrée qu'en 1919, après la Première Guerre mondiale. Sa pierre, extraite à Château-Landon, a la propriété de blanchir au contact de la pluie, ce qui lui conserve sa couleur éclatante.",
+      "source": "Wikipédia (fr) — « Basilique du Sacré-Cœur de Montmartre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-02-10",
+      "categorie": "architecture",
+      "niveau": 2,
+      "question": "Quelle ville californienne le pont du Golden Gate relie-t-il au comté de Marin ?",
+      "reponse": "San Francisco",
+      "variantes": [
+        "Frisco"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Los Angeles",
+          "San Diego",
+          "Oakland",
+          "Sacramento",
+          "San José"
+        ]
+      },
+      "explication": "Inauguré en 1937, le pont suspendu franchit le détroit du Golden Gate, à l'entrée de la baie. Sa travée principale, longue de 1 280 mètres, a été la plus longue du monde jusqu'en 1964. Sa couleur, baptisée « orange international », ne devait être qu'une sous-couche ; elle a été conservée parce qu'elle se détache bien dans le brouillard.",
+      "source": "Wikipédia (fr) — « Golden Gate Bridge »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-1",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Comment appelle-t-on la partie haute, souvent sculptée, d'une colonne, qui reçoit la charge ?",
+      "reponse": "Chapiteau",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fût",
+          "Base",
+          "Entablement",
+          "Architrave",
+          "Corniche"
+        ]
+      },
+      "explication": "Placé entre le fût et la poutre qu'il supporte, le chapiteau élargit la surface d'appui. Il permet aussi d'identifier les ordres grecs au premier coup d'œil : simple coussin pour le dorique, volutes pour l'ionique. Au Moyen Âge, les sculpteurs romans en ont fait de véritables pages illustrées, avec des scènes bibliques et des monstres, comme à Saint-Benoît-sur-Loire ou à Autun.",
+      "source": "Wikipédia (fr) — « Chapiteau »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-2",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Dans quelle ville d'Andalousie se trouve le palais de l'Alhambra ?",
+      "reponse": "Grenade",
+      "variantes": [
+        "Granada"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Séville",
+          "Cordoue",
+          "Malaga",
+          "Tolède"
+        ]
+      },
+      "explication": "Édifiée surtout aux XIIIe et XIVe siècles par la dynastie nasride, dernière dynastie musulmane de la péninsule, l'Alhambra tire son nom de l'arabe « la rouge », d'après la couleur de ses murailles. Ses palais sont célèbres pour leurs stucs ciselés, leurs plafonds à muqarnas et la cour des Lions. Les Rois catholiques s'en sont emparés en 1492.",
+      "source": "Wikipédia (fr) — « Alhambra (Grenade) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-3",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Quel style d'architecture religieuse, antérieur au gothique, se reconnaît à ses arcs en plein cintre et à ses murs épais ?",
+      "reponse": "Roman",
+      "variantes": [
+        "Art roman",
+        "Style roman"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Romain",
+          "Byzantin",
+          "Gothique",
+          "Carolingien",
+          "Baroque"
+        ]
+      },
+      "explication": "L'art roman s'épanouit en Europe occidentale entre la fin du Xe et le XIIe siècle. Ses voûtes de pierre, lourdes, exigent des murs massifs percés de petites fenêtres, d'où une lumière intérieure tamisée. Le terme a été forgé au début du XIXe siècle par des érudits normands, qui voyaient dans ce style une forme dérivée de l'architecture romaine, comme les langues romanes dérivent du latin.",
+      "source": "Wikipédia (fr) — « Architecture romane »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-4",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Quelle porte monumentale de Berlin, surmontée d'un quadrige, se trouvait sur la ligne de division de la ville ?",
+      "reponse": "Porte de Brandebourg",
+      "variantes": [
+        "Brandenburger Tor"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Porte d'Ishtar",
+          "Checkpoint Charlie",
+          "Reichstag",
+          "Porte de Potsdam"
+        ]
+      },
+      "explication": "Construite entre 1788 et 1791 par Carl Gotthard Langhans, sur le modèle des Propylées de l'Acropole, elle est couronnée par le quadrige de la Victoire sculpté par Johann Gottfried Schadow. Napoléon fit emporter ce char à Paris en 1806 ; il revint à Berlin en 1814. Isolée dans la zone frontière pendant la guerre froide, la porte est devenue le symbole de la réunification.",
+      "source": "Wikipédia (fr) — « Porte de Brandebourg »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-5",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Quel monument parisien à dôme, d'abord église Sainte-Geneviève, accueille les restes des grands personnages de la nation ?",
+      "reponse": "Panthéon",
+      "variantes": [
+        "Panthéon de Paris"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Invalides",
+          "Sorbonne",
+          "Val-de-Grâce",
+          "Madeleine"
+        ]
+      },
+      "explication": "Louis XV l'avait commandé en remerciement de sa guérison, après être tombé gravement malade à Metz en 1744. L'architecte Jacques-Germain Soufflot voulut y marier la légèreté du gothique et la rigueur antique. Achevé en 1790, l'édifice a été transformé dès 1791 en temple des grands hommes. Léon Foucault y a suspendu en 1851 son pendule pour démontrer la rotation de la Terre.",
+      "source": "Wikipédia (fr) — « Panthéon (Paris) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-6",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Quel château de la Loire, voulu par François Ier, est célèbre pour son escalier à double révolution ?",
+      "reponse": "Chambord",
+      "variantes": [
+        "Château de Chambord"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chenonceau",
+          "Blois",
+          "Amboise",
+          "Cheverny",
+          "Azay-le-Rideau"
+        ]
+      },
+      "explication": "Commencé en 1519, Chambord était davantage un pavillon de chasse grandiose qu'une résidence. Son escalier central permet à deux personnes de monter et de descendre sans jamais se croiser ; on l'attribue souvent à l'influence de Léonard de Vinci, mort la même année à Amboise, sans preuve formelle. Ses toits forment une véritable forêt de cheminées, de lanternes et de clochetons.",
+      "source": "Wikipédia (fr) — « Château de Chambord »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-7",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Dans quelle ville se dresse Sainte-Sophie, basilique byzantine transformée en mosquée en 1453 ?",
+      "reponse": "Istanbul",
+      "variantes": [
+        "Constantinople",
+        "Byzance"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ankara",
+          "Athènes",
+          "Jérusalem",
+          "Ravenne",
+          "Bursa"
+        ]
+      },
+      "explication": "Bâtie en à peine cinq ans, de 532 à 537, sur ordre de l'empereur Justinien, elle est restée la plus vaste église de la chrétienté pendant près de mille ans. Après la prise de la ville par les Ottomans, on lui a ajouté des minarets. Devenue musée en 1934 sous Atatürk, elle a été rendue au culte musulman en 2020.",
+      "source": "Wikipédia (fr) — « Basilique Sainte-Sophie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-8",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Quel monument mégalithique de la plaine de Salisbury est aligné sur le lever du soleil au solstice d'été ?",
+      "reponse": "Stonehenge",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Carnac",
+          "Avebury",
+          "Newgrange",
+          "Skara Brae"
+        ]
+      },
+      "explication": "Édifié par étapes entre environ 3000 et 2000 av. J.-C., Stonehenge associe d'énormes blocs de grès local, les sarsens, à des « pierres bleues » plus petites, acheminées depuis le pays de Galles, à plus de 200 kilomètres. Les linteaux posés sur les montants y sont fixés par des tenons et des mortaises, une technique empruntée au travail du bois. Le site est inscrit au patrimoine mondial depuis 1986.",
+      "source": "Wikipédia (fr) — « Stonehenge »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-9",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Comment appelle-t-on la sculpture saillante, souvent monstrueuse, qui rejette l'eau de pluie loin des murs d'une église ?",
+      "reponse": "Gargouille",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chimère",
+          "Gorgone",
+          "Grotesque",
+          "Gouttière",
+          "Griffon"
+        ]
+      },
+      "explication": "La gargouille est d'abord une gouttière : l'eau des toits passe dans sa gorge et s'écoule par sa gueule, à distance des maçonneries. Son nom est d'ailleurs apparenté à « gargariser » et à « gorge ». Les célèbres créatures qui contemplent Paris depuis les tours de Notre-Dame ne sont pas des gargouilles mais des chimères, purement décoratives, ajoutées lors de la restauration du XIXe siècle.",
+      "source": "Wikipédia (fr) — « Gargouille »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-03-10",
+      "categorie": "architecture",
+      "niveau": 3,
+      "question": "Comment appelle-t-on le palais impérial de Pékin, résidence des empereurs Ming et Qing ?",
+      "reponse": "Cité interdite",
+      "variantes": [
+        "Cite interdite",
+        "Gugong"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Palais d'Été",
+          "Temple du Ciel",
+          "Tian'anmen",
+          "Ville impériale"
+        ]
+      },
+      "explication": "Construite entre 1406 et 1420 sous l'empereur Yongle, elle a abrité vingt-quatre empereurs jusqu'à l'abdication de Puyi en 1912. Le complexe, entouré de murailles et de douves, couvre environ 72 hectares. Les toits de tuiles jaunes, couleur réservée à l'empereur, dominent l'ensemble. Devenue musée en 1925, elle est inscrite au patrimoine mondial depuis 1987.",
+      "source": "Wikipédia (fr) — « Cité interdite »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-1",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Comment appelle-t-on l'arc extérieur qui reporte la poussée des voûtes gothiques vers une culée ?",
+      "reponse": "Arc-boutant",
+      "variantes": [
+        "Arcs-boutants",
+        "Arc boutant"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Contrefort",
+          "Ogive",
+          "Pinacle",
+          "Arc doubleau",
+          "Pilier"
+        ]
+      },
+      "explication": "En recevant à l'extérieur la poussée oblique des voûtes, l'arc-boutant libère les murs de leur rôle porteur. Les bâtisseurs gothiques ont ainsi pu les amincir, les élever et les percer de vastes verrières. Il s'appuie sur une culée souvent surmontée d'un pinacle, dont le poids stabilise l'ensemble. Notre-Dame de Paris compte parmi les premiers édifices à en avoir été dotés, à la fin du XIIe siècle.",
+      "source": "Wikipédia (fr) — « Arc-boutant »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-2",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Quel architecte a construit à Marseille la Cité radieuse, achevée en 1952 ?",
+      "reponse": "Le Corbusier",
+      "variantes": [
+        "Corbusier",
+        "Charles-Édouard Jeanneret"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pierre Jeanneret",
+          "Auguste Perret",
+          "Jean Prouvé",
+          "Fernand Pouillon"
+        ]
+      },
+      "explication": "Né en Suisse sous le nom de Charles-Édouard Jeanneret et naturalisé français en 1930, l'architecte voulait loger les familles dans des « villages verticaux ». L'Unité d'habitation de Marseille, sur pilotis, réunit quelque 330 logements, une rue commerçante intérieure et une école sur le toit-terrasse. En 2016, dix-sept de ses œuvres, réparties sur trois continents, ont été inscrites ensemble au patrimoine mondial.",
+      "source": "Wikipédia (fr) — « Le Corbusier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-3",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Comment appelle-t-on la partie triangulaire qui couronne la façade d'un temple grec ?",
+      "reponse": "Fronton",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tympan",
+          "Entablement",
+          "Frise",
+          "Corniche",
+          "Architrave"
+        ]
+      },
+      "explication": "Le fronton est délimité par la corniche horizontale et par les deux rampants du toit à double pente. Sa surface accueillait des groupes sculptés, comme ceux du Parthénon consacrés à la naissance d'Athéna et à sa dispute avec Poséidon. La Renaissance puis le néoclassicisme l'ont repris sur les églises, les palais et les bâtiments officiels, à l'image du palais Bourbon, siège de l'Assemblée nationale.",
+      "source": "Wikipédia (fr) — « Fronton (architecture) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-4",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Dans quelle ville se trouve le palais des Papes, résidence pontificale au XIVe siècle ?",
+      "reponse": "Avignon",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rome",
+          "Arles",
+          "Nîmes",
+          "Orange",
+          "Viterbe"
+        ]
+      },
+      "explication": "Sept papes successifs ont résidé à Avignon entre 1309 et 1377 ; la ville elle-même a été achetée par Clément VI en 1348. Le palais, élevé pour l'essentiel sous Benoît XII et Clément VI, compte parmi les plus grands édifices gothiques d'Europe et tient autant de la forteresse que de la résidence. Avec le pont Saint-Bénézet, il est inscrit au patrimoine mondial depuis 1995.",
+      "source": "Wikipédia (fr) — « Palais des Papes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-5",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Quel pont-aqueduc romain, haut d'environ 49 mètres, franchit le Gardon pour alimenter Nîmes ?",
+      "reponse": "Pont du Gard",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pont d'Avignon",
+          "Aqueduc de Ségovie",
+          "Pont Julien",
+          "Pont Valentré"
+        ]
+      },
+      "explication": "Construit au Ier siècle, il portait un aqueduc d'une cinquantaine de kilomètres reliant une source proche d'Uzès à Nemausus, l'actuelle Nîmes. Ses trois rangs d'arches superposés, faits de blocs assemblés sans mortier, en font le plus haut pont-aqueduc connu du monde romain. Sur tout le parcours, la pente de l'aqueduc n'atteint en moyenne que quelques dizaines de centimètres par kilomètre.",
+      "source": "Wikipédia (fr) — « Pont du Gard »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-6",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Quel style des années 1920 et 1930 doit son nom à une grande exposition d'arts décoratifs tenue à Paris en 1925 ?",
+      "reponse": "Art déco",
+      "variantes": [
+        "Art deco",
+        "Style Art déco"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Art nouveau",
+          "Bauhaus",
+          "Modernisme",
+          "Style international"
+        ]
+      },
+      "explication": "Le style mise sur la géométrie, les lignes droites, les matériaux précieux et les motifs stylisés, à l'opposé des courbes végétales qui l'avaient précédé. L'expression ne s'est imposée que dans les années 1960, en référence à l'« Exposition internationale des arts décoratifs et industriels modernes ». Il a gagné le monde entier, du Chrysler Building de New York au front de mer de Miami Beach.",
+      "anecdote": "La ville de Napier, en Nouvelle-Zélande, presque entièrement reconstruite après un séisme en 1931, est l'un des ensembles Art déco les plus homogènes au monde.",
+      "source": "Wikipédia (fr) — « Art déco »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-7",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Quel style né à Rome vers 1600 privilégie les courbes, le mouvement et les effets théâtraux ?",
+      "reponse": "Baroque",
+      "variantes": [
+        "Art baroque"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rococo",
+          "Classicisme",
+          "Maniérisme",
+          "Renaissance"
+        ]
+      },
+      "explication": "Encouragé par l'Église catholique de la Contre-Réforme, le baroque cherche à émouvoir le fidèle : façades ondulantes, jeux de lumière, plafonds peints en trompe-l'œil. Le mot viendrait du portugais « barroco », qui désigne une perle irrégulière, et a d'abord été employé de manière péjorative. Le style s'est diffusé jusqu'en Europe centrale, en Russie et en Amérique latine.",
+      "source": "Wikipédia (fr) — « Architecture baroque »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-8",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Quel gratte-ciel new-yorkais, achevé en 1931, est resté le plus haut du monde pendant près de quarante ans ?",
+      "reponse": "Empire State Building",
+      "variantes": [
+        "Empire State"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chrysler Building",
+          "World Trade Center",
+          "Rockefeller Center",
+          "Woolworth Building",
+          "Flatiron Building"
+        ]
+      },
+      "explication": "Ses 102 étages ont été élevés en un peu plus d'un an, en pleine Grande Dépression. Faute de locataires, on le surnomma d'abord « Empty State Building ». Il a été détrôné au début des années 1970 par les tours jumelles du World Trade Center. Son mât devait, en théorie, servir de point d'amarrage aux dirigeables, un projet vite abandonné.",
+      "source": "Wikipédia (fr) — « Empire State Building »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-9",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Quel préfet de la Seine a profondément remodelé Paris sous Napoléon III ?",
+      "reponse": "Georges-Eugène Haussmann",
+      "variantes": [
+        "Baron Haussmann"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Rambuteau",
+          "Viollet-le-Duc",
+          "Alphand"
+        ],
+        "nom": "Haussmann"
+      },
+      "explication": "Préfet de 1853 à 1870, le baron Haussmann a percé de larges boulevards rectilignes, aéré les quartiers insalubres et imposé l'immeuble aligné à façade de pierre de taille et balcons filants. Ses travaux ont aussi doté la ville d'égouts, d'adductions d'eau, de squares et de parcs comme les Buttes-Chaumont. Le coût colossal des chantiers a précipité son renvoi en janvier 1870.",
+      "source": "Wikipédia (fr) — « Travaux haussmanniens »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-04-10",
+      "categorie": "architecture",
+      "niveau": 4,
+      "question": "Quel château bavarois, construit pour le roi Louis II, a inspiré le château de la Belle au bois dormant des parcs Disney ?",
+      "reponse": "Neuschwanstein",
+      "variantes": [
+        "Château de Neuschwanstein"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hohenschwangau",
+          "Linderhof",
+          "Herrenchiemsee",
+          "Hohenzollern"
+        ]
+      },
+      "explication": "Commencé en 1869 au sommet d'un éperon rocheux, ce château néoromantique n'avait aucune vocation défensive : Louis II rêvait d'un décor tiré des légendes germaniques et des opéras de Wagner. Le roi n'y a vécu que quelques mois avant sa mort mystérieuse, en juin 1886. Inachevé, le château a été ouvert au public quelques semaines plus tard.",
+      "source": "Wikipédia (fr) — « Château de Neuschwanstein »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-1",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Quel monument de Bruxelles, conçu pour l'Exposition universelle de 1958, représente un cristal de fer agrandi ?",
+      "reponse": "Atomium",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Manneken-Pis",
+          "Mini-Europe",
+          "Heysel",
+          "Cinquantenaire"
+        ]
+      },
+      "explication": "Imaginé par l'ingénieur André Waterkeyn et réalisé avec les architectes André et Jean Polak, l'Atomium figure les neuf atomes d'une maille cristalline de fer, agrandie 165 milliards de fois. Haut de 102 mètres, il ne devait pas survivre à l'exposition. Lors de sa rénovation, au milieu des années 2000, ses sphères ont été recouvertes de plaques d'acier inoxydable.",
+      "source": "Wikipédia (fr) — « Atomium »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-2",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Dans quel pays se trouve Pétra, cité nabatéenne taillée dans le grès rose ?",
+      "reponse": "Jordanie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Syrie",
+          "Israël",
+          "Liban",
+          "Égypte",
+          "Arabie saoudite"
+        ]
+      },
+      "explication": "Capitale des Nabatéens, peuple de marchands caravaniers, Pétra a prospéré grâce au commerce de l'encens et des épices. Ses façades monumentales, comme celle du Khazneh, ont été sculptées à même la falaise et ornaient surtout des tombeaux. On y accède par le Siq, une gorge étroite longue d'environ 1,2 kilomètre. Le Suisse Johann Ludwig Burckhardt l'a fait connaître aux Européens en 1812.",
+      "source": "Wikipédia (fr) — « Pétra »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-3",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Quelle cité maya du Yucatán abrite la pyramide de Kukulcán, dite El Castillo ?",
+      "reponse": "Chichén Itzá",
+      "variantes": [
+        "Chichen Itza"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tikal",
+          "Palenque",
+          "Uxmal",
+          "Teotihuacan",
+          "Tulum"
+        ]
+      },
+      "explication": "Aux équinoxes, le soleil couchant dessine sur l'escalier de la pyramide des triangles de lumière qui évoquent un serpent ondulant, rejoignant la tête sculptée au pied des marches. Chacun des quatre escaliers compte 91 marches ; avec la plateforme du sommet, on obtient 365, comme les jours de l'année. Le site est inscrit au patrimoine mondial depuis 1988.",
+      "source": "Wikipédia (fr) — « Chichén Itzá »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-4",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Quel architecte italien a conçu le Centre Pompidou avec le Britannique Richard Rogers ?",
+      "reponse": "Renzo Piano",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Norman Foster",
+          "Gae Aulenti",
+          "Aldo Rossi",
+          "Gianfranco Franchini"
+        ]
+      },
+      "explication": "Lauréats en 1971 d'un concours qui avait reçu 681 projets, les deux jeunes architectes ont placé à l'extérieur la structure, les escaliers mécaniques et les gaines techniques, peintes selon un code : bleu pour l'air, vert pour l'eau, jaune pour l'électricité, rouge pour les circulations. Inauguré en 1977, le bâtiment a d'abord fait scandale. Piano a ensuite signé le Shard de Londres.",
+      "source": "Wikipédia (fr) — « Centre Pompidou »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-5",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Comment appelle-t-on la grande baie circulaire garnie de vitraux qui orne les façades gothiques ?",
+      "reponse": "Rosace",
+      "variantes": [
+        "Rose"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Oculus",
+          "Vitrail",
+          "Lancette",
+          "Remplage",
+          "Lucarne"
+        ]
+      },
+      "explication": "Les rosaces se sont épanouies avec le gothique, quand les remplages de pierre sont devenus assez fins pour dessiner de véritables dentelles rayonnantes. À Notre-Dame de Paris, les plus grandes, au nord et au sud du transept, dépassent 12 mètres de diamètre et ont survécu à l'incendie de 2019. Elles représentent souvent la Vierge, le Christ en majesté ou le Jugement dernier.",
+      "source": "Wikipédia (fr) — « Rose (architecture) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-6",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Quel mot, tiré du nom d'un architecte du XVIIe siècle, désigne un comble brisé et la pièce aménagée dessous ?",
+      "reponse": "Mansarde",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lucarne",
+          "Soupente",
+          "Grenier",
+          "Mansart",
+          "Combles"
+        ]
+      },
+      "explication": "Le comble brisé, dont la partie basse est presque verticale, permet de loger des pièces habitables sous le toit. François Mansart l'a popularisé, sans l'avoir inventé, et Jules Hardouin-Mansart, son petit-neveu, l'a largement employé. Les immeubles haussmanniens l'ont généralisé à Paris : on y logeait souvent les domestiques dans des chambres sous les toits, éclairées par des lucarnes.",
+      "source": "Wikipédia (fr) — « François Mansart »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-7",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Quel architecte a donné son nom à l'opéra de Paris inauguré en 1875 ?",
+      "reponse": "Charles Garnier",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Tony Garnier",
+          "Gustave Eiffel",
+          "Viollet-le-Duc"
+        ],
+        "nomSeul": true
+      },
+      "explication": "À 35 ans, Charles Garnier a remporté en 1861 le concours face à près de 170 concurrents, dont Viollet-le-Duc. Interrogé par l'impératrice Eugénie sur le style de son projet, il aurait répondu : « C'est du Napoléon III. » Le grand escalier de marbre, les ors du foyer et le plafond de la salle, orné en 1964 d'une peinture de Chagall, en font un symbole du Second Empire.",
+      "source": "Wikipédia (fr) — « Opéra Garnier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-8",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Quelle cité médiévale de l'Aude, ceinte d'une double enceinte, est inscrite au patrimoine mondial depuis 1997 ?",
+      "reponse": "Carcassonne",
+      "variantes": [
+        "Cité de Carcassonne"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Aigues-Mortes",
+          "Narbonne",
+          "Provins",
+          "Albi",
+          "Foix"
+        ]
+      },
+      "explication": "Promise à la démolition au XIXe siècle, la Cité a été sauvée grâce à l'érudit carcassonnais Jean-Pierre Cros-Mayrevieille et à Prosper Mérimée, alors inspecteur des monuments historiques. Sa restauration, entreprise à partir de 1853, a été confiée à Viollet-le-Duc ; ses toits pointus couverts d'ardoise, plus typiques du nord de la France, lui ont valu de nombreuses critiques.",
+      "source": "Wikipédia (fr) — « Cité de Carcassonne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-9",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Quelle chapelle de l'île de la Cité, consacrée en 1248, a été bâtie pour abriter la couronne d'épines ?",
+      "reponse": "Sainte-Chapelle",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chapelle expiatoire",
+          "Saint-Germain-l'Auxerrois",
+          "Notre-Dame",
+          "Saint-Séverin"
+        ]
+      },
+      "explication": "Saint Louis avait acquis la relique pour une somme bien supérieure au coût du bâtiment lui-même. La chapelle haute, réservée au roi et à ses proches, semble presque entièrement de verre : ses quinze verrières, hautes d'environ 15 mètres, racontent plus de 1 100 scènes de la Bible. La chapelle basse, plus modeste, accueillait le personnel du palais royal.",
+      "source": "Wikipédia (fr) — « Sainte-Chapelle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-05-10",
+      "categorie": "architecture",
+      "niveau": 5,
+      "question": "Comment appelle-t-on la pierre placée au sommet d'un arc ou d'une voûte, qui bloque toutes les autres ?",
+      "reponse": "Clé de voûte",
+      "variantes": [
+        "Clef de voûte",
+        "Clé"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Voussoir",
+          "Sommier",
+          "Imposte",
+          "Linteau"
+        ]
+      },
+      "explication": "Un arc de pierre se construit sur un cintre, un gabarit provisoire en bois. Les pierres taillées en coin sont posées de part et d'autre, et la clé, mise en place en dernier, verrouille l'ensemble : on peut alors retirer le cintre. Dans les voûtes gothiques, la clé se trouve au croisement des ogives et porte souvent une sculpture ou un blason.",
+      "anecdote": "Au sens figuré, l'expression désigne l'élément essentiel d'un système, celui dont tout le reste dépend.",
+      "source": "Wikipédia (fr) — « Clé de voûte »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-1",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Quel courant architectural de l'après-guerre, qui laisse le béton brut apparent, doit son nom à cette expression française ?",
+      "reponse": "Brutalisme",
+      "variantes": [
+        "Architecture brutaliste"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fonctionnalisme",
+          "Modernisme",
+          "Constructivisme",
+          "Déconstructivisme"
+        ]
+      },
+      "explication": "Le terme a été popularisé au milieu des années 1950 par des architectes et critiques britanniques, notamment Reyner Banham et le couple Smithson, en référence au « béton brut » employé par Le Corbusier. Massif et sculptural, ce courant a marqué universités, logements sociaux et bâtiments publics du monde entier, comme le Barbican de Londres. Longtemps décrié, il suscite un regain d'intérêt.",
+      "source": "Wikipédia (fr) — « Architecture brutaliste »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-2",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Quel ingénieur militaire de Louis XIV a fortifié les frontières du royaume, dont douze sites sont inscrits à l'UNESCO ?",
+      "reponse": "Vauban",
+      "variantes": [
+        "Sébastien Le Prestre de Vauban",
+        "Sébastien de Vauban"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Colbert",
+          "Louvois",
+          "Turenne",
+          "Coehoorn"
+        ]
+      },
+      "explication": "Nommé maréchal de France en 1703, Sébastien Le Prestre de Vauban a construit ou remanié des centaines de places fortes et dirigé de nombreux sièges. Ses fortifications bastionnées, en étoile, ne laissent aucun angle mort aux tirs des défenseurs. Les douze sites inscrits en 2008, de Besançon à Saint-Martin-de-Ré en passant par Neuf-Brisach, forment le « Réseau des sites majeurs de Vauban ».",
+      "source": "Wikipédia (fr) — « Fortifications de Vauban »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-3",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Dans quel pays se trouve Borobudur, le plus grand temple bouddhique du monde ?",
+      "reponse": "Indonésie",
+      "variantes": [
+        "Indonesie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cambodge",
+          "Thaïlande",
+          "Birmanie",
+          "Malaisie",
+          "Inde"
+        ]
+      },
+      "explication": "Élevé sur l'île de Java aux VIIIe et IXe siècles, sous la dynastie des Shailendra, le monument se présente comme une montagne en gradins couronnée de stupas. Le pèlerin y monte en spirale en longeant des kilomètres de bas-reliefs qui illustrent la voie vers l'Éveil. Enfoui sous la cendre volcanique et la végétation, il a été dégagé à partir de 1814, à l'initiative du Britannique Thomas Stamford Raffles.",
+      "source": "Wikipédia (fr) — « Borobudur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-4",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Dans quel pays se trouvent les ruines de Persépolis, capitale cérémonielle des Achéménides ?",
+      "reponse": "Iran",
+      "variantes": [
+        "Perse"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Irak",
+          "Syrie",
+          "Turquie",
+          "Afghanistan"
+        ]
+      },
+      "explication": "Fondée par Darius Ier vers 518 av. J.-C., la cité recevait les délégations venues de tout l'Empire perse, que l'on voit défiler, tributs à la main, sur les bas-reliefs des escaliers de l'Apadana, la grande salle d'audience. Alexandre le Grand l'a incendiée en 330 av. J.-C. Ses colonnes et sa porte des Nations, gardée par des taureaux ailés, restent spectaculaires.",
+      "source": "Wikipédia (fr) — « Persépolis »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-5",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Quel architecte a reconstruit la cathédrale Saint-Paul de Londres après le grand incendie de 1666 ?",
+      "reponse": "Christopher Wren",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Inigo Jones",
+          "Nicholas Hawksmoor",
+          "John Nash",
+          "Charles Barry"
+        ]
+      },
+      "explication": "Astronome et mathématicien de formation, Wren a dirigé après l'incendie la reconstruction de plus de cinquante églises de la City. Achevée au début du XVIIIe siècle, sa cathédrale est coiffée d'un dôme inspiré de Saint-Pierre de Rome, qui a dominé l'horizon londonien pendant des siècles. Il y repose sous une épitaphe latine invitant le visiteur à regarder autour de lui pour voir son monument.",
+      "source": "Wikipédia (fr) — « Cathédrale Saint-Paul de Londres »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-6",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Quel architecte brésilien a dessiné le palais présidentiel, le Congrès et la cathédrale de Brasília ?",
+      "reponse": "Oscar Niemeyer",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Lúcio Costa",
+          "Roberto Burle Marx",
+          "Paulo Mendes da Rocha"
+        ]
+      },
+      "explication": "Grand défenseur de la courbe « libre et sensuelle » face à l'angle droit, Niemeyer a façonné le béton en formes spectaculaires : coupoles du Congrès, colonnes du palais de l'Alvorada, couronne de la cathédrale. Brasília a été inaugurée en 1960. Actif jusqu'à sa mort en 2012, à près de 105 ans, il a aussi conçu le siège du Parti communiste français, à Paris.",
+      "source": "Wikipédia (fr) — « Oscar Niemeyer »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-7",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Quel architecte américain a construit en Pennsylvanie la maison sur la cascade, Fallingwater ?",
+      "reponse": "Frank Lloyd Wright",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Louis Sullivan",
+          "Philip Johnson",
+          "Richard Neutra",
+          "Louis Kahn"
+        ],
+        "nomSeul": true
+      },
+      "explication": "Construite à partir de 1936 pour la famille Kaufmann, la maison enjambe un ruisseau grâce à de grandes terrasses en porte-à-faux de béton armé. Wright y pousse à l'extrême son idée d'« architecture organique », en harmonie avec le site naturel. Il a aussi signé le musée Guggenheim de New York, à la rampe en spirale, ouvert en 1959, quelques mois après sa mort.",
+      "source": "Wikipédia (fr) — « Maison sur la cascade »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-8",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Quelle architecte irako-britannique a été, en 2004, la première femme lauréate du prix Pritzker ?",
+      "reponse": "Zaha Hadid",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Kazuyo Sejima",
+          "Odile Decq",
+          "Anne Lacaton",
+          "Gae Aulenti"
+        ]
+      },
+      "explication": "Née à Bagdad en 1950 et formée à Londres, Zaha Hadid a longtemps vu ses projets jugés irréalisables, avant que les outils numériques permettent de bâtir ses formes fluides : centre aquatique des Jeux olympiques de Londres 2012, centre Heydar Aliyev à Bakou, opéra de Canton. Le prix Pritzker, créé en 1979, est souvent surnommé le « Nobel de l'architecture ». Elle est morte en 2016.",
+      "source": "Wikipédia (fr) — « Zaha Hadid »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-9",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Comment appelle-t-on l'ouverture circulaire qui perce le sommet de la coupole du Panthéon de Rome ?",
+      "reponse": "Oculus",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lanterne",
+          "Rosace",
+          "Tambour",
+          "Lucarne",
+          "Lunette"
+        ]
+      },
+      "explication": "Large d'environ 9 mètres, l'oculus est la seule source de lumière naturelle du temple ; la pluie qui y tombe s'évacue par de petits orifices percés dans le dallage. Reconstruit sous l'empereur Hadrien vers 125, le Panthéon possède une coupole de 43,3 mètres de diamètre, égal à sa hauteur intérieure : on pourrait y loger une sphère parfaite. Elle reste la plus grande coupole en béton non armé du monde.",
+      "source": "Wikipédia (fr) — « Panthéon (Rome) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-06-10",
+      "categorie": "architecture",
+      "niveau": 6,
+      "question": "Quel site égyptien de Ramsès II a été découpé et déplacé dans les années 1960 pour échapper aux eaux du haut barrage d'Assouan ?",
+      "reponse": "Abou Simbel",
+      "variantes": [
+        "Abu Simbel",
+        "Temples d'Abou Simbel"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Karnak",
+          "Louxor",
+          "Philae",
+          "Edfou",
+          "Kôm Ombo"
+        ]
+      },
+      "explication": "Les deux temples, creusés dans la falaise au XIIIe siècle av. J.-C., auraient été engloutis par le lac Nasser. Entre 1964 et 1968, une campagne internationale lancée par l'UNESCO les a découpés en plus de mille blocs, puis remontés à quelque 65 mètres plus haut. Ce sauvetage spectaculaire a inspiré la création de la Convention du patrimoine mondial.",
+      "anecdote": "Deux fois par an, vers février et octobre, le soleil levant pénètre jusqu'au fond du grand temple et illumine les statues du sanctuaire.",
+      "source": "Wikipédia (fr) — « Abou Simbel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-1",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Quel architecte a reconstruit le château de Pierrefonds pour Napoléon III ?",
+      "reponse": "Eugène Viollet-le-Duc",
+      "variantes": [
+        "Viollet-le-Duc"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Prosper Mérimée",
+          "Charles Garnier",
+          "Jean-Baptiste Lassus",
+          "Hector Lefuel"
+        ],
+        "nom": "Viollet-le-Duc"
+      },
+      "explication": "Ruiné au XVIIe siècle, le château de Pierrefonds, dans l'Oise, a été relevé à partir de 1857 pour devenir une résidence impériale. Viollet-le-Duc n'a pas cherché une copie fidèle : il a imaginé ce qu'aurait dû être un château idéal de la fin du Moyen Âge. Cette conception très libre de la restauration lui a valu autant d'admiration que de critiques.",
+      "source": "Wikipédia (fr) — « Château de Pierrefonds »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-2",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Quel architecte de la Renaissance a bâti la villa La Rotonda, près de Vicence ?",
+      "reponse": "Andrea Palladio",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Vignole",
+          "Bramante",
+          "Sansovino",
+          "Alberti"
+        ]
+      },
+      "explication": "Inspiré par les temples antiques, Palladio a doté ses villas de Vénétie de portiques à colonnes et de frontons, selon des proportions harmonieuses. La Rotonda, carrée et coiffée d'une coupole, présente une façade identique sur chacun de ses quatre côtés. Diffusé par son traité « Les Quatre Livres de l'architecture » (1570), son style a fait école jusqu'en Angleterre et aux États-Unis.",
+      "source": "Wikipédia (fr) — « Andrea Palladio »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-3",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Quel artiste a dessiné la colonnade qui enserre la place Saint-Pierre de Rome ?",
+      "reponse": "Le Bernin",
+      "variantes": [
+        "Bernin",
+        "Gian Lorenzo Bernini",
+        "Bernini"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Michel-Ange",
+          "Borromini",
+          "Bramante",
+          "Carlo Maderno"
+        ]
+      },
+      "explication": "Construite entre 1656 et 1667, la colonnade compte 284 colonnes disposées sur quatre rangs, surmontées de 140 statues de saints. Le Bernin y voyait les bras maternels de l'Église accueillant les fidèles. Depuis deux points marqués dans le dallage, les quatre rangées de colonnes semblent s'aligner parfaitement, au point de n'en former qu'une seule.",
+      "source": "Wikipédia (fr) — « Place Saint-Pierre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-4",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Quel architecte égyptien a conçu la pyramide à degrés du roi Djéser, à Saqqarah ?",
+      "reponse": "Imhotep",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hémiounou",
+          "Senenmout",
+          "Akhenaton",
+          "Amenhotep"
+        ]
+      },
+      "explication": "Au XXVIIe siècle av. J.-C., Imhotep a eu l'idée de superposer six gradins de taille décroissante, créant le premier grand monument entièrement en pierre taillée de l'Égypte. Vizir et grand prêtre, il a été divinisé bien après sa mort et assimilé par les Grecs à Asclépios, dieu de la médecine. Son nom a été repris bien plus tard par la momie du cinéma.",
+      "source": "Wikipédia (fr) — « Imhotep »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-5",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Quel architecte romain a écrit le traité « De architectura », dédié à l'empereur Auguste ?",
+      "reponse": "Vitruve",
+      "variantes": [
+        "Vitruvius"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Apollodore de Damas",
+          "Pline l'Ancien",
+          "Sénèque",
+          "Frontin"
+        ]
+      },
+      "explication": "Seul traité d'architecture de l'Antiquité parvenu jusqu'à nous, ses dix livres traitent aussi bien des temples et des matériaux que des machines de guerre, des horloges ou de l'hydraulique. Vitruve y pose trois exigences : solidité, utilité et beauté. Redécouvert à la Renaissance, il a guidé les architectes, et Léonard de Vinci a illustré ses proportions idéales du corps dans l'« Homme de Vitruve ».",
+      "source": "Wikipédia (fr) — « Vitruve »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-6",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Comment appelle-t-on les ouvertures en surplomb, au sommet des remparts, par lesquelles on lâchait des projectiles sur les assaillants ?",
+      "reponse": "Mâchicoulis",
+      "variantes": [
+        "Machicoulis"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Meurtrière",
+          "Créneau",
+          "Archère",
+          "Merlon",
+          "Hourd"
+        ]
+      },
+      "explication": "Les mâchicoulis de pierre se sont généralisés aux XIVe et XVe siècles, remplaçant les hourds, galeries de bois provisoires qui brûlaient facilement. Par ces trous ménagés dans le plancher d'une galerie en encorbellement, on jetait pierres, chaux vive ou eau bouillante. L'huile bouillante, coûteuse, relève surtout de la légende. Avec l'artillerie, ils sont devenus de simples ornements.",
+      "source": "Wikipédia (fr) — « Mâchicoulis »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-7",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Comment appelle-t-on la brique de terre crue mêlée de paille et simplement séchée au soleil ?",
+      "reponse": "Adobe",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pisé",
+          "Torchis",
+          "Bauge",
+          "Brique cuite",
+          "Parpaing"
+        ]
+      },
+      "explication": "Employée depuis des millénaires, de la Mésopotamie aux Andes, la brique d'adobe offre une bonne inertie thermique : ses murs épais restent frais le jour et restituent la chaleur la nuit. Le mot, passé par l'espagnol, vient de l'arabe « at-tub », la brique, lui-même hérité de l'égyptien ancien. Les pueblos du Nouveau-Mexique, comme celui de Taos, en sont un exemple célèbre.",
+      "source": "Wikipédia (fr) — « Adobe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-8",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Quel architecte, pionnier du béton armé, a dirigé la reconstruction du centre du Havre après 1945 ?",
+      "reponse": "Auguste Perret",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Le Corbusier",
+          "Fernand Pouillon",
+          "Jean Prouvé",
+          "Tony Garnier"
+        ],
+        "nomSeul": true
+      },
+      "explication": "La ville, en grande partie détruite par les bombardements de septembre 1944, a été rebâtie selon une trame régulière, avec des immeubles en béton préfabriqué aux proportions classiques. L'église Saint-Joseph, dont la tour-lanterne s'élève à 107 mètres, en est le symbole. En 2005, le centre reconstruit est devenu l'un des rares ensembles du XXe siècle inscrits au patrimoine mondial.",
+      "source": "Wikipédia (fr) — « Auguste Perret »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-9",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Quelle cathédrale, haute de 142 mètres, a été le plus haut édifice du monde de 1647 à 1874 ?",
+      "reponse": "Strasbourg",
+      "variantes": [
+        "Cathédrale de Strasbourg",
+        "Notre-Dame de Strasbourg"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rouen",
+          "Cologne",
+          "Chartres",
+          "Ulm",
+          "Reims"
+        ]
+      },
+      "explication": "Sa flèche unique, en grès rose des Vosges, a été achevée en 1439 par Jean Hultz, de Cologne. La seconde tour prévue n'a jamais été construite, ce qui donne à la façade sa silhouette asymétrique. À l'intérieur, l'horloge astronomique, dont le mécanisme actuel date de 1842, attire chaque jour les visiteurs à 12 h 30 pour le défilé de ses automates.",
+      "source": "Wikipédia (fr) — « Cathédrale Notre-Dame de Strasbourg »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-07-10",
+      "categorie": "architecture",
+      "niveau": 7,
+      "question": "Quelle cité précolombienne, près de Mexico, abrite les pyramides du Soleil et de la Lune ?",
+      "reponse": "Teotihuacan",
+      "variantes": [
+        "Teotihuacán"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tenochtitlan",
+          "Chichén Itzá",
+          "Tula",
+          "Monte Albán"
+        ]
+      },
+      "explication": "Fondée plusieurs siècles avant l'Empire aztèque, Teotihuacan comptait sans doute plus de 100 000 habitants vers le Ve siècle, ce qui en faisait l'une des plus grandes villes du monde. Ses bâtisseurs restent mal connus ; ce sont les Aztèques, découvrant ses ruines, qui lui ont donné son nom, « le lieu où naissent les dieux ». Une large avenue, l'allée des Morts, structure son plan.",
+      "source": "Wikipédia (fr) — « Teotihuacan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-1",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "Quel abbé a fait reconstruire vers 1140 l'abbatiale de Saint-Denis, tenue pour le berceau de l'architecture gothique ?",
+      "reponse": "Suger",
+      "variantes": [
+        "Abbé Suger"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bernard de Clairvaux",
+          "Hugues de Cluny",
+          "Maurice de Sully",
+          "Abélard"
+        ]
+      },
+      "explication": "Conseiller des rois Louis VI et Louis VII, Suger voulait inonder l'église de lumière, reflet de la lumière divine. Le nouveau chœur, consacré en 1144, combine croisées d'ogives, arcs brisés et grandes verrières autour d'un déambulatoire. L'abbatiale, devenue basilique-cathédrale, abrite les tombeaux de la plupart des rois et reines de France.",
+      "source": "Wikipédia (fr) — « Basilique Saint-Denis »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-2",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "Quel monastère-palais, au nord-ouest de Madrid, a été bâti pour Philippe II à partir de 1563 ?",
+      "reponse": "Escurial",
+      "variantes": [
+        "El Escorial",
+        "Monastère de l'Escurial",
+        "San Lorenzo de El Escorial"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Aranjuez",
+          "Alcázar",
+          "Palais royal",
+          "Valladolid"
+        ]
+      },
+      "explication": "Élevé en une vingtaine d'années par Juan Bautista de Toledo puis Juan de Herrera, l'édifice réunit un monastère, une basilique, une bibliothèque, un palais et la nécropole des rois d'Espagne. Son plan en grille rappellerait le gril sur lequel fut martyrisé saint Laurent, car la victoire espagnole de Saint-Quentin avait été remportée le jour de sa fête, en 1557.",
+      "source": "Wikipédia (fr) — « Monastère de l'Escurial »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-3",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "Quel château japonais, surnommé le « Héron blanc », figure en 1993 parmi les premiers sites du pays inscrits au patrimoine mondial ?",
+      "reponse": "Himeji",
+      "variantes": [
+        "Château de Himeji",
+        "Himeji-jō"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Osaka",
+          "Matsumoto",
+          "Nagoya",
+          "Kumamoto"
+        ]
+      },
+      "explication": "Achevé dans sa forme actuelle au début du XVIIe siècle, Himeji doit son surnom à ses murs enduits de plâtre blanc, qui protégeaient aussi le bois du feu. Son donjon principal est l'un des rares du Japon à avoir traversé les siècles sans être détruit, ni par les guerres, ni par les séismes, ni par les bombardements qui ont ravagé la ville en 1945.",
+      "source": "Wikipédia (fr) — « Château de Himeji »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-4",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "Dans quelle ville du Mali se dresse la Grande Mosquée, plus grand édifice en brique de terre crue du monde ?",
+      "reponse": "Djenné",
+      "variantes": [
+        "Djenne"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tombouctou",
+          "Bamako",
+          "Mopti",
+          "Gao",
+          "Ségou"
+        ]
+      },
+      "explication": "La mosquée actuelle a été reconstruite en 1907 sur l'emplacement d'un édifice plus ancien. Ses murs de banco, mélange de terre et de paille, sont hérissés de pièces de bois de palmier qui servent d'échafaudage permanent. Chaque année, les habitants participent à une grande fête du crépissage pour réenduire les murs que les pluies ont abîmés. Les villes anciennes de Djenné sont inscrites au patrimoine mondial depuis 1988.",
+      "source": "Wikipédia (fr) — « Grande mosquée de Djenné »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-5",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "Sur quelle île, à l'entrée du port d'Alexandrie, se dressait le célèbre phare de l'Antiquité ?",
+      "reponse": "Pharos",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rhodes",
+          "Délos",
+          "Chypre",
+          "Crète",
+          "Malte"
+        ]
+      },
+      "explication": "Élevé au début du IIIe siècle av. J.-C. sous les premiers Ptolémées, le phare aurait dépassé 100 mètres de haut, ce qui lui a valu de figurer parmi les sept merveilles du monde. Endommagé par des séismes, il a disparu au XIVe siècle ; le fort de Qaitbay a été bâti à son emplacement. L'île a donné le mot « phare » au français et à plusieurs autres langues.",
+      "source": "Wikipédia (fr) — « Phare d'Alexandrie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-6",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "Quelle ville indienne, capitale commune du Pendjab et de l'Haryana, a été planifiée par Le Corbusier dans les années 1950 ?",
+      "reponse": "Chandigarh",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bombay",
+          "New Delhi",
+          "Ahmedabad",
+          "Amritsar",
+          "Lahore"
+        ]
+      },
+      "explication": "Après la partition de 1947, le Pendjab indien avait perdu Lahore, restée au Pakistan. Nehru a voulu une capitale nouvelle, symbole d'une Inde moderne. Le Corbusier en a dessiné le plan en secteurs rectangulaires et le Capitole, avec le palais de l'Assemblée et la Haute Cour en béton brut. Le complexe du Capitole fait partie des œuvres de l'architecte inscrites au patrimoine mondial en 2016.",
+      "source": "Wikipédia (fr) — « Chandigarh »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-7",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "Quel ingénieur d'origine française a dessiné en 1791 le plan de Washington ?",
+      "reponse": "Pierre Charles L'Enfant",
+      "variantes": [
+        "Pierre L'Enfant",
+        "Pierre-Charles L'Enfant"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Benjamin Banneker",
+          "Thomas Jefferson",
+          "Andrew Ellicott"
+        ],
+        "nom": "L'Enfant"
+      },
+      "explication": "Ancien officier de la guerre d'indépendance américaine, L'Enfant a combiné une grille orthogonale et de larges avenues en diagonale, qui relient des places et ouvrent des perspectives sur le Capitole et la résidence présidentielle. Renvoyé dès 1792 après des conflits avec les commissaires chargés de la ville, il est mort pauvre. Il repose depuis 1909 au cimetière national d'Arlington, face à la ville qu'il avait dessinée.",
+      "source": "Wikipédia (fr) — « Pierre Charles L'Enfant »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-8",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "En quelle année l'UNESCO a-t-elle adopté la Convention concernant la protection du patrimoine mondial ?",
+      "reponse": "1972",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1972
+      },
+      "explication": "Adoptée le 16 novembre 1972 à Paris, la convention est née notamment du succès de la campagne de sauvetage des monuments de Nubie. Elle associe pour la première fois patrimoine culturel et patrimoine naturel. Les premiers sites ont été inscrits en 1978, parmi lesquels les îles Galápagos, la vieille ville de Quito et la cathédrale d'Aix-la-Chapelle.",
+      "source": "Wikipédia (fr) — « Convention du patrimoine mondial »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-9",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "Quel architecte belge a construit à Bruxelles l'hôtel Tassel, manifeste de l'Art nouveau, en 1893-1894 ?",
+      "reponse": "Victor Horta",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Henry van de Velde",
+          "Paul Hankar",
+          "Hector Guimard",
+          "Paul Saintenoy"
+        ]
+      },
+      "explication": "Dans l'hôtel Tassel, Horta laisse le fer apparent et le fait courir en lignes souples, prolongées par les mosaïques du sol, les rampes et les peintures murales. Il conçoit chaque détail, des poignées de porte aux luminaires. Quatre de ses maisons bruxelloises, dont sa propre maison-atelier, devenue le musée Horta, sont inscrites au patrimoine mondial depuis 2000.",
+      "source": "Wikipédia (fr) — « Hôtel Tassel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-08-10",
+      "categorie": "architecture",
+      "niveau": 8,
+      "question": "Quelle cathédrale picarde est la plus vaste de France par son volume intérieur ?",
+      "reponse": "Amiens",
+      "variantes": [
+        "Cathédrale d'Amiens",
+        "Notre-Dame d'Amiens"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Beauvais",
+          "Reims",
+          "Laon",
+          "Chartres",
+          "Noyon"
+        ]
+      },
+      "explication": "Commencée en 1220, elle a été bâtie pour l'essentiel en un demi-siècle, ce qui lui donne une rare unité de style. Sa nef s'élève à environ 42 mètres. Sa façade occidentale était à l'origine peinte de couleurs vives, comme l'a révélé un nettoyage au laser à la fin des années 1990 ; un spectacle de lumière les fait revivre certains soirs.",
+      "source": "Wikipédia (fr) — « Cathédrale Notre-Dame d'Amiens »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-1",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Quelle cathédrale possède le chœur gothique le plus haut du monde, dont les voûtes se sont en partie effondrées en 1284 ?",
+      "reponse": "Beauvais",
+      "variantes": [
+        "Cathédrale de Beauvais",
+        "Saint-Pierre de Beauvais"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Amiens",
+          "Reims",
+          "Cologne",
+          "Bourges",
+          "Metz"
+        ]
+      },
+      "explication": "Avec près de 48 mètres sous voûte, le chœur de Beauvais marque la limite des audaces gothiques. Après l'effondrement de 1284, on l'a consolidé en ajoutant des piliers intermédiaires. Au XVIe siècle, une flèche d'environ 150 mètres a été élevée à la croisée du transept, mais elle s'est écroulée en 1573. La nef, elle, n'a jamais été construite.",
+      "source": "Wikipédia (fr) — « Cathédrale Saint-Pierre de Beauvais »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-2",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Quel urbaniste a remporté en 1957 le concours du plan pilote de Brasília, souvent comparé à un avion ?",
+      "reponse": "Lúcio Costa",
+      "variantes": [
+        "Lucio Costa"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Oscar Niemeyer",
+          "Roberto Burle Marx",
+          "Juscelino Kubitschek"
+        ],
+        "nomSeul": true
+      },
+      "explication": "Présenté sur quelques feuilles de croquis à la main, son projet croise deux axes : l'axe monumental, qui accueille les ministères et la place des Trois-Pouvoirs, et un axe routier courbe, bordé de « superquadras » résidentielles. Construite en un peu plus de trois ans sous la présidence de Juscelino Kubitschek, la ville a été inaugurée en 1960 et inscrite au patrimoine mondial en 1987.",
+      "source": "Wikipédia (fr) — « Lúcio Costa »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-3",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Quel ingénieur a conçu l'Eixample de Barcelone, quartier en damier aux îlots à angles coupés ?",
+      "reponse": "Ildefons Cerdà",
+      "variantes": [
+        "Ildefonso Cerdá"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Antoni Gaudí",
+          "Lluís Domènech i Montaner",
+          "Josep Puig i Cadafalch"
+        ]
+      },
+      "explication": "Approuvé en 1859-1860, le plan de Cerdà a permis à Barcelone de s'étendre au-delà de ses murailles médiévales. Ses îlots carrés d'environ 113 mètres de côté ont des angles coupés à 45 degrés, qui dégagent la visibilité et l'espace aux carrefours. Cerdà a aussi publié en 1867 une « Théorie générale de l'urbanisation », qui a contribué à diffuser ce mot.",
+      "source": "Wikipédia (fr) — « Ildefons Cerdà »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-4",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Quelle roche volcanique, mêlée à la chaux, rendait le béton romain capable de durcir même sous l'eau ?",
+      "reponse": "Pouzzolane",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tuf",
+          "Basalte",
+          "Pierre ponce",
+          "Obsidienne",
+          "Travertin"
+        ]
+      },
+      "explication": "Elle doit son nom à Pouzzoles, près de Naples, d'où les Romains l'extrayaient. Mélangée à la chaux, elle déclenche une réaction chimique qui donne un liant hydraulique très résistant. Les ingénieurs romains l'ont utilisée pour bâtir des ports en pleine mer, comme celui de Césarée, en Judée. Des études publiées à partir de 2017 suggèrent que l'eau de mer renforce même ce béton au fil des siècles.",
+      "source": "Wikipédia (fr) — « Pouzzolane »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-5",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Quel duo d'architectes suisses a conçu le stade national de Pékin, surnommé le « Nid d'oiseau » ?",
+      "reponse": "Herzog & de Meuron",
+      "variantes": [
+        "Herzog et de Meuron",
+        "Jacques Herzog et Pierre de Meuron"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Diller Scofidio",
+          "Kengo Kuma",
+          "Zaha Hadid",
+          "Snøhetta"
+        ]
+      },
+      "explication": "Construit pour les Jeux olympiques de 2008, le stade s'enveloppe d'un entrelacs de poutres d'acier, inspiré notamment des céramiques chinoises craquelées ; l'artiste Ai Weiwei a été consultant du projet. Jacques Herzog et Pierre de Meuron, nés tous deux à Bâle en 1950, ont aussi transformé une centrale électrique londonienne en musée, la Tate Modern, ouverte en 2000.",
+      "source": "Wikipédia (fr) — « Stade national de Pékin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-6",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Quel architecte baroque, rival du Bernin, a construit à Rome l'église Saint-Charles-aux-Quatre-Fontaines ?",
+      "reponse": "Francesco Borromini",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pierre de Cortone",
+          "Carlo Maderno",
+          "Guarino Guarini",
+          "Carlo Rainaldi"
+        ]
+      },
+      "explication": "Bâtie sur un terrain minuscule à partir de 1634, l'église joue sur une façade ondulante, alternant parties concaves et convexes, et sur une coupole ovale ornée d'un réseau géométrique de caissons. Tourmenté et perfectionniste, Borromini a souvent été éclipsé par le Bernin, plus mondain, qui avait d'abord été son employeur sur le chantier de Saint-Pierre. Il s'est donné la mort en 1667.",
+      "source": "Wikipédia (fr) — « Saint-Charles-aux-Quatre-Fontaines »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-7",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Quel architecte de l'école de Chicago a résumé sa pensée par la formule « la forme suit la fonction » ?",
+      "reponse": "Louis Sullivan",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Frank Lloyd Wright",
+          "William Le Baron Jenney",
+          "Daniel Burnham",
+          "Mies van der Rohe"
+        ],
+        "nomSeul": true
+      },
+      "explication": "La formule, « form follows function », apparaît dans un article de 1896 consacré au gratte-ciel. Sullivan voulait que l'immeuble de grande hauteur assume sa verticalité au lieu d'empiler des styles historiques. Ornemaniste raffiné malgré tout, il a employé le jeune Frank Lloyd Wright, qui le surnommait son « Lieber Meister ».",
+      "source": "Wikipédia (fr) — « Louis Sullivan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-8",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Dans quel pays se trouvent les pyramides de Méroé, bâties par les rois de Koush ?",
+      "reponse": "Soudan",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Égypte",
+          "Éthiopie",
+          "Soudan du Sud",
+          "Libye",
+          "Tchad"
+        ]
+      },
+      "explication": "Plus petites et plus pentues que celles de Gizeh, ces pyramides ont été élevées pour l'essentiel entre le IIIe siècle av. J.-C. et le IVe siècle de notre ère ; le site en compte environ deux cents. Plusieurs dizaines ont été décapitées dans les années 1830 par l'aventurier italien Giuseppe Ferlini, en quête de trésors. Les sites archéologiques de l'île de Méroé sont inscrits au patrimoine mondial depuis 2011.",
+      "source": "Wikipédia (fr) — « Méroé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-9",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Quelle cité médiévale d'Afrique australe, aux murailles de pierres sèches, a donné son nom à un pays ?",
+      "reponse": "Grand Zimbabwe",
+      "variantes": [
+        "Great Zimbabwe",
+        "Zimbabwe"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mapungubwe",
+          "Kilwa",
+          "Axoum",
+          "Méroé"
+        ]
+      },
+      "explication": "Capitale d'un royaume shona prospère entre le XIe et le XVe siècle, la ville contrôlait le commerce de l'or et de l'ivoire vers la côte de l'océan Indien. Son Grand Enclos est ceint d'un mur de granit d'environ 250 mètres de long, haut par endroits de plus de 10 mètres, assemblé sans mortier. Les autorités coloniales ont longtemps refusé d'y reconnaître une œuvre africaine.",
+      "source": "Wikipédia (fr) — « Grand Zimbabwe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-09-10",
+      "categorie": "architecture",
+      "niveau": 9,
+      "question": "Comment appelle-t-on la galerie étroite qui court au-dessus des grandes arcades d'une nef gothique, sous les fenêtres hautes ?",
+      "reponse": "Triforium",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tribune",
+          "Déambulatoire",
+          "Jubé",
+          "Narthex",
+          "Clerestory"
+        ]
+      },
+      "explication": "Dans l'élévation gothique classique, la nef superpose trois niveaux : les grandes arcades, le triforium, puis les fenêtres hautes. Ménagé dans l'épaisseur du mur et ouvert sur la nef par une suite de petites arcades, le triforium éclaire peu mais allège visuellement la paroi. Au XIIIe siècle, certains bâtisseurs l'ont vitré, comme à Saint-Denis, pour laisser entrer davantage de lumière.",
+      "source": "Wikipédia (fr) — « Triforium »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-1",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quel entrepreneur français a breveté en 1892 un système de construction en béton armé diffusé dans le monde entier ?",
+      "reponse": "François Hennebique",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Joseph Monier",
+          "Joseph-Louis Lambot",
+          "Auguste Perret",
+          "Eugène Freyssinet"
+        ]
+      },
+      "explication": "Le système Hennebique associe poteaux, poutres et dalles en béton armé en une ossature monolithique. Plutôt que de construire lui-même partout, Hennebique a vendu des licences à un vaste réseau d'agents et d'entrepreneurs concessionnaires, en France comme à l'étranger. Son immeuble parisien de la rue Danton, achevé au tout début du XXe siècle, servait de vitrine à la technique.",
+      "source": "Wikipédia (fr) — « François Hennebique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-2",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quel architecte originaire de Syrie a conçu à Rome le forum de l'empereur Trajan ?",
+      "reponse": "Apollodore de Damas",
+      "variantes": [
+        "Apollodore"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vitruve",
+          "Rabirius",
+          "Hadrien",
+          "Sévère"
+        ]
+      },
+      "explication": "Ingénieur militaire de Trajan, il avait déjà jeté sur le Danube un pont gigantesque pour les campagnes contre les Daces. Le forum, le plus vaste de Rome, réunissait une basilique, des bibliothèques et la colonne Trajane, dont le relief en spirale raconte ces guerres. Selon l'historien Dion Cassius, il aurait été exilé puis mis à mort par Hadrien, vexé par ses critiques.",
+      "source": "Wikipédia (fr) — « Apollodore de Damas »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-3",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quel maître d'œuvre picard du XIIIe siècle a laissé un carnet de dessins conservé à la Bibliothèque nationale de France ?",
+      "reponse": "Villard de Honnecourt",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pierre de Montreuil",
+          "Robert de Luzarches",
+          "Jean d'Orbais",
+          "Hugues Libergier"
+        ]
+      },
+      "explication": "Composé d'une trentaine de feuillets de parchemin, le carnet mêle plans et élévations de cathédrales, comme Reims ou Laon, figures humaines, animaux, machines et procédés de géométrie pratique. On ignore presque tout de sa vie, et son statut exact d'architecte reste débattu. Ce document est pourtant l'un des rares témoignages directs sur les méthodes des bâtisseurs gothiques.",
+      "source": "Wikipédia (fr) — « Villard de Honnecourt »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-4",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quelle architecte italo-brésilienne a conçu le musée d'Art de São Paulo, suspendu au-dessus d'une place ?",
+      "reponse": "Lina Bo Bardi",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Zaha Hadid",
+          "Gae Aulenti",
+          "Charlotte Perriand",
+          "Eileen Gray"
+        ],
+        "nom": "Bo Bardi"
+      },
+      "explication": "Inauguré en 1968 sur l'avenue Paulista, le MASP repose sur quatre piliers rouges, ce qui libère sous lui une vaste place publique couverte, sans aucun appui sur une portée de 74 mètres. À l'intérieur, Lina Bo Bardi présentait les tableaux sur des chevalets de verre fichés dans des blocs de béton, comme flottant dans l'espace. Elle a aussi transformé une usine en centre culturel, le SESC Pompéia.",
+      "source": "Wikipédia (fr) — « Musée d'Art de São Paulo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-5",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quel urbaniste grec du Ve siècle av. J.-C. a donné son nom au plan en damier ?",
+      "reponse": "Hippodamos de Milet",
+      "variantes": [
+        "Hippodamos",
+        "Hippodamus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Callicratès",
+          "Ictinos",
+          "Clisthène",
+          "Vitruve"
+        ]
+      },
+      "explication": "Aristote le présente comme le premier à avoir réfléchi à la meilleure organisation de la cité, avec des rues se coupant à angle droit et des quartiers réservés aux fonctions publiques, sacrées et privées. On lui attribue le plan du Pirée, le port d'Athènes. Le quadrillage existait pourtant avant lui, mais son nom reste attaché au « plan hippodamien », repris par les Romains.",
+      "source": "Wikipédia (fr) — « Hippodamos de Milet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-6",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quel architecte de la Renaissance française a construit le château d'Anet pour Diane de Poitiers ?",
+      "reponse": "Philibert Delorme",
+      "variantes": [
+        "Philibert de l'Orme",
+        "De l'Orme"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pierre Lescot",
+          "Jean Bullant",
+          "Jacques Androuet du Cerceau",
+          "Jean Goujon"
+        ]
+      },
+      "explication": "Architecte du roi Henri II, Delorme a aussi conçu pour Catherine de Médicis le palais des Tuileries, aujourd'hui disparu. Grand technicien, il a inventé une charpente faite de petites planches assemblées en arcs, qui permet de franchir de larges portées sans grandes pièces de bois. Son traité « Le Premier Tome de l'architecture », paru en 1567, a durablement influencé la profession.",
+      "source": "Wikipédia (fr) — « Philibert Delorme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-7",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quel inventeur américain a popularisé le dôme géodésique, notamment avec le pavillon des États-Unis à l'Expo 67 de Montréal ?",
+      "reponse": "Richard Buckminster Fuller",
+      "variantes": [
+        "Buckminster Fuller",
+        "Bucky Fuller"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Frei Otto",
+          "Eero Saarinen",
+          "Louis Kahn",
+          "Kenneth Snelson"
+        ],
+        "nomSeul": true,
+        "nom": "Fuller"
+      },
+      "explication": "La Biosphère de Montréal, sphère de 76 mètres de diamètre, est formée d'un réseau de tubes d'acier triangulés : plus un tel dôme est grand, plus il est léger par rapport au volume qu'il couvre. Penseur prolifique, Fuller défendait l'idée de « faire plus avec moins ». En 1985, une molécule de carbone en forme de ballon de football a été baptisée fullerène en son honneur.",
+      "source": "Wikipédia (fr) — « Richard Buckminster Fuller »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-8",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quel architecte japonais a conçu le parc du Mémorial de la paix d'Hiroshima ?",
+      "reponse": "Kenzo Tange",
+      "variantes": [
+        "Kenzō Tange"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Tadao Ando",
+          "Kisho Kurokawa",
+          "Arata Isozaki",
+          "Kunio Maekawa"
+        ]
+      },
+      "explication": "Lauréat du concours en 1949, Tange a aligné sur un même axe le musée, le cénotaphe en forme de selle et le dôme de Genbaku, ruine conservée d'un bâtiment frappé par la bombe. Il a ensuite signé le gymnase national de Yoyogi, à la spectaculaire toiture suspendue, pour les Jeux olympiques de Tokyo de 1964, et reçu le prix Pritzker en 1987.",
+      "source": "Wikipédia (fr) — « Kenzō Tange »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-9",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quelle pagode couverte d'or domine Rangoun, en Birmanie ?",
+      "reponse": "Shwedagon",
+      "variantes": [
+        "Pagode Shwedagon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Shwezigon",
+          "Ananda",
+          "Mahamuni",
+          "Wat Arun",
+          "Sule"
+        ]
+      },
+      "explication": "Haut d'une centaine de mètres, son stupa en forme de cloche est recouvert de plaques et de feuilles d'or, et son sommet est serti de milliers de diamants et de pierres précieuses. Selon la tradition, il abrite des reliques, dont huit cheveux du Bouddha. Plusieurs fois agrandi et reconstruit après des séismes, le monument a pris sa forme actuelle au XVIIIe siècle.",
+      "source": "Wikipédia (fr) — « Pagode Shwedagon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "arc-10-10",
+      "categorie": "architecture",
+      "niveau": 10,
+      "question": "Quel mathématicien a conçu Sainte-Sophie de Constantinople avec Isidore de Milet ?",
+      "reponse": "Anthémius de Tralles",
+      "variantes": [
+        "Anthemius de Tralles",
+        "Anthémios de Tralles",
+        "Anthémius"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Proclus",
+          "Apollodore de Damas",
+          "Justinien",
+          "Héron d'Alexandrie"
+        ]
+      },
+      "explication": "Originaire de Tralles, en Asie Mineure, Anthémius était un géomètre réputé, auteur notamment d'un traité sur les miroirs ardents. Justinien lui a confié, ainsi qu'à Isidore, un défi inédit : poser une immense coupole sur un plan carré grâce à des pendentifs. Jugée trop plate, la première coupole s'est effondrée en 558 après des séismes et a été reconstruite plus bombée.",
+      "source": "Wikipédia (fr) — « Anthémius de Tralles »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    }
+  ]
+}

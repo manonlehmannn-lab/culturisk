@@ -1,7 +1,7 @@
 // Service worker : met toute l'application et la banque de questions en cache
 // pour un fonctionnement 100 % hors ligne.
 
-const VERSION = 'culturisk-v2';
+const VERSION = 'culturisk-v3';
 const ASSETS = [
   './',
   'index.html',
@@ -44,6 +44,14 @@ const ASSETS = [
   'data/questions/inventions.json',
   'data/questions/television.json',
   'data/questions/marques.json',
+  'data/questions/philosophie.json',
+  'data/questions/geopolitique.json',
+  'data/questions/politique.json',
+  'data/questions/espace.json',
+  'data/questions/medecine.json',
+  'data/questions/mathematiques.json',
+  'data/questions/architecture.json',
+  'data/questions/mode.json',
   'assets/fonts/unbounded-500.woff2',
   'assets/fonts/unbounded-700.woff2',
   'assets/fonts/unbounded-900.woff2',

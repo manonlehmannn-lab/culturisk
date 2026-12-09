@@ -1940,6 +1940,1052 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "bdm-01-9",
+      "categorie": "bd",
+      "niveau": 1,
+      "question": "Quel jeune reporter belge à la houppe, créé par Hergé, parcourt le monde avec son chien ?",
+      "reponse": "Tintin",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Spirou",
+          "Milou",
+          "Fantasio",
+          "Haddock"
+        ]
+      },
+      "explication": "Tintin apparaît le 10 janvier 1929 dans Le Petit Vingtième, supplément pour la jeunesse du quotidien bruxellois Le XXe Siècle, avec « Tintin au pays des Soviets ». Reporter de métier, il n'écrit presque jamais d'article au fil de ses aventures, qui le mènent du Congo à la Lune. Sa ligne claire, faite de contours nets et d'aplats de couleur, a influencé des générations de dessinateurs.",
+      "anecdote": "Sa célèbre houppe serait née d'une scène de « Tintin au pays des Soviets » où une voiture démarre en trombe et rebrousse ses cheveux.",
+      "source": "Wikipédia (fr) — « Tintin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-01-10",
+      "categorie": "bd",
+      "niveau": 1,
+      "question": "Quel petit guerrier gaulois moustachu au casque ailé résiste aux Romains grâce à la potion magique ?",
+      "reponse": "Astérix",
+      "variantes": [
+        "Asterix"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Obélix",
+          "Abraracourcix",
+          "Assurancetourix",
+          "Idéfix"
+        ]
+      },
+      "explication": "Créé en 1959 par René Goscinny et Albert Uderzo, Astérix vit vers 50 avant J.-C. dans le dernier village d'Armorique qui résiste encore à l'envahisseur. Malin et courageux, il part en mission aux quatre coins du monde antique avec son ami Obélix. La série, traduite dans plus d'une centaine de langues et dialectes, est l'une des plus vendues de la bande dessinée européenne.",
+      "anecdote": "Le premier satellite français, lancé en novembre 1965, a été baptisé Astérix en son honneur.",
+      "source": "Wikipédia (fr) — « Astérix »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-01-11",
+      "categorie": "bd",
+      "niveau": 1,
+      "question": "Quel super-héros venu de la planète Krypton se fait appeler Clark Kent dans la vie civile ?",
+      "reponse": "Superman",
+      "variantes": [
+        "Kal-El",
+        "Super-Man"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Batman",
+          "Spider-Man",
+          "Supergirl",
+          "Captain Marvel"
+        ]
+      },
+      "explication": "Envoyé bébé sur Terre par ses parents juste avant la destruction de Krypton, Kal-El est recueilli par un couple de fermiers du Kansas, les Kent. Devenu adulte, il travaille comme journaliste au Daily Planet, à Metropolis, aux côtés de Lois Lane, qui ignore longtemps sa double identité. Sous le soleil jaune de la Terre, il gagne une force colossale et la capacité de voler.",
+      "anecdote": "Une simple paire de lunettes suffit à tromper ses collègues, une convention souvent tournée en dérision.",
+      "source": "Wikipédia (fr) — « Superman »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-01-12",
+      "categorie": "bd",
+      "niveau": 1,
+      "question": "Quel super-héros de Marvel est en réalité l'industriel milliardaire Tony Stark, vêtu d'une armure high-tech ?",
+      "reponse": "Iron Man",
+      "variantes": [
+        "Ironman",
+        "L'Homme de fer"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Batman",
+          "War Machine",
+          "Captain America",
+          "Ant-Man"
+        ]
+      },
+      "explication": "Iron Man apparaît en 1963 dans la revue « Tales of Suspense ». Capturé et blessé à la poitrine par un éclat d'obus, Tony Stark fabrique sa première armure pour s'évader et maintenir son cœur en vie. Marchand d'armes reconverti, il est l'un des fondateurs des Avengers. Au cinéma, il a été incarné par Robert Downey Jr. dans une dizaine de films.",
+      "source": "Wikipédia (fr) — « Iron Man »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-02-9",
+      "categorie": "bd",
+      "niveau": 2,
+      "question": "Quels policiers moustachus en chapeau melon, qui se ressemblent comme des jumeaux sans être frères, croisent souvent la route de Tintin ?",
+      "reponse": "Dupond et Dupont",
+      "variantes": [
+        "Dupont et Dupond",
+        "Les Dupondt",
+        "Dupondt",
+        "Dupond",
+        "Dupont"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Haddock",
+          "Tournesol",
+          "Nestor",
+          "Lampion"
+        ]
+      },
+      "explication": "Les deux détectives apparaissent dans « Les Cigares du pharaon », d'abord sous les noms de code X33 et X33 bis. On ne les distingue qu'à la forme de leur moustache. Maladroits, ils déforment les proverbes et se répètent l'un l'autre avec leur fameux « Je dirais même plus ». Hergé se serait inspiré de son père et de son oncle, des jumeaux qui se promenaient en chapeau melon et canne.",
+      "anecdote": "En anglais, ils s'appellent Thomson et Thompson.",
+      "source": "Wikipédia (fr) — « Dupond et Dupont »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-02-10",
+      "categorie": "bd",
+      "niveau": 2,
+      "question": "Comment s'appelle le chef du village d'Astérix, porté sur un bouclier par deux guerriers ?",
+      "reponse": "Abraracourcix",
+      "variantes": [
+        "Vitalstatistix",
+        "Majestix"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Panoramix",
+          "Assurancetourix",
+          "Agecanonix",
+          "Ordralfabétix",
+          "Bonemine"
+        ]
+      },
+      "explication": "Chef bedonnant et autoritaire, Abraracourcix ne craint qu'une chose : que le ciel lui tombe sur la tête. Ses porteurs le font régulièrement chuter de son bouclier, l'un des gags récurrents de la série. Il est marié à Bonemine, qui mène la maison d'une main de fer. Son nom joue sur l'expression « à bras raccourcis », qui évoque une attaque violente.",
+      "anecdote": "Dans la version anglaise, il s'appelle Vitalstatistix ; en allemand, Majestix.",
+      "source": "Wikipédia (fr) — « Abraracourcix »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-02-11",
+      "categorie": "bd",
+      "niveau": 2,
+      "question": "Quel super-héros de DC Comics, roi de l'Atlantide, communique avec les créatures marines ?",
+      "reponse": "Aquaman",
+      "variantes": [
+        "Arthur Curry"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Namor",
+          "Neptune",
+          "Poséidon",
+          "Flash",
+          "Aqualad"
+        ]
+      },
+      "explication": "Aquaman apparaît en 1941 dans la revue « More Fun Comics ». Fils d'un gardien de phare et d'une reine de l'Atlantide dans ses versions modernes, Arthur Curry respire sous l'eau, nage à très grande vitesse et commande aux animaux marins par télépathie. Longtemps moqué pour ses pouvoirs jugés limités, il a retrouvé la faveur du public grâce au film de 2018, avec Jason Momoa.",
+      "anecdote": "Il porte souvent un trident, symbole de sa royauté sous-marine.",
+      "source": "Wikipédia (fr) — « Aquaman »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-02-12",
+      "categorie": "bd",
+      "niveau": 2,
+      "question": "Quel génie du crime chauve, homme d'affaires de Metropolis, est l'ennemi juré de Superman ?",
+      "reponse": "Lex Luthor",
+      "variantes": [
+        "Luthor",
+        "Alexander Luthor"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Le Joker",
+          "Joker",
+          "Brainiac",
+          "Zod",
+          "Général Zod",
+          "Darkseid"
+        ]
+      },
+      "explication": "Lex Luthor apparaît en 1940. Scientifique de génie, il devient au fil des décennies un richissime industriel, voire président des États-Unis dans certains récits. Il déteste Superman, qu'il considère comme une menace pour l'humanité et un obstacle à sa propre gloire. Dépourvu de super-pouvoirs, il compte sur son intelligence, sa fortune et ses armures de combat.",
+      "anecdote": "Lors de ses premières apparitions, il avait des cheveux roux : sa calvitie viendrait d'une confusion d'un dessinateur avec un autre personnage.",
+      "source": "Wikipédia (fr) — « Lex Luthor »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-03-9",
+      "categorie": "bd",
+      "niveau": 3,
+      "question": "Dans quel manga de Gosho Aoyama un lycéen détective, rajeuni par un poison, mène-t-il l'enquête sous l'apparence d'un enfant ?",
+      "reponse": "Détective Conan",
+      "variantes": [
+        "Conan",
+        "Meitantei Conan",
+        "Case Closed"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Death Note",
+          "Sherlock",
+          "Kindaichi",
+          "Les Enquêtes de Kindaichi"
+        ]
+      },
+      "explication": "Publié à partir de 1994, le manga suit Shinichi Kudo, brillant lycéen détective, à qui des criminels font avaler un poison expérimental qui le transforme en enfant. Sous le nom de Conan Edogawa, il résout des affaires en cachant sa véritable identité. Son pseudonyme rend hommage à Arthur Conan Doyle et à Edogawa Ranpo, grand auteur japonais de romans policiers.",
+      "anecdote": "La série a dépassé les cent volumes au Japon, ce qui en fait l'un des mangas les plus longs encore en cours.",
+      "source": "Wikipédia (fr) — « Détective Conan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-03-10",
+      "categorie": "bd",
+      "niveau": 3,
+      "question": "Dans quel manga d'Hajime Isayama l'humanité vit-elle retranchée derrière d'immenses murs face à des géants mangeurs d'hommes ?",
+      "reponse": "L'Attaque des Titans",
+      "variantes": [
+        "Attaque des Titans",
+        "Shingeki no Kyojin",
+        "Attack on Titan",
+        "SNK"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "L'Attaque des Géants",
+          "Berserk",
+          "Claymore",
+          "Demon Slayer"
+        ]
+      },
+      "explication": "Publié de 2009 à 2021 et achevé en 34 volumes, le manga suit Eren Jäger, qui jure d'exterminer les Titans après avoir vu l'un d'eux dévorer sa mère lors de la chute du mur extérieur. La série, d'abord récit de survie, révèle peu à peu une histoire politique complexe sur l'origine des Titans. Son adaptation en anime a connu un succès mondial.",
+      "source": "Wikipédia (fr) — « L'Attaque des Titans »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-03-11",
+      "categorie": "bd",
+      "niveau": 3,
+      "question": "Quel écolier fou de jeux vidéo, créé par le Belge Midam, affronte des monstres appelés Blorks ?",
+      "reponse": "Kid Paddle",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Titeuf",
+          "Game Over",
+          "Ducobu",
+          "Cédric"
+        ]
+      },
+      "explication": "Kid Paddle naît au début des années 1990 dans le journal Spirou, sous le crayon de Michel Ladrière, dit Midam. Il passe ses journées à la salle d'arcade avec ses copains Big Bang et Horace, et imagine sans cesse des créatures gluantes et monstrueuses. La série a été adaptée en dessin animé.",
+      "anecdote": "Une série dérivée, « Game Over », met en scène le petit barbare du jeu vidéo préféré de Kid, aux prises avec les Blorks.",
+      "source": "Wikipédia (fr) — « Kid Paddle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-03-12",
+      "categorie": "bd",
+      "niveau": 3,
+      "question": "Quelle petite fille argentine, qui déteste la soupe et s'inquiète pour le monde, a été créée par Quino ?",
+      "reponse": "Mafalda",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mafalde",
+          "Malfada",
+          "Susanita",
+          "Libertad",
+          "Agrippine"
+        ]
+      },
+      "explication": "Publiée en Argentine de 1964 à 1973, Mafalda pose avec une lucidité désarmante des questions sur la guerre, les inégalités ou la place des femmes, entourée de ses amis Felipe, Manolito et Susanita. Son auteur, Joaquín Salvador Lavado, dit Quino, a arrêté la série au sommet de son succès pour ne pas se répéter. Elle a été traduite dans de nombreuses langues.",
+      "anecdote": "Elle adore les Beatles et la paix, et voue une haine féroce à la soupe, métaphore de tout ce qu'on impose aux enfants.",
+      "source": "Wikipédia (fr) — « Mafalda »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-04-9",
+      "categorie": "bd",
+      "niveau": 4,
+      "question": "Quelle série de Raoul Cauvin met en scène le sergent Chesterfield et le caporal Blutch pendant la guerre de Sécession ?",
+      "reponse": "Les Tuniques bleues",
+      "variantes": [
+        "Tuniques bleues"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Les Tuniques grises",
+          "Blueberry",
+          "Lucky Luke",
+          "Les Casaques bleues"
+        ]
+      },
+      "explication": "Lancée en 1968 dans le journal Spirou, la série est d'abord dessinée par Louis Salvérius, puis par Willy Lambil à partir de 1972. Elle suit deux soldats nordistes que tout oppose : Chesterfield, militaire zélé, et Blutch, déserteur dans l'âme qui ne rêve que d'échapper aux combats. Derrière l'humour, la série dénonce régulièrement l'absurdité de la guerre.",
+      "anecdote": "Raoul Cauvin a été l'un des scénaristes les plus prolifiques de la BD belge, avec notamment « Cédric » et « L'Agent 212 ».",
+      "source": "Wikipédia (fr) — « Les Tuniques bleues »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-04-10",
+      "categorie": "bd",
+      "niveau": 4,
+      "question": "De quel royaume africain imaginaire Black Panther, super-héros de Marvel, est-il le roi ?",
+      "reponse": "Wakanda",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Zamunda",
+          "Genosha",
+          "Latvérie",
+          "Wakonda"
+        ]
+      },
+      "explication": "Créé par Stan Lee et Jack Kirby, Black Panther apparaît en 1966 dans « Fantastic Four » : il est le premier super-héros noir des grands éditeurs américains. Son pays, le Wakanda, n'a jamais été colonisé et doit sa richesse technologique au vibranium, un métal extraterrestre. Le film « Black Panther », réalisé par Ryan Coogler en 2018, a connu un succès planétaire.",
+      "anecdote": "Le salut des bras croisés sur la poitrine, « Wakanda forever », est devenu un geste populaire après la sortie du film.",
+      "source": "Wikipédia (fr) — « Wakanda »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-04-11",
+      "categorie": "bd",
+      "niveau": 4,
+      "question": "Quel couple de Français moyens, Robert et Raymonde, est né en 1980 sous le crayon de Christian Binet ?",
+      "reponse": "Les Bidochon",
+      "variantes": [
+        "Bidochon",
+        "Bidochons"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Les Deschiens",
+          "Les Frustrés",
+          "Les Beaufs",
+          "Les Dalton"
+        ]
+      },
+      "explication": "Publiés dans le magazine Fluide glacial, Robert et Raymonde Bidochon incarnent avec une tendresse moqueuse la vie quotidienne d'un couple ordinaire : vacances en camping, achat d'une maison, télévision ou administration. Robert est grognon et paresseux, Raymonde lassée mais résignée. Le nom de la série est devenu, dans le langage courant, synonyme de Français moyen un peu borné.",
+      "source": "Wikipédia (fr) — « Les Bidochon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-04-12",
+      "categorie": "bd",
+      "niveau": 4,
+      "question": "Quel milliardaire véreux, apparu dans « Les Cigares du pharaon », devient le pire ennemi de Tintin ?",
+      "reponse": "Rastapopoulos",
+      "variantes": [
+        "Roberto Rastapopoulos"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Allan",
+          "Müller",
+          "Docteur Müller",
+          "Olrik",
+          "Sponsz"
+        ]
+      },
+      "explication": "D'abord présenté comme un producteur de cinéma aimable, Rastapopoulos se révèle être le chef d'un trafic international. Tintin le retrouve dans « Le Lotus bleu », puis dans « Coke en stock », où il se cache sous l'identité du marquis di Gorgonzola, et enfin dans « Vol 714 pour Sydney ». Avec son second Allan, il incarne l'ennemi le plus récurrent de la série.",
+      "source": "Wikipédia (fr) — « Rastapopoulos »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-05-9",
+      "categorie": "bd",
+      "niveau": 5,
+      "question": "Quel est le vrai nom d'Hergé, dont le pseudonyme reproduit la prononciation de ses initiales inversées ?",
+      "reponse": "Georges Remi",
+      "variantes": [
+        "Georges Rémi"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Georges Prosper Remi",
+          "Georges Rémy",
+          "Edgar Jacobs",
+          "Robert Velter"
+        ]
+      },
+      "explication": "Né en 1907 à Etterbeek, près de Bruxelles, Georges Remi inverse ses initiales G. R. en R. G., prononcées « Hergé », pseudonyme qu'il adopte dès 1924, à 17 ans, dans une revue scoute. Avant Tintin, il crée le chef de patrouille Totor. Il a aussi signé « Quick et Flupke » et « Jo, Zette et Jocko ». Il meurt en 1983.",
+      "anecdote": "Il n'a jamais voulu que Tintin soit repris après sa mort : aucun autre auteur n'a poursuivi la série.",
+      "source": "Wikipédia (fr) — « Hergé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-05-10",
+      "categorie": "bd",
+      "niveau": 5,
+      "question": "Dans quel manga d'Hiromu Arakawa deux frères alchimistes, Edward et Alphonse Elric, cherchent-ils la pierre philosophale ?",
+      "reponse": "Fullmetal Alchemist",
+      "variantes": [
+        "Full Metal Alchemist",
+        "Hagane no Renkinjutsushi",
+        "FMA"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fullmetal Panic",
+          "Soul Eater",
+          "D.Gray-man",
+          "Black Clover"
+        ]
+      },
+      "explication": "Publié de 2001 à 2010 en 27 volumes, le manga s'ouvre sur une tentative interdite : ressusciter la mère des deux frères par l'alchimie. L'expérience tourne mal : Edward perd une jambe et un bras, remplacés par des prothèses métalliques, et Alphonse son corps entier, son âme étant fixée dans une armure. Leur quête mêle aventure, complot militaire et réflexion sur le prix des choses.",
+      "anecdote": "Le principe de « l'échange équivalent », qui veut qu'on ne puisse rien obtenir sans sacrifier quelque chose de même valeur, est au cœur de la série.",
+      "source": "Wikipédia (fr) — « Fullmetal Alchemist »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-05-11",
+      "categorie": "bd",
+      "niveau": 5,
+      "question": "Quel auteur belge a créé « Le Chat », gros matou en costume aux réflexions absurdes ?",
+      "reponse": "Philippe Geluck",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jim Davis",
+          "Joann Sfar",
+          "Midam",
+          "Zidrou",
+          "Philippe Gluck"
+        ]
+      },
+      "explication": "Le Chat apparaît le 22 mars 1983 dans le quotidien belge Le Soir. Toujours vêtu d'un costume et d'une cravate, il s'adresse au lecteur avec un humour absurde et des raisonnements faussement logiques. Philippe Geluck, également comédien, s'est fait connaître en France comme chroniqueur de télévision et de radio. Les albums du Chat se sont vendus à des millions d'exemplaires.",
+      "anecdote": "En 2021, une exposition de vingt sculptures géantes du Chat a été installée sur l'avenue des Champs-Élysées, à Paris.",
+      "source": "Wikipédia (fr) — « Le Chat (bande dessinée) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-05-12",
+      "categorie": "bd",
+      "niveau": 5,
+      "question": "Quel super-héros de Marvel est, dans le civil, Matt Murdock, avocat aveugle du quartier new-yorkais de Hell's Kitchen ?",
+      "reponse": "Daredevil",
+      "variantes": [
+        "Dare-Devil"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Le Punisher",
+          "Punisher",
+          "Elektra",
+          "Moon Knight",
+          "Deadpool"
+        ]
+      },
+      "explication": "Créé en 1964 par Stan Lee et Bill Everett, Matt Murdock perd la vue enfant en sauvant un passant d'un camion transportant une substance radioactive. Ses autres sens deviennent surdéveloppés, et une sorte de radar lui permet de percevoir son environnement. Avocat le jour, justicier masqué la nuit, il a été profondément renouvelé dans les années 1980 par le scénariste et dessinateur Frank Miller.",
+      "source": "Wikipédia (fr) — « Daredevil (comics) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-06-9",
+      "categorie": "bd",
+      "niveau": 6,
+      "question": "Quel savant mégalomane, ancien camarade du comte de Champignac, veut dominer le monde dans les aventures de Spirou et Fantasio ?",
+      "reponse": "Zorglub",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Zantafio",
+          "Olrik",
+          "Gargamel",
+          "Champignac",
+          "Zorglhomme"
+        ]
+      },
+      "explication": "Imaginé par André Franquin vers 1960, Zorglub transforme des volontaires en Zorglhommes, des êtres obéissants, grâce à ses ondes. Il parle et fait parler ses troupes en zorglangue, un langage qui inverse l'ordre des lettres de chaque mot. Plus vaniteux que véritablement méchant, il revient dans plusieurs albums, parfois en allié inattendu de Spirou.",
+      "source": "Wikipédia (fr) — « Zorglub »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-06-10",
+      "categorie": "bd",
+      "niveau": 6,
+      "question": "Dans quel royaume imaginaire des Balkans, gouverné par le roi Muskar XII, Tintin sauve-t-il un sceptre volé ?",
+      "reponse": "Syldavie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bordurie",
+          "Khemed",
+          "San Theodoros",
+          "Sylvanie",
+          "Moldavie"
+        ]
+      },
+      "explication": "La Syldavie, monarchie d'Europe centrale imaginée par Hergé, apparaît dans « Le Sceptre d'Ottokar », publié à partir de 1938. Son voisin, la Bordurie, menace d'annexer le pays, allusion transparente à l'Anschluss de l'Autriche par l'Allemagne nazie. Sans son sceptre, le roi perdrait son trône. La Syldavie accueille plus tard le centre de recherches atomiques d'où part la fusée lunaire.",
+      "anecdote": "Hergé a doté la Syldavie d'une langue inventée, inspirée du marollien, un parler populaire bruxellois.",
+      "source": "Wikipédia (fr) — « Syldavie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-06-11",
+      "categorie": "bd",
+      "niveau": 6,
+      "question": "Quel agent spatio-temporel forme un duo avec Laureline dans la série de Pierre Christin et Jean-Claude Mézières ?",
+      "reponse": "Valérian",
+      "variantes": [
+        "Valerian"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Laureline",
+          "Lucky",
+          "Barbarella",
+          "Philémon",
+          "Valentin"
+        ]
+      },
+      "explication": "Lancée en 1967 dans le journal Pilote, la série suit Valérian, agent de Galaxity, capitale terrienne du XXVIIIe siècle, et Laureline, jeune femme rencontrée dans la France du XIe siècle, qui devient sa partenaire et s'impose vite comme le cerveau du duo. Ses mondes foisonnants ont marqué la science-fiction. Luc Besson l'a adaptée au cinéma en 2017.",
+      "anecdote": "Mézières a souvent relevé des ressemblances entre certaines images de « Star Wars » et des cases plus anciennes de la série.",
+      "source": "Wikipédia (fr) — « Valérian et Laureline »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-06-12",
+      "categorie": "bd",
+      "niveau": 6,
+      "question": "Quel éditeur grenoblois a publié en France, à partir de 1993, le manga « Dragon Ball » ?",
+      "reponse": "Glénat",
+      "variantes": [
+        "Glenat",
+        "Éditions Glénat"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Kana",
+          "Pika",
+          "Kurokawa",
+          "Dargaud",
+          "Casterman"
+        ]
+      },
+      "explication": "Fondées en 1969 à Grenoble par Jacques Glénat, les éditions Glénat font partie des pionnières du manga en France : elles publient « Akira » à partir de 1990, puis « Dragon Ball », dont le succès lance véritablement le genre dans le pays. La maison publie aussi de la bande dessinée franco-belge, comme « Titeuf », et des ouvrages consacrés à la montagne.",
+      "anecdote": "La France est devenue l'un des plus grands marchés du manga au monde, après le Japon.",
+      "source": "Wikipédia (fr) — « Glénat »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-07-9",
+      "categorie": "bd",
+      "niveau": 7,
+      "question": "Quel dessinateur a succédé à Albert Uderzo pour dessiner Astérix, à partir d'« Astérix chez les Pictes » en 2013 ?",
+      "reponse": "Didier Conrad",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean-Yves Ferri",
+          "Ferri",
+          "Fabcaro",
+          "Frédéric Mébarki",
+          "Joseph Conrad"
+        ]
+      },
+      "explication": "Né à Marseille en 1959, Didier Conrad s'était fait connaître dans le journal Spirou avec « Les Innommables », écrit par Yann. Choisi par Albert Uderzo, il reprend le dessin de la série avec le scénariste Jean-Yves Ferri pour « Astérix chez les Pictes », qui emmène les Gaulois en Écosse. Il poursuit ensuite la série avec Fabcaro au scénario, à partir de 2023.",
+      "anecdote": "Il vivait aux États-Unis lorsqu'il a été retenu pour reprendre le dessin d'Astérix.",
+      "source": "Wikipédia (fr) — « Didier Conrad »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-07-10",
+      "categorie": "bd",
+      "niveau": 7,
+      "question": "Quel chat détective en imperméable enquête dans l'Amérique des années 1950, dans la série de Juan Díaz Canales et Juanjo Guarnido ?",
+      "reponse": "Blacksad",
+      "variantes": [
+        "John Blacksad"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Black Cat",
+          "Le Chat",
+          "Sam Spade",
+          "Blackjack"
+        ]
+      },
+      "explication": "Lancée en 2000 chez Dargaud par deux auteurs espagnols, la série transpose le roman noir américain dans un monde d'animaux anthropomorphes, chaque espèce reflétant le caractère du personnage. Le détective John Blacksad y affronte racisme, chasse aux sorcières anticommuniste ou corruption. Le dessin à l'aquarelle de Guarnido, ancien animateur chez Disney, a été largement salué.",
+      "source": "Wikipédia (fr) — « Blacksad »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-07-11",
+      "categorie": "bd",
+      "niveau": 7,
+      "question": "Dans quel manga de Naoki Urasawa le neurochirurgien Kenzo Tenma traque-t-il un ancien patient devenu tueur ?",
+      "reponse": "Monster",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pluto",
+          "20th Century Boys",
+          "Black Jack",
+          "Master Keaton",
+          "Monstre"
+        ]
+      },
+      "explication": "Publié de 1994 à 2001, ce thriller se déroule surtout en Allemagne, juste après la chute du Mur. En sauvant la vie d'un enfant, Johan, plutôt que celle du maire, le docteur Tenma voit sa carrière basculer ; des années plus tard, il comprend que Johan est devenu un tueur manipulateur. Naoki Urasawa y déploie une galerie de personnages et une tension dignes d'un roman policier.",
+      "anecdote": "Urasawa a aussi signé « Pluto », relecture d'un épisode d'« Astro Boy » d'Osamu Tezuka.",
+      "source": "Wikipédia (fr) — « Monster (manga) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-07-12",
+      "categorie": "bd",
+      "niveau": 7,
+      "question": "Quelle ingénieure électronicienne japonaise est l'héroïne de la série de science-fiction de Roger Leloup, lancée en 1970 ?",
+      "reponse": "Yoko Tsuno",
+      "variantes": [
+        "Yoko"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Natacha",
+          "Laureline",
+          "Arale",
+          "Yoko Ono"
+        ]
+      },
+      "explication": "Publiée dans le journal Spirou, la série suit Yoko Tsuno et ses amis Vic et Pol, d'abord dans des aventures terrestres, puis auprès des Vinéens, un peuple extraterrestre. À une époque où les héroïnes d'action étaient rares, elle s'impose par son intelligence et son courage. Roger Leloup avait auparavant travaillé aux studios Hergé, notamment sur les décors et les véhicules de Tintin.",
+      "anecdote": "Leloup aurait dessiné l'avion du « Vol 714 pour Sydney », d'une grande précision technique.",
+      "source": "Wikipédia (fr) — « Yoko Tsuno »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-08-9",
+      "categorie": "bd",
+      "niveau": 8,
+      "question": "Quel auteur de « Calvin et Hobbes », célèbre pour fuir les médias, a reçu le Grand Prix d'Angoulême en 2014 ?",
+      "reponse": "Bill Watterson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Charles M. Schulz",
+          "Gary Larson",
+          "Jim Davis",
+          "Bill Waterson"
+        ]
+      },
+      "explication": "De 1985 à 1995, Bill Watterson publie dans la presse américaine les aventures de Calvin, petit garçon à l'imagination débordante, et de son tigre en peluche Hobbes, bien vivant à ses yeux. Il arrête la série au sommet de son succès et refuse toute exploitation commerciale de ses personnages, renonçant à des fortunes. Il n'est pas venu à Angoulême recevoir son prix.",
+      "anecdote": "Ses deux héros doivent leur nom au théologien Jean Calvin et au philosophe Thomas Hobbes.",
+      "source": "Wikipédia (fr) — « Bill Watterson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-08-10",
+      "categorie": "bd",
+      "niveau": 8,
+      "question": "Quel auteur américain du « Spirit » a popularisé l'expression « roman graphique » avec « Un pacte avec Dieu » en 1978 ?",
+      "reponse": "Will Eisner",
+      "variantes": [
+        "William Eisner"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Art Spiegelman",
+          "Frank Miller",
+          "Jack Kirby",
+          "Robert Crumb"
+        ]
+      },
+      "explication": "Will Eisner crée en 1940 « The Spirit », justicier masqué dont les aventures innovent par leurs cadrages et leurs pages de titre intégrées au décor. En 1978, « Un pacte avec Dieu », recueil de récits sur un immeuble pauvre du Bronx, est présenté comme un « graphic novel » pour atteindre les librairies. Il a aussi théorisé son art dans « La Bande dessinée, art séquentiel ».",
+      "anecdote": "Les Eisner Awards, principaux prix de la BD américaine, portent son nom depuis 1988.",
+      "source": "Wikipédia (fr) — « Will Eisner »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-08-11",
+      "categorie": "bd",
+      "niveau": 8,
+      "question": "Sous quel pseudonyme Michel Regnier a-t-il créé Achille Talon et dirigé la rédaction du journal Tintin ?",
+      "reponse": "Greg",
+      "variantes": [
+        "Michel Greg"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Gotlib",
+          "Goscinny",
+          "Tibet",
+          "Hermann",
+          "Franquin"
+        ]
+      },
+      "explication": "Scénariste et dessinateur belge très prolifique, Greg lance Achille Talon en 1963 dans Pilote : un bourgeois bedonnant et verbeux, amateur de mots rares. Rédacteur en chef du journal Tintin dans les années 1960 et 1970, il y modernise le contenu. Il a aussi écrit pour d'autres dessinateurs, comme « Bernard Prince » et « Comanche » avec Hermann, ou des aventures de Spirou et Fantasio.",
+      "anecdote": "Achille Talon a pour voisin et ennemi intime Hilarion Lefuneste, avec qui il se dispute sans fin.",
+      "source": "Wikipédia (fr) — « Greg (auteur) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-08-12",
+      "categorie": "bd",
+      "niveau": 8,
+      "question": "Quel manga de Jirō Taniguchi, où un homme de 48 ans se réveille dans son corps de collégien, a été primé à Angoulême en 2003 ?",
+      "reponse": "Quartier lointain",
+      "variantes": [
+        "Haruka na machi e"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Le Sommet des dieux",
+          "L'Homme qui marche",
+          "Le Gourmet solitaire",
+          "Un ciel radieux",
+          "Le Journal de mon père"
+        ]
+      },
+      "explication": "Revenu dans sa ville natale de Kurayoshi, Hiroshi Nakahara se retrouve adolescent, avec sa mémoire d'adulte, quelques mois avant la disparition inexpliquée de son père. Couronné du prix du meilleur scénario à Angoulême, le livre a fait connaître Jirō Taniguchi en France, où son dessin précis et sa sensibilité ont séduit des lecteurs peu familiers du manga.",
+      "anecdote": "Le récit a été adapté au cinéma en 2010 par le réalisateur belge Sam Garbarski, qui l'a transposé en France.",
+      "source": "Wikipédia (fr) — « Quartier lointain »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-09-9",
+      "categorie": "bd",
+      "niveau": 9,
+      "question": "Quelle autrice québécoise, connue pour « Dirty Plotte », a reçu le Grand Prix d'Angoulême en 2022 ?",
+      "reponse": "Julie Doucet",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Florence Cestac",
+          "Emil Ferris",
+          "Marjane Satrapi",
+          "Chantal Montellier",
+          "Julie Maroh"
+        ]
+      },
+      "explication": "Julie Doucet commence par publier « Dirty Plotte » sous forme de fanzine photocopié à Montréal, à la fin des années 1980, avant d'être éditée par Drawn & Quarterly. Elle y raconte ses rêves, ses règles et sa vie quotidienne avec une crudité et une liberté rares. Au tournant des années 2000, elle s'éloigne de la bande dessinée pour la gravure, le collage et l'écriture.",
+      "anecdote": "Elle est la troisième femme à recevoir le Grand Prix, après Florence Cestac en 2000 et Rumiko Takahashi en 2019.",
+      "source": "Wikipédia (fr) — « Julie Doucet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-09-10",
+      "categorie": "bd",
+      "niveau": 9,
+      "question": "Quel dessinateur belge a imaginé avec le scénariste Benoît Peeters les villes fantastiques des « Cités obscures » ?",
+      "reponse": "François Schuiten",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Benoît Peeters",
+          "Luc Schuiten",
+          "Enki Bilal",
+          "Philippe Druillet",
+          "Moebius"
+        ]
+      },
+      "explication": "À partir des « Murailles de Samaris », en 1983, la série explore un monde parallèle fait de cités aux architectures vertigineuses, comme Urbicande, Brüsel ou Xhystos. Fils d'architecte, François Schuiten y déploie un dessin minutieux qui doit beaucoup à l'Art nouveau et aux utopies urbaines du XIXe siècle. Il a reçu le Grand Prix d'Angoulême en 2002.",
+      "anecdote": "Il a conçu le décor de la station de métro parisienne Arts-et-Métiers, habillée de cuivre comme l'intérieur d'un sous-marin.",
+      "source": "Wikipédia (fr) — « Les Cités obscures »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-09-11",
+      "categorie": "bd",
+      "niveau": 9,
+      "question": "Quel album de Catherine Meurisse, rescapée de l'attentat contre Charlie Hebdo, raconte comment la beauté l'a aidée à se reconstruire ?",
+      "reponse": "La Légèreté",
+      "variantes": [
+        "Légèreté"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Les Grands Espaces",
+          "Mes hommes de lettres",
+          "Delacroix",
+          "La Jeune Femme et la Mer",
+          "Le Lambeau"
+        ]
+      },
+      "explication": "Arrivée en retard à la conférence de rédaction du 7 janvier 2015, Catherine Meurisse échappe à la tuerie. Publié en 2016, l'album raconte la perte de mémoire et de goût qui s'ensuit, puis sa quête de beauté, de la villa Médicis aux paysages chers aux écrivains et aux peintres. En 2020, elle devient la première autrice de bande dessinée élue à l'Académie des beaux-arts.",
+      "source": "Wikipédia (fr) — « Catherine Meurisse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-09-12",
+      "categorie": "bd",
+      "niveau": 9,
+      "question": "Quel roman graphique d'Alison Bechdel, paru en 2006, raconte sa relation avec son père, qui tenait une entreprise de pompes funèbres ?",
+      "reponse": "Fun Home",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ghost World",
+          "Blankets",
+          "C'est toi ma maman ?",
+          "Maus"
+        ]
+      },
+      "explication": "Le titre reprend le surnom que la famille donnait au funérarium, la « Funeral Home ». Alison Bechdel y revient sur la mort de son père, survenue peu après qu'elle lui a révélé son homosexualité, et découvre que lui aussi cachait la sienne. Saturé de références littéraires, de Proust à Joyce, le livre a été adapté en comédie musicale, primée aux Tony Awards en 2015.",
+      "anecdote": "Bechdel a aussi donné son nom au « test de Bechdel », né en 1985 dans un de ses strips, qui interroge la place des femmes dans les films.",
+      "source": "Wikipédia (fr) — « Fun Home »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-10-9",
+      "categorie": "bd",
+      "niveau": 10,
+      "question": "Quel terme, signifiant « images dramatiques », Yoshihiro Tatsumi a-t-il créé en 1957 pour désigner des mangas réalistes destinés aux adultes ?",
+      "reponse": "Gekiga",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Seinen",
+          "Josei",
+          "Garo",
+          "Manhwa",
+          "Kamishibai"
+        ]
+      },
+      "explication": "À la fin des années 1950, Yoshihiro Tatsumi et d'autres jeunes auteurs d'Osaka veulent se démarquer des mangas pour enfants. Leurs récits sombres, souvent ancrés dans la vie des travailleurs pauvres du Japon de l'après-guerre, adoptent un découpage cinématographique. Le gekiga ouvre la voie au manga pour adultes et au futur seinen. Tatsumi a raconté cette époque dans « Une vie dans les marges ».",
+      "source": "Wikipédia (fr) — « Gekiga »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-10-10",
+      "categorie": "bd",
+      "niveau": 10,
+      "question": "Quel manga de Kazuo Koike et Goseki Kojima suit un ancien bourreau du shogun errant avec son jeune fils dans un landau ?",
+      "reponse": "Lone Wolf and Cub",
+      "variantes": [
+        "Lone Wolf & Cub",
+        "Kozure Ōkami",
+        "Kozure Okami",
+        "Baby Cart"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lady Snowblood",
+          "Vagabond",
+          "Le Sabre de Kenshin",
+          "Crying Freeman",
+          "Kenshin"
+        ]
+      },
+      "explication": "Publié de 1970 à 1976, ce long récit de vengeance suit Ogami Ittō, exécuteur officiel du shogun, déchu à la suite d'un complot du clan Yagyū. Devenu tueur à gages, il parcourt le Japon d'Edo en poussant le landau de son fils Daigorō, d'où partent parfois armes et pièges. Son découpage cinématographique a profondément marqué les auteurs de comics.",
+      "anecdote": "Frank Miller, grand admirateur, a dessiné des couvertures de l'édition américaine publiée à partir de 1987.",
+      "source": "Wikipédia (fr) — « Lone Wolf and Cub »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-10-11",
+      "categorie": "bd",
+      "niveau": 10,
+      "question": "Dans quel hebdomadaire pour fillettes Bécassine, domestique bretonne naïve, est-elle apparue en 1905 ?",
+      "reponse": "La Semaine de Suzette",
+      "variantes": [
+        "Semaine de Suzette"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Le Journal de Mickey",
+          "Lisette",
+          "Fillette",
+          "Le Petit Écho de la mode",
+          "L'Épatant"
+        ]
+      },
+      "explication": "Bécassine naît dans le premier numéro de La Semaine de Suzette, en février 1905, pour combler une page restée vide au dernier moment. Imaginée par la rédactrice Jacqueline Rivière et dessinée par Joseph-Porphyre Pinchon, elle devient une héroïne à part entière, avec ses premiers albums à partir de 1913. Son image de Bretonne simplette a longtemps froissé une partie des Bretons.",
+      "anecdote": "Sa bouche n'est jamais dessinée : son visage se résume à deux yeux et un nez.",
+      "source": "Wikipédia (fr) — « Bécassine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdm-10-12",
+      "categorie": "bd",
+      "niveau": 10,
+      "question": "Quel dessinateur a créé en 1908 « Les Pieds Nickelés », trio d'escrocs paresseux, dans le journal L'Épatant ?",
+      "reponse": "Louis Forton",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Christophe",
+          "Pellos",
+          "Joseph Pinchon",
+          "Benjamin Rabier",
+          "Alain Saint-Ogan"
+        ]
+      },
+      "explication": "Croquignol, Filochard et Ribouldingue, filous gouailleurs et anarchistes, apparaissent le 4 juin 1908 dans L'Épatant, publié par les frères Offenstadt. Louis Forton les fait vivre jusqu'à sa mort, en 1934, d'abord en images légendées. Leurs combines contre bourgeois, policiers et politiciens ont amusé des générations de lecteurs, et la série a été poursuivie par d'autres dessinateurs, dont Pellos.",
+      "anecdote": "Le titre vient d'une pièce de Tristan Bernard ; « avoir les pieds nickelés » signifiait refuser de marcher ou de travailler.",
+      "source": "Wikipédia (fr) — « Les Pieds Nickelés »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

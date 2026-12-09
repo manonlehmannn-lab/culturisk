@@ -2161,6 +2161,1101 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "ani-01-9",
+      "categorie": "animaux",
+      "niveau": 1,
+      "question": "Quel équidé sauvage d'Afrique porte un pelage rayé de noir et de blanc ?",
+      "reponse": "Zèbre",
+      "variantes": [
+        "Zèbres"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Okapi",
+          "Âne",
+          "Cheval",
+          "Tigre"
+        ]
+      },
+      "explication": "On distingue trois espèces de zèbres : le zèbre des plaines, le plus répandu, le zèbre de montagne et le zèbre de Grévy, le plus grand. Chaque individu possède un motif de rayures unique, comme une empreinte digitale. Plusieurs études suggèrent que ces rayures perturbent surtout les mouches piqueuses, qui peinent à se poser sur ce pelage contrasté.",
+      "anecdote": "Contrairement au cheval et à l'âne, le zèbre n'a jamais été véritablement domestiqué : il est jugé trop imprévisible et trop nerveux.",
+      "source": "Wikipédia (fr) — « Zèbre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-01-10",
+      "categorie": "animaux",
+      "niveau": 1,
+      "question": "Quel petit mammifère de nos jardins, couvert de piquants, se roule en boule quand il se sent menacé ?",
+      "reponse": "Hérisson",
+      "variantes": [
+        "Hérisson d'Europe",
+        "Erinaceus europaeus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Porc-épic",
+          "Pangolin",
+          "Tatou",
+          "Taupe"
+        ]
+      },
+      "explication": "Le dos du hérisson d'Europe porte plusieurs milliers de piquants, qui sont en réalité des poils modifiés. Actif la nuit, il se nourrit d'insectes, de vers, de limaces et d'escargots, ce qui en fait un précieux allié des jardiniers. Il hiberne pendant l'hiver, sa température corporelle s'abaissant fortement. Les routes et les produits antilimaces comptent parmi ses principales menaces.",
+      "anecdote": "Contrairement à une idée reçue, il ne faut pas lui donner de lait : il le digère mal.",
+      "source": "Wikipédia (fr) — « Hérisson d'Europe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-01-11",
+      "categorie": "animaux",
+      "niveau": 1,
+      "question": "Quel marsupial australien, souvent appelé à tort « ours », se nourrit presque exclusivement de feuilles d'eucalyptus ?",
+      "reponse": "Koala",
+      "variantes": [
+        "Phascolarctos cinereus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Wombat",
+          "Kangourou",
+          "Opossum",
+          "Panda"
+        ]
+      },
+      "explication": "Le koala n'est pas un ours mais un marsupial : la femelle porte son petit dans une poche ventrale. Les feuilles d'eucalyptus, fibreuses, peu nourrissantes et chargées de substances toxiques pour la plupart des animaux, lui apportent très peu d'énergie. Pour l'économiser, il dort ou se repose jusqu'à vingt heures par jour, calé dans la fourche d'un arbre.",
+      "anecdote": "Ses empreintes digitales ressemblent tellement aux nôtres qu'il est difficile de les distinguer au microscope.",
+      "source": "Wikipédia (fr) — « Koala »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-01-12",
+      "categorie": "animaux",
+      "niveau": 1,
+      "question": "Quel grand oiseau aquatique possède sous le bec une vaste poche de peau extensible qui lui sert à pêcher ?",
+      "reponse": "Pélican",
+      "variantes": [
+        "Pélicans"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cormoran",
+          "Cigogne",
+          "Albatros",
+          "Héron"
+        ]
+      },
+      "explication": "Le pélican se sert de sa poche comme d'une épuisette : il y capture poissons et eau, puis incline la tête pour évacuer l'eau avant d'avaler ses proies. On en compte huit espèces dans le monde. Certaines pêchent en groupe en rabattant les poissons vers le rivage, tandis que le pélican brun d'Amérique plonge en piqué depuis les airs.",
+      "anecdote": "Le pélican blanc niche en Europe dans le delta du Danube, en Roumanie.",
+      "source": "Wikipédia (fr) — « Pélican »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-02-9",
+      "categorie": "animaux",
+      "niveau": 2,
+      "question": "Combien de bosses le dromadaire porte-t-il sur le dos ?",
+      "reponse": "1",
+      "variantes": [
+        "Une"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1
+      },
+      "explication": "Le dromadaire, qui vit en Afrique du Nord et au Moyen-Orient, n'a qu'une bosse, tandis que le chameau de Bactriane, originaire d'Asie centrale, en a deux. Contrairement à une croyance répandue, la bosse ne contient pas d'eau mais de la graisse, une réserve d'énergie. Le dromadaire peut néanmoins perdre une grande part de son eau corporelle, puis boire plus de cent litres en quelques minutes.",
+      "anecdote": "Ses longs cils, ses narines qu'il peut fermer et ses sourcils fournis le protègent des tempêtes de sable.",
+      "source": "Wikipédia (fr) — « Dromadaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-02-10",
+      "categorie": "animaux",
+      "niveau": 2,
+      "question": "Quel poisson d'eau douce d'Amérique du Sud, aux dents tranchantes comme des lames, a une réputation de grande férocité ?",
+      "reponse": "Piranha",
+      "variantes": [
+        "Piranhas",
+        "Piranha à ventre rouge"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Barracuda",
+          "Murène",
+          "Poisson-tigre",
+          "Brochet"
+        ]
+      },
+      "explication": "Le piranha à ventre rouge, le plus connu, vit en bancs dans les rivières d'Amazonie et du bassin de l'Orénoque. Sa réputation de dévoreur d'hommes est très exagérée : il se nourrit surtout de poissons, d'insectes, de crustacés et de charognes, et ses bancs serviraient d'abord à se protéger des prédateurs. Les attaques graves contre les humains sont rares.",
+      "anecdote": "Le président américain Theodore Roosevelt a largement contribué à sa sinistre légende par le récit de son expédition au Brésil, en 1913-1914.",
+      "source": "Wikipédia (fr) — « Piranha »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-02-11",
+      "categorie": "animaux",
+      "niveau": 2,
+      "question": "Lorsque le paon déploie en éventail les longues plumes ocellées de sa traîne, on dit qu'il fait la… quoi ?",
+      "reponse": "Roue",
+      "variantes": [
+        "La roue"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Queue",
+          "Parade",
+          "Ronde"
+        ]
+      },
+      "explication": "Seul le mâle, appelé paon bleu chez l'espèce la plus connue, possède cette traîne spectaculaire, qui compte plus d'une centaine de plumes ornées d'« yeux » appelés ocelles. En la déployant et en la faisant vibrer, il parade devant les femelles, les paonnes, au plumage brun beaucoup plus discret. Ces plumes ne sont pas la queue proprement dite, mais des couvertures qui la recouvrent.",
+      "anecdote": "Darwin écrivait que la vue d'une plume de paon le rendait malade : la sélection naturelle seule l'expliquait mal, d'où sa théorie de la sélection sexuelle.",
+      "source": "Wikipédia (fr) — « Paon bleu »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-02-12",
+      "categorie": "animaux",
+      "niveau": 2,
+      "question": "Quel oiseau des forêts tropicales d'Amérique est reconnaissable à son énorme bec coloré ?",
+      "reponse": "Toucan",
+      "variantes": [
+        "Toucans",
+        "Toucan toco"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Calao",
+          "Perroquet",
+          "Ara",
+          "Pélican"
+        ]
+      },
+      "explication": "Malgré sa taille, le bec du toucan est très léger : il est formé d'une fine enveloppe de kératine soutenue par un réseau d'os spongieux. Il lui permet d'atteindre les fruits au bout des branches. Le plus grand, le toucan toco, s'en sert aussi pour réguler sa température en y faisant affluer le sang. Le calao, en Afrique et en Asie, lui ressemble sans lui être apparenté.",
+      "source": "Wikipédia (fr) — « Toucan toco »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-03-9",
+      "categorie": "animaux",
+      "niveau": 3,
+      "question": "Comment appelle-t-on un groupe de loups qui vivent et chassent ensemble ?",
+      "reponse": "Meute",
+      "variantes": [
+        "Meutes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Horde",
+          "Harde",
+          "Troupe",
+          "Bande"
+        ]
+      },
+      "explication": "Une meute de loups est le plus souvent une famille : un couple reproducteur et ses petits des dernières années. Elle compte le plus souvent de quelques individus à une dizaine. Les jeunes la quittent en général entre un et trois ans pour fonder leur propre groupe. La meute défend un territoire qu'elle marque de ses urines et signale par des hurlements audibles à plusieurs kilomètres.",
+      "anecdote": "Le mot « meute » désigne aussi un groupe de chiens courants dressés pour la chasse.",
+      "source": "Wikipédia (fr) — « Loup gris »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-03-10",
+      "categorie": "animaux",
+      "niveau": 3,
+      "question": "Quel grand singe roux, dont le nom signifie « homme de la forêt » en malais, ne vit qu'à Bornéo et à Sumatra ?",
+      "reponse": "Orang-outan",
+      "variantes": [
+        "Orang-outang",
+        "Orangs-outans",
+        "Pongo"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gorille",
+          "Chimpanzé",
+          "Bonobo",
+          "Gibbon"
+        ]
+      },
+      "explication": "L'orang-outan est le plus grand mammifère vivant principalement dans les arbres. Il y construit chaque soir un nid de branches pour dormir. Plutôt solitaire, il se nourrit surtout de fruits. La femelle n'a un petit que tous les six à huit ans environ, l'un des intervalles les plus longs chez les mammifères, ce qui rend l'espèce vulnérable à la déforestation liée notamment aux plantations de palmiers à huile.",
+      "anecdote": "Une troisième espèce, l'orang-outan de Tapanuli, a été décrite à Sumatra en 2017.",
+      "source": "Wikipédia (fr) — « Orang-outan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-03-11",
+      "categorie": "animaux",
+      "niveau": 3,
+      "question": "Quel crustacé protège son abdomen mou en s'installant dans une coquille vide d'escargot de mer ?",
+      "reponse": "Bernard-l'ermite",
+      "variantes": [
+        "Bernard-l'hermite",
+        "Pagure",
+        "Bernard l'ermite"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Crabe",
+          "Tourteau",
+          "Étrille",
+          "Homard"
+        ]
+      },
+      "explication": "Le bernard-l'ermite, ou pagure, a l'avant du corps protégé comme un crabe, mais un abdomen mou et enroulé qu'il glisse dans une coquille de gastéropode. En grandissant, il doit en trouver une plus grande, ce qui donne lieu à des combats ou à de véritables échanges en chaîne. Certaines espèces fixent des anémones de mer sur leur coquille, qui les défendent de leurs tentacules.",
+      "anecdote": "Faute de coquilles, certains pagures s'abritent dans des déchets humains, comme des bouchons ou des morceaux de verre.",
+      "source": "Wikipédia (fr) — « Bernard-l'ermite »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-03-12",
+      "categorie": "animaux",
+      "niveau": 3,
+      "question": "Quel petit rongeur arboricole, qui hiberne près de sept mois par an, a inspiré l'expression « dormir comme un… » ?",
+      "reponse": "Loir",
+      "variantes": [
+        "Loir gris",
+        "Glis glis"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Lérot",
+          "Marmotte",
+          "Muscardin",
+          "Ours",
+          "Écureuil"
+        ]
+      },
+      "explication": "Le loir gris, qui ressemble à un petit écureuil gris à la queue touffue, vit dans les forêts de feuillus d'Europe. Il accumule de la graisse à l'automne en mangeant fruits et faînes, puis hiberne d'octobre à mai environ, roulé en boule dans un terrier ou un tronc creux. Nocturne, il s'invite volontiers dans les greniers des maisons de campagne.",
+      "anecdote": "Les Romains l'engraissaient dans des jarres en terre cuite, les gliraria, pour le servir en mets de choix.",
+      "source": "Wikipédia (fr) — « Loir gris »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-04-9",
+      "categorie": "animaux",
+      "niveau": 4,
+      "question": "Chez quel poisson à tête de cheval est-ce le mâle qui porte les œufs dans une poche ventrale jusqu'à l'éclosion ?",
+      "reponse": "Hippocampe",
+      "variantes": [
+        "Hippocampes",
+        "Cheval de mer"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Poisson-clown",
+          "Syngnathe",
+          "Dragon de mer",
+          "Épinoche"
+        ]
+      },
+      "explication": "Lors de l'accouplement, la femelle hippocampe dépose ses œufs dans la poche incubatrice du mâle, qui les féconde et les porte pendant plusieurs semaines selon les espèces. Il expulse ensuite par contractions des dizaines, voire des centaines de petits déjà formés. Mauvais nageur, l'hippocampe se déplace en position verticale et s'accroche aux algues avec sa queue préhensile.",
+      "anecdote": "Ses yeux peuvent bouger indépendamment l'un de l'autre, comme ceux du caméléon.",
+      "source": "Wikipédia (fr) — « Hippocampe (poisson) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-04-10",
+      "categorie": "animaux",
+      "niveau": 4,
+      "question": "Quel est le plus grand des cétacés à dents, capable de plonger à plus de mille mètres pour chasser les calmars ?",
+      "reponse": "Cachalot",
+      "variantes": [
+        "Grand cachalot",
+        "Physeter macrocephalus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Orque",
+          "Baleine bleue",
+          "Narval",
+          "Béluga"
+        ]
+      },
+      "explication": "Le mâle cachalot peut dépasser quinze mètres de long. Sa tête énorme, qui occupe environ un tiers du corps, abrite le spermaceti, une huile très recherchée par les baleiniers d'autrefois, et le plus gros cerveau du règne animal. Il localise ses proies dans l'obscurité des profondeurs par écholocalisation, grâce à de puissants clics, parmi les sons les plus forts produits par un animal.",
+      "anecdote": "Son intestin produit parfois l'ambre gris, une concrétion odorante longtemps utilisée en parfumerie.",
+      "source": "Wikipédia (fr) — « Cachalot »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-04-11",
+      "categorie": "animaux",
+      "niveau": 4,
+      "question": "Quel petit renard du Sahara est reconnaissable à ses oreilles démesurées ?",
+      "reponse": "Fennec",
+      "variantes": [
+        "Renard des sables",
+        "Vulpes zerda"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Renard roux",
+          "Renard polaire",
+          "Chacal",
+          "Caracal"
+        ]
+      },
+      "explication": "Plus petit canidé du monde, le fennec pèse souvent moins d'un kilo et demi, mais ses oreilles peuvent mesurer une quinzaine de centimètres. Parcourues de vaisseaux sanguins, elles l'aident à évacuer la chaleur et à repérer les insectes ou les rongeurs sous le sable. Ses pattes couvertes de poils le protègent du sable brûlant. Il passe les heures chaudes dans un terrier.",
+      "anecdote": "Il est l'emblème de l'équipe nationale de football d'Algérie, surnommée « les Fennecs ».",
+      "source": "Wikipédia (fr) — « Fennec »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-04-12",
+      "categorie": "animaux",
+      "niveau": 4,
+      "question": "Comment appelle-t-on le cri puissant que pousse le cerf à l'automne, pendant la période des amours ?",
+      "reponse": "Brame",
+      "variantes": [
+        "Bramement",
+        "Bramer",
+        "Raire",
+        "Réer"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Barrissement",
+          "Beuglement",
+          "Mugissement",
+          "Blatèrement",
+          "Hennissement"
+        ]
+      },
+      "explication": "En septembre et en octobre, le cerf élaphe brame pour attirer les biches et impressionner ses rivaux. Ce cri grave et rauque, qui porte à plusieurs kilomètres, épuise le mâle, qui mange alors très peu. Les plus vigoureux réunissent une harde de femelles qu'ils défendent. Quand l'intimidation ne suffit pas, les cerfs s'affrontent en entrechoquant leurs bois.",
+      "anecdote": "Écouter le brame est devenu une sortie nature prisée, en forêt de Chambord ou dans les Vosges par exemple.",
+      "source": "Wikipédia (fr) — « Cerf élaphe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-05-9",
+      "categorie": "animaux",
+      "niveau": 5,
+      "question": "Quelle race de chien chinoise, à l'épaisse fourrure évoquant une crinière de lion, a la langue bleu-noir ?",
+      "reponse": "Chow-chow",
+      "variantes": [
+        "Chow chow",
+        "Chowchow"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Shar-pei",
+          "Akita",
+          "Shiba",
+          "Spitz",
+          "Pékinois"
+        ]
+      },
+      "explication": "Le chow-chow est l'une des races de chien les plus anciennes, originaire du nord de la Chine. Sa langue et ses gencives bleu-noir le distinguent de presque toutes les autres races, à l'exception du shar-pei, autre race chinoise. Le chiot naît pourtant avec une langue rose, qui fonce au cours des premières semaines. Il se déplace avec une démarche raide caractéristique, due à ses pattes arrière droites.",
+      "source": "Wikipédia (fr) — « Chow-chow »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-05-10",
+      "categorie": "animaux",
+      "niveau": 5,
+      "question": "Quel arachnide, armé d'un aiguillon au bout de la queue, devient fluorescent sous une lumière ultraviolette ?",
+      "reponse": "Scorpion",
+      "variantes": [
+        "Scorpions"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Araignée",
+          "Tarentule",
+          "Tique",
+          "Mille-pattes",
+          "Solifuge"
+        ]
+      },
+      "explication": "Sous une lampe à ultraviolets, la carapace des scorpions brille d'une lueur bleu-vert, grâce à des substances présentes dans une fine couche de leur cuticule. Les chercheurs s'en servent pour les repérer la nuit dans le désert. On ignore encore à quoi sert cette fluorescence. Parmi plus de 2 000 espèces décrites, seules quelques dizaines possèdent un venin dangereux pour l'humain.",
+      "anecdote": "La femelle porte ses petits sur son dos pendant leurs premiers jours de vie, jusqu'à leur première mue.",
+      "source": "Wikipédia (fr) — « Scorpion »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-05-11",
+      "categorie": "animaux",
+      "niveau": 5,
+      "question": "De quelle couleur est la peau de l'ours polaire, sous sa fourrure ?",
+      "reponse": "Noire",
+      "variantes": [
+        "Noir"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Blanche",
+          "Blanc",
+          "Rose",
+          "Grise",
+          "Gris",
+          "Jaune"
+        ]
+      },
+      "explication": "La fourrure de l'ours polaire paraît blanche, mais ses poils sont en fait transparents et creux : ils diffusent la lumière, ce qui leur donne cette couleur. En dessous, sa peau noire absorbe la chaleur du soleil. Une épaisse couche de graisse complète cette isolation. Plus grand carnivore terrestre avec l'ours kodiak, il chasse surtout les phoques depuis la banquise.",
+      "anecdote": "En captivité, des algues microscopiques se développant dans ses poils creux l'ont parfois fait virer au vert.",
+      "source": "Wikipédia (fr) — « Ours blanc »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-05-12",
+      "categorie": "animaux",
+      "niveau": 5,
+      "question": "Quel gros mammifère africain sécrète un liquide rougeâtre protégeant sa peau du soleil, d'où la légende de sa « sueur de sang » ?",
+      "reponse": "Hippopotame",
+      "variantes": [
+        "Hippopotame amphibie",
+        "Hippopotamus amphibius"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rhinocéros",
+          "Éléphant",
+          "Buffle",
+          "Phacochère"
+        ]
+      },
+      "explication": "L'hippopotame ne transpire pas : des glandes de sa peau sécrètent un liquide incolore qui devient rouge puis brun à l'air. Des chercheurs japonais ont montré en 2004 que ses pigments filtrent les ultraviolets et freinent le développement de bactéries. Ce gros herbivore passe la journée dans l'eau et sort la nuit brouter, parfois à plusieurs kilomètres de sa rivière.",
+      "anecdote": "Malgré son allure placide, il est considéré comme l'un des animaux les plus dangereux d'Afrique pour l'humain.",
+      "source": "Wikipédia (fr) — « Hippopotame amphibie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-06-9",
+      "categorie": "animaux",
+      "niveau": 6,
+      "question": "Quel mammifère marin du Pacifique Nord brise les coquillages en les frappant sur une pierre posée sur son ventre ?",
+      "reponse": "Loutre de mer",
+      "variantes": [
+        "Loutre marine",
+        "Enhydra lutris"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Loutre d'Europe",
+          "Phoque",
+          "Morse",
+          "Otarie",
+          "Castor"
+        ]
+      },
+      "explication": "Flottant sur le dos, la loutre de mer pose une pierre sur sa poitrine et y frappe oursins, moules ou ormeaux pour les ouvrir. Elle est l'un des rares mammifères à utiliser des outils. Dépourvue de graisse isolante, elle compte sur la fourrure la plus dense du règne animal. Chassée pour celle-ci jusqu'au début du XXe siècle, elle avait presque disparu.",
+      "anecdote": "Pour dormir sans dériver, elle s'enroule dans les longues algues des forêts de varech, et des individus se tiennent parfois par la patte.",
+      "source": "Wikipédia (fr) — « Loutre de mer »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-06-10",
+      "categorie": "animaux",
+      "niveau": 6,
+      "question": "Quelle est la plus grande tortue actuelle, une tortue marine à la carapace souple et sans écailles ?",
+      "reponse": "Tortue luth",
+      "variantes": [
+        "Luth",
+        "Dermochelys coriacea"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tortue verte",
+          "Tortue caouanne",
+          "Tortue imbriquée",
+          "Tortue des Galápagos",
+          "Tortue luthe"
+        ]
+      },
+      "explication": "La tortue luth peut dépasser deux mètres de long et 500 kilos. Sa carapace est faite de petites plaques osseuses recouvertes d'une peau épaisse, parcourue de crêtes longitudinales. Elle se nourrit presque exclusivement de méduses et peut plonger à plus de mille mètres. Grande voyageuse, elle traverse les océans entre ses zones d'alimentation et les plages tropicales où elle pond, notamment en Guyane.",
+      "anecdote": "Elle avale parfois des sacs plastiques flottants, qu'elle confond avec des méduses.",
+      "source": "Wikipédia (fr) — « Tortue luth »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-06-11",
+      "categorie": "animaux",
+      "niveau": 6,
+      "question": "Quel oiseau d'Europe, aux ailes en forme de faux, peut rester en vol près de dix mois d'affilée sans jamais se poser ?",
+      "reponse": "Martinet noir",
+      "variantes": [
+        "Martinet",
+        "Apus apus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hirondelle",
+          "Hirondelle rustique",
+          "Sterne arctique",
+          "Albatros",
+          "Martin-pêcheur"
+        ]
+      },
+      "explication": "En 2016, des chercheurs suédois ont équipé des martinets noirs de minuscules enregistreurs : certains n'ont pas touché le sol pendant leurs dix mois passés hors de la saison de reproduction, entre l'Europe et l'Afrique. Le martinet mange, boit et dort sans doute en vol. Ses pattes très courtes lui permettent de s'agripper aux murs, mais à peine de se déplacer au sol.",
+      "anecdote": "Souvent confondu avec l'hirondelle, il n'en est pas proche : sa famille est plutôt apparentée à celle des colibris.",
+      "source": "Wikipédia (fr) — « Martinet noir »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-06-12",
+      "categorie": "animaux",
+      "niveau": 6,
+      "question": "Quel chien akita attendit chaque jour, près de dix ans, son maître mort à la gare de Shibuya, à Tokyo ?",
+      "reponse": "Hachikō",
+      "variantes": [
+        "Hachiko",
+        "Hachi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Laïka",
+          "Balto",
+          "Rintintin",
+          "Akita"
+        ]
+      },
+      "explication": "Hachikō accompagnait chaque matin à la gare le professeur Hidesaburō Ueno et revenait l'y attendre le soir. Après la mort brutale de son maître en 1925, il continua de venir à l'heure du train jusqu'à sa propre mort, en 1935. Devenu au Japon un symbole de fidélité, il a inspiré plusieurs films, dont une version américaine avec Richard Gere en 2009.",
+      "anecdote": "Sa statue de bronze, devant la gare de Shibuya, est l'un des points de rendez-vous les plus célèbres de Tokyo.",
+      "source": "Wikipédia (fr) — « Hachikō »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-07-9",
+      "categorie": "animaux",
+      "niveau": 7,
+      "question": "Quel marsupial fouisseur d'Australie produit des excréments en forme de cubes ?",
+      "reponse": "Wombat",
+      "variantes": [
+        "Wombats",
+        "Vombatidae"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Koala",
+          "Diable de Tasmanie",
+          "Bandicoot",
+          "Opossum"
+        ]
+      },
+      "explication": "Le wombat dépose ses crottes cubiques sur des rochers ou des souches pour marquer son territoire : leur forme les empêche de rouler. Des chercheurs ont montré que ces cubes se forment dans la dernière partie de son intestin, dont la paroi présente des zones d'élasticité différente. Ce travail leur a valu le prix Ig Nobel de physique en 2019.",
+      "anecdote": "La poche de la femelle wombat s'ouvre vers l'arrière, ce qui évite qu'elle se remplisse de terre quand elle creuse.",
+      "source": "Wikipédia (fr) — « Wombat »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-07-10",
+      "categorie": "animaux",
+      "niveau": 7,
+      "question": "Quel vautour des montagnes, qui se nourrit surtout d'os, les lâche de haut sur les rochers pour les briser ?",
+      "reponse": "Gypaète barbu",
+      "variantes": [
+        "Gypaète",
+        "Gypaetus barbatus",
+        "Casseur d'os"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vautour fauve",
+          "Vautour moine",
+          "Percnoptère",
+          "Condor",
+          "Aigle royal"
+        ]
+      },
+      "explication": "Les os représentent l'essentiel du régime du gypaète barbu : son estomac très acide les digère, et il avale entiers les plus petits. Disparu des Alpes au début du XXe siècle, persécuté par l'homme, il y a été réintroduit à partir de 1986. Son envergure peut approcher 2,80 mètres.",
+      "anecdote": "Son plumage roux ne vient pas de pigments : il se baigne dans des boues riches en oxydes de fer, qui le teintent.",
+      "source": "Wikipédia (fr) — « Gypaète barbu »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-07-11",
+      "categorie": "animaux",
+      "niveau": 7,
+      "question": "Quel oiseau européen noir et blanc est devenu en 2008 le premier non-mammifère à réussir le test du miroir ?",
+      "reponse": "Pie bavarde",
+      "variantes": [
+        "Pie",
+        "Pica pica",
+        "Pie commune"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Corbeau",
+          "Grand corbeau",
+          "Choucas",
+          "Geai",
+          "Corneille"
+        ]
+      },
+      "explication": "Lors du test du miroir, on appose sur l'animal une marque qu'il ne peut voir que dans son reflet. En 2008, des chercheurs allemands ont observé que des pies tentaient de retirer une pastille colorée collée sur leur gorge, signe qu'elles reconnaissaient leur propre image. Jusque-là, seuls quelques mammifères, comme les grands singes, les dauphins ou l'éléphant, avaient réussi l'épreuve.",
+      "anecdote": "La réputation de voleuse d'objets brillants de la pie n'a pas été confirmée par les études : elle s'en méfierait plutôt.",
+      "source": "Wikipédia (fr) — « Pie bavarde »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-07-12",
+      "categorie": "animaux",
+      "niveau": 7,
+      "question": "Quel grand papillon de nuit porte sur le thorax un dessin évoquant un crâne humain ?",
+      "reponse": "Sphinx tête-de-mort",
+      "variantes": [
+        "Sphinx tête de mort",
+        "Acherontia atropos",
+        "Tête-de-mort"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sphinx du liseron",
+          "Sphinx colibri",
+          "Grand paon de nuit",
+          "Bombyx"
+        ]
+      },
+      "explication": "Le sphinx tête-de-mort, l'un des plus grands papillons d'Europe, migre chaque année depuis l'Afrique. Il pénètre dans les ruches pour y voler du miel, protégé en partie par une odeur qui imite celle des abeilles. Dérangé, il émet un petit cri aigu en expulsant de l'air, chose rare chez un papillon. Sa chenille, très grosse, se nourrit notamment de feuilles de pomme de terre.",
+      "anecdote": "Son motif sinistre a inspiré l'affiche du film « Le Silence des agneaux », en 1991.",
+      "source": "Wikipédia (fr) — « Sphinx tête de mort »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-08-9",
+      "categorie": "animaux",
+      "niveau": 8,
+      "question": "Quel requin des eaux arctiques est le vertébré à la plus grande longévité connue, estimée à au moins 250 ans ?",
+      "reponse": "Requin du Groenland",
+      "variantes": [
+        "Laimargue du Groenland",
+        "Requin dormeur",
+        "Somniosus microcephalus",
+        "Laimargue"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Requin pèlerin",
+          "Requin-baleine",
+          "Grand requin blanc",
+          "Requin-lutin"
+        ]
+      },
+      "explication": "En 2016, une équipe danoise a daté le cristallin des yeux de requins du Groenland au carbone 14 : le plus âgé aurait environ 390 ans, avec une large marge d'incertitude. Dans les eaux glaciales où il vit, ce requin grandit d'environ un centimètre par an et n'atteindrait sa maturité sexuelle que vers 150 ans. Il nage très lentement.",
+      "anecdote": "Sa chair, toxique crue, est consommée en Islande après une longue fermentation : c'est le hákarl.",
+      "source": "Wikipédia (fr) — « Requin du Groenland »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-08-10",
+      "categorie": "animaux",
+      "niveau": 8,
+      "question": "Quel lémurien nocturne de Madagascar tapote les troncs puis extrait les larves avec un doigt du milieu très long et fin ?",
+      "reponse": "Aye-aye",
+      "variantes": [
+        "Ayeaye",
+        "Daubentonia madagascariensis",
+        "Aye aye"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Maki catta",
+          "Indri",
+          "Sifaka",
+          "Tarsier",
+          "Loris"
+        ]
+      },
+      "explication": "L'aye-aye frappe l'écorce et écoute l'écho pour repérer les galeries des larves, qu'il atteint en rongeant le bois avec ses incisives à croissance continue, comme celles d'un rongeur. Son majeur, fin et articulé, lui sert ensuite de crochet. Ce mode de vie occupe à Madagascar la place qu'ont les pics ailleurs. C'est le plus grand primate nocturne du monde.",
+      "anecdote": "Considéré dans certaines régions de l'île comme un présage de malheur, il était souvent tué à vue.",
+      "source": "Wikipédia (fr) — « Aye-aye »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-08-11",
+      "categorie": "animaux",
+      "niveau": 8,
+      "question": "Comment appelle-t-on chacune des ramifications pointues des bois d'un cerf ?",
+      "reponse": "Andouiller",
+      "variantes": [
+        "Andouillers",
+        "Cor",
+        "Cors"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Merrain",
+          "Velours",
+          "Ramure",
+          "Dague",
+          "Pivot"
+        ]
+      },
+      "explication": "Les bois du cerf se composent d'un axe principal, le merrain, sur lequel poussent les andouillers, aussi appelés cors. Faits d'os, ils tombent chaque fin d'hiver et repoussent en quelques mois, recouverts d'une peau nourricière, le velours. Le nombre d'andouillers ne donne pas l'âge exact de l'animal : il dépend aussi de sa santé et de son alimentation.",
+      "anecdote": "Chez le renne, les femelles portent elles aussi des bois, une exception parmi les cervidés.",
+      "source": "Wikipédia (fr) — « Cerf élaphe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-08-12",
+      "categorie": "animaux",
+      "niveau": 8,
+      "question": "Quel céphalopode, souvent qualifié de « fossile vivant », règle sa flottabilité grâce aux chambres remplies de gaz de sa coquille spiralée ?",
+      "reponse": "Nautile",
+      "variantes": [
+        "Nautilus",
+        "Nautiles"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ammonite",
+          "Argonaute",
+          "Seiche",
+          "Spirule"
+        ]
+      },
+      "explication": "La coquille du nautile est divisée en chambres successives : l'animal n'occupe que la dernière et, à l'aide d'un tube, le siphon, ajuste dans les autres le rapport entre gaz et liquide pour monter ou descendre. Il vit dans l'Indo-Pacifique, remonte la nuit vers la surface et redescend le jour en profondeur. Ses lointains cousins, les ammonites, ont disparu avec les dinosaures.",
+      "anecdote": "Contrairement à la pieuvre, il possède des dizaines de tentacules dépourvus de ventouses.",
+      "source": "Wikipédia (fr) — « Nautilidae »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-09-9",
+      "categorie": "animaux",
+      "niveau": 9,
+      "question": "Quel reptile de Nouvelle-Zélande, doté d'un « troisième œil » sur le crâne, est le dernier représentant des rhynchocéphales ?",
+      "reponse": "Sphénodon",
+      "variantes": [
+        "Tuatara",
+        "Sphenodon punctatus",
+        "Sphenodon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Iguane",
+          "Gecko",
+          "Varan",
+          "Kakapo",
+          "Moloch"
+        ]
+      },
+      "explication": "Le sphénodon ressemble à un lézard, mais il appartient à un ordre distinct, les rhynchocéphales, florissant à l'époque des dinosaures et dont il est le seul survivant. Son œil pariétal, visible chez les jeunes, est recouvert d'écailles chez l'adulte. Il supporte des températures fraîches, grandit très lentement et peut vivre plus d'un siècle. Il ne subsiste guère que sur des îlots sans prédateurs.",
+      "anecdote": "Son nom maori, tuatara, signifie « épines sur le dos », en référence à sa crête.",
+      "source": "Wikipédia (fr) — « Sphénodon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-09-10",
+      "categorie": "animaux",
+      "niveau": 9,
+      "question": "Quel pigeon voyageur de l'armée américaine, décoré de la croix de guerre française, a sauvé un bataillon encerclé en Argonne en 1918 ?",
+      "reponse": "Cher Ami",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vaillant",
+          "GI Joe",
+          "Mon Ami",
+          "Cher Ange"
+        ]
+      },
+      "explication": "En octobre 1918, un bataillon américain encerclé dans la forêt d'Argonne subit les tirs de sa propre artillerie. Son commandant lâche un dernier pigeon, Cher Ami, porteur d'un message donnant sa position. Bien que touché par les tirs allemands, l'oiseau parvient à son pigeonnier et les tirs cessent. Gravement blessé, il perd une patte et meurt l'année suivante aux États-Unis.",
+      "anecdote": "Naturalisé, il est exposé au musée national d'histoire américaine de la Smithsonian Institution, à Washington.",
+      "source": "Wikipédia (fr) — « Cher Ami »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-09-11",
+      "categorie": "animaux",
+      "niveau": 9,
+      "question": "Quel genre de minuscules méduses est surnommé « immortel », car elles peuvent retourner au stade juvénile de polype ?",
+      "reponse": "Turritopsis",
+      "variantes": [
+        "Turritopsis dohrnii",
+        "Turritopsis nutricula"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Aurelia",
+          "Physalie",
+          "Chironex",
+          "Hydre"
+        ]
+      },
+      "explication": "Face à un stress, une blessure ou le vieillissement, la méduse Turritopsis dohrnii, à peine large de quelques millimètres, peut se transformer à nouveau en polype fixé, d'où naîtront de nouvelles méduses. Ce cycle peut se répéter, en théorie indéfiniment. Elle n'est toutefois pas invulnérable : prédateurs et maladies la tuent comme n'importe quel animal.",
+      "anecdote": "Ce phénomène repose sur la transdifférenciation : des cellules spécialisées se reprogramment en un autre type de cellules.",
+      "source": "Wikipédia (fr) — « Turritopsis dohrnii »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-09-12",
+      "categorie": "animaux",
+      "niveau": 9,
+      "question": "Quelle fourmi d'Amérique tropicale, à la piqûre réputée la plus douloureuse de tous les insectes, porte le nom d'un projectile ?",
+      "reponse": "Fourmi balle de fusil",
+      "variantes": [
+        "Paraponera clavata",
+        "Paraponera",
+        "Fourmi balle",
+        "Fourmi-balle"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fourmi de feu",
+          "Fourmi légionnaire",
+          "Fourmi magnan",
+          "Fourmi tisserande"
+        ]
+      },
+      "explication": "La douleur de sa piqûre, comparée à celle d'une balle, peut durer une journée entière. Elle occupe le sommet de l'échelle établie par l'entomologiste américain Justin Schmidt, qui s'est fait piquer par des dizaines d'espèces. Chez les Sateré-Mawé du Brésil, les jeunes hommes enfilent, lors d'un rite de passage, des gants tressés garnis de ces fourmis.",
+      "anecdote": "Ces fourmis, longues d'environ deux centimètres et demi, comptent parmi les plus grandes du monde.",
+      "source": "Wikipédia (fr) — « Paraponera clavata »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-10-9",
+      "categorie": "animaux",
+      "niveau": 10,
+      "question": "Quel nom a reçu la praire d'Islande pêchée en 2006, dont l'âge a été estimé à 507 ans, record pour un animal individuel ?",
+      "reponse": "Ming",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Mao",
+          "Tang",
+          "Qing",
+          "Song",
+          "Methuselah"
+        ]
+      },
+      "explication": "Draguée en 2006 au large du nord de l'Islande par des chercheurs de l'université de Bangor, cette praire d'Islande (Arctica islandica) a été datée en comptant les stries de croissance de sa coquille. On l'avait d'abord estimée à 405 ans, d'où son nom, celui de la dynastie chinoise régnante à sa naissance. Une nouvelle analyse a ensuite fixé sa naissance vers 1499.",
+      "anecdote": "Les scientifiques ignoraient son âge au moment de l'ouvrir, ce qui a causé sa mort.",
+      "source": "Wikipédia (fr) — « Arctica islandica »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-10-10",
+      "categorie": "animaux",
+      "niveau": 10,
+      "question": "Quel oiseau d'Amazonie, dont les poussins portent des griffes aux ailes, digère les feuilles par fermentation, comme un ruminant ?",
+      "reponse": "Hoazin",
+      "variantes": [
+        "Hoatzin",
+        "Hoazin huppé",
+        "Opisthocomus hoazin"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Archéoptéryx",
+          "Kakapo",
+          "Touraco",
+          "Guacharo",
+          "Agami"
+        ]
+      },
+      "explication": "Le hoazin se nourrit presque uniquement de feuilles, que des bactéries décomposent dans son jabot hypertrophié, un cas unique chez les oiseaux. Cette fermentation lui donne une odeur de fumier. Ses poussins, menacés, se laissent tomber dans l'eau puis remontent dans les branches en s'aidant de deux griffes à chaque aile, qu'ils perdent à l'âge adulte. C'est l'oiseau national du Guyana.",
+      "anecdote": "Seul représentant de sa famille, il a longtemps embarrassé les ornithologues, qui ne savaient où le classer.",
+      "source": "Wikipédia (fr) — « Hoazin huppé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-10-11",
+      "categorie": "animaux",
+      "niveau": 10,
+      "question": "Quel oiseau de Nouvelle-Guinée, dont la toxicité a été décrite en 1992, porte dans ses plumes une neurotoxine proche de celle des grenouilles dendrobates ?",
+      "reponse": "Pitohui",
+      "variantes": [
+        "Pitohui bicolore",
+        "Pitohui dichrous",
+        "Pitohuis"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ifrita",
+          "Kakapo",
+          "Casoar",
+          "Paradisier"
+        ]
+      },
+      "explication": "En 1992, le biologiste américain John Dumbacher décrit le premier oiseau toxique connu : en dégageant des pitohuis de ses filets, il s'était coupé, avait porté la main à sa bouche et senti ses lèvres s'engourdir. Ses plumes et sa peau contiennent de la batrachotoxine, qu'il tirerait de coléoptères de son alimentation. Les habitants le savaient : ils le surnomment « oiseau poubelle », car il est immangeable.",
+      "anecdote": "Son plumage orange et noir, très voyant, avertirait les prédateurs de sa toxicité.",
+      "source": "Wikipédia (fr) — « Pitohui bicolore »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "ani-10-12",
+      "categorie": "animaux",
+      "niveau": 10,
+      "question": "Quelle musaraigne du pourtour méditerranéen, pesant environ deux grammes, est considérée comme le plus petit mammifère du monde par la masse ?",
+      "reponse": "Pachyure étrusque",
+      "variantes": [
+        "Musaraigne étrusque",
+        "Suncus etruscus",
+        "Pachyure"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chauve-souris bourdon",
+          "Musaraigne pygmée",
+          "Crocidure",
+          "Musaraigne carrelet"
+        ]
+      },
+      "explication": "La pachyure étrusque mesure environ quatre centimètres sans la queue. Pour compenser la perte de chaleur de son corps minuscule, son cœur peut battre plus de mille fois par minute, et elle doit manger plus que son poids chaque jour, surtout des insectes. On la trouve du sud de l'Europe, dont le sud de la France, jusqu'en Asie du Sud-Est.",
+      "anecdote": "La chauve-souris bourdon de Thaïlande lui dispute le titre, mais par la taille du corps plutôt que par le poids.",
+      "source": "Wikipédia (fr) — « Pachyure étrusque »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

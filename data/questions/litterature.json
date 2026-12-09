@@ -1032,6 +1032,995 @@
       "anecdote": "Sterne mourut à Londres en 1768 ; selon une tradition tenace, son corps fut volé par des déterreurs et reconnu sur une table de dissection à Cambridge.",
       "source": "Wikipédia (fr) — « Vie et opinions de Tristram Shandy, gentilhomme »",
       "verification": {"statut": "relue", "note": "Anecdote du corps volé présentée comme tradition."}
+    },
+    {
+      "id": "lit-01-9",
+      "categorie": "litterature",
+      "niveau": 1,
+      "question": "Quel sonneur de cloches bossu et borgne de Notre-Dame veille sur Esmeralda dans le roman de Victor Hugo ?",
+      "reponse": "Quasimodo",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Frollo",
+          "Claude Frollo",
+          "Phœbus",
+          "Gringoire",
+          "Jean Valjean"
+        ]
+      },
+      "explication": "Hugo publie « Notre-Dame de Paris » en 1831, en partie pour défendre l'architecture gothique, alors menacée par les démolitions et les restaurations maladroites. L'enfant difforme, abandonné à la cathédrale, est recueilli par l'archidiacre Claude Frollo le dimanche de Quasimodo, premier dimanche après Pâques, qui lui donne son nom. Devenu sourd à force de sonner les cloches, il voue à Esmeralda un amour sans retour.",
+      "anecdote": "Le succès du roman a ravivé l'intérêt pour la cathédrale, restaurée à partir de 1844 par Lassus et Viollet-le-Duc.",
+      "source": "Wikipédia (fr) — « Notre-Dame de Paris (roman) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-01-10",
+      "categorie": "litterature",
+      "niveau": 1,
+      "question": "Chez Charles Perrault, quel animal dévore la grand-mère puis le Petit Chaperon rouge ?",
+      "reponse": "Loup",
+      "variantes": [
+        "Grand méchant loup"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Renard",
+          "Ours",
+          "Chasseur",
+          "Lion"
+        ]
+      },
+      "explication": "Le conte paraît en 1697 dans les « Histoires ou contes du temps passé ». Chez Perrault, l'histoire finit mal : la fillette est mangée, et une moralité en vers met en garde les jeunes filles contre les beaux parleurs. C'est la version des frères Grimm, publiée en 1812, qui ajoute le chasseur ouvrant le ventre de l'animal pour délivrer la grand-mère et l'enfant.",
+      "source": "Wikipédia (fr) — « Le Petit Chaperon rouge »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-01-11",
+      "categorie": "litterature",
+      "niveau": 1,
+      "question": "Quelle romancière britannique a imaginé la saga « Harry Potter » ?",
+      "reponse": "J. K. Rowling",
+      "variantes": [
+        "Joanne Rowling"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Agatha Christie",
+          "Enid Blyton",
+          "Stephenie Meyer",
+          "Philip Pullman"
+        ]
+      },
+      "explication": "Le premier tome, « Harry Potter à l'école des sorciers », paraît en 1997 chez Bloomsbury après avoir été refusé par plusieurs éditeurs. Craignant que de jeunes garçons boudent un livre signé par une femme, l'éditeur lui suggère de n'afficher que des initiales : elle ajoute alors un K, pour Kathleen, le prénom de sa grand-mère. La saga compte sept tomes, achevés en 2007.",
+      "source": "Wikipédia (fr) — « J. K. Rowling »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-01-12",
+      "categorie": "litterature",
+      "niveau": 1,
+      "question": "Dans la fable de La Fontaine, quel animal bat le lièvre à la course ?",
+      "reponse": "Tortue",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Escargot",
+          "Limace",
+          "Fourmi",
+          "Lièvre"
+        ]
+      },
+      "explication": "« Le Lièvre et la Tortue » s'ouvre sur une maxime restée proverbiale : « Rien ne sert de courir ; il faut partir à point. » Sûr de sa vitesse, le lièvre broute, dort et flâne avant de s'élancer trop tard. Comme souvent, La Fontaine reprend une fable d'Ésope, conteur grec de l'Antiquité, en lui donnant la vivacité de ses vers.",
+      "source": "Wikipédia (fr) — « Le Lièvre et la Tortue »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-02-9",
+      "categorie": "litterature",
+      "niveau": 2,
+      "question": "Quel jeune Gascon rejoint Athos, Porthos et Aramis dans le célèbre roman d'Alexandre Dumas ?",
+      "reponse": "d'Artagnan",
+      "variantes": [
+        "Artagnan"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Athos",
+          "Porthos",
+          "Aramis",
+          "Planchet",
+          "Rochefort"
+        ]
+      },
+      "explication": "Le héros des « Trois Mousquetaires » s'inspire d'un homme réel, Charles de Batz de Castelmore, dit d'Artagnan, officier des mousquetaires de Louis XIV tué au siège de Maastricht en 1673. Dumas, aidé de son collaborateur Auguste Maquet, a puisé dans de faux mémoires publiés en 1700 par Gatien de Courtilz de Sandras. Le personnage revient dans « Vingt ans après » et « Le Vicomte de Bragelonne ».",
+      "source": "Wikipédia (fr) — « D'Artagnan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-02-10",
+      "categorie": "litterature",
+      "niveau": 2,
+      "question": "Quel magicien, surnommé « le Gris », entraîne Bilbon dans l'aventure du « Hobbit » de Tolkien ?",
+      "reponse": "Gandalf",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Saroumane",
+          "Radagast",
+          "Merlin",
+          "Elrond",
+          "Dumbledore"
+        ]
+      },
+      "explication": "« Le Hobbit » paraît en 1937 : Tolkien, professeur de vieil anglais à Oxford, avait d'abord raconté l'histoire à ses enfants. Gandalf y recrute Bilbon pour aider treize nains à reprendre leur trésor au dragon Smaug. Dans « Le Seigneur des anneaux », le magicien tombe en affrontant un Balrog dans la Moria, puis revient sous le nom de Gandalf le Blanc.",
+      "source": "Wikipédia (fr) — « Gandalf »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-02-11",
+      "categorie": "litterature",
+      "niveau": 2,
+      "question": "Dans quelle ville italienne Shakespeare situe-t-il l'histoire de Roméo et Juliette ?",
+      "reponse": "Vérone",
+      "variantes": [
+        "Verona"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Venise",
+          "Mantoue",
+          "Florence",
+          "Padoue"
+        ]
+      },
+      "explication": "Shakespeare n'a pas inventé l'intrigue : il s'inspire d'un long poème anglais d'Arthur Brooke, publié en 1562, lui-même adapté de nouvelles italiennes. Banni après un duel, Roméo se réfugie à Mantoue, d'où il revient trop tard. Dans la ville, une maison médiévale présentée comme celle de Juliette, avec son balcon, attire chaque année des foules de visiteurs.",
+      "anecdote": "Des bénévoles du « Club di Giulietta » répondent aux milliers de lettres adressées chaque année à Juliette.",
+      "source": "Wikipédia (fr) — « Roméo et Juliette »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-02-12",
+      "categorie": "litterature",
+      "niveau": 2,
+      "question": "Quel ours en peluche, ami de Porcinet et de Tigrou, est le héros des livres d'A. A. Milne ?",
+      "reponse": "Winnie l'ourson",
+      "variantes": [
+        "Winnie",
+        "Winnie the Pooh"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Paddington",
+          "Baloo",
+          "Petit Ours Brun",
+          "Porcinet",
+          "Tigrou"
+        ]
+      },
+      "explication": "Alan Alexander Milne publie le premier recueil en 1926, en s'inspirant des peluches de son fils Christopher Robin, qui apparaît lui-même dans les histoires. Le nom de l'ours vient de Winnipeg, une ourse noire canadienne du zoo de Londres que l'enfant adorait. Les dessins d'Ernest Shepard ont fixé son allure, bien avant que Disney n'en acquière les droits d'adaptation dans les années 1960.",
+      "source": "Wikipédia (fr) — « Winnie l'ourson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-03-9",
+      "categorie": "litterature",
+      "niveau": 3,
+      "question": "Quel poète florentin a raconté son voyage à travers l'Enfer, le Purgatoire et le Paradis dans la « Divine Comédie » ?",
+      "reponse": "Dante",
+      "variantes": [
+        "Dante Alighieri"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pétrarque",
+          "Boccace",
+          "Virgile",
+          "Homère"
+        ]
+      },
+      "explication": "Écrite au début du XIVe siècle, l'œuvre compte cent chants répartis en trois cantiques. Le poète y est guidé par Virgile, puis par Béatrice, la femme aimée et idéalisée. En choisissant le toscan plutôt que le latin, il a largement contribué à fonder la langue italienne. Banni de Florence en 1302, il meurt en exil à Ravenne en 1321.",
+      "source": "Wikipédia (fr) — « La Divine Comédie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-03-10",
+      "categorie": "litterature",
+      "niveau": 3,
+      "question": "Quel roman d'Émile Zola, publié en 1885, raconte une grève de mineurs dans le nord de la France ?",
+      "reponse": "Germinal",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "L'Assommoir",
+          "La Bête humaine",
+          "Au Bonheur des Dames",
+          "Nana",
+          "La Terre"
+        ]
+      },
+      "explication": "Treizième volume des « Rougon-Macquart », le roman suit Étienne Lantier, embauché à la mine du Voreux, qui prend la tête d'une grève durement réprimée. Pour l'écrire, Zola s'est rendu à Anzin pendant une grève, en 1884, et est descendu au fond d'un puits. Le titre reprend le nom d'un mois printanier du calendrier républicain, celui où germent les semences.",
+      "anecdote": "Lors des obsèques de Zola, en 1902, une délégation de mineurs scanda « Germinal ! Germinal ! » au passage du cortège.",
+      "source": "Wikipédia (fr) — « Germinal (roman) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-03-11",
+      "categorie": "litterature",
+      "niveau": 3,
+      "question": "Quelle romancière d'origine russe a publié « Les Malheurs de Sophie » en 1858, dans la Bibliothèque rose ?",
+      "reponse": "Comtesse de Ségur",
+      "variantes": [
+        "Ségur",
+        "Sophie de Ségur",
+        "Sophie Rostopchine"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "George Sand",
+          "Madame de Sévigné",
+          "Madame de La Fayette",
+          "Comtesse de Noailles"
+        ]
+      },
+      "explication": "Née Sophie Rostopchine à Saint-Pétersbourg en 1799, elle est la fille du gouverneur de Moscou lors de l'incendie de 1812. Installée en France et mariée au comte Eugène de Ségur, elle ne commence à publier qu'après cinquante ans, d'abord pour ses petits-enfants. « Les Malheurs de Sophie » puisent en partie dans les souvenirs de sa propre enfance.",
+      "source": "Wikipédia (fr) — « Comtesse de Ségur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-03-12",
+      "categorie": "litterature",
+      "niveau": 3,
+      "question": "Quel écrivain écossais a publié en 1883 « L'Île au trésor », avec le pirate Long John Silver ?",
+      "reponse": "Robert Louis Stevenson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Walter Scott",
+          "Daniel Defoe",
+          "Arthur Conan Doyle",
+          "J. M. Barrie",
+          "Jack London"
+        ]
+      },
+      "explication": "L'histoire est née d'une carte imaginaire que Stevenson avait dessinée avec son beau-fils Lloyd Osbourne lors de vacances pluvieuses en Écosse. Publié d'abord en feuilleton dans un magazine pour la jeunesse, le roman a fixé pour longtemps l'image du pirate : jambe de bois, perroquet sur l'épaule et carte au trésor marquée d'une croix. Stevenson est mort aux Samoa en 1894.",
+      "source": "Wikipédia (fr) — « L'Île au trésor »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-04-9",
+      "categorie": "litterature",
+      "niveau": 4,
+      "question": "Quel écrivain pragois a écrit « La Métamorphose », où Gregor Samsa se réveille changé en insecte ?",
+      "reponse": "Franz Kafka",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Max Brod",
+          "Stefan Zweig",
+          "Robert Musil",
+          "Milan Kundera",
+          "Rainer Maria Rilke"
+        ]
+      },
+      "explication": "Publiée en 1915, la nouvelle est l'une des rares œuvres que Kafka a vu paraître de son vivant. Juif de Prague écrivant en allemand, employé d'une compagnie d'assurances contre les accidents du travail, il meurt de la tuberculose en 1924. Il avait demandé à son ami Max Brod de brûler ses manuscrits ; celui-ci a refusé et publié « Le Procès » et « Le Château ».",
+      "source": "Wikipédia (fr) — « La Métamorphose »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-04-10",
+      "categorie": "litterature",
+      "niveau": 4,
+      "question": "Quel dramaturge a créé en 1897 « Cyrano de Bergerac », le héros au long nez ?",
+      "reponse": "Edmond Rostand",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean Rostand",
+          "Alfred de Musset",
+          "Victor Hugo",
+          "Georges Feydeau",
+          "Eugène Labiche"
+        ]
+      },
+      "explication": "Créée le 28 décembre 1897 au théâtre de la Porte-Saint-Martin, avec Constant Coquelin dans le rôle-titre, la pièce en alexandrins triomphe dès le premier soir. Rostand s'inspire d'un écrivain bien réel du XVIIe siècle, Savinien de Cyrano de Bergerac, auteur d'un voyage imaginaire dans la Lune. Son héros prête sa plume et son éloquence à Christian pour séduire Roxane.",
+      "source": "Wikipédia (fr) — « Cyrano de Bergerac (Rostand) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-04-11",
+      "categorie": "litterature",
+      "niveau": 4,
+      "question": "Quel écrivain irlandais a publié en 1890 « Le Portrait de Dorian Gray » ?",
+      "reponse": "Oscar Wilde",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Bram Stoker",
+          "James Joyce",
+          "George Bernard Shaw",
+          "W. B. Yeats"
+        ]
+      },
+      "explication": "Le roman paraît d'abord dans une revue américaine, puis en volume, augmenté, en 1891. Un jeune homme d'une grande beauté y garde l'apparence de la jeunesse, tandis que son portrait vieillit et s'enlaidit à sa place. Jugé immoral, le livre fut cité contre Wilde lors des procès de 1895, qui l'envoyèrent deux ans aux travaux forcés.",
+      "anecdote": "Ruiné et exilé, Wilde est mort à Paris en 1900 ; il repose au cimetière du Père-Lachaise.",
+      "source": "Wikipédia (fr) — « Le Portrait de Dorian Gray »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-04-12",
+      "categorie": "litterature",
+      "niveau": 4,
+      "question": "Quelle romancière a publié « Bonjour tristesse » en 1954, à seulement 18 ans ?",
+      "reponse": "Françoise Sagan",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Marguerite Duras",
+          "Simone de Beauvoir",
+          "Colette",
+          "Christiane Rochefort"
+        ]
+      },
+      "explication": "Le roman, qui raconte l'été d'une adolescente auprès de son père volage sur la Côte d'Azur, fait scandale et devient un succès mondial ; il reçoit le prix des Critiques. Née Françoise Quoirez, l'autrice a emprunté son pseudonyme à la princesse de Sagan, personnage d'« À la recherche du temps perdu » de Marcel Proust.",
+      "source": "Wikipédia (fr) — « Françoise Sagan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-05-9",
+      "categorie": "litterature",
+      "niveau": 5,
+      "question": "Quelle héroïne de Racine s'éprend de son beau-fils Hippolyte, dans une tragédie de 1677 ?",
+      "reponse": "Phèdre",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Andromaque",
+          "Bérénice",
+          "Hermione",
+          "Œnone",
+          "Aricie"
+        ]
+      },
+      "explication": "Épouse de Thésée, elle avoue sa passion coupable en croyant son mari mort ; à son retour, la nourrice Œnone accuse Hippolyte, que Thésée maudit et qui périt. Racine reprend un sujet traité par Euripide et Sénèque. Après cette pièce, il renonce presque au théâtre profane pour devenir historiographe de Louis XIV, avant d'écrire « Esther » et « Athalie » pour Saint-Cyr.",
+      "source": "Wikipédia (fr) — « Phèdre (Racine) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-05-10",
+      "categorie": "litterature",
+      "niveau": 5,
+      "question": "Quel écrivain américain a publié en 1925 « Gatsby le Magnifique » ?",
+      "reponse": "F. Scott Fitzgerald",
+      "variantes": [
+        "Francis Scott Fitzgerald",
+        "Scott Fitzgerald"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Ernest Hemingway",
+          "John Steinbeck",
+          "William Faulkner",
+          "Ella Fitzgerald",
+          "Truman Capote"
+        ]
+      },
+      "explication": "Raconté par Nick Carraway, le roman suit Jay Gatsby, millionnaire mystérieux qui donne des fêtes fastueuses à Long Island pour reconquérir Daisy Buchanan. Fitzgerald, qui a popularisé l'expression « l'ère du jazz », y peint l'envers des Années folles américaines. Peu vendu du vivant de son auteur, le livre n'est devenu un classique qu'après sa mort, en 1940.",
+      "source": "Wikipédia (fr) — « Gatsby le Magnifique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-05-11",
+      "categorie": "litterature",
+      "niveau": 5,
+      "question": "Quel jeune poète a écrit en 1870 « Le Dormeur du val », sonnet sur un soldat étendu dans un vallon ?",
+      "reponse": "Arthur Rimbaud",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paul Verlaine",
+          "Charles Baudelaire",
+          "Guillaume Apollinaire",
+          "Victor Hugo"
+        ]
+      },
+      "explication": "Composé en octobre 1870, pendant la guerre franco-prussienne, le sonnet décrit un jeune soldat qui semble dormir au soleil ; le dernier vers révèle « deux trous rouges au côté droit ». Rimbaud a écrit l'essentiel de son œuvre avant l'âge de vingt ans, puis a renoncé à la poésie pour voyager et commercer en Afrique orientale. Il est mort à Marseille en 1891.",
+      "source": "Wikipédia (fr) — « Le Dormeur du val »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-05-12",
+      "categorie": "litterature",
+      "niveau": 5,
+      "question": "Combien de syllabes, ou plus exactement de mores, compte traditionnellement un haïku japonais ?",
+      "reponse": "17",
+      "variantes": [
+        "dix-sept"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 17,
+        "tolerance": 0
+      },
+      "explication": "Le haïku se compose de trois segments de cinq, sept et cinq mores, l'unité de son de la langue japonaise, et contient en principe un mot de saison, le kigo. Matsuo Bashō en a fait un art majeur au XVIIe siècle ; son poème de la vieille mare où plonge une grenouille est le plus célèbre. Le mot « haïku » lui-même n'a été popularisé qu'à la fin du XIXe siècle par Masaoka Shiki.",
+      "source": "Wikipédia (fr) — « Haïku »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-06-9",
+      "categorie": "litterature",
+      "niveau": 6,
+      "question": "Quel dramaturge norvégien a écrit « Une maison de poupée » (1879), où Nora quitte son mari et ses enfants ?",
+      "reponse": "Henrik Ibsen",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "August Strindberg",
+          "Bjørnstjerne Bjørnson",
+          "Knut Hamsun",
+          "Anton Tchekhov"
+        ]
+      },
+      "explication": "La pièce s'achève sur une porte qui claque : Nora, traitée en enfant par son mari Torvald, part pour devenir un être humain à part entière. Ce dénouement fit scandale, au point qu'Ibsen dut écrire une fin de rechange pour une création allemande, où Nora renonce à partir à cause de ses enfants. Il est aussi l'auteur de « Peer Gynt », mis en musique par Edvard Grieg.",
+      "source": "Wikipédia (fr) — « Une maison de poupée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-06-10",
+      "categorie": "litterature",
+      "niveau": 6,
+      "question": "Quel dramaturge russe a écrit « La Cerisaie », créée en 1904 au Théâtre d'art de Moscou ?",
+      "reponse": "Anton Tchekhov",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Léon Tolstoï",
+          "Maxime Gorki",
+          "Nicolas Gogol",
+          "Ivan Tourgueniev",
+          "Constantin Stanislavski"
+        ]
+      },
+      "explication": "Dernière pièce de son auteur, mort de la tuberculose quelques mois après la création, elle montre une famille aristocratique ruinée dont le domaine est racheté par Lopakhine, fils d'anciens serfs ; on entend à la fin les coups de hache dans les cerisiers. Médecin de formation, Tchekhov fut aussi un maître de la nouvelle. Il tenait la pièce pour une comédie, au désaccord de Stanislavski.",
+      "source": "Wikipédia (fr) — « La Cerisaie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-06-11",
+      "categorie": "litterature",
+      "niveau": 6,
+      "question": "Quelle romancière anglaise a écrit « Mrs Dalloway » (1925), qui se déroule en une seule journée de juin à Londres ?",
+      "reponse": "Virginia Woolf",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jane Austen",
+          "Katherine Mansfield",
+          "Vita Sackville-West",
+          "Daphne du Maurier"
+        ]
+      },
+      "explication": "Woolf y suit, au fil de leurs pensées, Clarissa Dalloway qui prépare une réception et Septimus Smith, ancien soldat traumatisé par la guerre. Figure du groupe de Bloomsbury, elle fonde avec son mari Leonard la maison d'édition Hogarth Press. Dans « Une chambre à soi » (1929), elle affirme qu'une femme doit disposer d'argent et d'une pièce à elle pour écrire de la fiction.",
+      "source": "Wikipédia (fr) — « Mrs Dalloway »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-06-12",
+      "categorie": "litterature",
+      "niveau": 6,
+      "question": "Quel poète latin, exilé par l'empereur Auguste au bord de la mer Noire, a écrit « Les Métamorphoses » ?",
+      "reponse": "Ovide",
+      "variantes": [
+        "Publius Ovidius Naso"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Virgile",
+          "Horace",
+          "Catulle",
+          "Lucrèce",
+          "Sénèque"
+        ]
+      },
+      "explication": "Ce long poème en quinze livres rassemble quelque deux cent cinquante récits mythologiques de transformations, de Narcisse changé en fleur à Daphné devenue laurier ; il a nourri des siècles de peinture et de littérature. En l'an 8, Auguste relègue le poète à Tomes, l'actuelle Constanța en Roumanie, pour une raison restée mystérieuse. Il y meurt sans avoir obtenu son retour.",
+      "source": "Wikipédia (fr) — « Les Métamorphoses (Ovide) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-07-9",
+      "categorie": "litterature",
+      "niveau": 7,
+      "question": "Quel dramaturge italien, prix Nobel de littérature en 1934, a écrit « Six personnages en quête d'auteur » ?",
+      "reponse": "Luigi Pirandello",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Dario Fo",
+          "Carlo Goldoni",
+          "Gabriele D'Annunzio",
+          "Italo Svevo",
+          "Alberto Moravia"
+        ]
+      },
+      "explication": "Créée à Rome en 1921 sous les huées d'une partie du public, la pièce montre une troupe en pleine répétition, interrompue par six personnages abandonnés par leur auteur qui exigent qu'on joue leur drame. Ce théâtre dans le théâtre, qui brouille la frontière entre illusion et réalité, a profondément marqué la scène du XXe siècle. Pirandello est aussi l'auteur du roman « Feu Mathias Pascal ».",
+      "source": "Wikipédia (fr) — « Six personnages en quête d'auteur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-07-10",
+      "categorie": "litterature",
+      "niveau": 7,
+      "question": "Quel poète chilien, prix Nobel de littérature en 1971, a écrit le « Chant général » ?",
+      "reponse": "Pablo Neruda",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Gabriela Mistral",
+          "Octavio Paz",
+          "Vicente Huidobro",
+          "Jorge Luis Borges",
+          "Salvador Allende"
+        ]
+      },
+      "explication": "Né Ricardo Eliécer Neftalí Reyes Basoalto, il emprunte son pseudonyme à l'écrivain tchèque Jan Neruda. Publié en 1950, le « Chant général » est une vaste fresque de l'histoire de l'Amérique latine. Diplomate, sénateur communiste, proche de Salvador Allende, il meurt à Santiago douze jours après le coup d'État du général Pinochet, en septembre 1973.",
+      "source": "Wikipédia (fr) — « Pablo Neruda »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-07-11",
+      "categorie": "litterature",
+      "niveau": 7,
+      "question": "Quelle romancière américaine, autrice de « Beloved », a reçu le prix Nobel de littérature en 1993 ?",
+      "reponse": "Toni Morrison",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Maya Angelou",
+          "Alice Walker",
+          "Zora Neale Hurston",
+          "Harper Lee",
+          "Joyce Carol Oates"
+        ]
+      },
+      "explication": "« Beloved », prix Pulitzer 1988, s'inspire de l'histoire vraie de Margaret Garner, esclave en fuite qui tua sa fille plutôt que de la voir reprise. Avant de devenir romancière à part entière, Toni Morrison fut éditrice chez Random House, où elle publia de nombreux auteurs afro-américains. Elle est la première femme afro-américaine distinguée par le Nobel de littérature.",
+      "source": "Wikipédia (fr) — « Toni Morrison »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-07-12",
+      "categorie": "litterature",
+      "niveau": 7,
+      "question": "Quel écrivain a fait scandale en 1896 avec « Ubu roi », pièce qui s'ouvre sur le mot « Merdre » ?",
+      "reponse": "Alfred Jarry",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Guillaume Apollinaire",
+          "Eugène Ionesco",
+          "Antonin Artaud",
+          "Raymond Roussel",
+          "Tristan Tzara"
+        ]
+      },
+      "explication": "La pièce est née d'une farce que Jarry et ses camarades du lycée de Rennes avaient écrite pour railler leur professeur de physique, M. Hébert. Sa création au Théâtre de l'Œuvre, le 10 décembre 1896, déclenche un chahut mémorable. Jarry a aussi inventé la « pataphysique », science des solutions imaginaires, dont se réclame le Collège de 'Pataphysique, berceau de l'Oulipo.",
+      "source": "Wikipédia (fr) — « Ubu roi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-08-9",
+      "categorie": "litterature",
+      "niveau": 8,
+      "question": "Quel romancier égyptien, auteur de la « Trilogie du Caire », a reçu le prix Nobel de littérature en 1988 ?",
+      "reponse": "Naguib Mahfouz",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Taha Hussein",
+          "Alaa el-Aswany",
+          "Tawfiq al-Hakim",
+          "Albert Cossery",
+          "Khalil Gibran"
+        ]
+      },
+      "explication": "Premier écrivain de langue arabe couronné par le Nobel, Mahfouz suit dans sa trilogie, parue en 1956 et 1957, trois générations d'une famille cairote entre 1917 et 1944. Fonctionnaire presque toute sa vie, il écrivait selon des horaires réguliers. En 1994, il survit à une agression au couteau par un islamiste, liée à son roman « Les Fils de la médina », qui lui laisse la main droite affaiblie.",
+      "source": "Wikipédia (fr) — « Naguib Mahfouz »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-08-10",
+      "categorie": "litterature",
+      "niveau": 8,
+      "question": "Quel écrivain né à Port-au-Prince est devenu en 2013 le premier Haïtien et le premier Québécois élu à l'Académie française ?",
+      "reponse": "Dany Laferrière",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jacques Roumain",
+          "Lyonel Trouillot",
+          "Frankétienne",
+          "Aimé Césaire",
+          "Amin Maalouf"
+        ]
+      },
+      "explication": "Journaliste contraint de quitter Haïti sous la dictature de Jean-Claude Duvalier, il s'installe à Montréal en 1976. Son premier roman, « Comment faire l'amour avec un nègre sans se fatiguer » (1985), le fait connaître par son titre provocateur. « L'Énigme du retour » obtient le prix Médicis en 2009. Il est reçu sous la Coupole en 2015, au fauteuil numéro 2.",
+      "source": "Wikipédia (fr) — « Dany Laferrière »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-08-11",
+      "categorie": "litterature",
+      "niveau": 8,
+      "question": "Quel poète a écrit le sonnet « El Desdichado », qui commence par « Je suis le Ténébreux, – le Veuf, – l'Inconsolé » ?",
+      "reponse": "Gérard de Nerval",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nom": "Nerval",
+        "pieges": [
+          "Alfred de Musset",
+          "Alfred de Vigny",
+          "Charles Baudelaire",
+          "Théophile Gautier",
+          "Alphonse de Lamartine"
+        ]
+      },
+      "explication": "Le sonnet ouvre « Les Chimères », publiées en 1854 à la suite des « Filles du feu ». Né Gérard Labrunie, Nerval a traduit le premier « Faust » de Goethe dès sa jeunesse et a traversé plusieurs crises de folie, qu'il transfigure dans « Aurélia ». On le retrouve pendu, en janvier 1855, rue de la Vieille-Lanterne, à Paris.",
+      "anecdote": "Il promenait, dit-on, un homard au bout d'un ruban bleu dans les jardins du Palais-Royal.",
+      "source": "Wikipédia (fr) — « Gérard de Nerval »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-08-12",
+      "categorie": "litterature",
+      "niveau": 8,
+      "question": "Quel poète russe a écrit le roman en vers « Eugène Onéguine » ?",
+      "reponse": "Alexandre Pouchkine",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Mikhaïl Lermontov",
+          "Nicolas Gogol",
+          "Léon Tolstoï",
+          "Ivan Tourgueniev",
+          "Fiodor Dostoïevski"
+        ]
+      },
+      "explication": "Composé de 1823 à 1831, le roman suit un dandy blasé qui repousse l'amour de la jeune Tatiana, puis la retrouve, trop tard, mariée à un prince. Tchaïkovski en a tiré un opéra en 1879. Tenu pour le fondateur de la littérature russe moderne, Pouchkine meurt en 1837 des suites d'un duel avec Georges d'Anthès, qui courtisait son épouse.",
+      "anecdote": "Dans le roman, Onéguine tue en duel son ami le poète Lenski, une scène qui semble annoncer la fin de son auteur.",
+      "source": "Wikipédia (fr) — « Eugène Onéguine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-09-9",
+      "categorie": "litterature",
+      "niveau": 9,
+      "question": "Quel dramaturge nigérian fut, en 1986, le premier écrivain d'Afrique subsaharienne couronné par le prix Nobel de littérature ?",
+      "reponse": "Wole Soyinka",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Chinua Achebe",
+          "Ngũgĩ wa Thiong'o",
+          "Ben Okri",
+          "Nadine Gordimer",
+          "Naguib Mahfouz"
+        ]
+      },
+      "explication": "Dramaturge, poète et romancier yoruba, il étudie et travaille pour le théâtre en Angleterre avant de rentrer au Nigeria au moment de l'indépendance, en 1960. Pendant la guerre du Biafra, il est emprisonné près de deux ans, en grande partie à l'isolement, expérience racontée dans « Cet homme est mort ». Opposant résolu aux dictatures militaires, il a dû s'exiler à plusieurs reprises.",
+      "source": "Wikipédia (fr) — « Wole Soyinka »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-09-10",
+      "categorie": "litterature",
+      "niveau": 9,
+      "question": "Quel poète chinois de la dynastie Tang, surnommé « l'Immortel banni », se serait noyé en voulant étreindre le reflet de la lune ?",
+      "reponse": "Li Bai",
+      "variantes": [
+        "Li Po",
+        "Li Bo",
+        "Li Taibai"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Du Fu",
+          "Wang Wei",
+          "Bai Juyi",
+          "Confucius"
+        ]
+      },
+      "explication": "Né en 701 et mort en 762, il forme avec son ami Du Fu le couple le plus célèbre de l'âge d'or de la poésie Tang. Il chante le vin, l'amitié, la nature et la lune, comme dans « Pensée d'une nuit calme », appris par cœur par des générations d'écoliers chinois. Sa mort par noyade, après une nuit d'ivresse en barque, relève de la légende.",
+      "source": "Wikipédia (fr) — « Li Bai »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-09-11",
+      "categorie": "litterature",
+      "niveau": 9,
+      "question": "Quel écrivain a remporté le prix Goncourt 1919, au détriment des « Croix de bois » de Roland Dorgelès ?",
+      "reponse": "Marcel Proust",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Roland Dorgelès",
+          "Henri Barbusse",
+          "Georges Duhamel",
+          "Anatole France",
+          "André Gide"
+        ]
+      },
+      "explication": "Le jury couronne « À l'ombre des jeunes filles en fleurs », deuxième volume d'« À la recherche du temps perdu », par six voix contre quatre. Le choix d'un auteur de 48 ans réputé mondain, plutôt que d'un ancien combattant racontant la Grande Guerre, suscita une vive polémique. Le premier tome, « Du côté de chez Swann », avait été publié à compte d'auteur en 1913.",
+      "anecdote": "L'éditeur de Dorgelès fit ceinturer « Les Croix de bois » d'un bandeau « Prix Goncourt », complété en petits caractères par « 4 voix sur 10 ».",
+      "source": "Wikipédia (fr) — « À l'ombre des jeunes filles en fleurs »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-09-12",
+      "categorie": "litterature",
+      "niveau": 9,
+      "question": "Quelle poétesse lyonnaise du XVIe siècle, surnommée « la Belle Cordière », a publié vingt-quatre sonnets amoureux ?",
+      "reponse": "Louise Labé",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pernette du Guillet",
+          "Marguerite de Navarre",
+          "Christine de Pizan",
+          "Marie de France",
+          "Maurice Scève"
+        ]
+      },
+      "explication": "Fille et épouse d'artisans cordiers, d'où son surnom, elle publie ses « Œuvres » en 1555 à Lyon, alors grand foyer de l'imprimerie et de la poésie de la Renaissance. Le recueil s'ouvre sur une épître dédicatoire où elle exhorte les femmes à s'élever par l'étude et l'écriture. Son sonnet « Je vis, je meurs : je me brûle et me noie » est resté célèbre.",
+      "source": "Wikipédia (fr) — « Louise Labé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-10-9",
+      "categorie": "litterature",
+      "niveau": 10,
+      "question": "Quel roman de Malcolm Lowry, paru en 1947, suit la dernière journée d'un consul britannique alcoolique au Mexique, le jour des Morts ?",
+      "reponse": "Au-dessous du volcan",
+      "variantes": [
+        "Under the Volcano",
+        "Sous le volcan"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lumière d'août",
+          "Le Feu follet",
+          "Ultramarine",
+          "La Montagne magique"
+        ]
+      },
+      "explication": "Le récit se déroule le 2 novembre 1938 à Quauhnahuac, nom transparent de Cuernavaca, au pied des volcans Popocatépetl et Iztaccíhuatl. Geoffrey Firmin y boit jusqu'à sa perte tandis que son ex-femme Yvonne tente de le sauver. Lowry, lui-même alcoolique, a réécrit le livre pendant près de dix ans, en grande partie dans une cabane de la côte canadienne.",
+      "source": "Wikipédia (fr) — « Au-dessous du volcan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-10-10",
+      "categorie": "litterature",
+      "niveau": 10,
+      "question": "Quel est le véritable nom du poète et diplomate Saint-John Perse, prix Nobel de littérature en 1960 ?",
+      "reponse": "Alexis Leger",
+      "variantes": [
+        "Alexis Léger",
+        "Alexis Saint-Leger Leger"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Paul Claudel",
+          "Paul Morand",
+          "Jean Giraudoux",
+          "Paul Valéry",
+          "Victor Segalen"
+        ]
+      },
+      "explication": "Né en 1887 en Guadeloupe, il mène une carrière de diplomate jusqu'au poste de secrétaire général du Quai d'Orsay, qu'il quitte en 1940. Déchu de la nationalité française par le régime de Vichy, il s'exile aux États-Unis. Son œuvre, d'« Éloges » à « Anabase » et « Amers », se distingue par d'amples versets et un vocabulaire rare, nourri de géographie et de mer.",
+      "source": "Wikipédia (fr) — « Saint-John Perse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-10-11",
+      "categorie": "litterature",
+      "niveau": 10,
+      "question": "Quelle épopée nationale finlandaise a été compilée au XIXe siècle par Elias Lönnrot à partir de chants populaires ?",
+      "reponse": "Kalevala",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Kanteletar",
+          "Edda",
+          "Nibelungen",
+          "Beowulf",
+          "Kalevipoeg"
+        ]
+      },
+      "explication": "Médecin de campagne, Lönnrot a recueilli des milliers de vers chantés, notamment en Carélie, puis les a assemblés en un récit suivi, publié en 1835 et augmenté en 1849. On y suit le vieux sage Väinämöinen et la forge du Sampo, objet magique de prospérité. L'œuvre a joué un rôle majeur dans l'éveil national de la Finlande, alors grand-duché de l'Empire russe.",
+      "anecdote": "Tolkien s'en est inspiré : le destin tragique de Kullervo a nourri l'histoire de Túrin dans son légendaire.",
+      "source": "Wikipédia (fr) — « Kalevala »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "lit-10-12",
+      "categorie": "litterature",
+      "niveau": 10,
+      "question": "Quel poète turc, longtemps emprisonné pour ses idées communistes, est mort en exil à Moscou en 1963 ?",
+      "reponse": "Nazım Hikmet",
+      "variantes": [
+        "Nazim Hikmet",
+        "Nazım Hikmet Ran"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Orhan Pamuk",
+          "Yaşar Kemal",
+          "Yunus Emre",
+          "Orhan Veli"
+        ]
+      },
+      "explication": "Né en 1902 à Salonique, alors ottomane, Hikmet introduit le vers libre dans la poésie turque. Condamné en 1938, il passe plus de douze ans en prison, où il écrit notamment « Paysages humains de mon pays », vaste fresque de la Turquie de son temps. Libéré en 1950 après une campagne internationale, il fuit son pays, qui lui retire sa nationalité ; elle ne lui est rendue qu'en 2009.",
+      "source": "Wikipédia (fr) — « Nazım Hikmet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

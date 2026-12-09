@@ -58,6 +58,7 @@
       "variantes": [],
       "validation": {
         "type": "personne",
+        "nomSeul": true,
         "pieges": [
           "Jean-Luc Reichmann",
           "Julien Lepers",
@@ -1904,6 +1905,1010 @@
       "source": "Wikipédia (fr) — « 819 lignes »",
       "verification": {
         "statut": "relue",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-01-9",
+      "categorie": "television",
+      "niveau": 1,
+      "question": "Dans quel jeu télévisé de TF1, lancé en 1987, les candidats doivent-ils estimer au plus près le prix de produits de consommation ?",
+      "reponse": "Le Juste Prix",
+      "variantes": [
+        "Juste Prix",
+        "The Price Is Right"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "La Roue de la fortune",
+          "Le Bigdil",
+          "Les Douze Coups de midi",
+          "Le Millionnaire"
+        ]
+      },
+      "explication": "Le jeu adapte l'américain « The Price Is Right », lancé en 1956 sur la chaîne NBC. Sur TF1, il a notamment été présenté par Philippe Risoli dans les années 1990, puis relancé par Vincent Lagaf' en 2009. Les candidats annoncent des prix, l'animateur les guide par des « plus » ou des « moins », et le meilleur d'entre eux tente de remporter en finale une vitrine remplie de lots.",
+      "anecdote": "Aux États-Unis, l'animateur Bob Barker a présenté le jeu pendant trente-cinq ans, de 1972 à 2007.",
+      "source": "Wikipédia (fr) — « Le Juste Prix »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-01-10",
+      "categorie": "television",
+      "niveau": 1,
+      "question": "Quel concours culinaire de M6, lancé en 2010, oppose des cuisiniers professionnels sous l'œil de grands chefs ?",
+      "reponse": "Top Chef",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "MasterChef",
+          "Un dîner presque parfait",
+          "Le Meilleur Pâtissier",
+          "Cauchemar en cuisine"
+        ]
+      },
+      "explication": "L'émission adapte un programme américain lancé en 2006 sur la chaîne Bravo. Présentée en France par Stéphane Rotenberg, elle se distingue de « MasterChef », réservé aux cuisiniers amateurs : ses candidats exercent déjà le métier. Jugés par des chefs étoilés, ils enchaînent des épreuves techniques et créatives, souvent chronométrées. Plusieurs participants y ont gagné une notoriété qui les a aidés à ouvrir leur propre restaurant.",
+      "source": "Wikipédia (fr) — « Top Chef (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-01-11",
+      "categorie": "television",
+      "niveau": 1,
+      "question": "Dans quel jeu télévisé fait-on tourner une grande roue avant de proposer des lettres pour reconstituer une expression cachée ?",
+      "reponse": "La Roue de la fortune",
+      "variantes": [
+        "Roue de la fortune",
+        "Wheel of Fortune"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Le Juste Prix",
+          "Motus",
+          "Pyramide",
+          "Le Bigdil"
+        ]
+      },
+      "explication": "Le jeu adapte « Wheel of Fortune », créé en 1975 aux États-Unis par le producteur Merv Griffin. La case sur laquelle s'arrête la roue fixe la somme gagnée pour chaque lettre trouvée, à moins de tomber sur la redoutée « Banqueroute », qui fait tout perdre. Les candidats peuvent aussi acheter des voyelles. La version française démarre sur TF1 en 1987, avant plusieurs relances sur différentes chaînes.",
+      "anecdote": "Aux États-Unis, Vanna White retourne les lettres du tableau depuis 1982.",
+      "source": "Wikipédia (fr) — « La Roue de la fortune »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-01-12",
+      "categorie": "television",
+      "niveau": 1,
+      "question": "Quel animateur présente l'émission « Quotidien », lancée sur TMC en septembre 2016 ?",
+      "reponse": "Yann Barthès",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Cyril Hanouna",
+          "Thierry Ardisson",
+          "Bertrand Chameroy",
+          "Antoine de Caunes"
+        ]
+      },
+      "explication": "Révélé sur Canal+ par « Le Petit Journal », Yann Barthès quitte la chaîne en 2016 avec sa société de production, Bangumi, et rejoint TMC, chaîne du groupe TF1. Diffusé en semaine en début de soirée, « Quotidien » mêle interviews d'invités, reportages et décryptage moqueur de la vie politique et médiatique. Ses montages de petites phrases et de séquences gênantes sont devenus sa marque.",
+      "source": "Wikipédia (fr) — « Yann Barthès »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-02-9",
+      "categorie": "television",
+      "niveau": 2,
+      "question": "Dans quel jeu de France 2, présenté par Thierry Beccaro, fallait-il deviner des mots dont les lettres bien placées s'affichaient en rouge ?",
+      "reponse": "Motus",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Des chiffres et des lettres",
+          "Pyramide",
+          "Slam",
+          "Wordle",
+          "Lingo"
+        ]
+      },
+      "explication": "Lancé en juin 1990 sur Antenne 2, Motus adapte le jeu américain « Lingo ». Chaque mot doit être trouvé en quelques essais : une lettre bien placée apparaît dans un carré rouge, une lettre présente mais mal placée dans un rond jaune. Les équipes tirent ensuite des boules numérotées pour compléter une grille, en redoutant la boule noire. Thierry Beccaro l'a animé jusqu'à son arrêt, en 2019.",
+      "anecdote": "Le jeu en ligne Wordle, devenu un phénomène mondial en 2022, repose sur un principe de couleurs très proche.",
+      "source": "Wikipédia (fr) — « Motus (jeu télévisé) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-02-10",
+      "categorie": "television",
+      "niveau": 2,
+      "question": "Quelle animatrice éliminait les candidats d'un « Vous êtes le maillon faible, au revoir ! » sur TF1, à partir de 2001 ?",
+      "reponse": "Laurence Boccolini",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Anne Robinson",
+          "Évelyne Thomas",
+          "Flavie Flament",
+          "Sophie Davant"
+        ]
+      },
+      "explication": "Le jeu adapte « The Weakest Link », lancé en 2000 sur la BBC avec la très cassante Anne Robinson. Les candidats répondent à des questions en chaîne et doivent « banquer » leurs gains avant qu'une erreur ne remette le compteur à zéro. À la fin de chaque manche, ils votent pour éliminer celui qu'ils jugent le plus faible, sous les commentaires acides de l'animatrice.",
+      "source": "Wikipédia (fr) — « Le Maillon faible »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-02-11",
+      "categorie": "television",
+      "niveau": 2,
+      "question": "Comment appelle-t-on l'écran placé devant la caméra, sur lequel défile le texte lu par le présentateur ?",
+      "reponse": "Prompteur",
+      "variantes": [
+        "Téléprompteur",
+        "Teleprompter",
+        "Autocue"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Oreillette",
+          "Conducteur",
+          "Moniteur",
+          "Retour"
+        ]
+      },
+      "explication": "Un miroir semi-transparent, placé devant l'objectif, reflète le texte vers le présentateur tandis que la caméra filme à travers. Celui-ci peut ainsi lire en regardant les téléspectateurs droit dans les yeux. Le nom vient de la société américaine TelePrompTer, apparue au début des années 1950. Le présentateur reste par ailleurs relié à la régie par une oreillette, qui lui transmet les consignes en direct.",
+      "source": "Wikipédia (fr) — « Prompteur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-02-12",
+      "categorie": "television",
+      "niveau": 2,
+      "question": "Quelle animatrice américaine a présenté de 1986 à 2011 un talk-show quotidien à son nom, l'un des plus suivis des États-Unis ?",
+      "reponse": "Oprah Winfrey",
+      "variantes": [
+        "Oprah"
+      ],
+      "validation": {
+        "type": "personne",
+        "prenomSeul": true,
+        "pieges": [
+          "Ellen DeGeneres",
+          "Whoopi Goldberg",
+          "Martha Stewart"
+        ]
+      },
+      "explication": "Née en 1954 dans une famille pauvre du Mississippi, Oprah Winfrey anime d'abord une émission matinale locale à Chicago, qu'elle transforme en « The Oprah Winfrey Show », diffusé dans tout le pays à partir de 1986. Confidences, invités célèbres et club de lecture font son succès. Sa société de production, Harpo, porte son prénom écrit à l'envers.",
+      "anecdote": "En 2004, elle a offert une voiture neuve à chacun des 276 spectateurs présents sur son plateau.",
+      "source": "Wikipédia (fr) — « Oprah Winfrey »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-03-9",
+      "categorie": "television",
+      "niveau": 3,
+      "question": "Quelle chaîne culturelle franco-allemande, installée à Strasbourg, a commencé à émettre le 30 mai 1992 ?",
+      "reponse": "Arte",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "TV5 Monde",
+          "La Sept",
+          "3sat",
+          "France 5",
+          "Euronews"
+        ]
+      },
+      "explication": "Née d'un traité signé en 1990 entre la France et les Länder allemands, Arte réunit un pôle français, issu de la Sept, et un pôle allemand formé par les chaînes publiques ARD et ZDF. Ses programmes, documentaires, films et soirées thématiques, sont diffusés en français et en allemand. Son nom est l'abréviation d'« Association relative à la télévision européenne ».",
+      "source": "Wikipédia (fr) — « Arte »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-03-10",
+      "categorie": "television",
+      "niveau": 3,
+      "question": "En 2023, quel quotidien régional, édité à Rennes, était le quotidien le plus diffusé de France ?",
+      "reponse": "Ouest-France",
+      "variantes": [
+        "Ouest France"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Le Télégramme",
+          "Sud Ouest",
+          "La Voix du Nord",
+          "Le Parisien",
+          "Le Progrès"
+        ]
+      },
+      "explication": "Le journal paraît pour la première fois le 7 août 1944, à la Libération de Rennes, pour remplacer « L'Ouest-Éclair », interdit pour avoir continué à paraître sous l'Occupation. Il se décline en plusieurs dizaines d'éditions locales couvrant la Bretagne, la Normandie et les Pays de la Loire. Depuis 1990, il appartient à une association à but non lucratif, chargée de garantir son indépendance.",
+      "source": "Wikipédia (fr) — « Ouest-France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-03-11",
+      "categorie": "television",
+      "niveau": 3,
+      "question": "Quelle journaliste a lancé en 2012 sur France 2 le magazine d'enquête « Cash Investigation » ?",
+      "reponse": "Élise Lucet",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Anne-Sophie Lapix",
+          "Marie Drucker",
+          "Claire Chazal",
+          "Mélanie Taravant"
+        ]
+      },
+      "explication": "Ancienne présentatrice du journal de 13 heures de France 2, Élise Lucet s'est fait une spécialité des enquêtes sur les grandes entreprises : évasion fiscale, conditions de travail, lobbying. Sa marque de fabrique consiste à aller interroger elle-même des dirigeants qui refusent de répondre, parfois à la sortie d'une assemblée générale. Le magazine a notamment participé aux révélations des « Panama Papers », en 2016.",
+      "source": "Wikipédia (fr) — « Cash Investigation »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-03-12",
+      "categorie": "television",
+      "niveau": 3,
+      "question": "Quel animateur, surnommé « l'homme en noir », a présenté « Tout le monde en parle » sur France 2 de 1998 à 2006 ?",
+      "reponse": "Thierry Ardisson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Laurent Ruquier",
+          "Marc-Olivier Fogiel",
+          "Christophe Dechavanne",
+          "Michel Denisot"
+        ]
+      },
+      "explication": "Ancien publicitaire, auteur de slogans comme « Lapeyre, y en a pas deux », Thierry Ardisson impose dès les années 1980 un style d'interview provocateur, avec « Bains de minuit » ou « Lunettes noires pour nuits blanches ». Diffusé le samedi soir, « Tout le monde en parle » enchaîne questions crues et invités de tous horizons. Il anime ensuite « Salut les Terriens ! » sur Canal+, puis sur C8.",
+      "source": "Wikipédia (fr) — « Thierry Ardisson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-04-9",
+      "categorie": "television",
+      "niveau": 4,
+      "question": "Quel animateur a créé en 1977 « L'École des fans », où de tout jeunes enfants chantaient devant leur idole ?",
+      "reponse": "Jacques Martin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": false,
+        "pieges": [
+          "Michel Drucker",
+          "Guy Lux",
+          "Philippe Bouvard",
+          "Pascal Sevran"
+        ]
+      },
+      "explication": "Diffusée le dimanche sur Antenne 2, dans les longs programmes de Jacques Martin, l'émission fait chanter des enfants devant la vedette invitée, sous le regard attendri du public et des parents. Auparavant, l'animateur avait lancé en 1975 sur TF1 « Le Petit Rapporteur », hebdomadaire satirique où se sont illustrés Pierre Desproges et Daniel Prévost.",
+      "anecdote": "Il a été l'époux de Cécilia Ciganer-Albéniz, qui épousera ensuite Nicolas Sarkozy.",
+      "source": "Wikipédia (fr) — « L'École des fans »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-04-10",
+      "categorie": "television",
+      "niveau": 4,
+      "question": "Quel journal d'information en ligne, financé par ses seuls abonnés, Edwy Plenel a-t-il cofondé en 2008 ?",
+      "reponse": "Mediapart",
+      "variantes": [
+        "Médiapart"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rue89",
+          "Slate",
+          "Le HuffPost",
+          "Les Jours",
+          "Arrêt sur images"
+        ]
+      },
+      "explication": "Ancien directeur de la rédaction du « Monde », Edwy Plenel lance le site en mars 2008 avec quelques journalistes, en misant sur l'abonnement, sans publicité. Mediapart se fait connaître par ses enquêtes : l'affaire Bettencourt en 2010, puis l'affaire Cahuzac, fin 2012, qui révèle le compte caché à l'étranger du ministre du Budget, contraint à la démission en mars 2013.",
+      "source": "Wikipédia (fr) — « Mediapart »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-04-11",
+      "categorie": "television",
+      "niveau": 4,
+      "question": "Quelle organisation, fondée à Montpellier en 1985, publie chaque année un classement mondial de la liberté de la presse ?",
+      "reponse": "Reporters sans frontières",
+      "variantes": [
+        "RSF",
+        "Reporters Without Borders"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Amnesty International",
+          "Médecins sans frontières",
+          "Human Rights Watch",
+          "Comité pour la protection des journalistes"
+        ]
+      },
+      "explication": "Installée à Paris, l'association défend les journalistes emprisonnés ou menacés et recense les reporters tués à travers le monde. Son classement, publié depuis 2002, évalue chaque pays selon le pluralisme, l'indépendance des médias, le cadre légal et la sécurité des journalistes. En 2024, la Norvège en occupait la première place, une position qu'elle tenait depuis plusieurs années.",
+      "anecdote": "Robert Ménard, l'un de ses fondateurs, l'a dirigée jusqu'en 2008, avant de devenir maire de Béziers en 2014.",
+      "source": "Wikipédia (fr) — « Reporters sans frontières »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-04-12",
+      "categorie": "television",
+      "niveau": 4,
+      "question": "Quelle chaîne française d'information internationale, diffusée en français, en anglais, en arabe et en espagnol, a été lancée en décembre 2006 ?",
+      "reponse": "France 24",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "TV5 Monde",
+          "RFI",
+          "Euronews",
+          "LCI",
+          "France Info"
+        ]
+      },
+      "explication": "Voulue par le président Jacques Chirac pour faire entendre une voix française face à CNN ou à la BBC, la chaîne démarre le 6 décembre 2006. Elle diffuse d'abord en français et en anglais, puis ajoute l'arabe en 2007 et l'espagnol en 2017. Elle appartient à France Médias Monde, aux côtés de Radio France Internationale et de Monte Carlo Doualiya.",
+      "source": "Wikipédia (fr) — « France 24 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-05-9",
+      "categorie": "television",
+      "niveau": 5,
+      "question": "Quel journaliste a créé en 1977 sur RTL l'émission « Les Grosses Têtes », qu'il a animée pendant plus de trente ans ?",
+      "reponse": "Philippe Bouvard",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Laurent Ruquier",
+          "Jacques Martin",
+          "Jean Yanne",
+          "Pierre Bellemare"
+        ]
+      },
+      "explication": "L'émission réunit autour de l'animateur une bande de personnalités chargées de répondre, souvent de travers, à des questions de culture générale, prétexte à calembours et histoires drôles. Elle devient l'un des programmes les plus écoutés de la radio française. Philippe Bouvard l'anime presque sans interruption jusqu'en 2014, avant de passer la main à Laurent Ruquier.",
+      "anecdote": "À la télévision, son « Petit Théâtre de Bouvard », lancé en 1982, a révélé Muriel Robin, Mimie Mathy et Les Inconnus.",
+      "source": "Wikipédia (fr) — « Les Grosses Têtes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-05-10",
+      "categorie": "television",
+      "niveau": 5,
+      "question": "Quelle société, créée en 1985, mesure l'audience de la télévision et de la radio en France ?",
+      "reponse": "Médiamétrie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Médiamat",
+          "Audimat",
+          "Arcom",
+          "Ipsos",
+          "Insee"
+        ]
+      },
+      "explication": "Pour la télévision, Médiamétrie équipe plusieurs milliers de foyers d'un audimètre, le Médiamat, introduit en 1989 : chaque membre de la famille signale sa présence devant l'écran en appuyant sur un bouton qui lui est attribué. Les résultats, publiés chaque matin, fixent le prix des espaces publicitaires et décident souvent du sort des émissions.",
+      "anecdote": "Le mot « audimat », devenu synonyme d'audience, désignait à l'origine un appareil de mesure.",
+      "source": "Wikipédia (fr) — « Médiamétrie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-05-11",
+      "categorie": "television",
+      "niveau": 5,
+      "question": "Quel quotidien, lancé en 1973 avec le soutien de Jean-Paul Sartre, a été dirigé pendant plus de trente ans par Serge July ?",
+      "reponse": "Libération",
+      "variantes": [
+        "Libé"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "L'Humanité",
+          "Le Monde",
+          "Le Matin de Paris",
+          "Combat",
+          "Le Quotidien de Paris"
+        ]
+      },
+      "explication": "Né dans la mouvance de Mai 68, le journal se veut d'abord sans patron ni publicité, et tous ses salariés touchent le même salaire. Sartre en est le premier directeur de la publication. Après une interruption en 1981, il reparaît sous une nouvelle formule, ouverte à la publicité. Ses titres jouant sur les mots, en une, sont devenus sa signature.",
+      "source": "Wikipédia (fr) — « Libération (journal) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-05-12",
+      "categorie": "television",
+      "niveau": 5,
+      "question": "Quel quotidien américain affiche en une, depuis la fin du XIXe siècle, la devise « All the News That's Fit to Print » ?",
+      "reponse": "The New York Times",
+      "variantes": [
+        "New York Times",
+        "NYT"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "The Washington Post",
+          "New York Post",
+          "The Wall Street Journal",
+          "New York Herald"
+        ]
+      },
+      "explication": "Fondé en 1851, le journal est racheté en 1896 par Adolph Ochs, qui adopte cette devise pour se démarquer de la presse à sensation de Joseph Pulitzer et de William Randolph Hearst. Surnommé « la Vieille Dame grise » pour sa mise en page austère, il détient le record des prix Pulitzer remportés par un même journal.",
+      "anecdote": "La place de Times Square, à Manhattan, doit son nom au journal, qui y installe son siège en 1904.",
+      "source": "Wikipédia (fr) — « The New York Times »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-06-9",
+      "categorie": "television",
+      "niveau": 6,
+      "question": "Quelle émission humoristique de NBC, créée en 1975 par Lorne Michaels, a révélé John Belushi, Bill Murray et Eddie Murphy ?",
+      "reponse": "Saturday Night Live",
+      "variantes": [
+        "SNL"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "The Tonight Show",
+          "Late Show",
+          "The Daily Show",
+          "Mad TV"
+        ]
+      },
+      "explication": "Diffusée en direct de New York depuis le 11 octobre 1975, l'émission enchaîne sketches, parodies d'actualité et prestations musicales, avec chaque semaine un invité vedette. Sa troupe a formé des générations de comiques américains, et ses imitations de présidents, de Gerald Ford à Donald Trump, ont souvent marqué la vie politique. Les Blues Brothers sont nés dans ses sketches.",
+      "source": "Wikipédia (fr) — « Saturday Night Live »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-06-10",
+      "categorie": "television",
+      "niveau": 6,
+      "question": "Quel surnom portait la grenouille qui caricaturait François Mitterrand dans « Le Bébête Show », sur TF1 ?",
+      "reponse": "Kermitterrand",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Kermit",
+          "Tonton",
+          "Dieu",
+          "Mitterrandouille"
+        ]
+      },
+      "explication": "Lancé en 1982 à l'initiative de Stéphane Collaro, avec Jean Amadou et Jean Roucas, le Bébête Show transforme les responsables politiques en marionnettes d'animaux, inspirées du « Muppet Show ». Le président y devient une grenouille, clin d'œil à Kermit. Longtemps très populaire, l'émission subit à partir de 1988 la concurrence des marionnettes de Canal+ et s'arrête en 1995.",
+      "source": "Wikipédia (fr) — « Le Bébête Show »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-06-11",
+      "categorie": "television",
+      "niveau": 6,
+      "question": "Sous quel nom l'hebdomadaire « L'Obs » a-t-il paru de sa fondation, en 1964, jusqu'en 2014 ?",
+      "reponse": "Le Nouvel Observateur",
+      "variantes": [
+        "Nouvel Observateur",
+        "Le Nouvel Obs",
+        "Nouvel Obs"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "France Observateur",
+          "L'Express",
+          "Le Point",
+          "L'Observateur"
+        ]
+      },
+      "explication": "Fondé en novembre 1964 par le journaliste Jean Daniel et l'industriel Claude Perdriel, il prend la suite de « France Observateur ». Ancré à gauche, il accueille pendant des décennies les grands débats intellectuels et politiques de son camp. Il adopte en octobre 2014 le titre « L'Obs », peu après son rachat par les actionnaires du « Monde ».",
+      "anecdote": "Le 5 avril 1971, il publie le « manifeste des 343 », signé par des femmes déclarant avoir avorté, alors que c'était illégal.",
+      "source": "Wikipédia (fr) — « L'Obs »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-06-12",
+      "categorie": "television",
+      "niveau": 6,
+      "question": "Quel groupe de bâtiment et de travaux publics a pris le contrôle de TF1 lors de sa privatisation, en 1987 ?",
+      "reponse": "Bouygues",
+      "variantes": [
+        "Groupe Bouygues"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vinci",
+          "Eiffage",
+          "Hachette",
+          "Lagardère",
+          "Vivendi"
+        ]
+      },
+      "explication": "Décidée par le gouvernement de Jacques Chirac, la privatisation de la première chaîne française est attribuée en avril 1987 au groupe de Francis Bouygues, préféré à celui de Jean-Luc Lagardère, propriétaire d'Hachette. Fondé en 1952, le groupe de construction n'avait alors aucune expérience de la télévision. TF1 s'impose pourtant comme la chaîne la plus regardée de France.",
+      "source": "Wikipédia (fr) — « TF1 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-07-9",
+      "categorie": "television",
+      "niveau": 7,
+      "question": "Quel présentateur a ouvert le journal télévisé de TF1 du 18 février 1976 par la phrase « La France a peur » ?",
+      "reponse": "Roger Gicquel",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Yves Mourousi",
+          "Patrick Poivre d'Arvor",
+          "Léon Zitrone",
+          "Christine Ockrent"
+        ]
+      },
+      "explication": "Ce soir-là, Roger Gicquel évoque l'enlèvement et le meurtre d'un enfant, Philippe Bertrand, à Troyes, dont Patrick Henry vient d'être accusé. La phrase, souvent citée seule, était suivie d'une mise en garde contre la tentation de la vengeance. Défendu en 1977 par Robert Badinter, l'accusé échappe à la peine de mort, un procès qui pèse dans le débat sur son abolition.",
+      "source": "Wikipédia (fr) — « Roger Gicquel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-07-10",
+      "categorie": "television",
+      "niveau": 7,
+      "question": "Quelle station de Radio France, lancée à Paris en 1971, doit son nom à l'abréviation de « France Inter Paris » ?",
+      "reponse": "FIP",
+      "variantes": [
+        "Fip"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "France Info",
+          "France Inter",
+          "Mouv'",
+          "France Musique",
+          "RFI"
+        ]
+      },
+      "explication": "Conçue par Jean Garretto et Pierre Codou, la station s'adresse d'abord aux automobilistes parisiens : de la musique sans interruption, entrecoupée de brèves informations sur la circulation lues par des voix féminines au ton posé. Sa programmation éclectique, qui passe du jazz au classique et aux musiques du monde, lui vaut un public fidèle, et elle est ensuite diffusée dans d'autres villes.",
+      "source": "Wikipédia (fr) — « FIP (radio) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-07-11",
+      "categorie": "television",
+      "niveau": 7,
+      "question": "Quel quotidien a été fondé à Madrid en mai 1976, quelques mois après la mort de Franco ?",
+      "reponse": "El País",
+      "variantes": [
+        "El Pais",
+        "Pais"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "El Mundo",
+          "ABC",
+          "La Vanguardia",
+          "Marca",
+          "El Periódico"
+        ]
+      },
+      "explication": "Lancé le 4 mai 1976 par le groupe de l'éditeur Jesús de Polanco, avec Juan Luis Cebrián comme directeur, le journal accompagne la transition démocratique espagnole. Le 23 février 1981, pendant la tentative de coup d'État au Congrès des députés, il publie dans la nuit une édition spéciale titrée « El País, avec la Constitution ». Il devient ensuite l'un des quotidiens les plus lus d'Espagne.",
+      "source": "Wikipédia (fr) — « El País »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-07-12",
+      "categorie": "television",
+      "niveau": 7,
+      "question": "Quelle journaliste philippine, cofondatrice du site d'information Rappler, a reçu le prix Nobel de la paix en 2021 ?",
+      "reponse": "Maria Ressa",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Leila de Lima",
+          "Corazon Aquino",
+          "Christiane Amanpour",
+          "Malala Yousafzai"
+        ]
+      },
+      "explication": "Ancienne responsable du bureau de CNN à Manille puis à Jakarta, Maria Ressa cofonde Rappler en 2012. Le site enquête notamment sur la meurtrière guerre contre la drogue du président Rodrigo Duterte, ce qui vaut à la journaliste de nombreuses poursuites judiciaires. Elle partage le prix avec le Russe Dmitri Mouratov, rédacteur en chef de « Novaïa Gazeta », pour leur défense de la liberté d'expression.",
+      "source": "Wikipédia (fr) — « Maria Ressa »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-08-9",
+      "categorie": "television",
+      "niveau": 8,
+      "question": "Quel PDG de TF1 a affirmé en 2004 que son métier consistait à vendre à Coca-Cola du « temps de cerveau humain disponible » ?",
+      "reponse": "Patrick Le Lay",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nom": "Le Lay",
+        "pieges": [
+          "Nonce Paolini",
+          "Francis Bouygues",
+          "Martin Bouygues",
+          "Étienne Mougeotte"
+        ]
+      },
+      "explication": "La phrase figure dans un livre d'entretiens avec des dirigeants d'entreprise paru en 2004. Patrick Le Lay y explique que les programmes servent à rendre le cerveau du téléspectateur « disponible » entre deux messages publicitaires. Sa franchise provoque un tollé, et l'expression devient un symbole de la critique de la télévision commerciale. Il a dirigé la chaîne de 1988 à 2008.",
+      "source": "Wikipédia (fr) — « Patrick Le Lay »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-08-10",
+      "categorie": "television",
+      "niveau": 8,
+      "question": "Quelle ville normande décerne depuis 1994 un prix international aux correspondants de guerre ?",
+      "reponse": "Bayeux",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Caen",
+          "Cherbourg",
+          "Rouen",
+          "Perpignan",
+          "Deauville"
+        ]
+      },
+      "explication": "Créé pour le cinquantième anniversaire du Débarquement, le prix rend hommage à la première ville de France métropolitaine libérée, le 7 juin 1944. Chaque automne, des reporters de presse écrite, de radio, de télévision et des photographes y sont récompensés pour leur couverture de conflits. La ville abrite aussi un Mémorial des reporters, où sont gravés les noms de journalistes tués depuis 1944.",
+      "source": "Wikipédia (fr) — « Bayeux »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-08-11",
+      "categorie": "television",
+      "niveau": 8,
+      "question": "Quel analyste militaire a transmis en 1971 au « New York Times » les documents secrets surnommés « Pentagon Papers » ?",
+      "reponse": "Daniel Ellsberg",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Edward Snowden",
+          "Mark Felt",
+          "Chelsea Manning",
+          "Julian Assange"
+        ]
+      },
+      "explication": "Employé de la Rand Corporation, Daniel Ellsberg photocopie une étude secrète montrant que plusieurs gouvernements américains ont menti sur la guerre du Viêt Nam. Le journal commence à publier les documents en juin 1971 ; l'administration Nixon tente de l'en empêcher, mais la Cour suprême autorise la publication. Les poursuites engagées contre Ellsberg sont abandonnées en 1973.",
+      "anecdote": "Des agents de la Maison-Blanche avaient cambriolé le cabinet de son psychiatre ; ces « plombiers » ont ensuite participé au Watergate.",
+      "source": "Wikipédia (fr) — « Daniel Ellsberg »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-08-12",
+      "categorie": "television",
+      "niveau": 8,
+      "question": "Quel journaliste américain, auteur de « Las Vegas Parano », est considéré comme l'inventeur du journalisme « gonzo » ?",
+      "reponse": "Hunter S. Thompson",
+      "variantes": [
+        "Hunter Thompson",
+        "Hunter Stockton Thompson"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Tom Wolfe",
+          "Truman Capote",
+          "Norman Mailer",
+          "Jack Kerouac"
+        ]
+      },
+      "explication": "Plutôt que de raconter les faits avec distance, le journalisme gonzo place l'auteur au cœur du récit, avec ses excès et une subjectivité assumée. Thompson en donne l'exemple en 1970 avec un article sur le Derby du Kentucky, puis avec « Las Vegas Parano », publié en 1971 dans le magazine « Rolling Stone ». Terry Gilliam l'a adapté au cinéma en 1998, avec Johnny Depp.",
+      "anecdote": "Selon ses volontés, ses cendres ont été tirées par un canon lors de ses funérailles, en 2005.",
+      "source": "Wikipédia (fr) — « Hunter S. Thompson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-09-9",
+      "categorie": "television",
+      "niveau": 9,
+      "question": "Quel journaliste américain a révélé en novembre 1969 le massacre de civils commis par des soldats américains à My Lai, au Viêt Nam ?",
+      "reponse": "Seymour Hersh",
+      "variantes": [
+        "Sy Hersh"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Bob Woodward",
+          "David Halberstam",
+          "Neil Sheehan",
+          "Daniel Ellsberg"
+        ]
+      },
+      "explication": "Le massacre, commis en mars 1968, avait été dissimulé par l'armée. Journaliste indépendant, Seymour Hersh retrouve la trace du lieutenant William Calley, poursuivi en secret, et diffuse son enquête par l'intermédiaire d'une petite agence de presse. Il reçoit le prix Pulitzer en 1970. En 2004, il révèle dans le « New Yorker » les sévices infligés à des détenus de la prison irakienne d'Abou Ghraib.",
+      "source": "Wikipédia (fr) — « Seymour Hersh »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-09-10",
+      "categorie": "television",
+      "niveau": 9,
+      "question": "Comment s'appelle le diffuseur public de télévision indien, dont le nom signifie « vision lointaine » en hindi ?",
+      "reponse": "Doordarshan",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "All India Radio",
+          "Prasar Bharati",
+          "Zee TV",
+          "Star Plus"
+        ]
+      },
+      "explication": "Lancé à titre expérimental à Delhi en 1959, le service de télévision dépend d'abord de la radio publique, All India Radio, avant de devenir une entité distincte en 1976. La couleur et la diffusion nationale arrivent en 1982, pour les Jeux asiatiques organisés à New Delhi. À la fin des années 1980, ses séries tirées du « Ramayana » et du « Mahabharata » rassemblent des audiences gigantesques.",
+      "source": "Wikipédia (fr) — « Doordarshan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-09-11",
+      "categorie": "television",
+      "niveau": 9,
+      "question": "Dans le jargon de la presse, comment appelle-t-on l'encadré qui donne le nom de l'éditeur, du directeur de la publication et de l'équipe d'un journal ?",
+      "reponse": "Ours",
+      "variantes": [
+        "L'ours"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chapeau",
+          "Colophon",
+          "Manchette",
+          "Bandeau",
+          "Cartouche"
+        ]
+      },
+      "explication": "En France, la loi sur la liberté de la presse de 1881 impose de mentionner dans chaque publication le nom du directeur de la publication et celui de l'imprimeur. L'origine du terme reste discutée : au XIXe siècle, les typographes surnommaient « ours » les ouvriers pressiers, chargés des lourdes manœuvres des presses, comme on le lit chez Balzac dans « Illusions perdues ».",
+      "source": "Wiktionnaire — « ours »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-09-12",
+      "categorie": "television",
+      "niveau": 9,
+      "question": "Quel journal télévisé de la chaîne publique allemande ARD, diffusé depuis 1952, est le plus ancien d'Allemagne ?",
+      "reponse": "Tagesschau",
+      "variantes": [
+        "Die Tagesschau"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tagesthemen",
+          "Heute",
+          "Tagesspiegel",
+          "Wochenschau"
+        ]
+      },
+      "explication": "La première édition est diffusée le 26 décembre 1952, alors que l'Allemagne de l'Ouest ne compte encore que très peu de téléviseurs. Son édition de 20 heures, introduite par un gong, devient un rendez-vous immuable. Produite à Hambourg, elle était aussi regardée par de nombreux habitants de la RDA, qui captaient les chaînes de l'Ouest malgré la désapprobation du régime.",
+      "source": "Wikipédia (fr) — « Tagesschau »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-10-9",
+      "categorie": "television",
+      "niveau": 10,
+      "question": "Depuis quel palais du nord de Londres la BBC a-t-elle lancé, en novembre 1936, son service régulier de télévision ?",
+      "reponse": "Alexandra Palace",
+      "variantes": [
+        "Ally Pally"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Crystal Palace",
+          "Broadcasting House",
+          "Buckingham Palace",
+          "Television Centre"
+        ]
+      },
+      "explication": "Inauguré le 2 novembre 1936, le service alterne d'abord deux procédés concurrents, celui de John Logie Baird et celui de Marconi-EMI, avant de retenir le second en février 1937. Le 1er septembre 1939, à l'approche de la guerre, l'antenne est coupée en plein dessin animé de Mickey. Les émissions ne reprennent qu'en juin 1946.",
+      "anecdote": "Le palais, construit au XIXe siècle comme lieu de loisirs populaire, est surnommé « Ally Pally » par les Londoniens.",
+      "source": "Wikipédia (fr) — « Alexandra Palace »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-10-10",
+      "categorie": "television",
+      "niveau": 10,
+      "question": "Dans quelle ville a été adoptée en 1971 la Déclaration des devoirs et des droits des journalistes, texte de référence de la déontologie en Europe ?",
+      "reponse": "Munich",
+      "variantes": [
+        "München"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Strasbourg",
+          "Bruxelles",
+          "Genève",
+          "Bordeaux",
+          "Vienne"
+        ]
+      },
+      "explication": "Adoptée les 24 et 25 novembre 1971 par des syndicats de journalistes des pays de la Communauté européenne, la charte énumère dix devoirs, comme respecter la vérité, ne pas confondre le métier de journaliste avec celui de publicitaire ou garder le secret professionnel, et cinq droits, dont le libre accès aux sources d'information. Elle s'inspire de la charte du Syndicat national des journalistes, rédigée en 1918.",
+      "source": "Wikipédia (fr) — « Charte de Munich »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-10-11",
+      "categorie": "television",
+      "niveau": 10,
+      "question": "Dans quel territoire, alors sous protectorat français, était installé l'émetteur d'Europe 1 lors du lancement de la station, en 1955 ?",
+      "reponse": "Sarre",
+      "variantes": [
+        "Saar",
+        "Sarre (Felsberg)"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Alsace",
+          "Luxembourg",
+          "Monaco",
+          "Andorre",
+          "Rhénanie"
+        ]
+      },
+      "explication": "Le monopole d'État interdisant les radios privées sur le sol français, plusieurs stations émettent depuis l'étranger : ce sont les « radios périphériques », comme Radio Luxembourg ou Radio Monte-Carlo. Europe n° 1 installe son émetteur à Felsberg, en Sarre, tandis que ses studios sont à Paris, rue François-Ier. Elle y lance en 1959 « Salut les copains », émission phare des yéyés.",
+      "anecdote": "La Sarre a rejoint la République fédérale d'Allemagne le 1er janvier 1957, après un référendum.",
+      "source": "Wikipédia (fr) — « Europe 1 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "tel-10-12",
+      "categorie": "television",
+      "niveau": 10,
+      "question": "Quel patron de presse, à la tête du magazine « Actuel », a lancé en 1981 la station parisienne Radio Nova ?",
+      "reponse": "Jean-François Bizot",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pierre Bellanger",
+          "Jean-Paul Baudecroux",
+          "Daniel Filipacchi",
+          "Patrice Van Eersel"
+        ]
+      },
+      "explication": "Héritier d'une famille d'industriels, Jean-François Bizot reprend en 1970 « Actuel », qu'il transforme en vitrine de la contre-culture. Profitant de la libéralisation des ondes, il fonde Radio Nova, qui fait découvrir aux Parisiens le hip-hop, les musiques électroniques et les sons du monde entier, sous le slogan du « grand mix ». Il meurt en 2007.",
+      "source": "Wikipédia (fr) — « Jean-François Bizot »",
+      "verification": {
+        "statut": "a_verifier",
         "note": ""
       }
     }

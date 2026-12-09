@@ -1859,6 +1859,1010 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "inv-01-9",
+      "categorie": "inventions",
+      "niveau": 1,
+      "question": "Quel aéronef, muni d'un grand rotor au-dessus de la cabine, peut décoller à la verticale et rester immobile en l'air ?",
+      "reponse": "Hélicoptère",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Avion",
+          "Autogire",
+          "Drone",
+          "Dirigeable"
+        ]
+      },
+      "explication": "Dès la fin du XVe siècle, Léonard de Vinci dessine une « vis aérienne » censée s'élever en tournant, mais il faut attendre des moteurs assez légers et puissants pour passer à la pratique. En 1939, Igor Sikorsky fait voler aux États-Unis le VS-300, qui fixe la formule la plus répandue : un grand rotor principal et un petit rotor de queue empêchant l'appareil de tourner sur lui-même.",
+      "source": "Wikipédia (fr) — « Hélicoptère »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-01-10",
+      "categorie": "inventions",
+      "niveau": 1,
+      "question": "Quel objet, apparu en Italie à la fin du XIIIe siècle, corrige la vue grâce à deux verres posés sur le nez ?",
+      "reponse": "Lunettes",
+      "variantes": [
+        "Paire de lunettes",
+        "Lunettes de vue",
+        "Besicles",
+        "Bésicles"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lentilles",
+          "Loupe",
+          "Monocle",
+          "Jumelles"
+        ]
+      },
+      "explication": "Les premières lunettes, sans branches, se pinçaient sur le nez ou se tenaient à la main. Elles portaient des verres convexes qui aidaient les presbytes à lire de près, ce qui prolongeait la vie active des moines copistes et des lettrés. Les verres concaves, destinés aux myopes, ne se répandent qu'au XVe siècle, et les branches posées sur les oreilles n'apparaissent qu'au XVIIIe siècle.",
+      "anecdote": "Le mot « besicles » vient de « béryl », pierre transparente autrefois polie pour faire des loupes.",
+      "source": "Wikipédia (fr) — « Lunettes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-01-11",
+      "categorie": "inventions",
+      "niveau": 1,
+      "question": "Quelle machine à clavier, ancêtre de l'ordinateur de bureau, imprimait des lettres sur une feuille grâce à des marteaux frappant un ruban encré ?",
+      "reponse": "Machine à écrire",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Imprimante",
+          "Télex",
+          "Presse",
+          "Ordinateur"
+        ]
+      },
+      "explication": "Le premier modèle vendu avec succès, conçu par l'Américain Christopher Latham Sholes et ses associés, est commercialisé en 1874 par le fabricant d'armes Remington. On lui doit la disposition QWERTY, toujours utilisée sur les claviers anglophones, dont dérive l'AZERTY français. La machine à écrire a ouvert aux femmes de nombreux emplois de bureau, comme dactylographes et secrétaires.",
+      "source": "Wikipédia (fr) — « Machine à écrire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-01-12",
+      "categorie": "inventions",
+      "niveau": 1,
+      "question": "Quelle machine à grandes pales, mise en mouvement par le vent, produit de l'électricité ?",
+      "reponse": "Éolienne",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Moulin à vent",
+          "Hydrolienne",
+          "Turbine",
+          "Ventilateur"
+        ]
+      },
+      "explication": "Les moulins à vent servaient depuis des siècles à moudre le grain ou à pomper l'eau, mais les premières éoliennes produisant de l'électricité apparaissent à la fin du XIXe siècle, en Écosse avec James Blyth, puis aux États-Unis et au Danemark. Les modèles modernes à trois pales peuvent dépasser 200 mètres de haut, et des parcs entiers sont installés en mer, où le vent est plus régulier.",
+      "source": "Wikipédia (fr) — « Éolienne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-02-9",
+      "categorie": "inventions",
+      "niveau": 2,
+      "question": "Quel appareil ménager, dont l'un des premiers modèles à moteur était tiré par des chevaux en 1901, nettoie les sols en avalant la poussière ?",
+      "reponse": "Aspirateur",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Balai",
+          "Serpillière",
+          "Balayeuse",
+          "Souffleur"
+        ]
+      },
+      "explication": "En 1901, l'ingénieur britannique Hubert Cecil Booth fait breveter une énorme machine à moteur, garée devant les maisons, dont les longs tuyaux passaient par les fenêtres pour aspirer la poussière des tapis. Quelques années plus tard, aux États-Unis, un concierge, James Murray Spangler, conçoit un modèle portatif qu'il vend à la famille Hoover, dont le nom est devenu synonyme d'aspirateur en anglais.",
+      "source": "Wikipédia (fr) — « Aspirateur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-02-10",
+      "categorie": "inventions",
+      "niveau": 2,
+      "question": "Quel système de localisation par satellites, conçu par l'armée américaine, guide automobilistes et randonneurs ?",
+      "reponse": "GPS",
+      "variantes": [
+        "Global Positioning System",
+        "Navstar"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Galileo",
+          "Glonass",
+          "Beidou",
+          "Radar"
+        ]
+      },
+      "explication": "Le récepteur calcule sa position en mesurant le temps que mettent à lui parvenir les signaux de plusieurs satellites, chacun équipé d'une horloge atomique. Lancé dans les années 1970 par le département de la Défense des États-Unis, le système devient pleinement opérationnel en 1995. En 2000, la dégradation volontaire de sa précision pour les civils est supprimée, ouvrant la voie aux navigateurs grand public.",
+      "anecdote": "L'Union européenne a développé son propre système de navigation, Galileo, pour ne pas dépendre du GPS américain.",
+      "source": "Wikipédia (fr) — « Global Positioning System »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-02-11",
+      "categorie": "inventions",
+      "niveau": 2,
+      "question": "Quel petit rectangle de papier, apparu au Royaume-Uni en 1840 avec le « Penny Black », prouve qu'on a payé l'envoi d'une lettre ?",
+      "reponse": "Timbre-poste",
+      "variantes": [
+        "Timbre",
+        "Timbre poste"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Enveloppe",
+          "Carte postale",
+          "Tampon",
+          "Cachet"
+        ]
+      },
+      "explication": "Avant le timbre, c'était souvent le destinataire qui payait le port, selon la distance parcourue. Le réformateur britannique Rowland Hill propose un tarif unique, réglé d'avance par l'expéditeur grâce à une vignette adhésive. Le Penny Black, à l'effigie de la reine Victoria, entre en service en mai 1840. La France suit en 1849 avec son premier timbre, à l'effigie de la déesse Cérès.",
+      "source": "Wikipédia (fr) — « Penny Black »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-02-12",
+      "categorie": "inventions",
+      "niveau": 2,
+      "question": "Quel code fait de barres verticales noires et blanches, lu par un scanner aux caisses des magasins, identifie un produit ?",
+      "reponse": "Code-barres",
+      "variantes": [
+        "Code barre",
+        "Code à barres",
+        "Code-barre"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "QR code",
+          "Code Morse",
+          "Puce RFID"
+        ]
+      },
+      "explication": "L'Américain Norman Joseph Woodland en a eu l'idée en traçant dans le sable les points et traits du code Morse, qu'il a étirés en barres. Breveté avec Bernard Silver en 1952, le principe attend l'arrivée des lasers et des ordinateurs. Le premier article scanné en caisse, le 26 juin 1974, dans un supermarché de l'Ohio, est un paquet de chewing-gums.",
+      "source": "Wikipédia (fr) — « Code-barres »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-03-9",
+      "categorie": "inventions",
+      "niveau": 3,
+      "question": "Quel appareil, présenté par Thomas Edison en 1877, est le premier capable d'enregistrer puis de restituer la voix ?",
+      "reponse": "Phonographe",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gramophone",
+          "Téléphone",
+          "Magnétophone",
+          "Phonautographe"
+        ]
+      },
+      "explication": "Le phonographe grave les vibrations du son sur une feuille d'étain enroulée autour d'un cylindre que l'on tourne à la main ; une aiguille relit ensuite le sillon. Edison y aurait enregistré la comptine « Mary Had a Little Lamb ». Dix ans plus tard, Emil Berliner invente le gramophone, qui utilise des disques plats, plus faciles à reproduire en grand nombre que les cylindres.",
+      "source": "Wikipédia (fr) — « Phonographe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-03-10",
+      "categorie": "inventions",
+      "niveau": 3,
+      "question": "Quel instrument, inventé en 1643 par l'Italien Evangelista Torricelli, mesure la pression atmosphérique ?",
+      "reponse": "Baromètre",
+      "variantes": [
+        "Baromètre à mercure"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Thermomètre",
+          "Hygromètre",
+          "Anémomètre",
+          "Manomètre",
+          "Altimètre"
+        ]
+      },
+      "explication": "Torricelli retourne un tube rempli de mercure dans une cuve : le métal ne descend que jusqu'à une hauteur d'environ 76 centimètres, soutenu par le poids de l'air. En 1648, Blaise Pascal fait répéter l'expérience au sommet du puy de Dôme par son beau-frère, Florin Périer, et montre que la colonne baisse avec l'altitude. Le baromètre devient vite un outil de prévision du temps.",
+      "source": "Wikipédia (fr) — « Baromètre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-03-11",
+      "categorie": "inventions",
+      "niveau": 3,
+      "question": "Quel support de stockage magnétique souple, introduit par IBM en 1971, a longtemps servi d'icône au bouton « Enregistrer » ?",
+      "reponse": "Disquette",
+      "variantes": [
+        "Floppy disk",
+        "Floppy"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Disque dur",
+          "CD-ROM",
+          "Clé USB",
+          "Cassette",
+          "Zip"
+        ]
+      },
+      "explication": "La première disquette d'IBM mesurait 8 pouces, soit une vingtaine de centimètres. Elle a été suivie par le format 5,25 pouces, puis par le modèle de 3,5 pouces à coque rigide, popularisé dans les années 1980, qui contenait 1,44 mégaoctet dans sa version la plus courante. Les CD-ROM puis les clés USB l'ont rendue obsolète, mais son dessin a survécu dans les logiciels.",
+      "source": "Wikipédia (fr) — « Disquette »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-03-12",
+      "categorie": "inventions",
+      "niveau": 3,
+      "question": "Quel ouvrage ferroviaire d'une cinquantaine de kilomètres, inauguré en 1994, relie la France et l'Angleterre ?",
+      "reponse": "Tunnel sous la Manche",
+      "variantes": [
+        "Eurotunnel",
+        "Channel Tunnel",
+        "Tunnel de la Manche"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pont de Normandie",
+          "Tunnel du Mont-Blanc",
+          "Viaduc de Millau",
+          "Tunnel du Saint-Gothard"
+        ]
+      },
+      "explication": "Long d'environ 50 kilomètres, dont près de 38 sous la mer, il relie Coquelles, près de Calais, à Folkestone. Il comprend deux tunnels ferroviaires et une galerie de service centrale. Le projet avait été imaginé dès le début du XIXe siècle, mais la méfiance britannique et les coûts l'avaient sans cesse repoussé. Les deux équipes de creusement se sont rejointes sous la mer en décembre 1990.",
+      "source": "Wikipédia (fr) — « Tunnel sous la Manche »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-04-9",
+      "categorie": "inventions",
+      "niveau": 4,
+      "question": "Quel système d'attache à crochets et boucles, inventé par le Suisse George de Mestral, s'inspire des fleurs de bardane ?",
+      "reponse": "Velcro",
+      "variantes": [
+        "Scratch",
+        "Bande auto-agrippante",
+        "Auto-agrippant"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fermeture Éclair",
+          "Bouton-pression",
+          "Zip",
+          "Lacet"
+        ]
+      },
+      "explication": "Au retour d'une promenade avec son chien, vers 1941, George de Mestral observe au microscope les fruits de bardane accrochés à ses vêtements et au pelage de l'animal : ils sont hérissés de minuscules crochets. Il met plusieurs années à reproduire le principe avec du nylon, puis dépose son brevet dans les années 1950. Le nom Velcro combine « velours » et « crochet ».",
+      "source": "Wikipédia (fr) — « Velcro »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-04-10",
+      "categorie": "inventions",
+      "niveau": 4,
+      "question": "Quel équipement automobile l'Américaine Mary Anderson a-t-elle breveté en 1903, après avoir vu un conducteur de tramway gêné par la neige ?",
+      "reponse": "Essuie-glace",
+      "variantes": [
+        "Essuie-glaces",
+        "Essuie glace"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pare-brise",
+          "Dégivreur",
+          "Rétroviseur",
+          "Clignotant"
+        ]
+      },
+      "explication": "Lors d'un séjour à New York, Mary Anderson remarque que les conducteurs de tramway doivent ouvrir leur vitre ou s'arrêter pour dégager la neige. Elle imagine un bras muni d'une lame de caoutchouc, actionné à la main par un levier depuis l'intérieur. Son invention n'intéresse d'abord pas les industriels, puis les essuie-glaces se généralisent avec l'essor de l'automobile, avant d'être motorisés.",
+      "source": "Wikipédia (fr) — « Mary Anderson (inventrice) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-04-11",
+      "categorie": "inventions",
+      "niveau": 4,
+      "question": "Quel équipement de sécurité « à trois points », conçu en 1959 par l'ingénieur Nils Bohlin chez Volvo, s'est imposé dans les voitures du monde entier ?",
+      "reponse": "Ceinture de sécurité",
+      "variantes": [
+        "Ceinture",
+        "Ceinture trois points",
+        "Ceinture de sécurité trois points"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Airbag",
+          "Coussin gonflable",
+          "Appuie-tête",
+          "ABS"
+        ]
+      },
+      "explication": "Les ceintures existantes ne retenaient que le bassin. Nils Bohlin, venu de l'aéronautique, imagine une sangle en V qui maintient à la fois le bassin et le buste, et s'attache d'une seule main. Volvo choisit de laisser son brevet libre d'utilisation par tous les constructeurs, au nom de la sécurité. On estime que cette invention a sauvé un très grand nombre de vies.",
+      "source": "Wikipédia (fr) — « Ceinture de sécurité »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-04-12",
+      "categorie": "inventions",
+      "niveau": 4,
+      "question": "Quel composant électronique, mis au point en 1947 aux laboratoires Bell, a remplacé les encombrants tubes à vide ?",
+      "reponse": "Transistor",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Circuit intégré",
+          "Microprocesseur",
+          "Diode",
+          "Condensateur",
+          "Résistance"
+        ]
+      },
+      "explication": "John Bardeen, Walter Brattain et William Shockley ont reçu pour cette invention le prix Nobel de physique en 1956. Plus petit, plus fiable et moins gourmand en énergie que les tubes, le transistor a permis l'essor des postes de radio portatifs, au point de leur donner son nom, puis des ordinateurs. Un processeur moderne en contient des milliards, gravés sur une puce de silicium.",
+      "source": "Wikipédia (fr) — « Transistor »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-05-9",
+      "categorie": "inventions",
+      "niveau": 5,
+      "question": "Quel confiseur français a mis au point la conservation des aliments dans des récipients hermétiques chauffés, décrite dans un ouvrage de 1810 ?",
+      "reponse": "Nicolas Appert",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Antoine Parmentier",
+          "Louis Pasteur",
+          "Peter Durand",
+          "Charles Tellier"
+        ]
+      },
+      "explication": "Appert enferme les aliments dans des bouteilles en verre bouchées, puis les chauffe au bain-marie. Il ne sait pas pourquoi la méthode fonctionne : Pasteur n'expliquera le rôle des micro-organismes qu'un demi-siècle plus tard. Le gouvernement lui accorde une récompense de 12 000 francs à condition qu'il publie son procédé, qui intéresse particulièrement la marine et l'armée. On parle encore aujourd'hui d'« appertisation ».",
+      "source": "Wikipédia (fr) — « Nicolas Appert »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-05-10",
+      "categorie": "inventions",
+      "niveau": 5,
+      "question": "Quel physicien français a présenté en 1679 un « digesteur », ancêtre de l'autocuiseur, muni d'une soupape de sûreté ?",
+      "reponse": "Denis Papin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Nicolas Appert",
+          "Thomas Newcomen",
+          "James Watt",
+          "Christian Huygens"
+        ]
+      },
+      "explication": "Installé à Londres, Papin montre qu'en enfermant de l'eau dans un récipient étanche, la vapeur fait monter la pression et la température de cuisson, au point de ramollir les os. Pour éviter l'explosion, il ajoute une soupape de sûreté, encore présente sur les autocuiseurs actuels. Il étudie ensuite l'usage de la vapeur pour pousser un piston, une étape importante vers la machine à vapeur.",
+      "source": "Wikipédia (fr) — « Denis Papin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-05-11",
+      "categorie": "inventions",
+      "niveau": 5,
+      "question": "Quel inventeur français a déposé en 1974 le brevet de la carte à puce ?",
+      "reponse": "Roland Moreno",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Michel Ugon",
+          "François Gernelle",
+          "Louis Pouzin"
+        ]
+      },
+      "explication": "Autodidacte et touche-à-tout, Roland Moreno imagine d'abord une bague dotée d'une mémoire électronique, avant que le principe ne s'impose sous forme de carte. L'ingénieur Michel Ugon, chez Bull, y intègre ensuite un microprocesseur. La puce a équipé les télécartes des cabines téléphoniques dans les années 1980, puis les cartes bancaires françaises, avant de se répandre dans le monde entier.",
+      "anecdote": "Roland Moreno a aussi inventé le « Matapof », une machine qui tire à pile ou face.",
+      "source": "Wikipédia (fr) — « Roland Moreno »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-05-12",
+      "categorie": "inventions",
+      "niveau": 5,
+      "question": "Comment appelle-t-on les trains qui flottent au-dessus de leur voie grâce à des aimants, comme celui qui dessert l'aéroport de Shanghai ?",
+      "reponse": "Maglev",
+      "variantes": [
+        "Train à sustentation magnétique",
+        "Train à lévitation magnétique",
+        "Train maglev"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Monorail",
+          "Aérotrain",
+          "Hyperloop",
+          "Shinkansen"
+        ]
+      },
+      "explication": "Sans contact avec la voie, ces trains échappent aux frottements des roues et peuvent atteindre des vitesses très élevées. La ligne de Shanghai, mise en service au début des années 2000 avec une technologie allemande, a atteint 431 km/h en service commercial sur une trentaine de kilomètres. En 2015, un prototype japonais a atteint 603 km/h, record du monde de vitesse sur rail.",
+      "source": "Wikipédia (fr) — « Train à sustentation magnétique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-06-9",
+      "categorie": "inventions",
+      "niveau": 6,
+      "question": "Quel ingénieur écossais a fait à Londres, en janvier 1926, la première démonstration publique de télévision ?",
+      "reponse": "John Logie Baird",
+      "variantes": [
+        "Logie Baird"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Philo Farnsworth",
+          "Vladimir Zworykin",
+          "Guglielmo Marconi",
+          "Alexander Graham Bell"
+        ]
+      },
+      "explication": "Baird utilise une télévision mécanique, fondée sur un disque perforé tournant, dit disque de Nipkow. Devant des membres de la Royal Institution, il transmet des visages reconnaissables, d'une trentaine de lignes seulement. En 1928, il réussit une transmission au-dessus de l'Atlantique. Son système est ensuite supplanté par la télévision entièrement électronique, mise au point notamment par Philo Farnsworth et Vladimir Zworykin.",
+      "source": "Wikipédia (fr) — « John Logie Baird »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-06-10",
+      "categorie": "inventions",
+      "niveau": 6,
+      "question": "Quel vétérinaire écossais, installé à Belfast, a mis au point en 1888 un pneu gonflable pour le tricycle de son fils ?",
+      "reponse": "John Boyd Dunlop",
+      "variantes": [
+        "John Dunlop"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "André Michelin",
+          "Charles Goodyear",
+          "Robert William Thomson",
+          "Édouard Michelin"
+        ]
+      },
+      "explication": "Les roues de l'époque, en bois ou en caoutchouc plein, rendaient les trajets très inconfortables. Dunlop entoure la roue d'un tube de caoutchouc gonflé d'air, ce qui amortit les chocs. Il apprend ensuite qu'un autre Écossais, Robert William Thomson, avait déjà breveté le principe dans les années 1840, ce qui fragilise son propre brevet. Son nom reste pourtant attaché à une grande marque de pneumatiques.",
+      "source": "Wikipédia (fr) — « John Boyd Dunlop »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-06-11",
+      "categorie": "inventions",
+      "niveau": 6,
+      "question": "Quel procédé photographique sur plaque de cuivre argentée a été rendu public en 1839, l'État français en ayant acquis les droits ?",
+      "reponse": "Daguerréotype",
+      "variantes": [
+        "Daguerreotype"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Calotype",
+          "Héliographie",
+          "Ferrotype",
+          "Autochrome",
+          "Collodion"
+        ]
+      },
+      "explication": "Louis Daguerre, ancien associé de Nicéphore Niépce, met au point une image très détaillée, révélée par des vapeurs de mercure. Chaque daguerréotype est une pièce unique : il n'existe pas de négatif permettant d'en tirer des copies. Présenté à l'Académie des sciences par François Arago, le procédé est offert au monde par la France, qui verse en échange une pension à Daguerre et au fils de Niépce.",
+      "source": "Wikipédia (fr) — « Daguerréotype »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-06-12",
+      "categorie": "inventions",
+      "niveau": 6,
+      "question": "Quel véhicule sur coussin d'air, breveté par le Britannique Christopher Cockerell, traverse aussi bien l'eau que la terre ferme ?",
+      "reponse": "Aéroglisseur",
+      "variantes": [
+        "Hovercraft",
+        "Naviplane"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hydroglisseur",
+          "Hydravion",
+          "Hydroptère",
+          "Amphibie"
+        ]
+      },
+      "explication": "Cockerell met au point le principe au milieu des années 1950 à l'aide de boîtes de conserve et d'un souffleur d'air. Le prototype SR.N1 traverse la Manche le 25 juillet 1959, cinquante ans jour pour jour après Louis Blériot. Des aéroglisseurs ont assuré une liaison commerciale entre la France et l'Angleterre jusqu'en 2000, avant d'être supplantés par le tunnel et des ferries rapides.",
+      "source": "Wikipédia (fr) — « Aéroglisseur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-07-9",
+      "categorie": "inventions",
+      "niveau": 7,
+      "question": "Quel ingénieur allemand a construit en 1876 le premier moteur à quatre temps fonctionnel, dont le cycle porte son nom ?",
+      "reponse": "Nikolaus Otto",
+      "variantes": [
+        "Nikolaus August Otto"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Gottlieb Daimler",
+          "Karl Benz",
+          "Rudolf Diesel",
+          "Wilhelm Maybach"
+        ]
+      },
+      "explication": "Associé à l'industriel Eugen Langen au sein de la société Deutz, Otto réalise un moteur à gaz qui enchaîne admission, compression, explosion et échappement. Son brevet est ensuite annulé en Allemagne, car le Français Alphonse Beau de Rochas avait décrit ce cycle dès 1862 sans le construire. Gottlieb Daimler et Wilhelm Maybach, passés par Deutz, l'adaptent à l'essence pour équiper les premières automobiles.",
+      "source": "Wikipédia (fr) — « Nikolaus Otto »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-07-10",
+      "categorie": "inventions",
+      "niveau": 7,
+      "question": "Quel physicien français a conçu une lentille à échelons, installée pour la première fois en 1823 au phare de Cordouan ?",
+      "reponse": "Augustin Fresnel",
+      "variantes": [
+        "Augustin-Jean Fresnel"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "François Arago",
+          "Léon Foucault",
+          "Christian Huygens",
+          "Hippolyte Fizeau"
+        ]
+      },
+      "explication": "Une lentille classique assez grande pour un phare aurait été trop lourde et trop épaisse. Fresnel la découpe en anneaux concentriques disposés en gradins, ce qui concentre la lumière en un faisceau puissant avec bien moins de verre. Le phare de Cordouan, à l'embouchure de la Gironde, en a été le premier équipé. Ce type de lentille se retrouve aujourd'hui dans les feux de signalisation et les rétroprojecteurs.",
+      "source": "Wikipédia (fr) — « Lentille de Fresnel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-07-11",
+      "categorie": "inventions",
+      "niveau": 7,
+      "question": "Quel ingénieur de Motorola a passé, en avril 1973 dans une rue de New York, le premier appel depuis un téléphone portable ?",
+      "reponse": "Martin Cooper",
+      "variantes": [
+        "Marty Cooper"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Joel Engel",
+          "Steve Jobs",
+          "Alexander Graham Bell",
+          "Gary Cooper"
+        ],
+        "nomSeul": false
+      },
+      "explication": "Cooper appelle Joel Engel, son concurrent des laboratoires Bell, pour lui annoncer la réussite de Motorola. Le prototype, le DynaTAC, pèse plus d'un kilo et n'offre qu'une vingtaine de minutes de conversation. Il faut attendre 1983 pour que sa version commerciale soit mise en vente aux États-Unis, à un prix de près de 4 000 dollars, ce qui la réserve à une clientèle aisée.",
+      "source": "Wikipédia (fr) — « Martin Cooper »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-07-12",
+      "categorie": "inventions",
+      "niveau": 7,
+      "question": "Quel officier de la Royal Air Force a déposé dès 1930 un brevet de turboréacteur ?",
+      "reponse": "Frank Whittle",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Hans von Ohain",
+          "Frank Hornby",
+          "Geoffrey de Havilland",
+          "Charles Parsons"
+        ]
+      },
+      "explication": "Faute de soutien du ministère de l'Air, Whittle laisse d'abord son brevet expirer. Pendant ce temps, l'Allemand Hans von Ohain met au point son propre réacteur, qui propulse en août 1939 le Heinkel He 178, premier avion à réaction à voler. L'avion britannique équipé du moteur de Whittle, le Gloster E.28/39, ne décolle qu'en mai 1941. Les deux hommes sont aujourd'hui considérés comme les pères du moteur à réaction.",
+      "source": "Wikipédia (fr) — « Frank Whittle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-08-9",
+      "categorie": "inventions",
+      "niveau": 8,
+      "question": "Quel inventeur belge a mis au point vers 1869 une dynamo produisant un courant continu régulier, utilisable par l'industrie ?",
+      "reponse": "Zénobe Gramme",
+      "variantes": [
+        "Zenobe Gramme"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Michael Faraday",
+          "Werner von Siemens",
+          "Hippolyte Pixii",
+          "Hippolyte Fontaine"
+        ]
+      },
+      "explication": "Ancien menuisier devenu modeleur dans un atelier parisien, Gramme conçoit un induit en anneau qui fournit un courant bien plus stable que les machines précédentes. Ses dynamos alimentent bientôt l'éclairage électrique et la galvanoplastie. À l'Exposition universelle de Vienne, en 1873, on montre qu'une de ses machines, alimentée en courant, fonctionne en moteur, ce qui ouvre la voie au transport de l'énergie électrique.",
+      "source": "Wikipédia (fr) — « Zénobe Gramme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-08-10",
+      "categorie": "inventions",
+      "niveau": 8,
+      "question": "Quel ingénieur français a piloté en 1852, de Paris jusqu'aux environs de Trappes, le premier dirigeable à moteur, propulsé par la vapeur ?",
+      "reponse": "Henri Giffard",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Ferdinand von Zeppelin",
+          "Alberto Santos-Dumont",
+          "Charles Renard",
+          "Clément Ader"
+        ]
+      },
+      "explication": "Le 24 septembre 1852, Giffard s'élève depuis l'Hippodrome de Paris à bord d'un ballon en forme de cigare, poussé par une hélice qu'entraîne une petite machine à vapeur de trois chevaux. Il parcourt environ 27 kilomètres, mais son moteur est trop faible pour revenir contre le vent. Giffard s'est aussi enrichi grâce à son injecteur, qui alimente en eau les chaudières des locomotives.",
+      "source": "Wikipédia (fr) — « Henri Giffard »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-08-11",
+      "categorie": "inventions",
+      "niveau": 8,
+      "question": "Quel ingénieur de Texas Instruments a réalisé en 1958 le premier circuit intégré, ce qui lui a valu le prix Nobel de physique en 2000 ?",
+      "reponse": "Jack Kilby",
+      "variantes": [
+        "Jack St. Clair Kilby"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Robert Noyce",
+          "Gordon Moore",
+          "William Shockley",
+          "Federico Faggin"
+        ]
+      },
+      "explication": "Le 12 septembre 1958, Kilby fait fonctionner un petit oscillateur dont tous les composants sont réunis sur un même morceau de germanium, au lieu d'être câblés un à un. Quelques mois plus tard, Robert Noyce, chez Fairchild, conçoit indépendamment une version en silicium plus facile à produire en série. Le circuit intégré a permis la miniaturisation de l'électronique, des calculatrices aux ordinateurs.",
+      "source": "Wikipédia (fr) — « Jack Kilby »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-08-12",
+      "categorie": "inventions",
+      "niveau": 8,
+      "question": "Quel inventeur italien, installé à New York, a vu son rôle pionnier dans l'invention du téléphone reconnu en 2002 par la Chambre des représentants américaine ?",
+      "reponse": "Antonio Meucci",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Guglielmo Marconi",
+          "Alessandro Volta",
+          "Elisha Gray",
+          "Giovanni Caselli"
+        ]
+      },
+      "explication": "Dès les années 1850, Meucci met au point un appareil transmettant la voix, qu'il appelle « téletrofono », notamment pour communiquer avec sa femme malade. Trop pauvre, il ne dépose qu'un avertissement de brevet en 1871, qu'il ne peut plus renouveler au bout de quelques années. Alexander Graham Bell obtient son brevet en 1876 ; Meucci meurt en 1889 sans avoir obtenu gain de cause.",
+      "source": "Wikipédia (fr) — « Antonio Meucci »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-09-9",
+      "categorie": "inventions",
+      "niveau": 9,
+      "question": "Quel fabricant de bicyclettes de Lisieux a réussi en novembre 1907 le premier vol libre d'un hélicoptère avec un pilote à bord ?",
+      "reponse": "Paul Cornu",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Louis Breguet",
+          "Igor Sikorsky",
+          "Étienne Œhmichen",
+          "Henri Farman"
+        ]
+      },
+      "explication": "Le 13 novembre 1907, près de Lisieux, la machine de Paul Cornu, équipée de deux rotors tournant en sens inverse, s'élève de quelques dizaines de centimètres pendant une vingtaine de secondes, sans être reliée au sol. Quelques semaines plus tôt, le gyroplane des frères Breguet avait décollé, mais il était maintenu par des aides. Faute de moyens, Cornu abandonne ensuite ses recherches.",
+      "source": "Wikipédia (fr) — « Paul Cornu »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-09-10",
+      "categorie": "inventions",
+      "niveau": 9,
+      "question": "Quel ingénieur cofondateur d'Air liquide a présenté en 1910, au Grand Palais, les premiers tubes d'éclairage au néon ?",
+      "reponse": "Georges Claude",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paul Delorme",
+          "Émile Gagnan",
+          "Charles Tellier",
+          "Georges Leclanché"
+        ]
+      },
+      "explication": "Air liquide séparait les gaz de l'air pour en vendre l'oxygène, et produisait en abondance du néon, un gaz rare jusque-là sans usage. Georges Claude a l'idée de le faire briller dans des tubes de verre traversés par un courant électrique, qui émettent une lumière rouge orangé. Les enseignes lumineuses au néon conquièrent ensuite les façades des villes, de Paris jusqu'aux États-Unis.",
+      "source": "Wikipédia (fr) — « Georges Claude »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-09-11",
+      "categorie": "inventions",
+      "niveau": 9,
+      "question": "Quel physicien allemand a inventé en 1897 le tube cathodique, qui a longtemps servi d'écran aux téléviseurs ?",
+      "reponse": "Karl Ferdinand Braun",
+      "variantes": [
+        "Ferdinand Braun",
+        "Karl Braun"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Wilhelm Röntgen",
+          "Heinrich Hertz",
+          "William Crookes",
+          "Paul Nipkow"
+        ]
+      },
+      "explication": "Dans le tube de Braun, un faisceau d'électrons dévié vient frapper un écran fluorescent et y trace un point lumineux, d'abord pour visualiser des signaux électriques comme un oscilloscope. Ce principe a équipé les téléviseurs et les écrans d'ordinateur pendant la majeure partie du XXe siècle. Braun a partagé en 1909 le prix Nobel de physique avec Guglielmo Marconi, pour leurs travaux sur la télégraphie sans fil.",
+      "anecdote": "En allemand, on appelle encore parfois le tube cathodique « Braunsche Röhre », le « tube de Braun ».",
+      "source": "Wikipédia (fr) — « Karl Ferdinand Braun »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-09-12",
+      "categorie": "inventions",
+      "niveau": 9,
+      "question": "Quel inventeur a breveté à Paris en 1860 l'un des premiers moteurs à combustion interne vendus en série, fonctionnant au gaz d'éclairage ?",
+      "reponse": "Étienne Lenoir",
+      "variantes": [
+        "Jean-Joseph Étienne Lenoir",
+        "Etienne Lenoir"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Nikolaus Otto",
+          "Alphonse Beau de Rochas",
+          "Nicolas-Joseph Cugnot",
+          "Karl Benz"
+        ]
+      },
+      "explication": "Né dans l'actuelle Belgique et naturalisé français, Lenoir conçoit un moteur dans lequel un mélange d'air et de gaz, enflammé par une étincelle électrique, pousse un piston. Faute de compression préalable, sa machine consomme beaucoup, mais elle est vendue à plusieurs centaines d'exemplaires pour actionner des ateliers. Lenoir l'installe aussi sur une voiture, avec laquelle il effectue un trajet près de Paris.",
+      "source": "Wikipédia (fr) — « Étienne Lenoir »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-10-9",
+      "categorie": "inventions",
+      "niveau": 10,
+      "question": "Comment s'appelle la sphère mise en rotation par des jets de vapeur, décrite par Héron d'Alexandrie au Ier siècle ?",
+      "reponse": "Éolipyle",
+      "variantes": [
+        "Eolipyle",
+        "Éolipile",
+        "Eolipile"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Clepsydre",
+          "Astrolabe",
+          "Pyroscaphe",
+          "Pneumatique"
+        ]
+      },
+      "explication": "Une sphère creuse, posée au-dessus d'un chaudron d'eau bouillante, laisse s'échapper la vapeur par deux tubes coudés, ce qui la fait tourner sur son axe. Considéré comme la première machine à réaction connue, l'éolipyle restait une curiosité sans usage pratique. Héron, ingénieur d'Alexandrie, a aussi décrit des portes de temple s'ouvrant seules ou un distributeur d'eau actionné par une pièce de monnaie.",
+      "source": "Wikipédia (fr) — « Éolipyle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-10-10",
+      "categorie": "inventions",
+      "niveau": 10,
+      "question": "Quel ingénieur de Haute-Mésopotamie a décrit en 1206, dans un célèbre traité, des automates et une « horloge éléphant » ?",
+      "reponse": "Al-Jazari",
+      "variantes": [
+        "Al-Djazari",
+        "Jazari",
+        "Ismaïl al-Jazari",
+        "Al Jazari"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Al-Khwarizmi",
+          "Ibn al-Haytham",
+          "Héron d'Alexandrie",
+          "Al-Biruni"
+        ]
+      },
+      "explication": "Au service de la dynastie artukide, Al-Jazari rédige le « Livre de la connaissance des procédés mécaniques ingénieux », illustré de dessins précis permettant de construire ses machines. On y trouve des pompes à eau, des serrures, des fontaines et des automates musiciens. Son horloge éléphant, animée par l'écoulement de l'eau, mêle des références à plusieurs civilisations, de l'Inde à la Chine.",
+      "source": "Wikipédia (fr) — « Al-Jazari »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-10-11",
+      "categorie": "inventions",
+      "niveau": 10,
+      "question": "Quel savant chinois de la dynastie Han a conçu en 132 un sismoscope en bronze orné de huit dragons ?",
+      "reponse": "Zhang Heng",
+      "variantes": [
+        "Tchang Heng"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": false,
+        "pieges": [
+          "Cai Lun",
+          "Bi Sheng",
+          "Shen Kuo",
+          "Zhang Qian"
+        ]
+      },
+      "explication": "Chaque dragon tenait une bille dans sa gueule. Lorsqu'une secousse survenait, un mécanisme intérieur faisait tomber la bille dans la bouche d'un crapaud de bronze placé dessous, indiquant la direction du séisme. Selon les chroniques, l'appareil aurait signalé un tremblement de terre lointain que personne n'avait ressenti à la capitale. Le mécanisme exact reste inconnu et a fait l'objet de plusieurs reconstitutions.",
+      "source": "Wikipédia (fr) — « Zhang Heng »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "inv-10-12",
+      "categorie": "inventions",
+      "niveau": 10,
+      "question": "Quel inventeur français a fait rouler dans Paris, en 1881, un tricycle mû par un moteur électrique alimenté par des batteries ?",
+      "reponse": "Gustave Trouvé",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Gaston Planté",
+          "Camille Jenatzy",
+          "Camille Faure",
+          "Charles Jeantaud"
+        ]
+      },
+      "explication": "Gustave Trouvé fixe un petit moteur électrique de sa conception sur un tricycle anglais, alimenté par des accumulateurs au plomb récemment perfectionnés. La même année, il fait naviguer sur la Seine un bateau à moteur électrique amovible, ancêtre du moteur hors-bord. Inventeur prolifique, il a aussi conçu de nombreux instruments médicaux éclairés à l'électricité, ainsi que des bijoux lumineux pour le spectacle.",
+      "source": "Wikipédia (fr) — « Gustave Trouvé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

@@ -2,6 +2,7 @@
 
 import { app, go, render, startGame, resumeGame, confirmBox, tap } from '../core.js';
 import { CATEGORIES, CATEGORY_IDS, CLASSIQUES, MIN_CATEGORIES } from '../../engine/categories.js';
+import { DEFAULT_MAX_THEMES } from '../../engine/game.js';
 import * as store from '../../storage.js';
 import { logoMark, wordmark } from '../art.js';
 import { esc, icon, catStyle } from '../widgets.js';
@@ -83,6 +84,11 @@ const DUREES = [
   { manches: 0, label: 'Tableau complet', sub: (n) => `${n * 10} questions` },
 ];
 
+// Nombre de thèmes différents jouables pendant un même tour (0 = illimité).
+const LIMITES = [1, 2, 3, 4, 5, 0];
+// Chrono par question, en secondes (0 = sans chrono).
+const CHRONOS = [0, 20, 30, 45, 60, 90];
+
 function suggestNames() {
   const pool = [...NOMS];
   const pick = () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
@@ -109,6 +115,8 @@ export function setup() {
       manches: last ? last.manches : 5,
       starter: 0,
       categories: cats.length >= MIN_CATEGORIES ? cats : CLASSIQUES.slice(),
+      maxThemes: last && LIMITES.includes(last.maxThemes) ? last.maxThemes : DEFAULT_MAX_THEMES,
+      timer: last && CHRONOS.includes(last.timer) ? last.timer : 0,
     };
   }
   const s = app.setup;
@@ -151,6 +159,12 @@ export function setup() {
         <h2 class="section-title">Durée</h2>
         <div class="duration">${DUREES.map((d) => `<button class="dur${s.manches === d.manches ? ' on' : ''}" data-manches="${d.manches}" aria-pressed="${s.manches === d.manches}"><b>${d.label}</b><small>${typeof d.sub === 'function' ? d.sub(n) : d.sub}</small></button>`).join('')}</div>
         <p class="fineprint">Une manche = un tour pour chaque équipe. Un tour dure tant que l'équipe répond juste… ou choisit de passer la main.</p>
+        <h2 class="section-title">Thèmes par tour</h2>
+        <div class="pills" role="radiogroup" aria-label="Nombre de thèmes jouables par tour">${LIMITES.map((n) => `<button role="radio" class="pill${s.maxThemes === n ? ' on' : ''}" data-max="${n}" aria-checked="${s.maxThemes === n}">${n || 'Illimité'}</button>`).join('')}</div>
+        <p class="fineprint">${s.maxThemes ? `Pendant son tour, une équipe peut jouer dans <b>${s.maxThemes} thème${s.maxThemes > 1 ? 's' : ''} différent${s.maxThemes > 1 ? 's' : ''}</b> au maximum ; ensuite, elle ne peut plus que monter dans le thème en cours ou passer la main.` : 'Une équipe peut changer de thème autant de fois qu’elle le souhaite pendant son tour.'}</p>
+        <h2 class="section-title">Chrono</h2>
+        <div class="pills" role="radiogroup" aria-label="Temps de réponse par question">${CHRONOS.map((t) => `<button role="radio" class="pill${s.timer === t ? ' on' : ''}" data-timer="${t}" aria-checked="${s.timer === t}">${t ? `${t} s` : 'Sans'}</button>`).join('')}</div>
+        <p class="fineprint">${s.timer ? `${s.timer} secondes pour répondre à chaque question, interception comprise. À zéro, la réponse saisie est envoyée telle quelle ; sans réponse, la question est passée.` : 'Pas de limite de temps pour répondre.'}</p>
       </div>
       <footer class="actionbar"><button class="btn btn-primary btn-xl" data-act="go" ${enough ? '' : 'disabled'}>Lancer la partie${icon('arrow')}</button></footer>
     </main>`,
@@ -175,6 +189,12 @@ export function setup() {
       };
       el.querySelectorAll('[data-starter]').forEach((b) => {
         b.onclick = () => update(() => (s.starter = Number(b.dataset.starter)));
+      });
+      el.querySelectorAll('[data-max]').forEach((b) => {
+        b.onclick = () => update(() => (s.maxThemes = Number(b.dataset.max)));
+      });
+      el.querySelectorAll('[data-timer]').forEach((b) => {
+        b.onclick = () => update(() => (s.timer = Number(b.dataset.timer)));
       });
       el.querySelectorAll('[data-manches]').forEach((b) => {
         b.onclick = () => update(() => (s.manches = Number(b.dataset.manches)));
@@ -202,7 +222,7 @@ export function setup() {
         const teams = s.teams.map((t, i) => t.trim() || `Équipe ${i + 1}`);
         if (teams[0].toLowerCase() === teams[1].toLowerCase()) teams[1] += ' 2';
         app.setup = null;
-        startGame({ teams, manches: s.manches, starter: s.starter, categories: s.categories });
+        startGame({ teams, manches: s.manches, starter: s.starter, categories: s.categories, maxThemes: s.maxThemes, timer: s.timer });
       };
     },
   };

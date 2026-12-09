@@ -2216,6 +2216,1116 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "sci-01-9",
+      "categorie": "sciences",
+      "niveau": 1,
+      "question": "Quelle partie d'une plante puise l'eau et les sels minéraux dans le sol ?",
+      "reponse": "Racines",
+      "variantes": [
+        "Racine",
+        "Système racinaire"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tige",
+          "Feuilles",
+          "Feuille",
+          "Tronc",
+          "Fleur",
+          "Graine"
+        ]
+      },
+      "explication": "Les racines ancrent la plante dans le sol et y absorbent l'eau et les sels minéraux grâce à de minuscules poils absorbants, situés près de leur extrémité. Cette sève brute monte ensuite jusqu'aux feuilles, aspirée par la transpiration. Beaucoup de plantes vivent aussi en association avec des champignons, les mycorhizes, qui prolongent en quelque sorte leurs racines et les aident à capter les nutriments.",
+      "anecdote": "Certaines racines servent de réserves : la carotte, le radis et la betterave sont des racines gonflées de sucres.",
+      "source": "Wikipédia (fr) — « Racine (botanique) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-01-10",
+      "categorie": "sciences",
+      "niveau": 1,
+      "question": "Comment appelle-t-on une montagne par laquelle s'échappent de la lave, des cendres et des gaz ?",
+      "reponse": "Volcan",
+      "variantes": [
+        "Volcans"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Geyser",
+          "Cratère",
+          "Montagne",
+          "Séisme",
+          "Fumerolle"
+        ]
+      },
+      "explication": "Un volcan se forme là où de la roche fondue, venue des profondeurs, parvient jusqu'à la surface. La plupart se trouvent aux frontières des plaques tectoniques, notamment autour du Pacifique, sur la « ceinture de feu ». On distingue les volcans effusifs, aux coulées de lave fluides, et les volcans explosifs, qui projettent cendres et nuées ardentes. Le mot vient de Vulcain, dieu romain du feu et de la forge.",
+      "anecdote": "En 1943, au Mexique, le Paricutín est sorti d'un champ de maïs sous les yeux d'un paysan ; en un an, son cône dépassait 300 mètres de haut.",
+      "source": "Wikipédia (fr) — « Volcan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-01-11",
+      "categorie": "sciences",
+      "niveau": 1,
+      "question": "Quel métal, principal constituant de l'acier, rouille au contact de l'eau et de l'air ?",
+      "reponse": "Fer",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Cuivre",
+          "Aluminium",
+          "Zinc",
+          "Nickel",
+          "Plomb",
+          "Acier"
+        ]
+      },
+      "explication": "La rouille est un oxyde de fer qui se forme lorsque le métal réagit avec le dioxygène en présence d'eau. Friable et poreuse, elle se détache et expose le métal à une nouvelle attaque. Le fer est le métal le plus utilisé par l'humanité, surtout sous forme d'acier, un alliage contenant un peu de carbone. Le noyau de la Terre est lui-même composé en grande partie de fer.",
+      "anecdote": "Le pilier de fer de Delhi, en Inde, vieux de plus de 1 500 ans, n'a presque pas rouillé, grâce à la composition particulière de son métal.",
+      "source": "Wikipédia (fr) — « Fer »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-01-12",
+      "categorie": "sciences",
+      "niveau": 1,
+      "question": "Quel arbre produit les glands ?",
+      "reponse": "Chêne",
+      "variantes": [
+        "Chênes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Frêne",
+          "Hêtre",
+          "Châtaignier",
+          "Noyer",
+          "Noisetier",
+          "Marronnier"
+        ]
+      },
+      "explication": "Le gland est le fruit du chêne : une graine enveloppée dans une coque dure et posée dans une petite coupe écailleuse, la cupule. Il nourrit de nombreux animaux, comme les sangliers, les écureuils et les geais, qui en cachent pour l'hiver et en oublient une partie, contribuant ainsi à replanter la forêt. Les chênes sont les arbres les plus répandus des forêts françaises.",
+      "anecdote": "Le chêne d'Allouville-Bellefosse, en Normandie, plusieurs fois centenaire, abrite deux petites chapelles aménagées dans son tronc creux.",
+      "source": "Wikipédia (fr) — « Chêne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-02-9",
+      "categorie": "sciences",
+      "niveau": 2,
+      "question": "Comment appelle-t-on le passage d'un corps de l'état solide à l'état liquide ?",
+      "reponse": "Fusion",
+      "variantes": [
+        "Fonte"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Solidification",
+          "Liquéfaction",
+          "Condensation",
+          "Vaporisation",
+          "Évaporation",
+          "Ébullition"
+        ]
+      },
+      "explication": "Lors de la fusion, l'énergie apportée par la chaleur rompt l'ordre rigide des molécules du solide, qui se mettent à glisser les unes sur les autres. Pour un corps pur, la température reste constante pendant tout le changement d'état : la glace fond à 0 °C sous la pression atmosphérique normale. Le phénomène inverse, du liquide au solide, s'appelle la solidification.",
+      "anecdote": "Le gallium fond vers 30 °C : un petit morceau de ce métal peut se liquéfier dans la paume de la main.",
+      "source": "Wikipédia (fr) — « Fusion (physique) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-02-10",
+      "categorie": "sciences",
+      "niveau": 2,
+      "question": "Comment qualifie-t-on l'énergie tirée de la force du vent ?",
+      "reponse": "Éolienne",
+      "variantes": [
+        "Énergie éolienne",
+        "Éolien"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Solaire",
+          "Hydraulique",
+          "Marémotrice",
+          "Géothermique",
+          "Houlomotrice",
+          "Hydroélectrique"
+        ]
+      },
+      "explication": "Le mot vient d'Éole, le maître des vents dans la mythologie grecque. Une éolienne transforme l'énergie du vent en électricité : ses pales font tourner un rotor relié à un générateur. Les hommes exploitent le vent depuis des millénaires, pour pousser les voiles des navires ou faire tourner les moulins. C'est une énergie renouvelable, mais intermittente, puisqu'elle dépend de la météo.",
+      "anecdote": "Le premier parc éolien en mer français, au large de Saint-Nazaire, a été mis en service en 2022.",
+      "source": "Wikipédia (fr) — « Énergie éolienne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-02-11",
+      "categorie": "sciences",
+      "niveau": 2,
+      "question": "Quel mot japonais désigne une série de vagues géantes provoquée par un séisme sous-marin ?",
+      "reponse": "Tsunami",
+      "variantes": [
+        "Tsunamis"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Typhon",
+          "Mascaret",
+          "Tornade",
+          "Cyclone",
+          "Seiche",
+          "Ouragan"
+        ]
+      },
+      "explication": "Le mot signifie « vague de port » en japonais : des pêcheurs partis au large ne remarquaient rien, puis découvraient leur port dévasté. En haute mer, la vague ne mesure souvent que quelques dizaines de centimètres, mais elle file à plusieurs centaines de km/h. En approchant des côtes, elle ralentit et gagne en hauteur. Le tsunami de décembre 2004, dans l'océan Indien, a fait plus de 200 000 morts.",
+      "anecdote": "Un retrait soudain et inhabituel de la mer est souvent le signe annonciateur d'un tsunami : il faut alors gagner immédiatement les hauteurs.",
+      "source": "Wikipédia (fr) — « Tsunami »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-02-12",
+      "categorie": "sciences",
+      "niveau": 2,
+      "question": "Quelle pierre précieuse est formée uniquement d'atomes de carbone, comme le graphite des crayons ?",
+      "reponse": "Diamant",
+      "variantes": [
+        "Diamants"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rubis",
+          "Saphir",
+          "Émeraude",
+          "Graphite",
+          "Cristal",
+          "Topaze"
+        ]
+      },
+      "explication": "Le diamant et le graphite sont faits du même élément, mais leurs atomes ne sont pas agencés de la même façon : un réseau serré et rigide dans le diamant, des feuillets glissant les uns sur les autres dans le graphite. Les diamants naturels se forment à plus de 150 kilomètres de profondeur, sous des pressions énormes, puis sont remontés par d'anciennes éruptions volcaniques, dans des roches appelées kimberlites.",
+      "anecdote": "Chauffé à très haute température dans l'air, un diamant brûle en dégageant du dioxyde de carbone, comme Lavoisier l'a montré au XVIIIe siècle.",
+      "source": "Wikipédia (fr) — « Diamant »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-03-9",
+      "categorie": "sciences",
+      "niveau": 3,
+      "question": "Quel instrument mesure la pression atmosphérique ?",
+      "reponse": "Baromètre",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Thermomètre",
+          "Hygromètre",
+          "Anémomètre",
+          "Altimètre",
+          "Manomètre",
+          "Pluviomètre"
+        ]
+      },
+      "explication": "En 1643, l'Italien Evangelista Torricelli, élève de Galilée, remplit de mercure un tube de verre qu'il retourne dans une cuve : la colonne se stabilise à environ 76 centimètres, soutenue par le poids de l'air. Le baromètre était né. Une pression qui baisse annonce souvent l'arrivée d'une dépression et du mauvais temps ; une pression qui monte, une amélioration.",
+      "anecdote": "En 1648, à la demande de Blaise Pascal, son beau-frère Florin Périer gravit le puy de Dôme avec un tel tube : la colonne de mercure baissait avec l'altitude.",
+      "source": "Wikipédia (fr) — « Baromètre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-03-10",
+      "categorie": "sciences",
+      "niveau": 3,
+      "question": "Quel est le symbole chimique de l'or ?",
+      "reponse": "Au",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Ag",
+          "Or",
+          "O",
+          "Go",
+          "Os",
+          "Pb"
+        ]
+      },
+      "explication": "Ce symbole vient du latin aurum. Très peu réactif, l'or ne rouille pas et ne ternit pas, ce qui explique qu'on retrouve intacts des bijoux vieux de plusieurs millénaires. Il est aussi extrêmement malléable et conduit très bien l'électricité, d'où son emploi dans l'électronique. Selon les estimations des années 2020, tout l'or extrait dans l'histoire tiendrait dans un cube d'environ 22 mètres de côté.",
+      "anecdote": "On peut battre l'or en feuilles si fines, moins d'un dix-millième de millimètre, que la lumière les traverse avec une teinte verte.",
+      "source": "Wikipédia (fr) — « Or »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-03-11",
+      "categorie": "sciences",
+      "niveau": 3,
+      "question": "Comment appelle-t-on la roche en fusion qui se forme en profondeur sous la surface de la Terre ?",
+      "reponse": "Magma",
+      "variantes": [
+        "Magmas"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lave",
+          "Basalte",
+          "Manteau",
+          "Lithosphère",
+          "Obsidienne",
+          "Asthénosphère"
+        ]
+      },
+      "explication": "Le magma naît de la fusion partielle de roches du manteau ou de la croûte, à quelques dizaines de kilomètres de profondeur. Moins dense que les roches qui l'entourent, il remonte et s'accumule dans des chambres magmatiques. Lorsqu'il atteint la surface et perd une partie de ses gaz, on l'appelle lave. S'il refroidit lentement en profondeur, il forme des roches comme le granite.",
+      "anecdote": "Contrairement à une idée reçue, le manteau terrestre est presque entièrement solide : il ne fond que localement pour donner du magma.",
+      "source": "Wikipédia (fr) — « Magma (géologie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-03-12",
+      "categorie": "sciences",
+      "niveau": 3,
+      "question": "Quel naturaliste anglais a publié « De l'origine des espèces » en 1859 ?",
+      "reponse": "Charles Darwin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Alfred Russel Wallace",
+          "Wallace",
+          "Lamarck",
+          "Jean-Baptiste de Lamarck",
+          "Erasmus Darwin",
+          "Gregor Mendel",
+          "Mendel"
+        ]
+      },
+      "explication": "Après un tour du monde de cinq ans à bord du Beagle, Charles Darwin a mûri pendant plus de vingt ans sa théorie de l'évolution par la sélection naturelle : les individus les mieux adaptés à leur milieu survivent et se reproduisent davantage, transmettant leurs caractères. Il ne publia son livre qu'en 1859, poussé par Alfred Russel Wallace, parvenu de son côté à des conclusions très proches.",
+      "anecdote": "Les pinsons des Galápagos sont devenus le symbole de ses idées, bien que Darwin ne les ait pas étudiés en détail sur place.",
+      "source": "Wikipédia (fr) — « Charles Darwin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-04-9",
+      "categorie": "sciences",
+      "niveau": 4,
+      "question": "Quelle roche sédimentaire blanche, formée de restes d'algues microscopiques, compose les falaises d'Étretat ?",
+      "reponse": "Craie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Marbre",
+          "Gypse",
+          "Kaolin",
+          "Granite",
+          "Tuffeau",
+          "Argile"
+        ]
+      },
+      "explication": "La craie est un calcaire très pur, formé au Crétacé par l'accumulation, au fond d'une mer chaude, de milliards de coccolithes, de minuscules plaques calcaires produites par des algues planctoniques. Cette période géologique lui doit d'ailleurs son nom, du latin creta, « craie ». Les falaises de la côte d'Albâtre, en Normandie, et celles de Douvres, de l'autre côté de la Manche, en sont des témoins spectaculaires.",
+      "anecdote": "La « craie » des tableaux d'école est souvent faite de gypse, un sulfate de calcium, et non de véritable craie.",
+      "source": "Wikipédia (fr) — « Craie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-04-10",
+      "categorie": "sciences",
+      "niveau": 4,
+      "question": "Comment appelle-t-on la vaste forêt de conifères qui couvre le nord de la Russie et du Canada ?",
+      "reponse": "Taïga",
+      "variantes": [
+        "Taiga",
+        "Forêt boréale"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Toundra",
+          "Steppe",
+          "Savane",
+          "Pampa",
+          "Maquis",
+          "Garrigue"
+        ]
+      },
+      "explication": "La taïga, ou forêt boréale, forme le plus vaste biome terrestre, une ceinture presque continue autour de l'hémisphère Nord, de l'Alaska à la Sibérie en passant par la Scandinavie. Épicéas, sapins, pins et mélèzes y supportent des hivers longs et rigoureux. Ses sols et ses tourbières stockent d'énormes quantités de carbone. Plus au nord, les arbres disparaissent au profit de la toundra.",
+      "anecdote": "Le mélèze, un conifère qui perd ses aiguilles en hiver, domine les régions les plus froides de Sibérie orientale.",
+      "source": "Wikipédia (fr) — « Taïga »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-04-11",
+      "categorie": "sciences",
+      "niveau": 4,
+      "question": "Quel gaz, de formule CH4, est le principal constituant du gaz naturel ?",
+      "reponse": "Méthane",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Butane",
+          "Propane",
+          "Éthane",
+          "Dioxyde de carbone",
+          "Hydrogène",
+          "Ozone"
+        ]
+      },
+      "explication": "Le méthane est le plus simple des hydrocarbures : un atome de carbone lié à quatre atomes d'hydrogène. Il est produit naturellement par la décomposition de matière organique privée d'oxygène, dans les marais, les rizières ou la panse des ruminants. C'est aussi un puissant gaz à effet de serre : sur un siècle, une tonne de méthane réchauffe environ trente fois plus qu'une tonne de dioxyde de carbone.",
+      "anecdote": "Le méthane est inodore : l'odeur caractéristique du gaz domestique vient de composés soufrés ajoutés volontairement pour détecter les fuites.",
+      "source": "Wikipédia (fr) — « Méthane »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-04-12",
+      "categorie": "sciences",
+      "niveau": 4,
+      "question": "Quel courant océanique chaud longe la côte est des États-Unis avant de traverser l'Atlantique Nord ?",
+      "reponse": "Gulf Stream",
+      "variantes": [
+        "Gulfstream",
+        "Courant du Golfe"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Kuroshio",
+          "Courant du Labrador",
+          "Labrador",
+          "Courant de Humboldt",
+          "Humboldt",
+          "Courant des Canaries",
+          "El Niño"
+        ]
+      },
+      "explication": "Le Gulf Stream sort du golfe du Mexique par le détroit de Floride, longe la côte américaine puis se dirige vers l'Europe, où il se prolonge par la dérive nord-atlantique. Il transporte d'énormes quantités de chaleur vers les hautes latitudes et contribue à la douceur relative des hivers d'Europe de l'Ouest. Benjamin Franklin en publia l'une des premières cartes, vers 1770, pour accélérer le courrier transatlantique.",
+      "anecdote": "Ce courant s'inscrit dans une vaste circulation océanique, l'AMOC, dont les climatologues surveillent un éventuel affaiblissement lié au réchauffement.",
+      "source": "Wikipédia (fr) — « Gulf Stream »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-05-9",
+      "categorie": "sciences",
+      "niveau": 5,
+      "question": "Comment appelle-t-on le passage direct de l'état solide à l'état gazeux, sans passer par l'état liquide ?",
+      "reponse": "Sublimation",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Condensation",
+          "Vaporisation",
+          "Évaporation",
+          "Fusion",
+          "Liquéfaction",
+          "Déposition"
+        ]
+      },
+      "explication": "La sublimation se produit lorsque les conditions de température et de pression ne permettent pas à l'état liquide d'exister. Elle explique que du linge étendu dehors puisse sécher par grand froid : la glace qu'il contient se transforme directement en vapeur. La lyophilisation, utilisée pour le café soluble ou certains médicaments, repose sur ce phénomène. Le passage inverse s'appelle la condensation solide.",
+      "anecdote": "En montagne, par temps sec, venteux et ensoleillé, une partie de la neige disparaît sans fondre, en se sublimant directement dans l'air.",
+      "source": "Wikipédia (fr) — « Sublimation (physique) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-05-10",
+      "categorie": "sciences",
+      "niveau": 5,
+      "question": "Quel physicien britannique a donné son nom à l'unité de température absolue du Système international ?",
+      "reponse": "Lord Kelvin",
+      "variantes": [
+        "Kelvin",
+        "William Thomson"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Celsius",
+          "Anders Celsius",
+          "Fahrenheit",
+          "Joule",
+          "Rankine",
+          "Réaumur",
+          "Watt"
+        ]
+      },
+      "explication": "William Thomson, anobli en 1892 sous le titre de baron Kelvin, du nom d'une rivière de Glasgow, proposa en 1848 une échelle de température partant du zéro absolu, environ −273,15 °C, la température la plus basse concevable. Un écart d'un kelvin vaut un écart d'un degré Celsius. Le kelvin est l'une des sept unités de base du Système international.",
+      "anecdote": "Kelvin joua un rôle clé dans la pose du câble télégraphique transatlantique de 1866, ce qui lui valut d'être fait chevalier.",
+      "source": "Encyclopædia Britannica — « William Thomson, Baron Kelvin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-05-11",
+      "categorie": "sciences",
+      "niveau": 5,
+      "question": "Quelle est la valeur du pH de l'eau pure à 25 °C ?",
+      "reponse": "7",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 7,
+        "tolerance": 0
+      },
+      "explication": "Le pH mesure l'acidité d'une solution sur une échelle allant généralement de 0 à 14. En dessous de 7, la solution est acide, comme le jus de citron ou le vinaigre ; au-dessus, elle est basique, comme l'eau de Javel. L'échelle est logarithmique : une solution de pH 3 est dix fois plus acide qu'une solution de pH 4. La notion a été introduite en 1909 par le chimiste danois Søren Sørensen.",
+      "anecdote": "Certains hortensias changent de couleur selon le sol : bleus en sol acide, roses en sol calcaire.",
+      "source": "Wikipédia (fr) — « Potentiel hydrogène »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-05-12",
+      "categorie": "sciences",
+      "niveau": 5,
+      "question": "Quel nuage, souvent en forme d'enclume, produit les orages ?",
+      "reponse": "Cumulonimbus",
+      "variantes": [
+        "Cumulo-nimbus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cumulus",
+          "Nimbostratus",
+          "Cirrus",
+          "Stratus",
+          "Altocumulus",
+          "Stratocumulus"
+        ]
+      },
+      "explication": "Le cumulonimbus est le plus grand des nuages : sa base peut se trouver à quelques centaines de mètres du sol et son sommet dépasser 10 kilomètres d'altitude. De puissants courants ascendants y séparent les charges électriques, d'où les éclairs, et y forment parfois de la grêle. Son sommet s'étale en enclume lorsqu'il bute sur la tropopause, limite supérieure de la troposphère.",
+      "anecdote": "Les noms latins des nuages, comme cumulus, stratus et cirrus, ont été proposés en 1802 par le pharmacien anglais Luke Howard.",
+      "source": "Wikipédia (fr) — « Cumulonimbus »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-06-9",
+      "categorie": "sciences",
+      "niveau": 6,
+      "question": "Quel naturaliste français a exposé en 1809 l'une des premières théories de l'évolution des espèces ?",
+      "reponse": "Jean-Baptiste de Lamarck",
+      "variantes": [
+        "Lamarck",
+        "Jean-Baptiste Lamarck"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Buffon",
+          "Georges Cuvier",
+          "Cuvier",
+          "Charles Darwin",
+          "Darwin",
+          "Geoffroy Saint-Hilaire"
+        ]
+      },
+      "explication": "Dans sa « Philosophie zoologique », parue en 1809, l'année de naissance de Darwin, Lamarck soutient que les espèces se transforment lentement au fil du temps. Il pensait que l'usage ou le non-usage des organes les modifie et que ces changements se transmettent aux descendants : c'est l'hérédité des caractères acquis, que la génétique a écartée. On lui doit aussi le terme « invertébrés ».",
+      "anecdote": "L'exemple de la girafe allongeant son cou pour atteindre les feuilles est resté célèbre, même si Lamarck ne l'évoque que brièvement.",
+      "source": "Wikipédia (fr) — « Jean-Baptiste de Lamarck »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-06-10",
+      "categorie": "sciences",
+      "niveau": 6,
+      "question": "Comment appelle-t-on un sol gelé en permanence, comme en Sibérie ou dans le nord du Canada ?",
+      "reponse": "Pergélisol",
+      "variantes": [
+        "Permafrost",
+        "Permagel"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Toundra",
+          "Taïga",
+          "Banquise",
+          "Inlandsis",
+          "Glacier",
+          "Névé"
+        ]
+      },
+      "explication": "Le pergélisol est un sol qui reste à une température inférieure ou égale à 0 °C pendant au moins deux années consécutives. Il couvre environ un quart des terres émergées de l'hémisphère Nord et atteint par endroits plusieurs centaines de mètres d'épaisseur. Il renferme d'énormes quantités de carbone ; son dégel, accéléré par le réchauffement climatique, pourrait libérer du méthane et du dioxyde de carbone.",
+      "anecdote": "En Sibérie, le dégel du pergélisol fait s'affaisser routes et immeubles, et met au jour des mammouths congelés depuis des dizaines de milliers d'années.",
+      "source": "Wikipédia (fr) — « Pergélisol »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-06-11",
+      "categorie": "sciences",
+      "niveau": 6,
+      "question": "Quelle plante carnivore referme brusquement ses feuilles en forme de mâchoire sur les insectes ?",
+      "reponse": "Dionée",
+      "variantes": [
+        "Dionée attrape-mouche",
+        "Dionaea muscipula",
+        "Dionée gobe-mouche",
+        "Attrape-mouche"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Népenthès",
+          "Drosera",
+          "Rossolis",
+          "Sarracénie",
+          "Utriculaire",
+          "Grassette"
+        ]
+      },
+      "explication": "Originaire d'une petite région marécageuse des deux Carolines, aux États-Unis, la dionée pousse dans des sols pauvres en azote : elle complète son alimentation en digérant des insectes. Chaque piège porte des poils sensibles ; il ne se referme, en une fraction de seconde, que si ces poils sont touchés deux fois en peu de temps, ce qui lui évite de se fermer pour une simple goutte de pluie.",
+      "anecdote": "Charles Darwin la qualifiait de « l'une des plantes les plus merveilleuses du monde ».",
+      "source": "Wikipédia (fr) — « Dionée attrape-mouche »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-06-12",
+      "categorie": "sciences",
+      "niveau": 6,
+      "question": "Quel organisme résulte de l'association étroite d'un champignon et d'une algue ou d'une cyanobactérie ?",
+      "reponse": "Lichen",
+      "variantes": [
+        "Lichens"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mousse",
+          "Mycorhize",
+          "Fougère",
+          "Moisissure",
+          "Plancton",
+          "Algue"
+        ]
+      },
+      "explication": "Dans un lichen, le champignon fournit l'abri, l'eau et les sels minéraux, tandis que l'algue ou la cyanobactérie produit des sucres par photosynthèse : une symbiose si étroite qu'elle forme un organisme d'apparence nouvelle. Les lichens colonisent des milieux très hostiles, rochers nus, toundra, déserts. Très sensibles à la pollution de l'air, ils servent d'indicateurs de sa qualité.",
+      "anecdote": "En Laponie, les rennes se nourrissent l'hiver d'un lichen, la cladonie, souvent appelée « mousse des rennes ».",
+      "source": "Wikipédia (fr) — « Lichen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-07-9",
+      "categorie": "sciences",
+      "niveau": 7,
+      "question": "Quel physicien anglais a découvert l'induction électromagnétique en 1831 ?",
+      "reponse": "Michael Faraday",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "André-Marie Ampère",
+          "Ampère",
+          "James Clerk Maxwell",
+          "Maxwell",
+          "Hans Christian Ørsted",
+          "Ørsted",
+          "Oersted",
+          "Joseph Henry"
+        ]
+      },
+      "explication": "En faisant varier un champ magnétique à proximité d'une bobine de fil, Michael Faraday montra qu'il y faisait naître un courant électrique. Ce principe de l'induction est à la base des dynamos, des alternateurs et des transformateurs qui produisent et distribuent l'électricité. Fils d'un forgeron, presque autodidacte, Faraday avait commencé comme apprenti relieur avant de devenir l'assistant du chimiste Humphry Davy.",
+      "anecdote": "Il a donné son nom à la « cage de Faraday », une enceinte conductrice qui protège son contenu des champs électriques extérieurs.",
+      "source": "Wikipédia (fr) — « Michael Faraday »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-07-10",
+      "categorie": "sciences",
+      "niveau": 7,
+      "question": "Quel minéral, formé de dioxyde de silicium, est avec le feldspath et le mica l'un des constituants du granite ?",
+      "reponse": "Quartz",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Calcite",
+          "Feldspath",
+          "Mica",
+          "Gypse",
+          "Silex",
+          "Talc"
+        ]
+      },
+      "explication": "Le quartz compte parmi les minéraux les plus abondants de la croûte continentale. Très résistant à l'érosion, il forme l'essentiel du sable des plages et des déserts. Ses cristaux transparents, appelés cristal de roche, prennent des teintes variées selon leurs impuretés : violet pour l'améthyste, jaune pour la citrine. Il occupe le degré 7 de l'échelle de Mohs, et raye donc le verre.",
+      "anecdote": "Comprimé, un cristal de quartz produit une tension électrique : cette piézoélectricité, découverte en 1880 par Pierre et Jacques Curie, fait battre les montres à quartz.",
+      "source": "Wikipédia (fr) — « Quartz (minéral) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-07-11",
+      "categorie": "sciences",
+      "niveau": 7,
+      "question": "Quel métal alcalin, isolé en 1807 par Humphry Davy, a pour symbole chimique la lettre K ?",
+      "reponse": "Potassium",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Krypton",
+          "Calcium",
+          "Phosphore",
+          "Sodium",
+          "Cobalt",
+          "Kalium"
+        ]
+      },
+      "explication": "Le symbole K vient de kalium, nom latin issu de l'arabe al-qali, désignant la cendre de plantes d'où l'on tirait la potasse. Le chimiste anglais Humphry Davy l'obtint en faisant passer un courant électrique dans de la potasse fondue, quelques jours avant d'isoler ainsi le sodium. Très réactif, il s'enflamme au contact de l'eau. Indispensable aux plantes, il est l'un des trois grands éléments des engrais, avec l'azote et le phosphore.",
+      "anecdote": "Le potassium brûle avec une flamme d'un violet pâle, caractéristique, que les chimistes utilisent pour le repérer.",
+      "source": "Wikipédia (fr) — « Potassium »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-07-12",
+      "categorie": "sciences",
+      "niveau": 7,
+      "question": "Quel élément chimique est le plus abondant, en masse, dans la croûte terrestre ?",
+      "reponse": "Oxygène",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Silicium",
+          "Fer",
+          "Aluminium",
+          "Carbone",
+          "Azote",
+          "Hydrogène",
+          "Calcium"
+        ]
+      },
+      "explication": "L'oxygène représente environ 46 % de la masse de la croûte terrestre, devant le silicium, à environ 28 %, puis l'aluminium et le fer. On ne l'y trouve pas sous forme de gaz : il est lié à d'autres éléments dans les minéraux, en particulier les silicates, comme les feldspaths, et les oxydes. Les roches sous nos pieds sont donc, en masse, presque à moitié faites d'oxygène.",
+      "anecdote": "L'oxygène a été découvert dans les années 1770, indépendamment par le Suédois Carl Wilhelm Scheele et l'Anglais Joseph Priestley ; Lavoisier lui a donné son nom.",
+      "source": "Wikipédia (fr) — « Abondance des éléments chimiques »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-08-9",
+      "categorie": "sciences",
+      "niveau": 8,
+      "question": "Quel chimiste suédois a calculé dès 1896 qu'un doublement du CO2 de l'air réchaufferait la Terre de plusieurs degrés ?",
+      "reponse": "Svante Arrhenius",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Milutin Milanković",
+          "Milanković",
+          "Joseph Fourier",
+          "Fourier",
+          "John Tyndall",
+          "Tyndall",
+          "Charles David Keeling",
+          "Keeling"
+        ]
+      },
+      "explication": "Svante Arrhenius cherchait à expliquer les glaciations. Par de longs calculs à la main, il estima qu'une baisse du dioxyde de carbone atmosphérique pouvait refroidir la planète et qu'un doublement de sa teneur la réchaufferait de cinq à six degrés. Il voyait plutôt d'un bon œil ce réchauffement, qu'il imaginait très lent. Il reçut en 1903 le prix Nobel de chimie pour sa théorie de la dissociation électrolytique.",
+      "anecdote": "Avant lui, l'Irlandais John Tyndall avait montré vers 1859 que la vapeur d'eau et le dioxyde de carbone absorbent le rayonnement infrarouge.",
+      "source": "Wikipédia (fr) — « Svante August Arrhenius »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-08-10",
+      "categorie": "sciences",
+      "niveau": 8,
+      "question": "Quel savant anglais a nommé « cellules » les petites cavités du liège observées au microscope en 1665 ?",
+      "reponse": "Robert Hooke",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Antoni van Leeuwenhoek",
+          "Leeuwenhoek",
+          "Isaac Newton",
+          "Newton",
+          "Robert Boyle",
+          "Boyle",
+          "Robert Brown"
+        ]
+      },
+      "explication": "Dans sa « Micrographia », publiée en 1665, Robert Hooke décrit et dessine ce qu'il voit au microscope : une puce, l'œil d'une mouche, et de fines tranches de liège percées de petites loges qu'il compare aux cellules d'un monastère. Il observait en réalité les parois de cellules végétales mortes. Il a aussi énoncé la loi d'élasticité des ressorts qui porte son nom.",
+      "anecdote": "Hooke entretint une rivalité féroce avec Isaac Newton, qu'il accusait de lui avoir emprunté l'idée d'une attraction inversement proportionnelle au carré de la distance.",
+      "source": "Wikipédia (fr) — « Robert Hooke »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-08-11",
+      "categorie": "sciences",
+      "niveau": 8,
+      "question": "Quelle force, liée à la rotation de la Terre, dévie les vents et fait tourner les cyclones ?",
+      "reponse": "Force de Coriolis",
+      "variantes": [
+        "Coriolis",
+        "Effet Coriolis"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Force centrifuge",
+          "Centrifuge",
+          "Gravitation",
+          "Force de Laplace",
+          "Poussée d'Archimède",
+          "Force de Lorentz"
+        ]
+      },
+      "explication": "Elle porte le nom de l'ingénieur français Gaspard-Gustave Coriolis, qui l'a décrite mathématiquement en 1835. Sur une planète en rotation, tout objet en mouvement semble dévié vers la droite dans l'hémisphère Nord et vers la gauche dans l'hémisphère Sud. C'est pourquoi les dépressions et les cyclones tournent dans le sens inverse des aiguilles d'une montre au nord de l'équateur, et dans l'autre sens au sud.",
+      "anecdote": "Contrairement à une légende tenace, elle est bien trop faible pour décider du sens dans lequel l'eau tourbillonne en s'écoulant d'un lavabo.",
+      "source": "Wikipédia (fr) — « Force de Coriolis »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-08-12",
+      "categorie": "sciences",
+      "niveau": 8,
+      "question": "Quel nom, popularisé en 2000 par le chimiste Paul Crutzen, désigne une époque géologique marquée par l'influence humaine ?",
+      "reponse": "Anthropocène",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Holocène",
+          "Pléistocène",
+          "Capitalocène",
+          "Cénozoïque",
+          "Néolithique",
+          "Anthropique"
+        ]
+      },
+      "explication": "Prix Nobel de chimie en 1995 pour ses travaux sur la couche d'ozone, le Néerlandais Paul Crutzen a proposé ce terme pour souligner que l'humanité modifie la planète à l'échelle géologique : climat, sols, cycles chimiques, biodiversité. Des géologues ont travaillé à en faire une époque officielle, succédant à l'Holocène, mais leur proposition a été rejetée en 2024 par l'Union internationale des sciences géologiques.",
+      "anecdote": "Le lac Crawford, au Canada, avait été choisi comme site de référence : ses sédiments enregistrent les retombées des essais nucléaires des années 1950.",
+      "source": "Wikipédia (fr) — « Anthropocène »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-09-9",
+      "categorie": "sciences",
+      "niveau": 9,
+      "question": "Quel métal rare, anormalement abondant dans la couche géologique de la disparition des dinosaures, a trahi l'impact d'un astéroïde ?",
+      "reponse": "Iridium",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Osmium",
+          "Platine",
+          "Titane",
+          "Uranium",
+          "Palladium",
+          "Nickel",
+          "Indium"
+        ]
+      },
+      "explication": "En 1980, le physicien Luis Alvarez et son fils, le géologue Walter Alvarez, ont publié des mesures montrant, dans une fine couche d'argile près de Gubbio, en Italie, une concentration d'iridium bien supérieure à la normale. Rare dans la croûte terrestre mais plus fréquent dans les météorites, ce métal suggérait la chute d'un astéroïde il y a environ 66 millions d'années. Le cratère de Chicxulub, au Mexique, a ensuite été identifié comme sa trace.",
+      "anecdote": "L'iridium doit son nom à Iris, déesse grecque de l'arc-en-ciel, en raison des couleurs variées de ses sels.",
+      "source": "Wikipédia (fr) — « Extinction du Crétacé-Paléogène »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-09-10",
+      "categorie": "sciences",
+      "niveau": 9,
+      "question": "Quel volcan indonésien, par son éruption de 1815, a provoqué « l'année sans été » de 1816 ?",
+      "reponse": "Tambora",
+      "variantes": [
+        "Mont Tambora"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Krakatoa",
+          "Krakatau",
+          "Pinatubo",
+          "Merapi",
+          "Toba",
+          "Agung",
+          "Laki"
+        ]
+      },
+      "explication": "L'éruption du Tambora, sur l'île de Sumbawa en avril 1815, est la plus puissante de l'histoire documentée. Elle a tué des dizaines de milliers de personnes et projeté dans la stratosphère d'immenses quantités de soufre, dont les aérosols ont voilé le Soleil. L'année suivante, l'hémisphère Nord connut des gelées en plein été, des récoltes catastrophiques et des famines.",
+      "anecdote": "Bloqués par le mauvais temps au bord du lac Léman en juin 1816, Lord Byron et ses invités se lancèrent un défi littéraire : Mary Shelley y conçut « Frankenstein ».",
+      "source": "Wikipédia (fr) — « Tambora »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-09-11",
+      "categorie": "sciences",
+      "niveau": 9,
+      "question": "Comment appelle-t-on le processus par lequel certaines bactéries transforment l'azote de l'air en composés utilisables par les plantes ?",
+      "reponse": "Fixation de l'azote",
+      "variantes": [
+        "Fixation biologique de l'azote",
+        "Fixation de l'azote atmosphérique",
+        "Fixation azotée",
+        "Diazotrophie",
+        "Fixation du diazote"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nitrification",
+          "Dénitrification",
+          "Ammonification",
+          "Photosynthèse",
+          "Minéralisation",
+          "Chimiosynthèse"
+        ]
+      },
+      "explication": "Le diazote, qui forme l'essentiel de l'air, est une molécule très stable que ni les animaux ni la plupart des plantes ne peuvent utiliser. Certaines bactéries possèdent une enzyme, la nitrogénase, capable de le convertir en ammoniac. Les légumineuses, comme le trèfle, les pois ou la luzerne, les hébergent dans des renflements de leurs racines, les nodosités, d'où leur rôle d'engrais vert.",
+      "anecdote": "Depuis le début du XXe siècle, le procédé industriel Haber-Bosch fixe lui aussi l'azote de l'air pour fabriquer des engrais, qui nourrissent une large part de l'humanité.",
+      "source": "Wikipédia (fr) — « Cycle de l'azote »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-09-12",
+      "categorie": "sciences",
+      "niveau": 9,
+      "question": "Comment appelle-t-on le sol rouge, riche en oxydes de fer et d'aluminium, typique des régions tropicales humides ?",
+      "reponse": "Latérite",
+      "variantes": [
+        "Latérites"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bauxite",
+          "Argile",
+          "Ocre",
+          "Podzol",
+          "Tchernoziom",
+          "Limon"
+        ]
+      },
+      "explication": "Sous les climats chauds et pluvieux, l'eau lessive pendant des millénaires la plupart des éléments solubles des roches. Il ne reste que des oxydes de fer, responsables de la couleur rouge, et d'aluminium. Ces sols sont souvent pauvres pour l'agriculture. Leur nom vient du latin later, « brique » : en séchant à l'air, certaines latérites durcissent tant qu'on les taille en blocs de construction.",
+      "anecdote": "Plusieurs temples d'Angkor, au Cambodge, reposent sur des fondations et des murs en latérite, souvent habillés de grès.",
+      "source": "Wikipédia (fr) — « Latérite »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-10-9",
+      "categorie": "sciences",
+      "niveau": 10,
+      "question": "Quel climatologue né à Saint-Pétersbourg a donné son nom à la classification des climats la plus utilisée au monde ?",
+      "reponse": "Wladimir Köppen",
+      "variantes": [
+        "Vladimir Köppen",
+        "Wladimir Koeppen",
+        "Koeppen"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Alfred Wegener",
+          "Wegener",
+          "Milutin Milanković",
+          "Milanković",
+          "Thornthwaite",
+          "Humboldt"
+        ]
+      },
+      "explication": "Né en 1846 dans une famille d'origine allemande, Wladimir Köppen proposa à la fin du XIXe siècle une classification des climats, qu'il affina pendant des décennies. Il s'inspira de la végétation : chaque grand type de climat correspond à un paysage végétal, de la forêt tropicale à la toundra. Désignés par des lettres, comme Af ou Cfb, ses climats restent en usage sous le nom de classification de Köppen-Geiger.",
+      "anecdote": "Köppen était le beau-père d'Alfred Wegener, le père de la dérive des continents ; ils publièrent ensemble un ouvrage sur les climats du passé.",
+      "source": "Wikipédia (fr) — « Classification de Köppen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-10-10",
+      "categorie": "sciences",
+      "niveau": 10,
+      "question": "Quel minéral vert, appelé péridot en joaillerie, est le principal constituant du manteau supérieur terrestre ?",
+      "reponse": "Olivine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pyroxène",
+          "Grenat",
+          "Serpentine",
+          "Jade",
+          "Émeraude",
+          "Malachite",
+          "Spinelle"
+        ]
+      },
+      "explication": "L'olivine est un silicate de magnésium et de fer. Elle constitue l'essentiel de la péridotite, la roche du manteau supérieur, dont des fragments sont parfois remontés par les volcans. Sous l'effet des fortes pressions, elle se transforme plus en profondeur en minéraux plus denses, ce qui crée une discontinuité sismique vers 410 kilomètres. Altérée par l'eau, elle se change en serpentine.",
+      "anecdote": "Sur l'île d'Hawaï, la plage de Papakōlea doit sa couleur verte à des grains d'olivine arrachés à un ancien cône volcanique.",
+      "source": "Wikipédia (fr) — « Olivine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-10-11",
+      "categorie": "sciences",
+      "niveau": 10,
+      "question": "Quel chimiste français a reçu le prix Nobel de chimie 1906, notamment pour avoir isolé le fluor ?",
+      "reponse": "Henri Moissan",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Marcellin Berthelot",
+          "Berthelot",
+          "Victor Grignard",
+          "Grignard",
+          "Paul Sabatier",
+          "Sabatier",
+          "Gay-Lussac"
+        ]
+      },
+      "explication": "Le fluor, l'élément le plus réactif du tableau périodique, avait longtemps résisté aux chimistes, dont plusieurs furent gravement intoxiqués en tentant de l'isoler. En 1886, Henri Moissan l'obtint enfin par électrolyse d'un mélange de fluorure d'hydrogène liquide et de fluorure de potassium, à basse température. Le jury Nobel salua aussi son four électrique à arc, capable d'atteindre de très hautes températures.",
+      "anecdote": "Un minéral rarissime de carbure de silicium, identifié par Moissan dans une météorite, porte son nom : la moissanite.",
+      "source": "Wikipédia (fr) — « Henri Moissan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "sci-10-12",
+      "categorie": "sciences",
+      "niveau": 10,
+      "question": "Comment les marins surnomment-ils la zone de convergence intertropicale, réputée pour ses calmes plats et ses grains violents ?",
+      "reponse": "Pot-au-noir",
+      "variantes": [
+        "Pot au noir",
+        "Doldrums"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Latitudes des chevaux",
+          "Quarantièmes rugissants",
+          "Cinquantièmes hurlants",
+          "Triangle des Bermudes",
+          "Mer des Sargasses"
+        ]
+      },
+      "explication": "Près de l'équateur, les alizés des deux hémisphères se rencontrent : l'air chaud et humide s'élève et forme de puissants nuages d'orage. Au niveau de la mer, les vents tombent ou deviennent capricieux, et les voiliers pouvaient y rester encalminés des jours entiers sous une chaleur étouffante. Cette zone se déplace au fil des saisons, vers le nord pendant l'été boréal et vers le sud pendant l'hiver.",
+      "anecdote": "Les skippers des courses autour du monde, comme le Vendée Globe, redoutent sa traversée, qui peut leur faire perdre de précieuses heures.",
+      "source": "Wikipédia (fr) — « Zone de convergence intertropicale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

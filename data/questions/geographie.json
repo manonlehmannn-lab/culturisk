@@ -1025,6 +1025,1152 @@
       "anecdote": "Les pêcheurs y utilisent encore des tankwa, de légères embarcations faites de tiges de papyrus liées entre elles.",
       "source": "Wikipédia (fr) — « Lac Tana »",
       "verification": { "statut": "relue", "note": "" }
+    },
+    {
+      "id": "geo-01-9",
+      "categorie": "geographie",
+      "niveau": 1,
+      "question": "Quel est le plus vaste océan du monde ?",
+      "reponse": "Pacifique",
+      "variantes": [
+        "Océan Pacifique",
+        "Pacific"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Atlantique",
+          "Indien",
+          "Arctique",
+          "Austral",
+          "Antarctique"
+        ]
+      },
+      "explication": "Avec plus de 160 millions de km², l'océan Pacifique couvre environ un tiers de la surface du globe, davantage que l'ensemble des terres émergées réunies. Il s'étend de l'Asie et de l'Australie jusqu'aux Amériques. Le navigateur Fernand de Magellan, qui le traversa en 1520-1521 après avoir franchi le détroit portant son nom, le baptisa ainsi parce qu'il l'avait trouvé étonnamment calme.",
+      "anecdote": "Son point le plus profond, le Challenger Deep, dans la fosse des Mariannes, dépasse 10 900 mètres : l'Everest y disparaîtrait entièrement.",
+      "source": "Wikipédia (fr) — « Océan Pacifique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-01-10",
+      "categorie": "geographie",
+      "niveau": 1,
+      "question": "Quelle ville est la capitale de la Belgique ?",
+      "reponse": "Bruxelles",
+      "variantes": [
+        "Brussel",
+        "Brussels"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Anvers",
+          "Bruges",
+          "Liège",
+          "Gand",
+          "Namur",
+          "Charleroi"
+        ]
+      },
+      "explication": "Officiellement bilingue, français et néerlandais, Bruxelles forme l'une des trois régions de la Belgique fédérale, aux côtés de la Flandre et de la Wallonie. Elle accueille les principales institutions de l'Union européenne, comme la Commission et le Conseil, ce qui lui vaut le surnom de « capitale de l'Europe ». Sa Grand-Place, bordée de maisons de corporations, est inscrite au patrimoine mondial de l'UNESCO depuis 1998.",
+      "anecdote": "L'Atomium, construit pour l'Exposition universelle de 1958, représente une maille élémentaire de cristal de fer agrandie environ 165 milliards de fois.",
+      "source": "Wikipédia (fr) — « Bruxelles »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-01-11",
+      "categorie": "geographie",
+      "niveau": 1,
+      "question": "Quel pays d'Europe a la forme d'une botte ?",
+      "reponse": "Italie",
+      "variantes": [
+        "Italia"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Grèce",
+          "Espagne",
+          "Portugal",
+          "Croatie",
+          "Malte"
+        ]
+      },
+      "explication": "La péninsule italienne s'avance sur plus de 1 000 kilomètres dans la Méditerranée, entre la mer Tyrrhénienne à l'ouest et l'Adriatique à l'est. Le « talon » de la botte correspond aux Pouilles, la « pointe » à la Calabre, et la Sicile ressemble au ballon qu'elle s'apprête à frapper. La chaîne des Apennins forme la colonne vertébrale du pays, tandis que les Alpes ferment la péninsule au nord.",
+      "anecdote": "Le Vésuve, qui ensevelit Pompéi en l'an 79, domine la baie de Naples ; le Stromboli, au nord de la Sicile, est en éruption presque permanente.",
+      "source": "Wikipédia (fr) — « Italie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-01-12",
+      "categorie": "geographie",
+      "niveau": 1,
+      "question": "Quel pays est surnommé « l'Hexagone » en raison de sa forme ?",
+      "reponse": "France",
+      "variantes": [
+        "France métropolitaine"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Belgique",
+          "Suisse",
+          "Espagne",
+          "Allemagne",
+          "Italie"
+        ]
+      },
+      "explication": "Le territoire métropolitain français s'inscrit à peu près dans un hexagone, dont trois côtés sont maritimes (Manche, Atlantique, Méditerranée) et trois terrestres. Le surnom s'est imposé dans la seconde moitié du XXe siècle. Il sert souvent à distinguer la métropole des territoires d'outre-mer. Avec environ 550 000 km², c'est le plus vaste pays de l'Union européenne.",
+      "anecdote": "La Corse ne rentre pas dans le dessin : elle est généralement laissée hors de l'hexagone, au large de la côte méditerranéenne.",
+      "source": "Wikipédia (fr) — « Hexagone (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-02-9",
+      "categorie": "geographie",
+      "niveau": 2,
+      "question": "En 2023, quel pays est devenu le plus peuplé du monde, dépassant la Chine ?",
+      "reponse": "Inde",
+      "variantes": [
+        "République de l'Inde",
+        "India",
+        "Bharat"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chine",
+          "Indonésie",
+          "États-Unis",
+          "Pakistan",
+          "Nigeria",
+          "Bangladesh"
+        ]
+      },
+      "explication": "Selon les estimations des Nations unies, l'Inde a dépassé la Chine au cours de l'année 2023, avec plus de 1,4 milliard d'habitants. Sa population est nettement plus jeune que celle de la Chine, dont le nombre d'habitants a commencé à diminuer en 2022. Le pays n'a pas organisé de recensement depuis 2011, ce qui rend ces chiffres approximatifs. Sa capitale est New Delhi.",
+      "anecdote": "La Constitution indienne reconnaît vingt-deux langues dans une annexe spéciale ; les billets de banque portent leur valeur inscrite dans une quinzaine d'entre elles.",
+      "source": "Wikipédia (fr) — « Démographie de l'Inde »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-02-10",
+      "categorie": "geographie",
+      "niveau": 2,
+      "question": "Quelle chaîne de montagnes longe toute la côte ouest de l'Amérique du Sud ?",
+      "reponse": "Andes",
+      "variantes": [
+        "Cordillère des Andes",
+        "Les Andes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rocheuses",
+          "Montagnes Rocheuses",
+          "Sierra Madre",
+          "Alpes",
+          "Appalaches",
+          "Himalaya"
+        ]
+      },
+      "explication": "Longue d'environ 7 000 kilomètres, la cordillère des Andes est la plus longue chaîne de montagnes continentale du monde. Elle traverse sept pays, du Venezuela à la Terre de Feu, et compte de nombreux sommets de plus de 6 000 mètres. Elle est née de l'enfoncement de la plaque océanique de Nazca sous la plaque sud-américaine, ce qui explique ses volcans et ses séismes fréquents.",
+      "anecdote": "La cité inca du Machu Picchu, perchée sur une crête andine au Pérou, n'a été révélée au monde qu'en 1911 par l'explorateur américain Hiram Bingham.",
+      "source": "Wikipédia (fr) — « Cordillère des Andes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-02-11",
+      "categorie": "geographie",
+      "niveau": 2,
+      "question": "Quel fleuve, né en Suisse, traverse Lyon avant de se jeter dans la Méditerranée ?",
+      "reponse": "Rhône",
+      "variantes": [
+        "Le Rhône"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Saône",
+          "Rhin",
+          "Loire",
+          "Seine",
+          "Durance",
+          "Isère",
+          "Garonne"
+        ]
+      },
+      "explication": "Le Rhône naît du glacier du Rhône, dans le Valais suisse, traverse le lac Léman puis entre en France. À Lyon, il reçoit la Saône, avant de filer vers le sud jusqu'à la Camargue, où son delta se divise en deux bras. C'est le fleuve français au plus fort débit : ses barrages et ses centrales nucléaires en font un axe énergétique majeur.",
+      "anecdote": "À Genève, ses eaux bleues issues du Léman coulent un moment côte à côte avec les eaux grises de l'Arve, sans se mélanger aussitôt.",
+      "source": "Wikipédia (fr) — « Rhône (fleuve) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-02-12",
+      "categorie": "geographie",
+      "niveau": 2,
+      "question": "Quel volcan au cône presque parfait est le plus haut sommet du Japon ?",
+      "reponse": "Mont Fuji",
+      "variantes": [
+        "Fuji",
+        "Fujisan",
+        "Fuji-Yama",
+        "Fujiyama"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sakurajima",
+          "Mont Aso",
+          "Aso",
+          "Asama",
+          "Ontake",
+          "Kita"
+        ]
+      },
+      "explication": "Haut de 3 776 mètres, le mont Fuji se dresse sur l'île de Honshu, à une centaine de kilomètres au sud-ouest de Tokyo. Ce stratovolcan, considéré comme actif, n'est plus entré en éruption depuis 1707. Montagne sacrée, il a inspiré poètes et peintres, comme Hokusai et ses « Trente-six vues du mont Fuji ». Il est inscrit au patrimoine mondial de l'UNESCO depuis 2013.",
+      "anecdote": "L'ascension n'est officiellement ouverte que l'été, environ de juillet à début septembre ; des centaines de milliers de randonneurs s'y pressent alors, souvent de nuit, pour voir le lever du soleil.",
+      "source": "Wikipédia (fr) — « Mont Fuji »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-03-9",
+      "categorie": "geographie",
+      "niveau": 3,
+      "question": "Quelle ville est la capitale de l'Australie ?",
+      "reponse": "Canberra",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sydney",
+          "Melbourne",
+          "Brisbane",
+          "Perth",
+          "Adélaïde",
+          "Hobart"
+        ]
+      },
+      "explication": "Lors de la création de la fédération australienne, en 1901, Sydney et Melbourne se disputaient le titre de capitale. On choisit un site intermédiaire, et Canberra fut fondée en 1913 dans un territoire fédéral spécialement créé. En attendant, le Parlement siégea à Melbourne, jusqu'en 1927. Ville planifiée et verdoyante, Canberra reste bien moins peuplée que les grandes métropoles côtières du pays.",
+      "anecdote": "Son nom viendrait d'un mot aborigène de la région, souvent traduit par « lieu de rencontre ».",
+      "source": "Wikipédia (fr) — « Canberra »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-03-10",
+      "categorie": "geographie",
+      "niveau": 3,
+      "question": "Quelle île française de l'océan Indien a pour chef-lieu Saint-Denis ?",
+      "reponse": "La Réunion",
+      "variantes": [
+        "Réunion",
+        "Île de la Réunion"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mayotte",
+          "Maurice",
+          "Île Maurice",
+          "Madagascar",
+          "Martinique",
+          "Guadeloupe",
+          "Rodrigues"
+        ]
+      },
+      "explication": "Inhabitée jusqu'au XVIIe siècle, l'île fut colonisée par la France et s'appela longtemps île Bourbon. Département d'outre-mer depuis 1946, elle est entièrement volcanique et très montagneuse. Ses trois cirques, Mafate, Cilaos et Salazie, creusés par l'érosion, forment des paysages spectaculaires : avec les pitons et les remparts de l'île, ils sont inscrits au patrimoine mondial de l'UNESCO depuis 2010.",
+      "anecdote": "Le cirque de Mafate n'est accessible par aucune route : on y entre à pied ou en hélicoptère, qui assure aussi son ravitaillement.",
+      "source": "Wikipédia (fr) — « La Réunion »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-03-11",
+      "categorie": "geographie",
+      "niveau": 3,
+      "question": "Quel fleuve, né dans les Pyrénées espagnoles, traverse Toulouse puis Bordeaux ?",
+      "reponse": "Garonne",
+      "variantes": [
+        "La Garonne"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dordogne",
+          "Gironde",
+          "Adour",
+          "Lot",
+          "Tarn",
+          "Loire",
+          "Charente"
+        ]
+      },
+      "explication": "La Garonne prend sa source dans le val d'Aran, en Espagne, puis traverse le Sud-Ouest de la France. À Bordeaux, elle dessine une large courbe en forme de croissant, d'où le surnom de « port de la Lune » donné à la ville, inscrit à ce titre au patrimoine mondial de l'UNESCO en 2007. Plus en aval, elle s'élargit en un vaste estuaire ouvert sur l'Atlantique.",
+      "anecdote": "Lors des grandes marées, une vague appelée mascaret remonte le fleuve à contre-courant ; des surfeurs viennent la chevaucher sur plusieurs kilomètres.",
+      "source": "Wikipédia (fr) — « Garonne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-03-12",
+      "categorie": "geographie",
+      "niveau": 3,
+      "question": "En 2024, quel était le pays le plus peuplé de l'Union européenne ?",
+      "reponse": "Allemagne",
+      "variantes": [
+        "Deutschland",
+        "République fédérale d'Allemagne",
+        "RFA"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "France",
+          "Italie",
+          "Espagne",
+          "Pologne",
+          "Roumanie"
+        ]
+      },
+      "explication": "Avec environ 84 millions d'habitants en 2024, l'Allemagne devance largement la France, qui en compte environ 68 millions, puis l'Italie. Sa population se concentre notamment dans la Ruhr, le long du Rhin, et dans de grandes villes comme Berlin, Hambourg et Munich. Comme dans plusieurs pays voisins, sa croissance démographique repose surtout sur l'immigration, les décès dépassant les naissances depuis des décennies.",
+      "anecdote": "L'Allemagne est un État fédéral composé de seize Länder, dont trois villes-États : Berlin, Hambourg et Brême.",
+      "source": "Wikipédia (fr) — « Démographie de l'Allemagne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-04-9",
+      "categorie": "geographie",
+      "niveau": 4,
+      "question": "Depuis 2011, quel est le plus vaste pays d'Afrique ?",
+      "reponse": "Algérie",
+      "variantes": [
+        "Algeria"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Soudan",
+          "République démocratique du Congo",
+          "Congo",
+          "Libye",
+          "Égypte",
+          "Niger",
+          "Nigeria"
+        ]
+      },
+      "explication": "L'Algérie, avec environ 2,38 millions de km², est devenue le plus vaste pays d'Afrique en 2011, lorsque l'indépendance du Soudan du Sud a amputé le Soudan d'une grande partie de son territoire. Plus de 80 % de sa superficie est occupée par le Sahara, si bien que l'essentiel de sa population vit sur une étroite bande côtière méditerranéenne, autour d'Alger, d'Oran et de Constantine.",
+      "anecdote": "Le massif du Hoggar, dans le Sud algérien, culmine à près de 3 000 mètres au mont Tahat ; Charles de Foucauld vécut en ermite sur son plateau de l'Assekrem.",
+      "source": "Wikipédia (fr) — « Algérie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-04-10",
+      "categorie": "geographie",
+      "niveau": 4,
+      "question": "Quelle mer fermée, bordée notamment par l'Iran et le Kazakhstan, est la plus vaste étendue d'eau intérieure du monde ?",
+      "reponse": "Mer Caspienne",
+      "variantes": [
+        "Caspienne"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mer d'Aral",
+          "Aral",
+          "Mer Noire",
+          "Baïkal",
+          "Lac Supérieur",
+          "Mer Morte",
+          "Lac Victoria"
+        ]
+      },
+      "explication": "Couvrant environ 370 000 km², la mer Caspienne n'a aucune communication naturelle avec l'océan. Sa surface se situe à près de 28 mètres sous le niveau de la mer. Cinq pays la bordent : la Russie, le Kazakhstan, le Turkménistan, l'Iran et l'Azerbaïdjan. Ses eaux, environ trois fois moins salées que celles de l'océan, abritent des esturgeons, dont les œufs donnent le caviar.",
+      "anecdote": "Mer ou lac ? Le débat a des enjeux pétroliers : une convention signée en 2018 lui a attribué un statut particulier, ni tout à fait l'un ni tout à fait l'autre.",
+      "source": "Wikipédia (fr) — « Mer Caspienne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-04-11",
+      "categorie": "geographie",
+      "niveau": 4,
+      "question": "Quel grand fleuve nord-américain se jette dans le golfe du Mexique en aval de La Nouvelle-Orléans ?",
+      "reponse": "Mississippi",
+      "variantes": [
+        "Mississipi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Missouri",
+          "Ohio",
+          "Rio Grande",
+          "Colorado",
+          "Saint-Laurent",
+          "Hudson"
+        ]
+      },
+      "explication": "Le Mississippi naît du petit lac Itasca, dans le Minnesota, et parcourt environ 3 700 kilomètres vers le sud. Avec son affluent le Missouri, il forme l'un des plus longs systèmes fluviaux du monde, drainant une grande partie des États-Unis. Son nom viendrait d'une langue algonquienne et signifierait « grande rivière ». À son embouchure, il construit un delta en forme de patte d'oiseau.",
+      "anecdote": "Mark Twain, ancien pilote de bateau à vapeur sur le fleuve, a emprunté son pseudonyme à un cri des sondeurs signalant une profondeur de deux brasses.",
+      "source": "Wikipédia (fr) — « Mississippi (fleuve) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-04-12",
+      "categorie": "geographie",
+      "niveau": 4,
+      "question": "Quelle ville est la capitale de l'Islande ?",
+      "reponse": "Reykjavik",
+      "variantes": [
+        "Reykjavík"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Akureyri",
+          "Oslo",
+          "Nuuk",
+          "Helsinki",
+          "Kópavogur",
+          "Kopavogur"
+        ]
+      },
+      "explication": "Située vers 64 degrés de latitude nord, Reykjavik est la capitale d'État souverain la plus septentrionale du monde. Selon la tradition, le premier colon de l'île, Ingólfur Arnarson, s'y installa vers 874. Son nom signifie « baie des fumées », sans doute à cause des vapeurs des sources chaudes. Grâce à la géothermie, la quasi-totalité de ses bâtiments est chauffée par l'eau chaude du sous-sol.",
+      "anecdote": "Son agglomération rassemble environ deux Islandais sur trois.",
+      "source": "Wikipédia (fr) — « Reykjavik »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-05-9",
+      "categorie": "geographie",
+      "niveau": 5,
+      "question": "Dans quelle ville siègent le gouvernement et le Parlement de la Suisse ?",
+      "reponse": "Berne",
+      "variantes": [
+        "Bern"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Zurich",
+          "Genève",
+          "Lausanne",
+          "Bâle",
+          "Lucerne",
+          "Lugano"
+        ]
+      },
+      "explication": "La Constitution suisse ne désigne aucune capitale : depuis 1848, Berne porte le titre de « ville fédérale ». Elle accueille le Palais fédéral, siège du gouvernement et du Parlement, alors que Zurich et Genève sont bien plus peuplées. Bâtie dans une boucle de l'Aar, sa vieille ville médiévale, avec ses arcades et sa tour de l'Horloge, est inscrite au patrimoine mondial de l'UNESCO depuis 1983.",
+      "anecdote": "L'ours, emblème de la ville, figure sur ses armoiries ; des ours vivent encore dans un parc aménagé au bord de l'Aar.",
+      "source": "Wikipédia (fr) — « Berne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-05-10",
+      "categorie": "geographie",
+      "niveau": 5,
+      "question": "Quel sommet argentin est le point culminant du continent américain ?",
+      "reponse": "Aconcagua",
+      "variantes": [
+        "Cerro Aconcagua",
+        "Mont Aconcagua"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ojos del Salado",
+          "Chimborazo",
+          "Huascarán",
+          "Illimani",
+          "Fitz Roy",
+          "Cotopaxi"
+        ]
+      },
+      "explication": "Culminant à près de 6 960 mètres dans la province de Mendoza, près de la frontière chilienne, l'Aconcagua est le plus haut sommet du monde en dehors de l'Asie. Ce n'est pas un volcan, contrairement à beaucoup de ses voisins. Sa première ascension connue revient au guide suisse Matthias Zurbriggen, en 1897. Sa voie normale, peu technique, attire chaque été austral des milliers d'alpinistes.",
+      "anecdote": "Malgré sa voie normale facile, l'altitude et les vents violents y causent régulièrement des accidents ; un permis payant est exigé pour tenter l'ascension.",
+      "source": "Wikipédia (fr) — « Aconcagua »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-05-11",
+      "categorie": "geographie",
+      "niveau": 5,
+      "question": "Quelle ville, bâtie sur le fleuve Rouge, est la capitale du Viêt Nam ?",
+      "reponse": "Hanoï",
+      "variantes": [
+        "Hanoi",
+        "Ha Noi",
+        "Hà Nội"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hô Chi Minh-Ville",
+          "Saïgon",
+          "Hué",
+          "Da Nang",
+          "Haïphong",
+          "Phnom Penh",
+          "Vientiane"
+        ]
+      },
+      "explication": "Fondée en 1010 sous le nom de Thăng Long, la « cité du dragon qui s'envole », la ville a célébré son millénaire en 2010. Capitale du Viêt Nam du Nord à partir de 1954, elle est devenue celle du pays réunifié en 1976. Son nom signifie littéralement « à l'intérieur des fleuves ». Hô Chi Minh-Ville, l'ancienne Saïgon, au sud, reste toutefois la ville la plus peuplée du pays.",
+      "anecdote": "Au cœur de la ville, le lac Hoàn Kiếm, ou « lac de l'Épée restituée », doit son nom à une légende où une tortue géante reprend une épée magique.",
+      "source": "Wikipédia (fr) — « Hanoï »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-05-12",
+      "categorie": "geographie",
+      "niveau": 5,
+      "question": "Quel est le plus vaste des cinquante États des États-Unis ?",
+      "reponse": "Alaska",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Texas",
+          "Californie",
+          "Montana",
+          "Nouveau-Mexique",
+          "Arizona",
+          "Hawaï"
+        ]
+      },
+      "explication": "Avec environ 1,7 million de km², l'Alaska est plus de deux fois plus étendu que le Texas, deuxième du classement. Les États-Unis l'ont acheté à l'Empire russe en 1867 pour 7,2 millions de dollars, une transaction alors moquée sous le nom de « folie de Seward », du nom du secrétaire d'État qui l'avait négociée. Il n'est devenu le 49e État de l'Union qu'en 1959.",
+      "anecdote": "Les îles Aléoutiennes, à l'ouest de l'Alaska, franchissent le 180e méridien : l'État compte ainsi parmi les points les plus à l'ouest et les plus à l'est des États-Unis.",
+      "source": "Wikipédia (fr) — « Alaska »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-06-9",
+      "categorie": "geographie",
+      "niveau": 6,
+      "question": "Quel fleuve traverse Bagdad, la capitale de l'Irak ?",
+      "reponse": "Tigre",
+      "variantes": [
+        "Tigris"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Euphrate",
+          "Chatt-el-Arab",
+          "Jourdain",
+          "Nil",
+          "Indus",
+          "Oronte"
+        ]
+      },
+      "explication": "Long d'environ 1 900 kilomètres, le Tigre naît dans les montagnes du Taurus, en Turquie, traverse l'Irak du nord au sud en passant par Mossoul et Bagdad, puis s'unit à l'Euphrate pour former le Chatt-el-Arab, qui se jette dans le golfe Persique. La plaine fertile entre ces deux fleuves, la Mésopotamie, dont le nom signifie « entre les fleuves », a vu naître certaines des premières villes de l'histoire.",
+      "anecdote": "Les grands barrages construits en amont, en Turquie, ont fortement réduit le débit du fleuve, source de tensions récurrentes avec l'Irak.",
+      "source": "Wikipédia (fr) — « Tigre (fleuve) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-06-10",
+      "categorie": "geographie",
+      "niveau": 6,
+      "question": "Quel fleuve, franchi par le Ponte Vecchio, traverse Florence ?",
+      "reponse": "Arno",
+      "variantes": [
+        "L'Arno"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tibre",
+          "Pô",
+          "Adige",
+          "Brenta",
+          "Piave",
+          "Ombrone"
+        ]
+      },
+      "explication": "L'Arno naît dans les Apennins, au mont Falterona, et traverse la Toscane sur environ 240 kilomètres, en arrosant Florence puis Pise avant de rejoindre la mer Tyrrhénienne. Le 4 novembre 1966, une crue exceptionnelle inonda Florence : l'eau endommagea des milliers d'œuvres d'art et de livres anciens, que des volontaires venus du monde entier, surnommés les « anges de la boue », aidèrent à sauver.",
+      "anecdote": "Pendant la Seconde Guerre mondiale, les troupes allemandes en retraite firent sauter les ponts de Florence en 1944, mais épargnèrent le Ponte Vecchio.",
+      "source": "Wikipédia (fr) — « Arno »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-06-11",
+      "categorie": "geographie",
+      "niveau": 6,
+      "question": "Quel cap chilien, redouté des marins, est traditionnellement considéré comme la pointe sud de l'Amérique ?",
+      "reponse": "Cap Horn",
+      "variantes": [
+        "Horn"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cap de Bonne-Espérance",
+          "Bonne-Espérance",
+          "Cap Froward",
+          "Terre de Feu",
+          "Ushuaia",
+          "Cap Leeuwin"
+        ]
+      },
+      "explication": "Le cap Horn se dresse sur une petite île de l'archipel de la Terre de Feu. Il a été baptisé en 1616 par les Néerlandais Willem Schouten et Jacob Le Maire, d'après la ville de Hoorn, d'où venait Schouten. Au sud s'ouvre le passage de Drake, vers l'Antarctique. Ses vents d'ouest, ses vagues énormes et ses icebergs en ont fait le cimetière de nombreux voiliers.",
+      "anecdote": "Les marins qui l'avaient doublé à la voile, les « cap-horniers », avaient selon la tradition le droit de porter un anneau d'or à l'oreille.",
+      "source": "Wikipédia (fr) — « Cap Horn »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-06-12",
+      "categorie": "geographie",
+      "niveau": 6,
+      "question": "Quel est le plus long fleuve d'Asie ?",
+      "reponse": "Yangtsé",
+      "variantes": [
+        "Yangzi",
+        "Yangzi Jiang",
+        "Yang-Tseu-Kiang",
+        "Yangtze",
+        "Chang Jiang",
+        "Fleuve Bleu"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fleuve Jaune",
+          "Huang He",
+          "Mékong",
+          "Gange",
+          "Indus",
+          "Amour",
+          "Ienisseï"
+        ]
+      },
+      "explication": "Long d'environ 6 300 kilomètres, le Yangtsé est le troisième fleuve du monde par la longueur, après le Nil et l'Amazone. Né sur le plateau tibétain, il traverse la Chine d'ouest en est et se jette dans la mer de Chine orientale près de Shanghai. Son bassin rassemble plusieurs centaines de millions d'habitants. Les Chinois l'appellent Chang Jiang, le « long fleuve ».",
+      "anecdote": "Le barrage des Trois-Gorges, achevé dans les années 2000, abrite la centrale hydroélectrique la plus puissante du monde ; plus d'un million de personnes ont dû être déplacées.",
+      "source": "Wikipédia (fr) — « Yangzi Jiang »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-07-9",
+      "categorie": "geographie",
+      "niveau": 7,
+      "question": "Quelle ville a remplacé Lagos comme capitale du Nigeria en 1991 ?",
+      "reponse": "Abuja",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lagos",
+          "Kano",
+          "Ibadan",
+          "Port Harcourt",
+          "Accra",
+          "Kaduna"
+        ]
+      },
+      "explication": "Choisi dans les années 1970, le site d'Abuja se trouve au centre du pays, sur un territoire jugé neutre entre les grandes régions dominées par les Haoussas au nord, les Yorubas au sud-ouest et les Igbos au sud-est. La ville nouvelle, entièrement planifiée, est officiellement devenue capitale le 12 décembre 1991. Lagos, port surpeuplé de la côte, reste la plus grande ville et le cœur économique du pays.",
+      "anecdote": "La ville est dominée par Aso Rock, un monolithe de granite de près de 400 mètres au pied duquel s'élève la résidence présidentielle.",
+      "source": "Wikipédia (fr) — « Abuja »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-07-10",
+      "categorie": "geographie",
+      "niveau": 7,
+      "question": "Quel sommet est le point culminant de l'Amérique du Nord ?",
+      "reponse": "Denali",
+      "variantes": [
+        "Mont McKinley",
+        "McKinley",
+        "Mount McKinley",
+        "Mont Denali"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mont Whitney",
+          "Whitney",
+          "Mont Rainier",
+          "Pic d'Orizaba",
+          "Orizaba",
+          "Mont Saint-Élie"
+        ]
+      },
+      "explication": "Situé en Alaska, dans la chaîne d'Alaska, ce sommet atteint environ 6 190 mètres. Son nom athabascan, Denali, signifie « le haut » ou « le grand ». Longtemps appelé mont McKinley, en hommage au président William McKinley, il a été officiellement rebaptisé Denali par le gouvernement fédéral en 2015, puis a retrouvé en 2025 le nom de McKinley pour l'administration fédérale, l'Alaska conservant Denali.",
+      "anecdote": "La première ascension réussie date de 1913 ; parmi les grimpeurs figurait Walter Harper, un Athabascan, premier à fouler le sommet.",
+      "source": "Wikipédia (fr) — « Denali »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-07-11",
+      "categorie": "geographie",
+      "niveau": 7,
+      "question": "Quelle ville est la capitale de la Slovénie ?",
+      "reponse": "Ljubljana",
+      "variantes": [
+        "Lioubliana"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Zagreb",
+          "Bratislava",
+          "Maribor",
+          "Belgrade",
+          "Sarajevo",
+          "Trieste"
+        ]
+      },
+      "explication": "Ljubljana est traversée par la Ljubljanica et dominée par un château perché sur une colline. Après un violent séisme en 1895, elle fut largement reconstruite, puis profondément marquée au XXe siècle par l'architecte Jože Plečnik, auteur notamment du Triple Pont. Capitale de la Slovénie indépendante depuis 1991, elle a été désignée « capitale verte de l'Europe » en 2016 pour son centre piéton.",
+      "anecdote": "Le dragon est l'emblème de la ville : quatre statues de dragons gardent le pont qui porte leur nom.",
+      "source": "Wikipédia (fr) — « Ljubljana »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-07-12",
+      "categorie": "geographie",
+      "niveau": 7,
+      "question": "Quel désert de sel de Bolivie est le plus vaste du monde ?",
+      "reponse": "Salar d'Uyuni",
+      "variantes": [
+        "Uyuni",
+        "Salar de Uyuni"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Salar d'Atacama",
+          "Atacama",
+          "Salar de Coipasa",
+          "Coipasa",
+          "Titicaca",
+          "Poopó"
+        ]
+      },
+      "explication": "Perché à environ 3 650 mètres d'altitude sur l'Altiplano, le salar d'Uyuni couvre plus de 10 000 km². Il s'agit des restes de grands lacs préhistoriques évaporés, qui ont laissé une croûte de sel de plusieurs mètres d'épaisseur par endroits. Sous cette croûte, une saumure renferme l'une des plus importantes réserves de lithium du monde, très convoitée pour les batteries.",
+      "anecdote": "À la saison des pluies, une fine pellicule d'eau transforme le salar en gigantesque miroir où le ciel se reflète jusqu'à l'horizon.",
+      "source": "Wikipédia (fr) — « Salar d'Uyuni »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-08-9",
+      "categorie": "geographie",
+      "niveau": 8,
+      "question": "Quelle ville est la capitale de l'État australien de Tasmanie ?",
+      "reponse": "Hobart",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Launceston",
+          "Devonport",
+          "Burnie",
+          "Melbourne",
+          "Canberra",
+          "Adélaïde"
+        ]
+      },
+      "explication": "Fondée en 1804 comme colonie pénitentiaire britannique, Hobart est la deuxième plus ancienne ville d'Australie après Sydney. Elle s'étend sur l'estuaire de la rivière Derwent, au pied du mont Wellington, appelé kunanyi par les Aborigènes. Proche de l'océan Austral, elle sert de port de départ à de nombreuses expéditions scientifiques vers l'Antarctique.",
+      "anecdote": "Chaque 26 décembre, des voiliers s'élancent de Sydney pour la course Sydney-Hobart, réputée pour ses tempêtes dans le détroit de Bass.",
+      "source": "Wikipédia (fr) — « Hobart »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-08-10",
+      "categorie": "geographie",
+      "niveau": 8,
+      "question": "Quelle rivière, enjambée par le pont Charles, traverse Prague ?",
+      "reponse": "Vltava",
+      "variantes": [
+        "Moldau"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Elbe",
+          "Labe",
+          "Danube",
+          "Oder",
+          "Morava",
+          "Ohře"
+        ]
+      },
+      "explication": "La Vltava, appelée Moldau en allemand, est la plus longue rivière de Tchéquie, avec environ 430 kilomètres. Née dans la forêt de Bohême, elle traverse Český Krumlov puis Prague, avant de rejoindre l'Elbe à Mělník. Bien qu'elle soit la plus longue des deux au confluent, c'est l'Elbe qui conserve son nom jusqu'à la mer du Nord. Le pont Charles qui la franchit à Prague date du XIVe siècle.",
+      "anecdote": "Bedřich Smetana lui a consacré l'un des six poèmes symphoniques de son cycle « Ma patrie », qui suit son cours de la source jusqu'à Prague.",
+      "source": "Wikipédia (fr) — « Vltava »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-08-11",
+      "categorie": "geographie",
+      "niveau": 8,
+      "question": "Quelle capitale africaine fait face à Kinshasa, sur l'autre rive du fleuve Congo ?",
+      "reponse": "Brazzaville",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Kinshasa",
+          "Pointe-Noire",
+          "Libreville",
+          "Bangui",
+          "Yaoundé",
+          "Luanda"
+        ]
+      },
+      "explication": "Brazzaville, capitale de la république du Congo, et Kinshasa, capitale de la république démocratique du Congo, se font face de part et d'autre du fleuve, à hauteur du Pool Malebo : ce sont les deux capitales d'États les plus proches au monde après Rome et la cité du Vatican. La ville doit son nom à l'explorateur Pierre Savorgnan de Brazza, qui fonda le poste vers 1880.",
+      "anecdote": "Pendant la Seconde Guerre mondiale, Brazzaville fut la capitale de la France libre ; de Gaulle y ouvrit en 1944 une conférence sur l'avenir des colonies.",
+      "source": "Wikipédia (fr) — « Brazzaville »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-08-12",
+      "categorie": "geographie",
+      "niveau": 8,
+      "question": "Quel sommet marocain est le point culminant de l'Afrique du Nord ?",
+      "reponse": "Toubkal",
+      "variantes": [
+        "Djebel Toubkal",
+        "Jbel Toubkal",
+        "Mont Toubkal"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mgoun",
+          "Ayachi",
+          "Tahat",
+          "Emi Koussi",
+          "Atlas",
+          "Bou Naceur"
+        ]
+      },
+      "explication": "Haut de plus de 4 160 mètres, le Toubkal se dresse dans le Haut Atlas, à environ 60 kilomètres au sud de Marrakech, d'où l'on aperçoit ses pentes enneigées en hiver. Il a donné son nom au premier parc national marocain, créé en 1942. Son ascension, généralement en deux jours depuis le village d'Imlil, ne demande pas de technique d'alpinisme en été.",
+      "anecdote": "Le refuge situé au pied du sommet, vers 3 200 mètres, accueille chaque année des milliers de randonneurs venus du monde entier.",
+      "source": "Wikipédia (fr) — « Toubkal »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-09-9",
+      "categorie": "geographie",
+      "niveau": 9,
+      "question": "Quel lac africain, partagé entre quatre pays, est le plus long lac d'eau douce du monde ?",
+      "reponse": "Tanganyika",
+      "variantes": [
+        "Lac Tanganyika"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Victoria",
+          "Lac Victoria",
+          "Malawi",
+          "Nyassa",
+          "Turkana",
+          "Kivu",
+          "Albert"
+        ]
+      },
+      "explication": "Long d'environ 670 kilomètres, le lac Tanganyika occupe une fosse du grand rift est-africain. Partagé entre la Tanzanie, la république démocratique du Congo, le Burundi et la Zambie, il dépasse 1 400 mètres de profondeur, ce qui en fait le deuxième lac le plus profond du monde. Il abrite des centaines d'espèces de poissons cichlidés qui n'existent nulle part ailleurs.",
+      "anecdote": "C'est à Ujiji, sur sa rive orientale, qu'Henry Morton Stanley retrouva en 1871 l'explorateur David Livingstone, qu'on croyait disparu.",
+      "source": "Wikipédia (fr) — « Lac Tanganyika »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-09-10",
+      "categorie": "geographie",
+      "niveau": 9,
+      "question": "Quelle ville, appelée Frounzé à l'époque soviétique, est la capitale du Kirghizistan ?",
+      "reponse": "Bichkek",
+      "variantes": [
+        "Bishkek",
+        "Bichkiek"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Almaty",
+          "Tachkent",
+          "Douchanbé",
+          "Och",
+          "Astana",
+          "Achgabat"
+        ]
+      },
+      "explication": "Bichkek s'étend au pied des monts Ala-Too, contreforts du Tian Shan, dans la vallée de la Tchouï. Ancienne forteresse du khanat de Kokand, elle fut rebaptisée Frounzé en 1926, en hommage au chef militaire bolchevique Mikhaïl Frounzé, né dans la ville. Elle a retrouvé le nom de Bichkek en 1991, l'année de l'indépendance du Kirghizistan, pays très montagneux d'Asie centrale.",
+      "anecdote": "Le Kirghizistan est l'un des pays les plus montagneux du monde : le Tian Shan et le Pamir couvrent la majeure partie de son territoire.",
+      "source": "Wikipédia (fr) — « Bichkek »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-09-11",
+      "categorie": "geographie",
+      "niveau": 9,
+      "question": "Quel fleuve, qui sépare en grande partie la Nouvelle-Galles du Sud du Victoria, est le plus long d'Australie ?",
+      "reponse": "Murray",
+      "variantes": [
+        "Fleuve Murray"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Darling",
+          "Murrumbidgee",
+          "Snowy",
+          "Swan",
+          "Yarra",
+          "Lachlan"
+        ]
+      },
+      "explication": "Long d'environ 2 500 kilomètres, le Murray naît dans les Alpes australiennes et coule vers l'ouest jusqu'à l'océan Austral, qu'il rejoint en Australie-Méridionale, au sud-est d'Adélaïde. Avec son affluent le Darling, il draine un immense bassin qui fournit l'essentiel de l'eau d'irrigation du pays. Les prélèvements agricoles et les sécheresses ont fortement réduit son débit.",
+      "anecdote": "Les années très sèches, son embouchure ensablée a dû être maintenue ouverte par des dragues pour éviter qu'elle ne se ferme.",
+      "source": "Wikipédia (fr) — « Murray (fleuve) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-09-12",
+      "categorie": "geographie",
+      "niveau": 9,
+      "question": "Quelle île, traversée par l'équateur, est la plus grande île entièrement indonésienne ?",
+      "reponse": "Sumatra",
+      "variantes": [
+        "Sumatera"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Java",
+          "Bornéo",
+          "Kalimantan",
+          "Célèbes",
+          "Sulawesi",
+          "Nouvelle-Guinée",
+          "Bali"
+        ]
+      },
+      "explication": "Avec environ 470 000 km², Sumatra est la sixième plus grande île du monde. Contrairement à Bornéo et à la Nouvelle-Guinée, plus vastes, elle appartient tout entière à l'Indonésie. La chaîne volcanique des monts Barisan longe sa côte ouest. Ses forêts tropicales, fortement réduites par les plantations de palmiers à huile, abritent l'orang-outan de Sumatra, le tigre de Sumatra et le rhinocéros de Sumatra.",
+      "anecdote": "Le lac Toba, dans le nord de l'île, occupe la caldeira d'une éruption colossale survenue il y a environ 74 000 ans.",
+      "source": "Wikipédia (fr) — « Sumatra »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-10-9",
+      "categorie": "geographie",
+      "niveau": 10,
+      "question": "Quel sommet de la partie indonésienne de la Nouvelle-Guinée est le plus haut sommet insulaire du monde ?",
+      "reponse": "Puncak Jaya",
+      "variantes": [
+        "Pyramide de Carstensz",
+        "Carstensz",
+        "Carstensz Pyramid",
+        "Puncak Jaya Kesuma"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mont Wilhelm",
+          "Wilhelm",
+          "Kinabalu",
+          "Mont Cook",
+          "Aoraki",
+          "Mauna Kea",
+          "Trikora"
+        ]
+      },
+      "explication": "Culminant à environ 4 884 mètres, le Puncak Jaya se dresse dans la chaîne centrale de la Nouvelle-Guinée. Il est souvent retenu comme point culminant de l'Océanie dans la liste des « sept sommets ». Le navigateur néerlandais Jan Carstensz affirma en 1623 avoir aperçu de la neige si près de l'équateur, ce qui lui valut des moqueries ; le sommet porta longtemps le nom de pyramide de Carstensz.",
+      "anecdote": "Ses glaciers, parmi les rares glaciers équatoriaux de la planète, reculent si vite qu'ils pourraient disparaître dans les prochaines années.",
+      "source": "Wikipédia (fr) — « Puncak Jaya »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-10-10",
+      "categorie": "geographie",
+      "niveau": 10,
+      "question": "Quelle ville est la capitale des îles Féroé ?",
+      "reponse": "Tórshavn",
+      "variantes": [
+        "Torshavn",
+        "Thorshavn"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Klaksvík",
+          "Klaksvik",
+          "Reykjavik",
+          "Nuuk",
+          "Kirkwall",
+          "Lerwick"
+        ]
+      },
+      "explication": "Tórshavn, dont le nom signifie « le port de Thor », se trouve sur l'île de Streymoy, la plus grande de l'archipel. Territoire autonome rattaché au royaume de Danemark, les Féroé ont gardé une identité très forte, avec leur propre langue. Sur la presqu'île de Tinganes, au cœur de la ville, se réunissait déjà à l'époque viking une assemblée, ancêtre du Parlement féroïen.",
+      "anecdote": "Les Féroé ne font pas partie de l'Union européenne, contrairement au Danemark.",
+      "source": "Wikipédia (fr) — « Tórshavn »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-10-11",
+      "categorie": "geographie",
+      "niveau": 10,
+      "question": "Quel est le plus haut sommet du Canada ?",
+      "reponse": "Mont Logan",
+      "variantes": [
+        "Logan",
+        "Mount Logan"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mont Saint-Élie",
+          "Saint-Élie",
+          "Mont Robson",
+          "Robson",
+          "Mont Lucania",
+          "Denali",
+          "Mont McKinley"
+        ]
+      },
+      "explication": "Haut d'environ 5 959 mètres, le mont Logan se dresse dans la chaîne Saint-Élie, au sud-ouest du Yukon, près de la frontière de l'Alaska. Deuxième sommet d'Amérique du Nord, il forme un massif d'une ampleur exceptionnelle, souvent présenté comme l'un des plus volumineux du monde. Il porte le nom du géologue William Edmond Logan, fondateur de la Commission géologique du Canada. Sa première ascension date de 1925.",
+      "anecdote": "Les mouvements tectoniques de la région soulèvent encore lentement le massif.",
+      "source": "Wikipédia (fr) — « Mont Logan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "geo-10-12",
+      "categorie": "geographie",
+      "niveau": 10,
+      "question": "Quelle ville est la capitale du Suriname ?",
+      "reponse": "Paramaribo",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Georgetown",
+          "Cayenne",
+          "Albina",
+          "Nieuw Nickerie",
+          "Willemstad",
+          "Moengo"
+        ]
+      },
+      "explication": "Paramaribo s'étend sur la rive du fleuve Suriname, près de son embouchure sur l'Atlantique. Ancienne colonie néerlandaise, le pays est indépendant depuis 1975 et le néerlandais y est resté langue officielle. Le centre historique, avec ses maisons coloniales en bois blanc, est inscrit au patrimoine mondial de l'UNESCO depuis 2002. Sa population mêle descendants d'Africains, d'Indiens, de Javanais, de Chinois et d'Amérindiens.",
+      "anecdote": "Dans le centre, une grande mosquée et une synagogue se dressent côte à côte sur la même rue, symbole de la coexistence des communautés.",
+      "source": "Wikipédia (fr) — « Paramaribo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

@@ -1,0 +1,2400 @@
+{
+  "categorie": "mode",
+  "questions": [
+    {
+      "id": "mod-01-1",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "Quelle couturière française a popularisé dans les années 1920 la « petite robe noire » ?",
+      "reponse": "Coco Chanel",
+      "variantes": [
+        "Gabrielle Chanel"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Christian Dior",
+          "Elsa Schiaparelli",
+          "Jeanne Lanvin"
+        ]
+      },
+      "explication": "En 1926, l'édition américaine de Vogue publie le dessin d'une robe noire courte et droite signée Chanel et la compare à la Ford T : un modèle simple que toutes les femmes pourront adopter. Le noir, jusque-là surtout associé au deuil, devient une couleur d'élégance. Née à Saumur en 1883, Gabrielle Chanel avait débuté comme modiste, rue Cambon, en 1910.",
+      "source": "Wikipédia (fr) — « Petite robe noire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-01-2",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "Quel système de fermeture, fait de deux rangées de dents qui s'emboîtent grâce à un curseur, équipe jeans et blousons ?",
+      "reponse": "Fermeture éclair",
+      "variantes": [
+        "Zip",
+        "Fermeture à glissière",
+        "Fermeture Éclair"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Velcro",
+          "Bouton-pression",
+          "Scratch"
+        ]
+      },
+      "explication": "Plusieurs inventeurs s'y sont essayés, mais c'est l'ingénieur suédo-américain Gideon Sundback qui met au point vers 1913 le modèle à dents emboîtées encore utilisé. Le mot « Éclair » était à l'origine une marque déposée française, devenue nom commun pour évoquer la rapidité du geste. En anglais, le nom « zipper » vient d'une onomatopée imitant le bruit du curseur.",
+      "source": "Wikipédia (fr) — « Fermeture à glissière »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-01-3",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "Quelle fibre textile précieuse est produite par la chenille du bombyx du mûrier pour fabriquer son cocon ?",
+      "reponse": "Soie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Laine",
+          "Lin",
+          "Coton",
+          "Cachemire"
+        ]
+      },
+      "explication": "La sériciculture est née en Chine, qui en a gardé le secret pendant des siècles. Chaque cocon est formé d'un unique fil continu, long de plusieurs centaines de mètres, que l'on dévide après avoir ébouillanté la chrysalide. En France, Lyon est devenue à partir du XVIe siècle la grande capitale du tissage de la soie, tandis que les Cévennes élevaient les vers.",
+      "source": "Wikipédia (fr) — « Soie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-01-4",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "Quel petit capuchon de métal la couturière enfile-t-elle au bout du doigt pour pousser l'aiguille sans se piquer ?",
+      "reponse": "Dé à coudre",
+      "variantes": [
+        "Dé"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Aiguillier",
+          "Pelote",
+          "Épingle"
+        ]
+      },
+      "explication": "Le dé se porte généralement sur le majeur de la main qui coud. Ses petites alvéoles retiennent la tête de l'aiguille pendant qu'on la pousse à travers l'étoffe. Les tailleurs préfèrent souvent un dé ouvert au sommet, qui protège le côté du doigt. Fabriqué en laiton, en argent ou en porcelaine, il est devenu un objet de collection très prisé.",
+      "anecdote": "Le dé à coudre fut longtemps l'un des pions du Monopoly, avant d'être retiré du jeu en 2017 à l'issue d'un vote du public.",
+      "source": "Wikipédia (fr) — « Dé à coudre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-01-5",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "Quel accessoire masculin, longue bande d'étoffe nouée autour du cou, descend sur le devant de la chemise ?",
+      "reponse": "Cravate",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nœud papillon",
+          "Écharpe",
+          "Foulard",
+          "Lavallière"
+        ]
+      },
+      "explication": "Son nom viendrait des cavaliers croates engagés dans les armées françaises pendant la guerre de Trente Ans, au XVIIe siècle, qui portaient un foulard noué autour du cou. La mode, adoptée à la cour de Louis XIV, a donné le mot « cravate », déformation de « croate ». La forme longue et étroite que l'on connaît s'est imposée au début du XXe siècle.",
+      "source": "Wikipédia (fr) — « Cravate »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-01-6",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "Comment appelle-t-on la personne qui présente les vêtements d'un créateur en les portant lors d'un défilé ?",
+      "reponse": "Mannequin",
+      "variantes": [
+        "Modèle",
+        "Top model",
+        "Top-modèle"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Styliste",
+          "Couturier",
+          "Habilleuse"
+        ]
+      },
+      "explication": "Le mot vient du néerlandais « manneken », « petit homme », qui désignait d'abord la figurine articulée utilisée par les peintres. Au milieu du XIXe siècle, le couturier Charles Frederick Worth fut l'un des premiers à faire porter ses modèles par une femme vivante, son épouse Marie, plutôt que de les montrer sur un support : le défilé de mode n'était pas loin.",
+      "source": "Wikipédia (fr) — « Mannequin (métier) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-01-7",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "En typographie, comment appelle-t-on les caractères inclinés vers la droite, souvent utilisés pour les titres d'œuvres ?",
+      "reponse": "Italique",
+      "variantes": [
+        "Italiques"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gras",
+          "Romain",
+          "Oblique",
+          "Cursive"
+        ]
+      },
+      "explication": "L'italique est né à Venise vers 1500 dans l'atelier de l'imprimeur Alde Manuce, avec le graveur Francesco Griffo. Inspiré de l'écriture manuscrite des chancelleries, ce caractère étroit permettait de loger plus de texte sur une page et d'imprimer des livres de petit format, faciles à emporter. Son nom rappelle simplement son pays d'origine.",
+      "source": "Wikipédia (fr) — « Italique (typographie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-01-8",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "Quel ensemble masculin se compose d'une veste et d'un pantalon taillés dans le même tissu ?",
+      "reponse": "Costume",
+      "variantes": [
+        "Complet",
+        "Costard",
+        "Costume-cravate"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Smoking",
+          "Tailleur",
+          "Survêtement",
+          "Uniforme"
+        ]
+      },
+      "explication": "Le costume moderne descend de la tenue de ville anglaise du XIXe siècle. Le « trois-pièces », avec son gilet, remonterait au roi Charles II d'Angleterre, qui imposa en 1666 à sa cour une longue veste sur un gilet, comme le rapporte le diariste Samuel Pepys. Londres, avec les tailleurs de Savile Row, reste une référence du sur-mesure masculin.",
+      "source": "Wikipédia (fr) — « Costume (vêtement) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-01-9",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "Quelle ville italienne, où sont installées les maisons Prada, Armani et Versace, est l'une des capitales mondiales de la mode ?",
+      "reponse": "Milan",
+      "variantes": [
+        "Milano"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rome",
+          "Florence",
+          "Turin",
+          "Venise"
+        ]
+      },
+      "explication": "Milan accueille deux fois par an l'une des quatre grandes semaines de la mode, avec Paris, Londres et New York. La Chambre nationale de la mode italienne y a été fondée en 1958. Les boutiques de luxe se concentrent dans le « quadrilatère de la mode », autour de la via Montenapoleone et de la via della Spiga, à deux pas de la cathédrale.",
+      "source": "Wikipédia (fr) — « Milan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-01-10",
+      "categorie": "mode",
+      "niveau": 1,
+      "question": "Quel pantalon en toile de coton bleue, renforcé de rivets, a été breveté en 1873 par Levi Strauss et le tailleur Jacob Davis ?",
+      "reponse": "Jean",
+      "variantes": [
+        "Jeans",
+        "Blue-jean",
+        "Blue jeans",
+        "Blue-jeans"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chino",
+          "Salopette",
+          "Treillis",
+          "Jogging"
+        ]
+      },
+      "explication": "Jacob Davis, tailleur à Reno, avait eu l'idée de poser des rivets de cuivre aux coins des poches pour renforcer les pantalons des ouvriers. Faute d'argent pour déposer le brevet, il s'associa à Levi Strauss, marchand de tissus à San Francisco. D'abord vêtement de travail, le jean est devenu après la Seconde Guerre mondiale le symbole de la jeunesse et du cinéma américain.",
+      "anecdote": "Le mot « jean » viendrait de Gênes, port italien d'où partait une solide toile de coton utilisée par les marins.",
+      "source": "Wikipédia (fr) — « Jean (pantalon) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-1",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "Quel couturier allemand, toujours vêtu de lunettes noires et d'un catogan blanc, a dirigé la création de Chanel de 1983 à sa mort en 2019 ?",
+      "reponse": "Karl Lagerfeld",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Yves Saint Laurent",
+          "Jean Paul Gaultier",
+          "Hedi Slimane"
+        ]
+      },
+      "explication": "Né à Hambourg en 1933, Karl Lagerfeld s'installe à Paris dans les années 1950. Il a travaillé en parallèle pour de nombreuses maisons, dont Chloé et surtout Fendi, à Rome, de 1965 jusqu'à sa mort. Chez Chanel, il a relancé une maison alors endormie en revisitant tailleur en tweed, perles et sac matelassé, tout en photographiant lui-même de nombreuses campagnes.",
+      "anecdote": "Sa chatte birmane, Choupette, est devenue elle-même une célébrité des réseaux sociaux.",
+      "source": "Wikipédia (fr) — « Karl Lagerfeld »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-2",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "Quel tricot rayé de bleu et de blanc, issu de l'uniforme des marins français, est devenu un classique de la mode ?",
+      "reponse": "Marinière",
+      "variantes": [
+        "Tricot rayé",
+        "Pull marin"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vareuse",
+          "Caban",
+          "Maillot"
+        ]
+      },
+      "explication": "La marinière entre officiellement dans l'uniforme de la Marine nationale en 1858. Gabrielle Chanel l'adopte pour ses tenues de bord de mer dans les années 1910, puis Jean Paul Gaultier en fait sa signature à partir des années 1980. Selon une légende tenace, ses rayures permettaient de repérer plus facilement un marin tombé à la mer.",
+      "source": "Wikipédia (fr) — « Marinière (vêtement) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-3",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "Quel sous-vêtement rigide, baleiné et lacé, servait à affiner la taille des femmes jusqu'au début du XXe siècle ?",
+      "reponse": "Corset",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gaine",
+          "Bustier",
+          "Soutien-gorge",
+          "Guêpière"
+        ]
+      },
+      "explication": "Les baleines qui le rigidifiaient étaient à l'origine taillées dans les fanons de baleine, avant d'être remplacées par l'acier au XIXe siècle. Vers 1900, le corset « droit devant » cambrait la silhouette en forme de S. Des couturiers comme Paul Poiret, puis Gabrielle Chanel, l'ont abandonné au profit de lignes plus souples. Il est revenu plus tard comme vêtement de dessus.",
+      "source": "Wikipédia (fr) — « Corset »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-4",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "Quel motif à carreaux colorés, tissé en laine, est traditionnellement associé aux clans écossais ?",
+      "reponse": "Tartan",
+      "variantes": [
+        "Écossais"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vichy",
+          "Madras",
+          "Pied-de-poule",
+          "Prince-de-Galles"
+        ]
+      },
+      "explication": "Après la défaite jacobite de Culloden, en 1746, le Parlement britannique interdit le port du costume des Highlands, tartan compris, jusqu'en 1782. Paradoxalement, l'association d'un motif précis à chaque clan s'est surtout codifiée au XIXe siècle, avec le romantisme et la visite du roi George IV à Édimbourg en 1822. Le tartan habille notamment le kilt.",
+      "source": "Wikipédia (fr) — « Tartan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-5",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "Comment appelle-t-on les chaussures de femme dont le talon, très haut et très fin, se termine en pointe ?",
+      "reponse": "Talons aiguilles",
+      "variantes": [
+        "Talon aiguille",
+        "Stilettos",
+        "Stiletto",
+        "Talons aiguille"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Talons compensés",
+          "Ballerines",
+          "Mocassins",
+          "Talons bobines"
+        ]
+      },
+      "explication": "Le talon aiguille s'est répandu dans les années 1950, lorsqu'une tige de métal glissée à l'intérieur a permis de l'affiner sans qu'il se brise. Les anglophones l'appellent « stiletto », du nom d'un petit poignard italien à lame effilée. Comme tout le poids se concentre sur une surface minuscule, il peut marquer les parquets anciens et les sols fragiles.",
+      "source": "Wikipédia (fr) — « Talon aiguille »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-6",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "De quelle couleur est la semelle des escarpins du chausseur français Christian Louboutin ?",
+      "reponse": "Rouge",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Noir",
+          "Rose",
+          "Blanc",
+          "Doré"
+        ]
+      },
+      "explication": "Selon le créateur, l'idée lui est venue en 1993 : trouvant un prototype trop terne, il en a peint la semelle avec le vernis à ongles rouge d'une assistante. Cette signature a donné lieu à de longues batailles judiciaires. En 2018, la Cour de justice de l'Union européenne a jugé que cette couleur appliquée à la semelle pouvait être protégée comme marque.",
+      "source": "Wikipédia (fr) — « Christian Louboutin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-7",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "Quel couturier français a dessiné le célèbre bustier à seins coniques porté par Madonna lors de sa tournée de 1990 ?",
+      "reponse": "Jean Paul Gaultier",
+      "variantes": [
+        "Jean-Paul Gaultier"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Thierry Mugler",
+          "Christian Lacroix",
+          "Karl Lagerfeld"
+        ]
+      },
+      "explication": "Surnommé « l'enfant terrible de la mode », Jean Paul Gaultier est engagé chez Pierre Cardin le jour de ses 18 ans, en 1970, sans avoir suivi d'école. Il présente sa première collection en 1976. Marinières, jupes pour hommes, corsets portés sur les vêtements et mannequins aux physiques variés ont fait sa réputation. Il a présenté son dernier défilé de haute couture en 2020.",
+      "anecdote": "Le flacon de son parfum « Classique », lancé en 1993, reprend la forme d'un buste de femme corseté.",
+      "source": "Wikipédia (fr) — « Jean Paul Gaultier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-8",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "Quel maillot de bain deux-pièces, présenté à Paris en juillet 1946 par Louis Réard, porte le nom d'un atoll du Pacifique ?",
+      "reponse": "Bikini",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Monokini",
+          "Tankini",
+          "Trikini",
+          "Une-pièce"
+        ]
+      },
+      "explication": "Quelques jours plus tôt, les États-Unis avaient commencé des essais nucléaires sur l'atoll de Bikini, dans les îles Marshall. Réard, ingénieur reconverti dans la lingerie, espérait un effet aussi « explosif ». Aucun mannequin n'acceptant de porter un modèle aussi minuscule, il fit appel à une danseuse du Casino de Paris, Micheline Bernardini, pour le présenter à la piscine Molitor.",
+      "source": "Wikipédia (fr) — « Bikini »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-9",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "Quel vêtement traditionnel japonais, en forme de T, se croise sur le devant et se ferme par une large ceinture, l'obi ?",
+      "reponse": "Kimono",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Yukata",
+          "Hakama"
+        ]
+      },
+      "explication": "Le mot « kimono » signifie littéralement « chose que l'on porte ». Le pan gauche se croise toujours sur le pan droit : l'inverse est réservé à l'habillage des défunts. Il existe de nombreuses variantes selon la saison, l'âge et l'occasion, comme le yukata, kimono léger en coton porté l'été, ou le furisode à longues manches des jeunes femmes.",
+      "source": "Wikipédia (fr) — « Kimono »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-02-10",
+      "categorie": "mode",
+      "niveau": 2,
+      "question": "Comment appelle-t-on les pantalons très évasés du genou à la cheville, emblèmes de la mode des années 1970 ?",
+      "reponse": "Pattes d'éléphant",
+      "variantes": [
+        "Pattes d'eph",
+        "Patte d'éléphant",
+        "Patte d'eph",
+        "Pantalon pattes d'éléphant"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pantalon cigarette",
+          "Sarouel",
+          "Baggy",
+          "Jupe-culotte"
+        ]
+      },
+      "explication": "Leur coupe viendrait des pantalons de marins, plus faciles à retrousser pour laver le pont ou à retirer par-dessus des bottes. Adoptés par le mouvement hippie à la fin des années 1960, ils deviennent incontournables pendant la décennie suivante, du rock au disco. On les retrouve sur les pochettes de disques et les plateaux de télévision de l'époque.",
+      "source": "Wikipédia (fr) — « Pantalon à pattes d'éléphant »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-1",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quel mannequin britannique, à la silhouette frêle et aux grands cils dessinés, a incarné le « Swinging London » des années 1960 ?",
+      "reponse": "Twiggy",
+      "variantes": [
+        "Lesley Hornby",
+        "Lesley Lawson"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Kate Moss",
+          "Jean Shrimpton",
+          "Jane Birkin"
+        ]
+      },
+      "explication": "Née Lesley Hornby à Londres en 1949, elle doit son surnom à son allure de « brindille » (twig, en anglais). Coupée très court par le coiffeur Leonard, sa chevelure et son regard souligné de faux cils font d'elle, dès 1966, le visage de la jeunesse londonienne. Elle a ensuite poursuivi une carrière d'actrice et de chanteuse.",
+      "source": "Wikipédia (fr) — « Twiggy »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-2",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quel designer français a créé pour Alessi, en 1990, le presse-agrumes Juicy Salif, en forme d'araignée ?",
+      "reponse": "Philippe Starck",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pierre Paulin",
+          "Ronan Bouroullec",
+          "Jean Prouvé"
+        ]
+      },
+      "explication": "Selon la légende, Philippe Starck en aurait griffonné l'idée sur un set de table dans une pizzeria italienne. Objet plus décoratif que pratique, il est devenu l'icône du design des années 1990. Starck s'était fait connaître auparavant en aménageant des appartements privés de l'Élysée pour François Mitterrand, puis le café Costes, à Paris. Il a aussi dessiné hôtels, bateaux et brosses à dents.",
+      "source": "Wikipédia (fr) — « Philippe Starck »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-3",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quelle chanteuse et actrice anglaise a donné son nom à un sac d'Hermès créé en 1984 ?",
+      "reponse": "Jane Birkin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Grace Kelly",
+          "Charlotte Gainsbourg",
+          "Twiggy"
+        ]
+      },
+      "explication": "Sur un vol entre Paris et Londres, le contenu du panier en osier de Jane Birkin se renverse. Son voisin, Jean-Louis Dumas, président d'Hermès, lui propose de dessiner un grand sac pratique à sa mesure. Fabriqué à la main, souvent avec une longue liste d'attente, le Birkin est devenu l'un des sacs les plus convoités au monde, notamment sur le marché des enchères.",
+      "anecdote": "Avant lui, un autre sac Hermès avait été rebaptisé « Kelly » en hommage à Grace Kelly, qui s'en servait pour dissimuler sa grossesse aux photographes.",
+      "source": "Wikipédia (fr) — « Birkin (sac) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-4",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quel tissu de laine épais, venu d'Écosse, Gabrielle Chanel a-t-elle rendu célèbre avec son tailleur ?",
+      "reponse": "Tweed",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Flanelle",
+          "Jersey",
+          "Cachemire",
+          "Velours"
+        ]
+      },
+      "explication": "Chanel découvre ce tissu rustique dans les années 1920, au contact du duc de Westminster et de ses parties de chasse en Écosse. Elle l'allège et l'utilise pour des tailleurs souples, bordés de galons, qui deviennent la marque de la maison après son retour en 1954. Le Harris Tweed, tissé à la main dans les Hébrides extérieures, est protégé par une loi britannique.",
+      "source": "Wikipédia (fr) — « Tweed »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-5",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quel nom porte la toile de coton sergée, à chaîne teinte à l'indigo, dans laquelle on taille les jeans ?",
+      "reponse": "Denim",
+      "variantes": [
+        "Toile de Nîmes",
+        "Serge de Nîmes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chambray",
+          "Velours",
+          "Jersey",
+          "Toile de Jouy"
+        ]
+      },
+      "explication": "Son nom est une contraction de « serge de Nîmes », étoffe fabriquée dans la ville du Gard. Dans le denim, seuls les fils de chaîne sont teints à l'indigo, tandis que les fils de trame restent blancs : c'est pourquoi l'envers d'un jean est plus clair que l'endroit. L'indigo, peu fixé, s'use avec le temps et donne au tissu ses délavages caractéristiques.",
+      "source": "Wikipédia (fr) — « Denim »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-6",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quel tissu de coton à petits carreaux, porté par Brigitte Bardot pour son mariage en 1959, porte le nom d'une ville thermale ?",
+      "reponse": "Vichy",
+      "variantes": [
+        "Toile de Vichy"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Madras",
+          "Tartan",
+          "Liberty",
+          "Évian"
+        ]
+      },
+      "explication": "Pour son mariage avec Jacques Charrier, en juin 1959, Brigitte Bardot porte une robe en vichy rose et blanc dessinée par Jacques Esterel. Les images font le tour du monde et la toile à carreaux devient la folie de l'été, au point de manquer dans les magasins. Le tissu doit son nom aux tissages de la région de Vichy, dans l'Allier.",
+      "source": "Wikipédia (fr) — « Vichy (tissu) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-7",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quel imperméable croisé à ceinture tire son nom anglais des tranchées de la Première Guerre mondiale ?",
+      "reponse": "Trench-coat",
+      "variantes": [
+        "Trench",
+        "Trenchcoat"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Duffel-coat",
+          "Caban",
+          "Parka",
+          "Ciré"
+        ]
+      },
+      "explication": "Les maisons britanniques Burberry et Aquascutum revendiquent toutes deux sa paternité. Conçu pour les officiers, il comporte des pattes d'épaule pour fixer les insignes, une ceinture à anneaux pour accrocher l'équipement et un rabat qui protège de la pluie. Après la guerre, il passe dans la garde-robe civile, popularisé par le cinéma, de Humphrey Bogart à Alain Delon dans « Le Samouraï ».",
+      "source": "Wikipédia (fr) — « Trench-coat »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-8",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quelle police de caractères, inspirée des bulles de bandes dessinées, a été dessinée en 1994 par Vincent Connare pour Microsoft ?",
+      "reponse": "Comic Sans",
+      "variantes": [
+        "Comic Sans MS"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Arial",
+          "Papyrus",
+          "Courier",
+          "Times New Roman"
+        ]
+      },
+      "explication": "Vincent Connare l'a dessinée pour les bulles d'un chien de dessin animé dans Microsoft Bob, un logiciel destiné aux débutants, qui utilisaient jusque-là une police trop sérieuse. Ajoutée ensuite à Windows, elle s'est répandue partout, des menus de restaurant aux faire-part. Souvent moquée par les graphistes, elle est appréciée de certains lecteurs dyslexiques pour ses lettres bien distinctes.",
+      "anecdote": "En 2012, des physiciens du CERN ont présenté la découverte du boson de Higgs sur des diapositives en Comic Sans, ce qui a beaucoup amusé internet.",
+      "source": "Wikipédia (fr) — « Comic Sans MS »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-9",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quel short descendant jusqu'au genou porte le nom d'un archipel britannique de l'océan Atlantique ?",
+      "reponse": "Bermuda",
+      "variantes": [
+        "Bermudas",
+        "Short bermuda"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cycliste",
+          "Corsaire",
+          "Bahamas",
+          "Baggy"
+        ]
+      },
+      "explication": "Dans l'archipel des Bermudes, ce short est une tenue habillée : les hommes d'affaires le portent avec veste, cravate et chaussettes montantes jusqu'au genou. Son usage remonterait au début du XXe siècle, lorsque les militaires britanniques en poste dans ce climat chaud ont raccourci leurs pantalons. Il s'est ensuite répandu comme tenue de vacances dans le monde entier.",
+      "source": "Wikipédia (fr) — « Bermuda (vêtement) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-03-10",
+      "categorie": "mode",
+      "niveau": 3,
+      "question": "Quel couvre-chef rond et plat, en laine feutrée, est surnommé « basque » alors qu'il est plutôt né en Béarn ?",
+      "reponse": "Béret",
+      "variantes": [
+        "Béret basque"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Casquette",
+          "Bob",
+          "Chapka",
+          "Bonnet"
+        ]
+      },
+      "explication": "Porté par les bergers des Pyrénées, ce couvre-chef est fabriqué en tricotant un grand cercle de laine que l'on feutre ensuite pour le rendre imperméable. La ville béarnaise d'Oloron-Sainte-Marie en est le berceau industriel. Adopté par les chasseurs alpins, les artistes et les révolutionnaires, il orne le portrait de Che Guevara photographié par Alberto Korda en 1960.",
+      "source": "Wikipédia (fr) — « Béret »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-1",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quel mannequin britannique a été repéré à 14 ans, en 1988, à l'aéroport JFK de New York, par la fondatrice de l'agence Storm ?",
+      "reponse": "Kate Moss",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Naomi Campbell",
+          "Twiggy",
+          "Cara Delevingne"
+        ]
+      },
+      "explication": "Sarah Doukas, fondatrice de l'agence londonienne Storm, l'aborde alors qu'elle rentre de vacances avec sa famille. Petite pour le métier et loin des silhouettes athlétiques des « supermodels », Kate Moss incarne au début des années 1990 un style plus naturel, révélé par les photos de Corinne Day pour le magazine The Face, puis par les campagnes de Calvin Klein.",
+      "source": "Wikipédia (fr) — « Kate Moss »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-2",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quelle créatrice britannique, figure du punk, a tenu une boutique sur King's Road avec Malcolm McLaren, manager des Sex Pistols ?",
+      "reponse": "Vivienne Westwood",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Mary Quant",
+          "Stella McCartney",
+          "Zandra Rhodes"
+        ]
+      },
+      "explication": "Au 430 King's Road, la boutique a changé plusieurs fois de nom : Let It Rock, SEX, Seditionaries, puis World's End. Épingles à nourrice, tee-shirts déchirés et pantalons à sangles y ont habillé la scène punk. Vivienne Westwood a ensuite revisité le tartan, le corset et la crinoline dans des collections historiques et militantes. Elle est morte en décembre 2022.",
+      "source": "Wikipédia (fr) — « Vivienne Westwood »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-3",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quelle police de caractères linéale, créée en Suisse en 1957 par Max Miedinger et Eduard Hoffmann, porte le nom latin du pays ?",
+      "reponse": "Helvetica",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Arial",
+          "Univers",
+          "Futura",
+          "Helvetia"
+        ]
+      },
+      "explication": "Elle s'appelait d'abord « Neue Haas Grotesk », du nom de la fonderie qui l'avait commandée, avant d'être rebaptisée en 1960 pour mieux se vendre à l'étranger. Sa neutralité en a fait la police préférée des logos et de la signalétique, du métro de New York à de nombreuses marques. Un documentaire de Gary Hustwit lui a été entièrement consacré en 2007.",
+      "source": "Wikipédia (fr) — « Helvetica »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-4",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quel faux texte latin, tiré d'un traité de Cicéron, sert de remplissage aux graphistes pour tester une mise en page ?",
+      "reponse": "Lorem ipsum",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ipsum lorem",
+          "Dolor sit amet",
+          "Carpe diem"
+        ]
+      },
+      "explication": "Ce texte est un extrait volontairement tronqué et altéré du « De finibus bonorum et malorum », écrit par Cicéron en 45 avant J.-C. : le mot « dolorem » y a perdu sa première syllabe. Comme il ne veut rien dire, il permet de juger une mise en page sans être distrait par le sens. Il s'est diffusé avec les feuilles de lettres transfert, puis les logiciels de PAO.",
+      "source": "Wikipédia (fr) — « Lorem ipsum »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-5",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quelle veste en maille, boutonnée sur le devant, doit son nom à un comte britannique de la guerre de Crimée ?",
+      "reponse": "Cardigan",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gilet",
+          "Raglan",
+          "Pull-over",
+          "Blazer"
+        ]
+      },
+      "explication": "James Brudenell, septième comte de Cardigan, commandait la célèbre et désastreuse charge de la brigade légère, à Balaklava, en 1854. Ses officiers portaient une veste de laine tricotée pour lutter contre le froid. La même guerre a donné son nom à la manche raglan, d'après lord Raglan, commandant en chef britannique, qui avait perdu un bras à Waterloo.",
+      "source": "Wikipédia (fr) — « Cardigan (vêtement) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-6",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quelle armature de cerceaux, en vogue sous le Second Empire, donnait aux jupes leur immense ampleur ?",
+      "reponse": "Crinoline",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tournure",
+          "Panier",
+          "Jupon",
+          "Faux-cul"
+        ]
+      },
+      "explication": "Le mot désignait d'abord une étoffe raide, tissée de crin de cheval et de lin. Vers 1856, la crinoline-cage, faite de cerceaux d'acier, remplace l'empilement de lourds jupons. Plus légère, elle permet des jupes toujours plus larges, popularisées par l'impératrice Eugénie. Mais ces volumes posaient problème : de nombreuses femmes ont péri brûlées en frôlant une cheminée.",
+      "source": "Wikipédia (fr) — « Crinoline »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-7",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quelle expression française, calquée en 1949 sur l'anglais « ready-to-wear », désigne les vêtements fabriqués en série en tailles standard ?",
+      "reponse": "Prêt-à-porter",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Haute couture",
+          "Sur-mesure",
+          "Fast fashion"
+        ]
+      },
+      "explication": "L'expression est lancée par l'industriel Jean-Claude Weill, qui avait observé aux États-Unis une confection de qualité, produite en série. Elle remplace l'image médiocre de la « confection ». Dans les années 1960, les couturiers s'y convertissent à leur tour : Pierre Cardin, puis Yves Saint Laurent avec sa boutique Rive Gauche, ouverte en 1966.",
+      "source": "Wikipédia (fr) — « Prêt-à-porter »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-8",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quelle rédactrice en chef du Vogue américain, nommée en 1988, aurait inspiré le personnage de Miranda dans « Le diable s'habille en Prada » ?",
+      "reponse": "Anna Wintour",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Diana Vreeland",
+          "Carine Roitfeld",
+          "Grace Coddington"
+        ]
+      },
+      "explication": "Le roman, publié en 2003 par Lauren Weisberger, ancienne assistante de la rédactrice, a été adapté au cinéma en 2006 avec Meryl Streep. Née à Londres en 1949, Anna Wintour est reconnaissable à son carré et à ses lunettes noires. Elle préside depuis 1995 le Met Gala, soirée de bienfaisance du Metropolitan Museum of Art de New York.",
+      "source": "Wikipédia (fr) — « Anna Wintour »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-9",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quelle chaussure de toile à semelle de corde tressée est une spécialité de Mauléon, au Pays basque ?",
+      "reponse": "Espadrille",
+      "variantes": [
+        "Espadrilles"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sandale",
+          "Mocassin",
+          "Charentaise",
+          "Tong"
+        ]
+      },
+      "explication": "Sa semelle est faite de jute tressée et cousue en spirale. Mauléon, en Soule, en a fait une industrie au XIXe siècle, en employant notamment de jeunes ouvrières venues d'Espagne pour la saison, surnommées les « hirondelles ». D'abord chaussure de paysan et de mineur, l'espadrille est devenue un accessoire d'été, décliné en version compensée par les créateurs.",
+      "source": "Wikipédia (fr) — « Espadrille »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-04-10",
+      "categorie": "mode",
+      "niveau": 4,
+      "question": "Quelle longue bande d'étoffe non cousue, drapée autour du corps, est le vêtement traditionnel de nombreuses femmes en Inde ?",
+      "reponse": "Sari",
+      "variantes": [
+        "Saree"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sarong",
+          "Pagne",
+          "Dhoti",
+          "Paréo"
+        ]
+      },
+      "explication": "Long de plusieurs mètres, le sari s'enroule autour de la taille, puis son extrémité décorée, le pallu, est jetée par-dessus l'épaule. Il se porte sur un petit corsage ajusté et un jupon. Il en existe des dizaines de façons de draper selon les régions, et des tissages renommés comme les soieries de Bénarès ou de Kanchipuram.",
+      "source": "Wikipédia (fr) — « Sari »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-1",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quelle créatrice britannique, fille d'un ancien membre des Beatles, a été directrice artistique de Chloé de 1997 à 2001 ?",
+      "reponse": "Stella McCartney",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": false,
+        "pieges": [
+          "Paul McCartney",
+          "Linda McCartney",
+          "Vivienne Westwood"
+        ]
+      },
+      "explication": "À 25 ans, Stella McCartney succède à Karl Lagerfeld chez Chloé, un choix qui surprend alors la profession. Elle fonde sa propre maison en 2001. Végétarienne comme sa mère, la photographe Linda McCartney, elle refuse d'utiliser cuir et fourrure. Elle a dessiné les tenues de l'équipe britannique aux Jeux olympiques de Londres en 2012 et de Rio en 2016.",
+      "source": "Wikipédia (fr) — « Stella McCartney »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-2",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quel nœud de cravate large et symétrique porte le nom d'un duc qui fut brièvement le roi Édouard VIII ?",
+      "reponse": "Windsor",
+      "variantes": [
+        "Nœud Windsor"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Demi-Windsor",
+          "Nœud simple",
+          "Pratt",
+          "Four-in-hand"
+        ]
+      },
+      "explication": "Édouard VIII abdiqua en 1936 pour épouser l'Américaine Wallis Simpson et devint duc de Windsor. Arbitre de l'élégance masculine, il portait des cravates nouées très large, que l'on a imitées avec ce nœud épais et triangulaire. Le duc lui-même obtenait cet effet avec des cravates plus épaisses et un nœud simple. Le « demi-Windsor » en est une version allégée.",
+      "source": "Wikipédia (fr) — « Nœud de cravate »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-3",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quel couturier français a habillé Audrey Hepburn, notamment de la petite robe noire de « Diamants sur canapé » (1961) ?",
+      "reponse": "Hubert de Givenchy",
+      "variantes": [
+        "Givenchy"
+      ],
+      "validation": {
+        "type": "personne",
+        "nom": "Givenchy",
+        "pieges": [
+          "Christian Dior",
+          "Pierre Balmain",
+          "Yves Saint Laurent"
+        ]
+      },
+      "explication": "Hubert de Givenchy fonde sa maison en 1952. L'année suivante, Audrey Hepburn vient le voir pour le film « Sabrina » : c'est le début d'une amitié de quarante ans. Il l'habillera à la ville comme à l'écran et créera pour elle le parfum « L'Interdit ». La robe noire fourreau de « Diamants sur canapé » est devenue l'une des plus célèbres de l'histoire du cinéma.",
+      "source": "Wikipédia (fr) — « Hubert de Givenchy »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-4",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quelle top model britannique est devenue en 1988 la première femme noire en couverture du Vogue français ?",
+      "reponse": "Naomi Campbell",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Kate Moss",
+          "Tyra Banks",
+          "Iman"
+        ]
+      },
+      "explication": "Selon Naomi Campbell, Yves Saint Laurent, son ami, aurait menacé de retirer ses publicités du magazine si elle n'obtenait pas cette couverture. Repérée à 15 ans dans une rue de Londres, elle a formé avec Linda Evangelista, Christy Turlington, Cindy Crawford et Claudia Schiffer le groupe des « supermodels » qui ont dominé la mode au début des années 1990.",
+      "source": "Wikipédia (fr) — « Naomi Campbell »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-5",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quel couple de designers américains a créé en 1956 un célèbre fauteuil lounge en contreplaqué et cuir, avec son repose-pieds ?",
+      "reponse": "Charles et Ray Eames",
+      "variantes": [
+        "Eames",
+        "Les Eames",
+        "Charles Eames",
+        "Ray Eames",
+        "Ray et Charles Eames"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Eero Saarinen",
+          "George Nelson",
+          "Arne Jacobsen"
+        ]
+      },
+      "explication": "Édité par Herman Miller, le Lounge Chair voulait offrir le confort d'un vieux gant de baseball bien rodé, selon Charles Eames. Avec Ray, peintre de formation, il a exploré le contreplaqué moulé, le plastique et la fibre de verre pour créer des meubles produits en série. Le couple a aussi réalisé des films, dont « Powers of Ten » en 1977.",
+      "source": "Wikipédia (fr) — « Charles et Ray Eames »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-6",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quelle créatrice parisienne à la chevelure rousse, surnommée la « reine du tricot », a ouvert sa première boutique en 1968 ?",
+      "reponse": "Sonia Rykiel",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Agnès b.",
+          "Chantal Thomass",
+          "Anne-Marie Beretta"
+        ]
+      },
+      "explication": "Sonia Rykiel commence par dessiner des pulls pour elle-même, enceinte, faute d'en trouver à son goût. Son « poor boy », pull étroit et court, fait sensation au début des années 1960. Elle ouvre sa boutique rive gauche, à Saint-Germain-des-Prés, en mai 1968. Coutures apparentes, rayures et mots brodés sur les vêtements deviennent sa signature.",
+      "source": "Wikipédia (fr) — « Sonia Rykiel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-7",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quel créateur d'origine espagnole a présenté en 1966 « douze robes importables en matériaux contemporains », faites de plastique et de métal ?",
+      "reponse": "Paco Rabanne",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "André Courrèges",
+          "Pierre Cardin",
+          "Cristóbal Balenciaga"
+        ]
+      },
+      "explication": "Architecte de formation, Paco Rabanne assemble à la pince des plaques de Rhodoïd et des anneaux métalliques plutôt que de coudre du tissu. Coco Chanel l'aurait surnommé « le métallurgiste de la mode ». Il a créé les costumes du film « Barbarella » (1968) et lancé des parfums à succès. Il est aussi resté célèbre pour ses prédictions apocalyptiques sur l'année 1999.",
+      "source": "Wikipédia (fr) — « Paco Rabanne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-8",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quel couturier né en Italie, pionnier des licences et de la mode futuriste, a racheté le restaurant parisien Maxim's en 1981 ?",
+      "reponse": "Pierre Cardin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "André Courrèges",
+          "Paco Rabanne",
+          "Pierre Balmain"
+        ]
+      },
+      "explication": "Arrivé enfant en France, Pierre Cardin travaille chez Paquin et Schiaparelli avant de diriger en 1947 l'atelier tailleur de Christian Dior. En 1959, il présente une collection de prêt-à-porter dans un grand magasin, ce qui lui vaut d'être un temps exclu de la Chambre syndicale. Il a ensuite accordé son nom à des centaines de licences, des stylos aux casseroles.",
+      "source": "Wikipédia (fr) — « Pierre Cardin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-9",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quel blouson de cuir noir à fermeture asymétrique, lancé en 1928 par la firme new-yorkaise Schott, a été popularisé par Marlon Brando ?",
+      "reponse": "Perfecto",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bomber",
+          "Teddy",
+          "Blouson aviateur",
+          "Spencer"
+        ]
+      },
+      "explication": "Irving Schott l'aurait baptisé du nom de ses cigares préférés. Conçu pour les motards, ce blouson croisé et zippé de travers protège mieux du vent. Marlon Brando le porte en 1953 dans « L'Équipée sauvage », qui en fait l'uniforme des jeunes rebelles. Les Ramones, puis toute la scène punk et rock, l'ont adopté à leur tour.",
+      "source": "Wikipédia (fr) — « Perfecto (blouson) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-05-10",
+      "categorie": "mode",
+      "niveau": 5,
+      "question": "Quelle collerette plissée et empesée, portée à la fin du XVIe siècle, partage son nom avec une partie de la panse du veau ?",
+      "reponse": "Fraise",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Jabot",
+          "Col Médicis",
+          "Lavallière",
+          "Rabat"
+        ]
+      },
+      "explication": "La fraise doit son nom à la « fraise de veau », la membrane plissée qui entoure les intestins de l'animal. Faite de lin ou de dentelle, elle était raidie à l'amidon et façonnée au fer chaud en tuyaux réguliers. Sous Henri III, elle atteignit des dimensions spectaculaires. On la voit sur de nombreux portraits de la Renaissance, notamment hollandais et espagnols.",
+      "source": "Wikipédia (fr) — « Fraise (costume) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-1",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "Quel couturier italien a fait d'un rouge vif, découvert dans les costumes d'un opéra vu à Barcelone, sa couleur signature ?",
+      "reponse": "Valentino",
+      "variantes": [
+        "Valentino Garavani"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Giorgio Armani",
+          "Gianni Versace",
+          "Valentina"
+        ]
+      },
+      "explication": "Étudiant, Valentino Garavani assiste à une représentation de « Carmen » à Barcelone et reste frappé par les costumes rouges : il en fait la couleur emblématique de sa maison, fondée à Rome en 1960 avec Giancarlo Giammetti. Il a notamment dessiné la robe de Jacqueline Kennedy pour son mariage avec Aristote Onassis, en 1968. Il a quitté sa maison en 2008.",
+      "source": "Wikipédia (fr) — « Valentino Garavani »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-2",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "Quelle styliste londonienne affirmait avoir baptisé la minijupe du nom de sa voiture préférée, la Mini ?",
+      "reponse": "Mary Quant",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Vivienne Westwood",
+          "Twiggy",
+          "André Courrèges"
+        ]
+      },
+      "explication": "Mary Quant ouvre en 1955 sa boutique Bazaar sur King's Road, à Londres, et habille une jeunesse qui refuse la mode de ses parents. Au milieu des années 1960, ses jupes raccourcissent nettement au-dessus du genou. Le Français André Courrèges a toujours revendiqué lui aussi la paternité de la minijupe. Collants de couleur et carré géométrique complètent son style.",
+      "source": "Wikipédia (fr) — « Mary Quant »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-3",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "Quel créateur japonais, connu pour sa ligne de vêtements plissés « Pleats Please », fournissait les cols roulés noirs de Steve Jobs ?",
+      "reponse": "Issey Miyake",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Kenzo Takada",
+          "Yohji Yamamoto",
+          "Rei Kawakubo"
+        ]
+      },
+      "explication": "Né à Hiroshima en 1938, Issey Miyake a survécu enfant à la bombe atomique. Il s'est intéressé aux techniques textiles autant qu'à la coupe. Pour « Pleats Please », lancée en 1993, le vêtement est d'abord coupé et cousu dans une taille plus grande, puis plissé à la chaleur, ce qui le rend infroissable. Il est aussi connu pour le parfum « L'Eau d'Issey ».",
+      "source": "Wikipédia (fr) — « Issey Miyake »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-4",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "Quel couturier espagnol, installé à Paris en 1937, était surnommé « le maître » par Christian Dior ?",
+      "reponse": "Cristóbal Balenciaga",
+      "variantes": [
+        "Balenciaga"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paco Rabanne",
+          "Hubert de Givenchy",
+          "Christian Lacroix"
+        ]
+      },
+      "explication": "Né au Pays basque espagnol en 1895, Cristóbal Balenciaga ouvre sa maison parisienne avenue George-V, après avoir fui la guerre civile. Coupeur hors pair, il invente des volumes nouveaux : robe tunique, robe sac, robe baby-doll. Il ferme sa maison en 1968, jugeant que le prêt-à-porter tue la haute couture. Hubert de Givenchy était son ami et disciple.",
+      "source": "Wikipédia (fr) — « Cristóbal Balenciaga »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-5",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "Quel créateur britannique, ancien apprenti tailleur de Savile Row, a dirigé la maison Givenchy de 1996 à 2001 ?",
+      "reponse": "Alexander McQueen",
+      "variantes": [
+        "Lee Alexander McQueen"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Steve McQueen",
+          "John Galliano",
+          "Christopher Bailey"
+        ]
+      },
+      "explication": "Formé chez les tailleurs londoniens, Alexander McQueen a appris à couper des vestes d'une précision redoutable. Ses défilés spectaculaires, souvent sombres, ont marqué les années 1990 et 2000, comme son pantalon taille très basse, le « bumster ». Il s'est donné la mort en 2010. L'exposition « Savage Beauty », au Metropolitan Museum de New York en 2011, a attiré des foules record.",
+      "source": "Wikipédia (fr) — « Alexander McQueen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-6",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "Quel motif textile, fait de petits damiers aux contours dentelés, doit son nom français à l'empreinte d'un oiseau de basse-cour ?",
+      "reponse": "Pied-de-poule",
+      "variantes": [
+        "Pied de poule"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Prince-de-Galles",
+          "Chevron",
+          "Vichy",
+          "Pied-de-coq"
+        ]
+      },
+      "explication": "Ce motif est né dans les lainages des Lowlands écossais. Les anglophones l'appellent « houndstooth », c'est-à-dire « dent de chien ». Obtenu au tissage en alternant des fils de deux couleurs, en chaîne comme en trame, il forme de petites pointes caractéristiques. Sa version agrandie est appelée « pied-de-coq ». Il est devenu un classique des tailleurs féminins et des vestes d'homme.",
+      "source": "Wikipédia (fr) — « Pied-de-poule »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-7",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "En typographie, comment appelle-t-on les petits traits qui terminent les jambages des lettres, comme dans le Times ?",
+      "reponse": "Empattements",
+      "variantes": [
+        "Empattement",
+        "Serif",
+        "Serifs",
+        "Sérifs"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ligatures",
+          "Jambages",
+          "Hampes",
+          "Pleins"
+        ]
+      },
+      "explication": "On distingue les polices à empattements, comme le Garamond ou le Times, des polices linéales, dites « sans », comme l'Helvetica ou l'Arial. Les empattements prolongent une tradition héritée des inscriptions gravées de la Rome antique. On les a longtemps réputés plus confortables pour lire de longs textes imprimés, alors que les écrans ont favorisé les caractères sans empattements.",
+      "source": "Wikipédia (fr) — « Empattement (typographie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-8",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "Quel architecte et designer danois a créé la chaise « Fourmi » en 1952 et le fauteuil « Œuf » en 1958 ?",
+      "reponse": "Arne Jacobsen",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Verner Panton",
+          "Hans Wegner",
+          "Alvar Aalto"
+        ]
+      },
+      "explication": "La Fourmi, en contreplaqué moulé sur trois puis quatre pieds, doit son nom à sa silhouette étranglée. Le fauteuil Œuf et le fauteuil Cygne ont été dessinés pour le SAS Royal Hotel de Copenhague, qu'Arne Jacobsen concevait jusque dans ses couverts et ses poignées de porte. Sa chaise « Série 7 », de 1955, compte parmi les plus vendues au monde.",
+      "source": "Wikipédia (fr) — « Arne Jacobsen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-9",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "Quel ébéniste germano-autrichien a lancé en 1859 la chaise n° 14 en bois courbé, dite « chaise bistrot » ?",
+      "reponse": "Michael Thonet",
+      "variantes": [
+        "Thonet"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Thomas Chippendale",
+          "Josef Hoffmann",
+          "Marcel Breuer"
+        ]
+      },
+      "explication": "Michael Thonet mit au point une technique pour courber le hêtre à la vapeur, ce qui permettait de fabriquer des chaises en quelques pièces seulement, assemblées par des vis. Démontée, la n° 14 se transportait en grande quantité dans une simple caisse. Produite à des dizaines de millions d'exemplaires, elle a équipé les cafés d'Europe et reste fabriquée de nos jours.",
+      "source": "Wikipédia (fr) — « Chaise no 14 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-06-10",
+      "categorie": "mode",
+      "niveau": 6,
+      "question": "Quel designer franco-américain, auteur de « La laideur se vend mal », a redessiné le paquet des cigarettes Lucky Strike ?",
+      "reponse": "Raymond Loewy",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paul Rand",
+          "Milton Glaser",
+          "Philippe Starck"
+        ]
+      },
+      "explication": "Né à Paris en 1893, Raymond Loewy émigre aux États-Unis après la Première Guerre mondiale et devient l'un des pères du design industriel. Il a dessiné locomotives, réfrigérateurs, voitures Studebaker, la livrée de l'avion présidentiel Air Force One sous Kennedy et des logos comme ceux de Shell et de LU. Sa règle : innover autant que le public peut l'accepter.",
+      "source": "Wikipédia (fr) — « Raymond Loewy »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-1",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quelle créatrice belge installée à New York a lancé en 1974 la robe portefeuille en jersey, vendue à des millions d'exemplaires ?",
+      "reponse": "Diane von Furstenberg",
+      "variantes": [
+        "DVF",
+        "Diane von Fürstenberg"
+      ],
+      "validation": {
+        "type": "personne",
+        "nom": "von Furstenberg",
+        "pieges": [
+          "Donna Karan",
+          "Carolina Herrera",
+          "Calvin Klein"
+        ]
+      },
+      "explication": "Née à Bruxelles en 1946, Diane von Furstenberg doit son nom à son mariage avec le prince Egon von Fürstenberg. Sa robe cache-cœur, sans boutons ni fermeture, qui se noue simplement à la taille, devient le symbole de la femme active des années 1970. Elle l'a relancée dans les années 1990, avec un succès renouvelé.",
+      "source": "Wikipédia (fr) — « Diane von Furstenberg »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-2",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quelle couturière française de l'entre-deux-guerres a fait de la coupe en biais, qui épouse le corps, sa signature ?",
+      "reponse": "Madeleine Vionnet",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jeanne Lanvin",
+          "Madame Grès",
+          "Elsa Schiaparelli"
+        ]
+      },
+      "explication": "Plutôt que de dessiner, Madeleine Vionnet drapait le tissu sur un petit mannequin de bois avant de le couper. En taillant l'étoffe en diagonale par rapport au droit-fil, elle obtenait des robes fluides qui suivent les mouvements du corps sans corset. On l'a surnommée « l'architecte de la couture ». Elle s'est aussi battue contre les copies de ses modèles.",
+      "anecdote": "Pour authentifier ses modèles, elle apposait son empreinte digitale sur les étiquettes.",
+      "source": "Wikipédia (fr) — « Madeleine Vionnet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-3",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quelle couturière a fondé la maison dont l'emblème, dessiné par Paul Iribe, représente une mère tenant sa fille par la main ?",
+      "reponse": "Jeanne Lanvin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Coco Chanel",
+          "Madeleine Vionnet",
+          "Nina Ricci"
+        ]
+      },
+      "explication": "Modiste installée à Paris en 1889, Jeanne Lanvin confectionne des tenues pour sa fille Marguerite, qui attirent l'attention de clientes fortunées : elle crée alors une ligne pour enfants, puis pour femmes. Le logo s'inspire d'une photographie de la mère et de la fille. Lanvin est la plus ancienne maison de couture française encore en activité.",
+      "anecdote": "Elle avait créé un « bleu Lanvin », inspiré des fresques de Fra Angelico.",
+      "source": "Wikipédia (fr) — « Jeanne Lanvin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-4",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quelle créatrice japonaise a fondé à Tokyo la marque Comme des Garçons ?",
+      "reponse": "Rei Kawakubo",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Issey Miyake",
+          "Yohji Yamamoto",
+          "Junya Watanabe"
+        ]
+      },
+      "explication": "Rei Kawakubo n'a pas suivi d'école de mode : elle a étudié l'art et la littérature à l'université Keio. Son premier défilé parisien, en 1981, avec des vêtements noirs, troués et asymétriques, choque une partie de la presse. En 2017, le Metropolitan Museum de New York lui consacre une exposition, honneur réservé auparavant, parmi les créateurs vivants, au seul Yves Saint Laurent.",
+      "source": "Wikipédia (fr) — « Rei Kawakubo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-5",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quel photographe allemand a réuni en janvier 1990 cinq top models en noir et blanc pour une couverture du Vogue britannique ?",
+      "reponse": "Peter Lindbergh",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Helmut Newton",
+          "Richard Avedon",
+          "Mario Testino"
+        ]
+      },
+      "explication": "Naomi Campbell, Linda Evangelista, Tatjana Patitz, Christy Turlington et Cindy Crawford posent en jean et tenues simples, loin des images sophistiquées de l'époque. Cette couverture a inspiré à George Michael le clip de « Freedom! '90 ». Peter Lindbergh, connu pour ses portraits naturels sans retouche, a aussi réalisé plusieurs calendriers Pirelli.",
+      "source": "Wikipédia (fr) — « Peter Lindbergh »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-6",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quel graphiste américain a dessiné en 1977 le logo « I ♥ NY », destiné à relancer le tourisme à New York ?",
+      "reponse": "Milton Glaser",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paul Rand",
+          "Saul Bass",
+          "Andy Warhol"
+        ]
+      },
+      "explication": "Milton Glaser aurait esquissé l'idée à l'arrière d'un taxi. Il a cédé le logo gratuitement à l'État de New York, qui en tire depuis d'importants revenus. Cofondateur du magazine New York en 1968, il a aussi signé en 1966 une affiche célèbre de Bob Dylan, profil noir aux cheveux multicolores, inspirée d'un autoportrait de Marcel Duchamp.",
+      "source": "Wikipédia (fr) — « Milton Glaser »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-7",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quelle étoffe de coton imprimée de scènes champêtres monochromes doit son nom à la manufacture fondée en 1760 par Christophe-Philippe Oberkampf ?",
+      "reponse": "Toile de Jouy",
+      "variantes": [
+        "Jouy"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Toile de Nîmes",
+          "Vichy",
+          "Indienne",
+          "Madras"
+        ]
+      },
+      "explication": "Installée à Jouy-en-Josas, près de Versailles, la manufacture profite de la levée de l'interdiction des cotonnades imprimées. D'abord imprimées à la planche de bois, puis à la plaque de cuivre, ces toiles montrent des scènes pastorales ou historiques d'une seule couleur sur fond clair. Devenue manufacture royale en 1783, elle employait plus d'un millier d'ouvriers.",
+      "source": "Wikipédia (fr) — « Toile de Jouy »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-8",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quel motif textile en forme de goutte recourbée, venu de Perse et d'Inde, porte en anglais le nom d'une ville écossaise ?",
+      "reponse": "Paisley",
+      "variantes": [
+        "Cachemire",
+        "Motif cachemire",
+        "Motif paisley"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tartan",
+          "Damassé",
+          "Arabesque"
+        ]
+      },
+      "explication": "Au XIXe siècle, les châles du Cachemire ornés de ce motif font fureur en Europe. Les tisserands de Paisley, près de Glasgow, en produisent des imitations bon marché en si grand nombre que le motif prend le nom de leur ville. En français, il est resté « motif cachemire ». Il a connu une nouvelle vogue avec le psychédélisme des années 1960.",
+      "source": "Wikipédia (fr) — « Paisley (motif) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-9",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quel designer danois a conçu la première chaise en plastique moulée d'une seule pièce, en porte-à-faux, éditée par Vitra ?",
+      "reponse": "Verner Panton",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Arne Jacobsen",
+          "Eero Saarinen",
+          "Joe Colombo"
+        ]
+      },
+      "explication": "Verner Panton a dessiné cette chaise à la fin des années 1950, mais il a fallu attendre 1967 pour qu'on sache la fabriquer en série. Sa forme en S, sans pieds arrière, tient grâce à la rigidité du matériau. Amoureux des couleurs vives et des formes organiques, il a créé des intérieurs entiers, comme la cantine du magazine Der Spiegel.",
+      "source": "Wikipédia (fr) — « Verner Panton »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-07-10",
+      "categorie": "mode",
+      "niveau": 7,
+      "question": "Quelle longue tunique fendue sur les côtés, portée sur un pantalon, est le vêtement traditionnel du Viêt Nam ?",
+      "reponse": "Áo dài",
+      "variantes": [
+        "Ao dai"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Qipao",
+          "Hanbok",
+          "Kimono",
+          "Sari"
+        ]
+      },
+      "explication": "Son nom signifie « vêtement long ». Ajusté au buste, fendu jusqu'à la taille et porté sur un pantalon large, l'áo dài a pris sa forme moderne dans les années 1930 à Hanoï. Uniforme de nombreuses lycéennes et des hôtesses de l'air de la compagnie nationale, il est aussi porté par les hommes, dans une version plus ample, lors des cérémonies.",
+      "source": "Wikipédia (fr) — « Áo dài »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-1",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Quel couturier anglais, installé rue de la Paix à Paris en 1858, est considéré comme le père de la haute couture ?",
+      "reponse": "Charles Frederick Worth",
+      "variantes": [
+        "Worth"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paul Poiret",
+          "Jacques Doucet",
+          "Jeanne Paquin"
+        ]
+      },
+      "explication": "Arrivé à Paris à 20 ans, Charles Frederick Worth renverse les usages : ce n'est plus la cliente qui impose son modèle à une couturière, mais le créateur qui propose ses collections, renouvelées chaque saison et présentées sur des femmes vivantes. Il signe ses robes d'une griffe cousue. L'impératrice Eugénie compte parmi ses clientes les plus fidèles.",
+      "source": "Wikipédia (fr) — « Charles Frederick Worth »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-2",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Quel créateur belge, ancien assistant de Jean Paul Gaultier, marquait ses vêtements d'une étiquette blanche vierge, cousue de quatre points ?",
+      "reponse": "Martin Margiela",
+      "variantes": [
+        "Margiela"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Dries Van Noten",
+          "Raf Simons",
+          "Walter Van Beirendonck"
+        ]
+      },
+      "explication": "Diplômé de l'Académie d'Anvers, Martin Margiela fonde sa maison en 1988 et cultive l'anonymat : il ne se laisse pas photographier, répond aux journalistes par fax et signe au nom de l'équipe. Coutures retournées, vêtements recyclés et bottes « Tabi » à orteil séparé ont fait sa réputation. Il a aussi dirigé les collections femme d'Hermès de 1997 à 2003.",
+      "source": "Wikipédia (fr) — « Martin Margiela »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-3",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Quel photographe américain a photographié en 1955 le mannequin Dovima posant entre des éléphants, au Cirque d'Hiver de Paris ?",
+      "reponse": "Richard Avedon",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Irving Penn",
+          "Helmut Newton",
+          "Cecil Beaton"
+        ]
+      },
+      "explication": "Réalisée pour Harper's Bazaar, l'image montre Dovima dans une robe du soir de Dior, l'une des premières dessinées par le jeune Yves Saint Laurent. Richard Avedon a renouvelé la photographie de mode en sortant les mannequins du studio et en les faisant bouger. Le personnage du photographe joué par Fred Astaire dans « Drôle de frimousse » (1957) s'inspire de lui.",
+      "source": "Wikipédia (fr) — « Richard Avedon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-4",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Quel designer formé au Bauhaus a conçu vers 1925 un fauteuil en tubes d'acier, baptisé plus tard du prénom de Kandinsky ?",
+      "reponse": "Marcel Breuer",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Ludwig Mies van der Rohe",
+          "Walter Gropius",
+          "Michael Thonet"
+        ]
+      },
+      "explication": "Marcel Breuer aurait eu l'idée du tube d'acier en observant le guidon de sa bicyclette. Léger et produit en série, son fauteuil ne prend le nom de « Wassily » que dans les années 1960, lorsqu'un éditeur italien le réédite, en souvenir de Kandinsky, qui l'avait admiré. Devenu architecte, Breuer a conçu notamment le siège de l'Unesco à Paris, avec d'autres architectes.",
+      "source": "Wikipédia (fr) — « Fauteuil Wassily »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-5",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Quelle designer irlandaise a créé le fauteuil « Bibendum » et la table d'appoint réglable E 1027 ?",
+      "reponse": "Eileen Gray",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Charlotte Perriand",
+          "Andrée Putman",
+          "Ray Eames"
+        ]
+      },
+      "explication": "Installée à Paris dès le début du XXe siècle, Eileen Gray apprend la laque auprès d'un artisan japonais avant de dessiner des meubles modernes en tube d'acier. Elle conçoit aussi la villa E-1027, à Roquebrune-Cap-Martin. En 2009, son fauteuil « aux dragons », vendu avec la collection d'Yves Saint Laurent et Pierre Bergé, a atteint près de 22 millions d'euros.",
+      "anecdote": "Le fauteuil Bibendum doit son nom à ses gros boudins arrondis, qui rappellent le bonhomme Michelin.",
+      "source": "Wikipédia (fr) — « Eileen Gray »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-6",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Quel groupe de design milanais, fondé en 1981, tire son nom d'une chanson de Bob Dylan écoutée en boucle lors de sa création ?",
+      "reponse": "Memphis",
+      "variantes": [
+        "Groupe Memphis",
+        "Memphis Group",
+        "Memphis Milano"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Alchimia",
+          "Archizoom",
+          "Nashville"
+        ]
+      },
+      "explication": "Réunis autour d'Ettore Sottsass, de jeunes designers veulent rompre avec le fonctionnalisme. Leur premier salon, à Milan en 1981, présente des meubles aux couleurs vives, aux formes géométriques et aux stratifiés imprimés de motifs, inspirés de la culture populaire. Karl Lagerfeld en meubla son appartement de Monte-Carlo, et David Bowie en réunit une importante collection.",
+      "anecdote": "La chanson de Bob Dylan s'intitule « Stuck Inside of Mobile with the Memphis Blues Again ».",
+      "source": "Wikipédia (fr) — « Memphis (design) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-7",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Quelle police géométrique, dessinée par Paul Renner en 1927, figure sur la plaque déposée sur la Lune par Apollo 11 ?",
+      "reponse": "Futura",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Helvetica",
+          "Avenir",
+          "Gill Sans",
+          "Univers"
+        ]
+      },
+      "explication": "Paul Renner voulait une police moderne, construite à partir de formes simples, cercle, triangle et carré, dans l'esprit du Bauhaus, sans y avoir enseigné. Le Futura a connu un immense succès dans la publicité, notamment dans la célèbre campagne « Think Small » de Volkswagen. Il reste très présent dans les logos, les affiches et les génériques de films.",
+      "source": "Wikipédia (fr) — « Futura (police d'écriture) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-8",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Sous quel pseudonyme l'affichiste Adolphe Mouron a-t-il signé l'affiche du paquebot Normandie, en 1935 ?",
+      "reponse": "Cassandre",
+      "variantes": [
+        "A. M. Cassandre"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Colin",
+          "Savignac",
+          "Mucha",
+          "Loupot"
+        ]
+      },
+      "explication": "Né en Ukraine en 1901, Cassandre a renouvelé l'affiche publicitaire avec des compositions géométriques héritées du cubisme, comme celles du Nord Express ou de Dubonnet. Il a aussi dessiné des caractères typographiques, dont le Peignot, et des décors de théâtre. En 1961, il a créé le monogramme entrelacé d'Yves Saint Laurent, toujours utilisé.",
+      "source": "Wikipédia (fr) — « Cassandre (affichiste) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-9",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Quel rembourrage, placé sous la jupe au bas du dos, a succédé à la crinoline dans les années 1870 ?",
+      "reponse": "Tournure",
+      "variantes": [
+        "Faux-cul",
+        "Faux cul"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Crinoline",
+          "Panier",
+          "Jupon",
+          "Vertugadin"
+        ]
+      },
+      "explication": "Après les jupes rondes du Second Empire, l'ampleur se reporte à l'arrière : la tournure, petit coussin ou armature de crin et d'acier, projette la jupe en arrière et donne à la silhouette un profil marqué. Elle disparaît au début des années 1890. Le tableau de Seurat « Un dimanche après-midi à l'île de la Grande Jatte » en montre plusieurs exemples.",
+      "source": "Wikipédia (fr) — « Tournure (mode) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-08-10",
+      "categorie": "mode",
+      "niveau": 8,
+      "question": "Quelle marchande de modes, surnommée « ministre des Modes », a habillé la reine Marie-Antoinette ?",
+      "reponse": "Rose Bertin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Madame Vigée Le Brun",
+          "Madame Roland",
+          "Jeanne Lanvin"
+        ]
+      },
+      "explication": "Née à Abbeville en 1747, Rose Bertin ouvre rue Saint-Honoré sa boutique, Le Grand Mogol. Introduite auprès de la reine, elle la reçoit régulièrement pour imaginer robes, rubans et coiffures extravagantes, les « poufs ». Son influence et ses factures irritent la cour. Sous la Révolution, elle quitte un temps la France pour Londres, où elle poursuit son commerce.",
+      "source": "Wikipédia (fr) — « Rose Bertin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-1",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Sous quel nom désigne-t-on les six créateurs belges, issus de l'Académie royale des beaux-arts, révélés à Londres en 1986 ?",
+      "reponse": "Six d'Anvers",
+      "variantes": [
+        "Les Six d'Anvers",
+        "Antwerp Six",
+        "The Antwerp Six"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Six de Bruxelles",
+          "Groupe des Six",
+          "Six de Gand"
+        ]
+      },
+      "explication": "Ann Demeulemeester, Dries Van Noten, Walter Van Beirendonck, Dirk Van Saene, Dirk Bikkembergs et Marina Yee présentent ensemble leurs collections au British Designer Show. La presse anglaise, peinant à prononcer leurs noms, les regroupe sous l'étiquette de leur ville. Leur succès fait d'Anvers une capitale de la mode d'avant-garde et attire l'attention sur son école.",
+      "source": "Wikipédia (fr) — « Six d'Anvers »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-2",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Quelle robe plissée en soie, imaginée par Mariano Fortuny au début du XXe siècle, porte le nom d'un site grec célèbre pour son aurige de bronze ?",
+      "reponse": "Delphos",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Delphes",
+          "Knossos",
+          "Peplos",
+          "Chiton"
+        ]
+      },
+      "explication": "Inspirée de la tunique de l'Aurige de Delphes, la Delphos est faite de satin de soie finement plissé selon un procédé que Fortuny a fait breveter et dont il a gardé le secret. Lestée de perles de verre de Murano, elle se portait sans corset et se rangeait roulée sur elle-même. Marcel Proust évoque les robes de Fortuny dans « À la recherche du temps perdu ».",
+      "source": "Wikipédia (fr) — « Mariano Fortuny »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-3",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Sous quel nom la couturière Germaine Krebs, maîtresse des drapés à l'antique, a-t-elle signé la maison qu'elle a fondée en 1942 ?",
+      "reponse": "Grès",
+      "variantes": [
+        "Madame Grès",
+        "Alix Grès"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Alix",
+          "Vionnet",
+          "Paquin"
+        ]
+      },
+      "explication": "Germaine Krebs avait d'abord travaillé sous le nom d'Alix. Pour sa nouvelle maison, elle choisit un nom formé à partir du prénom de son mari, le peintre Serge Czerefkov, dont elle inverse les lettres. Elle qui rêvait d'être sculptrice travaillait directement le jersey de soie sur le mannequin, en plis minuscules, pour créer des robes évoquant la statuaire grecque.",
+      "source": "Wikipédia (fr) — « Madame Grès »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-4",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Quel constructeur et designer nancéien a créé en 1934 la chaise « Standard », aux pieds arrière en tôle d'acier pliée ?",
+      "reponse": "Jean Prouvé",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Charlotte Perriand",
+          "Pierre Jeanneret",
+          "Le Corbusier"
+        ]
+      },
+      "explication": "Formé à la ferronnerie d'art, Jean Prouvé pensait ses meubles comme des structures : les pieds arrière, qui supportent le plus de poids, sont plus massifs que ceux de devant. Il a aussi conçu des maisons démontables, comme la Maison tropicale destinée à l'Afrique, et présidé en 1971 le jury du concours d'architecture du Centre Pompidou.",
+      "source": "Wikipédia (fr) — « Jean Prouvé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-5",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Quel designer français a aménagé au début des années 1970 les appartements privés de Georges Pompidou à l'Élysée ?",
+      "reponse": "Pierre Paulin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Philippe Starck",
+          "Olivier Mourgue",
+          "Roger Tallon"
+        ]
+      },
+      "explication": "Connu pour ses sièges aux formes enveloppantes, recouverts de jersey extensible, comme le « Mushroom » ou le « Ribbon », Pierre Paulin a travaillé longtemps pour l'éditeur néerlandais Artifort. Pour Georges Pompidou, amateur d'art contemporain, il a créé un salon et une salle à manger futuristes. Il a ensuite dessiné le mobilier du bureau de François Mitterrand.",
+      "source": "Wikipédia (fr) — « Pierre Paulin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-6",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Quels frères milanais ont créé en 1962 le lampadaire Arco, dont l'arc d'acier repose sur un socle de marbre ?",
+      "reponse": "Castiglioni",
+      "variantes": [
+        "Achille et Pier Giacomo Castiglioni",
+        "Frères Castiglioni",
+        "Les Castiglioni",
+        "Achille Castiglioni"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sottsass",
+          "Colombo",
+          "Magistretti"
+        ]
+      },
+      "explication": "Achille et Pier Giacomo Castiglioni voulaient éclairer une table sans percer le plafond. Le socle en marbre, lourd de plusieurs dizaines de kilos, est percé d'un trou où l'on glisse un manche à balai pour le porter à deux. Les frères ont aussi détourné des objets existants, comme un siège de tracteur devenu tabouret.",
+      "source": "Wikipédia (fr) — « Arco (lampe) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-7",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Quel sculpteur américano-japonais a créé à partir de 1951 les lampes Akari, en papier washi tendu sur des baguettes de bambou ?",
+      "reponse": "Isamu Noguchi",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Issey Miyake",
+          "Sori Yanagi",
+          "Tadao Ando"
+        ]
+      },
+      "explication": "Lors d'une visite à Gifu, ville réputée pour ses lanternes, Isamu Noguchi imagine des luminaires inspirés de cet artisanat. « Akari » signifie « lumière » en japonais et évoque aussi la légèreté. Il en a dessiné une centaine de modèles. Sculpteur, il a aussi créé jardins, décors pour la chorégraphe Martha Graham et une célèbre table basse en verre.",
+      "source": "Wikipédia (fr) — « Isamu Noguchi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-8",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Quel typographe suisse, créateur de l'Univers en 1957, a conçu les caractères de la signalétique de l'aéroport Roissy-Charles-de-Gaulle ?",
+      "reponse": "Adrian Frutiger",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Max Miedinger",
+          "Paul Renner",
+          "Eric Gill"
+        ]
+      },
+      "explication": "Pour l'Univers, Adrian Frutiger a imaginé une famille complète de graisses et de largeurs, désignées par des numéros plutôt que par des noms. La police conçue pour l'aéroport, lisible de loin et en mouvement, a été commercialisée en 1976 sous son propre nom. Elle a ensuite été adoptée par de nombreuses signalétiques routières et hospitalières.",
+      "source": "Wikipédia (fr) — « Adrian Frutiger »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-9",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Quel nom porte le tailleur emblématique du New Look, veste cintrée en shantung crème et jupe plissée noire ?",
+      "reponse": "Bar",
+      "variantes": [
+        "Tailleur Bar"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Corolle",
+          "Trapèze",
+          "Zigzag"
+        ]
+      },
+      "explication": "Présenté dans la première collection de Christian Dior, au printemps 1947, ce tailleur résume la nouvelle silhouette : épaules arrondies, taille marquée, basque rembourrée sur les hanches et jupe longue très ample. Son nom évoquerait le bar de l'hôtel Plaza Athénée, voisin de la maison. La maison Dior le réinterprète régulièrement dans ses collections.",
+      "source": "Wikipédia (fr) — « Tailleur Bar »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-09-10",
+      "categorie": "mode",
+      "niveau": 9,
+      "question": "Quel photographe français a signé dans les années 1970 les campagnes publicitaires énigmatiques du chausseur Charles Jourdan ?",
+      "reponse": "Guy Bourdin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Helmut Newton",
+          "Jean-Loup Sieff",
+          "Jacques Henri Lartigue"
+        ]
+      },
+      "explication": "Encouragé à ses débuts par Man Ray, Guy Bourdin a travaillé pour Vogue Paris pendant plusieurs décennies. Ses images aux couleurs saturées, mises en scène comme des énigmes, souvent inquiétantes, faisaient du produit un simple détail. De son vivant, il refusait les expositions et les livres, et il a décliné en 1985 le Grand Prix national de la photographie.",
+      "source": "Wikipédia (fr) — « Guy Bourdin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-1",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Quel calligraphe britannique a dessiné en 1916 la police de caractères du métro de Londres ?",
+      "reponse": "Edward Johnston",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Eric Gill",
+          "Harry Beck",
+          "Stanley Morison"
+        ]
+      },
+      "explication": "Commandée par Frank Pick, responsable de la publicité du réseau, cette police linéale devait être lisible et moderne. Elle a été redessinée en 1979 sous le nom de « New Johnston » et reste utilisée dans tout le réseau de transports londonien. Le sculpteur Eric Gill, élève de Johnston, s'en est inspiré pour créer le Gill Sans en 1928.",
+      "source": "Wikipédia (fr) — « Edward Johnston »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-2",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Quel graphiste du Bauhaus a conçu en 1925 l'alphabet « Universal », entièrement en lettres minuscules ?",
+      "reponse": "Herbert Bayer",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "László Moholy-Nagy",
+          "Josef Albers",
+          "Jan Tschichold"
+        ]
+      },
+      "explication": "Herbert Bayer jugeait inutile d'avoir deux alphabets pour un même son et prônait l'écriture tout en minuscules, adoptée dans les imprimés du Bauhaus. Son « Universal » est construit avec des cercles et des lignes droites. Émigré aux États-Unis en 1938, il s'est installé à Aspen, dans le Colorado, où il a conçu affiches, bâtiments et paysages.",
+      "source": "Wikipédia (fr) — « Herbert Bayer »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-3",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Quel graphiste américain a dessiné le logo rayé d'IBM, ainsi que ceux de la chaîne ABC et de la société UPS ?",
+      "reponse": "Paul Rand",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Saul Bass",
+          "Milton Glaser",
+          "Raymond Loewy"
+        ]
+      },
+      "explication": "Paul Rand a travaillé pour IBM pendant plusieurs décennies et a créé en 1972 la version à huit bandes horizontales, qui évoque les lignes de balayage d'un écran. Il défendait des logos simples, capables de durer. En 1986, Steve Jobs lui commanda le logo de NeXT pour 100 000 dollars, en acceptant d'emblée qu'il ne propose qu'une seule version.",
+      "source": "Wikipédia (fr) — « Paul Rand »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-4",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Quelle lampe de bureau articulée à ressorts, conçue en 1932 par l'ingénieur George Carwardine, est devenue un classique du design britannique ?",
+      "reponse": "Anglepoise",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Luxo",
+          "Tizio",
+          "Tolomeo",
+          "Jieldé"
+        ]
+      },
+      "explication": "Spécialiste des suspensions automobiles, George Carwardine a imaginé un bras équilibré par des ressorts qui garde la position qu'on lui donne, à la manière d'un bras humain. Un fabricant norvégien, Luxo, en a obtenu une licence pour une version très proche. Le studio Pixar en a fait sa mascotte, la petite lampe sauteuse de son générique.",
+      "source": "Wikipédia (fr) — « Anglepoise (lampe) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-5",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Quelle maison de broderie parisienne, fondée en 1924 et rachetée par Chanel en 2002, a brodé pour Schiaparelli et Saint Laurent ?",
+      "reponse": "Lesage",
+      "variantes": [
+        "Maison Lesage"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lemarié",
+          "Massaro",
+          "Desrues",
+          "Michonet"
+        ]
+      },
+      "explication": "Albert Lesage reprend en 1924 l'atelier du brodeur Michonet, qui travaillait pour Worth. Avec son fils François, il brode les créations de Schiaparelli, puis de Balenciaga, Dior et Yves Saint Laurent, dont les célèbres vestes ornées des « Iris » de Van Gogh. Chanel l'a intégré à son groupe de maisons d'art, qui préserve les savoir-faire de la haute couture.",
+      "source": "Wikipédia (fr) — « Lesage (maison) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-6",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Quel designer italien a dessiné en 1969, avec Perry King, la machine à écrire portable rouge « Valentine » d'Olivetti ?",
+      "reponse": "Ettore Sottsass",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Marcello Nizzoli",
+          "Mario Bellini",
+          "Achille Castiglioni"
+        ]
+      },
+      "explication": "Ettore Sottsass voulait un objet de plastique vif, loin de la grisaille des bureaux, que l'on puisse emporter partout. Livrée dans son étui, la Valentine est devenue une icône du pop design, aujourd'hui exposée dans plusieurs musées. Consultant d'Olivetti pendant des décennies, Sottsass y a aussi conçu l'un des premiers ordinateurs italiens, l'Elea 9003.",
+      "source": "Wikipédia (fr) — « Valentine (machine à écrire) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-7",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Quel imprimeur français a donné son nom au point typographique qui servait d'unité de mesure en Europe continentale ?",
+      "reponse": "Didot",
+      "variantes": [
+        "François-Ambroise Didot",
+        "Point Didot"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Garamond",
+          "Fournier",
+          "Estienne",
+          "Bodoni"
+        ]
+      },
+      "explication": "Vers 1780, François-Ambroise Didot perfectionne un système de mesure proposé par Pierre-Simon Fournier en l'alignant sur le pied du roi. Le point Didot mesure environ 0,376 millimètre. Sa famille a aussi donné son nom à des caractères à très fort contraste entre pleins et déliés, très utilisés dans la presse de mode, notamment pour les titres de magazines.",
+      "source": "Wikipédia (fr) — « Point Didot »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-8",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Comment appelle-t-on l'artisan d'art qui prépare et monte les plumes pour la haute couture, comme la maison Lemarié ?",
+      "reponse": "Plumassier",
+      "variantes": [
+        "Plumassière",
+        "Plumassiers"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Plumier",
+          "Parurier",
+          "Passementier",
+          "Fleuriste"
+        ]
+      },
+      "explication": "Le plumassier trie, teint, frise et assemble les plumes d'autruche, de coq ou de faisan pour en faire des ornements de robes, de chapeaux ou de costumes de revue. Le métier, florissant à la Belle Époque, ne compte plus que quelques ateliers en France. Fondée en 1880, la maison Lemarié travaille aussi les fleurs en tissu, comme le camélia de Chanel.",
+      "source": "Wikipédia (fr) — « Plumassier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-9",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Comment appelle-t-on le bord d'une étoffe tissée, plus serré, qui l'empêche de s'effilocher sur toute sa longueur ?",
+      "reponse": "Lisière",
+      "variantes": [
+        "Lisières"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ourlet",
+          "Biais",
+          "Liseré",
+          "Ganse"
+        ]
+      },
+      "explication": "Sur le métier, les fils de chaîne des bords sont plus serrés ou plus solides, pour que le tissu résiste à la tension. La lisière indique aussi le sens du droit-fil, repère indispensable à la coupe. Dans les draps de laine de qualité, elle porte parfois le nom du fabricant tissé en lettres. Le mot a pris au sens figuré le sens de bordure.",
+      "source": "Wikipédia (fr) — « Lisière (tissage) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mod-10-10",
+      "categorie": "mode",
+      "niveau": 10,
+      "question": "Quel nom portait la ligne de la première collection présentée par Yves Saint Laurent pour la maison Dior, en janvier 1958 ?",
+      "reponse": "Trapèze",
+      "variantes": [
+        "Ligne Trapèze"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Corolle",
+          "Tulipe",
+          "Ligne H",
+          "Ligne A"
+        ]
+      },
+      "explication": "Les robes s'évasent depuis les épaules jusqu'à l'ourlet, sans taille marquée, à l'opposé des tailles de guêpe du New Look. Le succès est immense : la foule massée avenue Montaigne réclame le jeune créateur, qui doit saluer depuis le balcon, et la presse estime qu'il a sauvé la maison. Ses collections suivantes, plus audacieuses, déconcerteront davantage la clientèle.",
+      "source": "Wikipédia (fr) — « Yves Saint Laurent (couturier) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    }
+  ]
+}

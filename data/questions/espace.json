@@ -1,0 +1,2509 @@
+{
+  "categorie": "espace",
+  "questions": [
+    {
+      "id": "esp-01-1",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Quelle étoile se trouve au centre du Système solaire ?",
+      "reponse": "Soleil",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lune",
+          "Terre",
+          "Sirius",
+          "Étoile polaire"
+        ]
+      },
+      "explication": "Le Soleil concentre à lui seul plus de 99,8 % de la masse du Système solaire. Cette immense boule de gaz, faite surtout d'hydrogène et d'hélium, brille grâce aux réactions de fusion nucléaire qui se produisent en son cœur, à environ 15 millions de degrés. Âgé d'environ 4,6 milliards d'années, il n'en est qu'à peu près à la moitié de sa vie.",
+      "anecdote": "Sa lumière met environ 8 minutes et 20 secondes à nous parvenir : nous voyons donc toujours le Soleil tel qu'il était quelques minutes plus tôt.",
+      "source": "Wikipédia (fr) — « Soleil »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-01-2",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Quelle planète est célèbre pour ses grands anneaux, visibles même avec une petite lunette ?",
+      "reponse": "Saturne",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Jupiter",
+          "Uranus",
+          "Neptune",
+          "Mars"
+        ]
+      },
+      "explication": "Les anneaux principaux de Saturne mesurent près de 280 000 kilomètres de diamètre, mais leur épaisseur ne dépasse généralement pas quelques dizaines de mètres. Ils sont formés d'innombrables morceaux de glace d'eau, du grain de poussière au bloc de la taille d'une maison. Jupiter, Uranus et Neptune possèdent elles aussi des anneaux, mais bien plus discrets.",
+      "anecdote": "Saturne est si peu dense qu'elle flotterait, en théorie, dans une baignoire géante remplie d'eau.",
+      "source": "Wikipédia (fr) — « Saturne (planète) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-01-3",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Comment appelle-t-on le phénomène où la Lune passe devant le Soleil et le cache, plongeant le jour dans la pénombre ?",
+      "reponse": "Éclipse de Soleil",
+      "variantes": [
+        "Éclipse solaire",
+        "Éclipse"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Éclipse de Lune",
+          "Éclipse lunaire"
+        ]
+      },
+      "explication": "Une éclipse de Soleil ne peut se produire qu'à la nouvelle lune, quand le Soleil, la Lune et la Terre sont alignés. Par une coïncidence remarquable, le Soleil est environ 400 fois plus grand que la Lune, mais aussi environ 400 fois plus éloigné : les deux astres paraissent donc de la même taille dans le ciel, ce qui rend possibles les éclipses totales.",
+      "anecdote": "Il ne faut jamais regarder une éclipse sans lunettes spéciales : même en grande partie masqué, le Soleil peut brûler la rétine.",
+      "source": "Wikipédia (fr) — « Éclipse solaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-01-4",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Comment appelle-t-on la phase où la Lune nous apparaît comme un disque entièrement éclairé ?",
+      "reponse": "Pleine lune",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nouvelle lune",
+          "Premier quartier",
+          "Dernier quartier",
+          "Croissant de lune"
+        ]
+      },
+      "explication": "La Lune ne produit pas de lumière : elle renvoie celle du Soleil. À la pleine lune, elle se trouve à l'opposé du Soleil par rapport à la Terre, et nous voyons toute sa face éclairée. Le cycle complet des phases, appelé lunaison, dure environ 29,5 jours, une durée qui a inspiré, dans de nombreuses cultures, la longueur approximative des mois.",
+      "anecdote": "La pleine lune se lève à peu près au moment où le Soleil se couche, et se couche quand il se lève.",
+      "source": "Wikipédia (fr) — « Phase de la Lune »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-01-5",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Quel engin, qui décolle à la verticale en éjectant des gaz brûlants, sert à lancer les satellites dans l'espace ?",
+      "reponse": "Fusée",
+      "variantes": [
+        "Lanceur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Satellite",
+          "Avion",
+          "Montgolfière"
+        ]
+      },
+      "explication": "Une fusée avance selon le principe d'action et de réaction : en éjectant des gaz à très grande vitesse vers l'arrière, elle est poussée vers l'avant. Elle emporte son propre oxydant, ce qui lui permet de fonctionner dans le vide, sans l'oxygène de l'air. Pour rester en orbite autour de la Terre, un engin doit atteindre environ 28 000 km/h.",
+      "source": "Wikipédia (fr) — « Fusée (astronautique) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-01-6",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Quel petit astre de glace et de poussière développe une longue queue lumineuse quand il s'approche du Soleil ?",
+      "reponse": "Comète",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Astéroïde",
+          "Météorite",
+          "Météore",
+          "Étoile filante"
+        ]
+      },
+      "explication": "Le noyau d'une comète, souvent décrit comme une « boule de neige sale », ne mesure que quelques kilomètres. En approchant du Soleil, ses glaces se transforment directement en gaz et libèrent des poussières, qui forment une chevelure, la coma, et une ou deux queues. Celles-ci pointent toujours à l'opposé du Soleil, repoussées par sa lumière et par le vent solaire.",
+      "anecdote": "Le mot vient du grec komêtês, « chevelu », en raison de l'aspect de sa chevelure lumineuse.",
+      "source": "Wikipédia (fr) — « Comète »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-01-7",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Comment appelle-t-on, dans le langage courant, la brève traînée lumineuse qui traverse le ciel nocturne et à laquelle on fait un vœu ?",
+      "reponse": "Étoile filante",
+      "variantes": [
+        "Météore"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Comète",
+          "Satellite",
+          "Aurore"
+        ]
+      },
+      "explication": "Une étoile filante n'a rien d'une étoile : c'est une poussière ou un petit caillou venu de l'espace, souvent pas plus gros qu'un grain de sable, qui entre dans l'atmosphère à plusieurs dizaines de kilomètres par seconde. Il s'échauffe et se vaporise en quelques instants, ce qui fait briller l'air sur son passage, vers 80 à 100 kilomètres d'altitude.",
+      "anecdote": "Si un fragment survit à la traversée de l'atmosphère et atteint le sol, on l'appelle une météorite.",
+      "source": "Wikipédia (fr) — « Météore »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-01-8",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Quelle constellation contient les sept étoiles brillantes du Grand Chariot, en forme de casserole ?",
+      "reponse": "Grande Ourse",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Petite Ourse",
+          "Cassiopée",
+          "Orion",
+          "Petit Chariot"
+        ]
+      },
+      "explication": "Le Grand Chariot, aussi appelé la Casserole, n'est pas une constellation à lui seul, mais un astérisme : un dessin formé par les étoiles les plus brillantes de la Grande Ourse. En prolongeant environ cinq fois la distance entre les deux étoiles du bout de la « casserole », on tombe sur l'Étoile polaire, qui indique le nord.",
+      "anecdote": "Les Nord-Américains voient dans ce même dessin une grande louche, le « Big Dipper ».",
+      "source": "Wikipédia (fr) — « Grande Ourse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-01-9",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Quel sigle désigne l'agence spatiale des États-Unis, qui a dirigé les missions Apollo ?",
+      "reponse": "NASA",
+      "variantes": [
+        "National Aeronautics and Space Administration"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "ESA",
+          "CNES",
+          "NSA"
+        ],
+        "exact": true
+      },
+      "explication": "La National Aeronautics and Space Administration a commencé ses activités le 1er octobre 1958. Son siège est à Washington, mais ses grands centres sont répartis dans le pays : les vols habités sont suivis depuis Houston, au Texas, et les fusées décollent de Floride, au centre spatial Kennedy. On lui doit notamment les navettes spatiales, le télescope Hubble et les robots martiens.",
+      "anecdote": "Son logo rond et bleu, orné d'étoiles et d'une orbite, est surnommé « the meatball », la boulette de viande.",
+      "source": "Wikipédia (fr) — « National Aeronautics and Space Administration »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-01-10",
+      "categorie": "espace",
+      "niveau": 1,
+      "question": "Quelle planète est la troisième en partant du Soleil ?",
+      "reponse": "Terre",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mars",
+          "Vénus",
+          "Mercure"
+        ]
+      },
+      "explication": "La Terre tourne autour du Soleil à environ 150 millions de kilomètres, une distance qui sert d'étalon aux astronomes : l'unité astronomique. Elle se trouve dans la « zone habitable », où l'eau peut rester liquide en surface. C'est la plus dense des huit planètes et la seule connue pour abriter la vie. Elle parcourt son orbite à près de 30 kilomètres par seconde.",
+      "anecdote": "Vue de l'espace, la Terre paraît bleue, car les océans couvrent environ 71 % de sa surface.",
+      "source": "Wikipédia (fr) — « Terre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-1",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Quel cosmonaute soviétique a été le premier homme à voyager dans l'espace, le 12 avril 1961 ?",
+      "reponse": "Youri Gagarine",
+      "variantes": [
+        "Iouri Gagarine",
+        "Yuri Gagarin"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Guerman Titov",
+          "Alexeï Leonov",
+          "Neil Armstrong",
+          "Valentina Terechkova"
+        ]
+      },
+      "explication": "À bord du vaisseau Vostok 1, parti de Baïkonour, Gagarine a fait un seul tour de la Terre en 108 minutes. Le vol était entièrement automatique : il ne devait prendre les commandes qu'en cas d'urgence. Devenu un héros mondial, il est mort en 1968, à 34 ans, dans l'accident d'un avion de chasse d'entraînement.",
+      "anecdote": "Au décollage, il a lancé « Poïekhali ! », c'est-à-dire « C'est parti ! », devenu une formule célèbre en Russie.",
+      "source": "Wikipédia (fr) — « Youri Gagarine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-2",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Quel astre est le principal responsable des marées sur Terre ?",
+      "reponse": "Lune",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Soleil",
+          "Mars",
+          "Vénus"
+        ]
+      },
+      "explication": "L'attraction de la Lune s'exerce plus fortement sur la face de la Terre tournée vers elle que sur la face opposée. Cette différence crée deux renflements d'eau, l'un du côté de la Lune, l'autre à l'opposé, d'où deux marées hautes par jour en de nombreux endroits. Le Soleil agit aussi sur les marées, mais son effet est environ deux fois plus faible.",
+      "anecdote": "Comme la Lune avance sur son orbite, les marées se décalent d'environ 50 minutes d'un jour à l'autre.",
+      "source": "Wikipédia (fr) — « Marée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-3",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Quelle planète porte le nom de la déesse romaine de l'amour et de la beauté ?",
+      "reponse": "Vénus",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mars",
+          "Mercure",
+          "Junon",
+          "Venera"
+        ]
+      },
+      "explication": "Vénus est presque la jumelle de la Terre par la taille et la masse. Elle est entièrement voilée par des nuages riches en acide sulfurique, si bien que sa surface n'a pu être cartographiée qu'au radar, notamment par la sonde américaine Magellan au début des années 1990. En écho à la déesse, presque tous ses reliefs portent des noms de femmes, réelles ou mythologiques.",
+      "anecdote": "Les principales exceptions sont les monts Maxwell, baptisés en l'honneur du physicien écossais James Clerk Maxwell.",
+      "source": "Wikipédia (fr) — « Vénus (planète) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-4",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Quelle force d'attraction maintient les planètes en orbite autour du Soleil ?",
+      "reponse": "Gravitation",
+      "variantes": [
+        "Gravité",
+        "Attraction universelle",
+        "Force gravitationnelle",
+        "Attraction gravitationnelle"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Magnétisme",
+          "Force centrifuge",
+          "Électromagnétisme"
+        ]
+      },
+      "explication": "Sans elle, chaque planète filerait en ligne droite dans l'espace. En 1915, Einstein l'a réinterprétée dans la relativité générale comme une courbure de l'espace-temps produite par la masse. C'est de loin la plus faible des quatre interactions fondamentales, mais, comme elle agit à toutes les distances et ne s'annule jamais, elle façonne les planètes, les étoiles et les galaxies.",
+      "anecdote": "Sur la Lune, la pesanteur est environ six fois plus faible que sur Terre : un astronaute de 80 kilos s'y sent aussi léger qu'un enfant de 13 kilos.",
+      "source": "Wikipédia (fr) — « Gravitation »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-5",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Quel astronaute français a séjourné à bord de la Station spatiale internationale en 2016-2017, puis en 2021 ?",
+      "reponse": "Thomas Pesquet",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean-Loup Chrétien",
+          "Philippe Perrin",
+          "Léopold Eyharts",
+          "Michel Tognini"
+        ]
+      },
+      "explication": "Ingénieur et pilote de ligne, Thomas Pesquet a été sélectionné par l'Agence spatiale européenne en 2009. Sa première mission, Proxima, a duré six mois, de novembre 2016 à juin 2017. Lors de la seconde, Alpha, en 2021, il est devenu le premier Français à commander la station. Ses photographies de la Terre ont été suivies par des millions de personnes.",
+      "anecdote": "Il est ceinture noire de judo et saxophoniste amateur.",
+      "source": "Wikipédia (fr) — « Thomas Pesquet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-6",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Quel phénomène lumineux, souvent vert, illumine le ciel des régions polaires lorsque des particules venues du Soleil frappent la haute atmosphère ?",
+      "reponse": "Aurore polaire",
+      "variantes": [
+        "Aurore boréale",
+        "Aurore australe",
+        "Aurore"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Arc-en-ciel",
+          "Halo",
+          "Éclair"
+        ]
+      },
+      "explication": "Le vent solaire projette des particules électrisées que le champ magnétique terrestre canalise vers les pôles. En heurtant les atomes de la haute atmosphère, vers 100 à 300 kilomètres d'altitude, elles les font briller : l'oxygène émet du vert ou du rouge, l'azote du bleu ou du violet. On parle d'aurore boréale au nord et d'aurore australe au sud.",
+      "anecdote": "Lors de la forte tempête solaire de mai 2024, des aurores ont été observées jusque dans le sud de la France.",
+      "source": "Wikipédia (fr) — « Aurore polaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-7",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Comment appelle-t-on un astre si dense que même la lumière ne peut échapper à son attraction ?",
+      "reponse": "Trou noir",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Naine blanche",
+          "Étoile à neutrons",
+          "Trou de ver",
+          "Naine brune"
+        ]
+      },
+      "explication": "Un trou noir naît notamment de l'effondrement d'une étoile très massive en fin de vie. Il est invisible en lui-même, mais on le repère grâce à la matière qui tourbillonne et chauffe autour de lui, ou au mouvement des étoiles voisines. En 2019, la collaboration Event Horizon Telescope a dévoilé la toute première image de l'ombre d'un trou noir, au cœur de la galaxie M87.",
+      "anecdote": "L'expression « trou noir » a été popularisée à la fin des années 1960 par le physicien américain John Wheeler.",
+      "source": "Wikipédia (fr) — « Trou noir »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-8",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Quel nom donne-t-on au modèle selon lequel l'Univers est issu d'un état extrêmement chaud et dense, il y a environ 13,8 milliards d'années ?",
+      "reponse": "Big Bang",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Big Crunch",
+          "Big Rip",
+          "Créationnisme"
+        ]
+      },
+      "explication": "Le Big Bang ne décrit pas une explosion dans l'espace, mais une expansion de l'espace lui-même, qui se poursuit. En se dilatant, l'Univers s'est refroidi, et les premiers noyaux atomiques, d'hydrogène et d'hélium, se sont formés en quelques minutes seulement. Le modèle s'appuie notamment sur l'éloignement des galaxies et sur l'abondance de l'hélium observée dans l'Univers.",
+      "anecdote": "Le nom a été lancé en 1949 à la radio de la BBC par l'astronome britannique Fred Hoyle, qui défendait une théorie concurrente.",
+      "source": "Wikipédia (fr) — « Big Bang »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-9",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Quelle unité de distance correspond au chemin parcouru par la lumière en un an ?",
+      "reponse": "Année-lumière",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Parsec",
+          "Unité astronomique",
+          "Seconde-lumière"
+        ]
+      },
+      "explication": "Une année-lumière vaut environ 9 460 milliards de kilomètres. Malgré son nom, c'est bien une distance et non une durée. Elle rappelle aussi qu'observer loin, c'est regarder dans le passé : on voit une étoile située à 100 années-lumière telle qu'elle était il y a un siècle, et les galaxies les plus lointaines telles qu'elles étaient il y a plus de 13 milliards d'années.",
+      "anecdote": "La lumière de la Lune nous parvient en un peu plus d'une seconde.",
+      "source": "Wikipédia (fr) — « Année-lumière »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-02-10",
+      "categorie": "espace",
+      "niveau": 2,
+      "question": "Quel instrument d'observation utilise un grand miroir concave pour recueillir la lumière des astres ?",
+      "reponse": "Télescope",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Microscope",
+          "Périscope",
+          "Sextant",
+          "Jumelles",
+          "Lunette astronomique"
+        ]
+      },
+      "explication": "Contrairement à la lunette astronomique, qui utilise des lentilles, le télescope concentre la lumière grâce à un miroir. Isaac Newton en a construit l'un des premiers modèles vers 1668. Plus le miroir est grand, plus l'instrument capte de lumière et révèle d'astres faibles : les plus grands télescopes optiques dépassent dix mètres, et l'Extremely Large Telescope européen, prévu au Chili, en aura 39.",
+      "anecdote": "Le télescope spatial Hubble, lancé en 1990, a d'abord livré des images floues à cause d'un défaut de son miroir, corrigé en 1993.",
+      "source": "Wikipédia (fr) — « Télescope »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-1",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Quel laboratoire en orbite, occupé en permanence depuis novembre 2000, fait le tour de la Terre en 90 minutes environ ?",
+      "reponse": "Station spatiale internationale",
+      "variantes": [
+        "ISS",
+        "Station spatiale"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mir",
+          "Tiangong",
+          "Skylab"
+        ]
+      },
+      "explication": "Assemblée en orbite à partir de 1998, la Station spatiale internationale associe principalement les États-Unis, la Russie, l'Europe, le Japon et le Canada. Elle circule à environ 400 kilomètres d'altitude, à près de 7,7 kilomètres par seconde. Grande à peu près comme un terrain de football, elle pèse plus de 400 tonnes, ce qui en fait le plus gros objet artificiel jamais placé en orbite.",
+      "anecdote": "Ses occupants assistent à environ seize levers et couchers de Soleil par jour.",
+      "source": "Wikipédia (fr) — « Station spatiale internationale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-2",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Quel astre glacé, longtemps considéré comme la neuvième planète, a pour plus grande lune Charon ?",
+      "reponse": "Pluton",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Éris",
+          "Neptune",
+          "Cérès",
+          "Sedna"
+        ]
+      },
+      "explication": "Charon mesure environ la moitié du diamètre de Pluton : les deux astres tournent autour d'un point situé entre eux, hors de Pluton, au point qu'on parle parfois de planète double. Pluton est plus petite que notre Lune et met environ 248 ans à faire le tour du Soleil. Son nom, celui du dieu romain des Enfers, avait été proposé par une écolière anglaise de 11 ans, Venetia Burney.",
+      "anecdote": "Sa surface présente une grande région claire en forme de cœur, nommée Tombaugh Regio.",
+      "source": "Wikipédia (fr) — « Pluton (planète naine) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-3",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Quel programme spatial américain a envoyé des astronautes sur la Lune entre 1969 et 1972 ?",
+      "reponse": "Apollo",
+      "variantes": [
+        "Programme Apollo"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gemini",
+          "Mercury",
+          "Artemis",
+          "Vostok"
+        ]
+      },
+      "explication": "Le programme est né dans le contexte de la guerre froide, après le discours de John F. Kennedy promettant en 1961 d'envoyer un homme sur la Lune avant la fin de la décennie. Il a mobilisé jusqu'à 400 000 personnes. Six missions se sont posées sur la Lune entre 1969 et 1972 et ont rapporté au total près de 382 kilos de roches et de poussières.",
+      "anecdote": "Le nom, celui du dieu grec Apollon, a été choisi en 1960 par Abe Silverstein, un responsable de la NASA.",
+      "source": "Wikipédia (fr) — « Programme Apollo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-4",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Quel savant italien a découvert en 1610 les quatre plus grandes lunes de Jupiter ?",
+      "reponse": "Galilée",
+      "variantes": [
+        "Galileo Galilei",
+        "Galileo"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Copernic",
+          "Kepler",
+          "Giordano Bruno",
+          "Cassini"
+        ]
+      },
+      "explication": "En pointant sa lunette vers Jupiter en janvier 1610, Galilée remarque quatre petites « étoiles » qui changent de place autour de la planète : Io, Europe, Ganymède et Callisto, aujourd'hui appelées satellites galiléens. Cette découverte prouvait que tout ne tourne pas autour de la Terre, et appuyait le système de Copernic. Il la publie la même année dans « Le Messager céleste ».",
+      "anecdote": "Il les avait baptisées « astres médicéens », en l'honneur de Cosme II de Médicis, dont il espérait la protection.",
+      "source": "Wikipédia (fr) — « Galilée (savant) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-5",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Sur quelle planète les robots américains Curiosity et Perseverance se sont-ils posés, en 2012 et en 2021 ?",
+      "reponse": "Mars",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vénus",
+          "Mercure",
+          "Lune"
+        ]
+      },
+      "explication": "Curiosity explore le cratère Gale, et Perseverance le cratère Jezero, qui abritait autrefois un lac. Ces engins de la taille d'une voiture cherchent des traces d'eau ancienne et d'une éventuelle vie microbienne passée, car la planète a connu des rivières et des lacs il y a plus de trois milliards d'années. Perseverance met de côté des échantillons de roche dans l'espoir qu'ils soient un jour rapportés sur Terre.",
+      "source": "Wikipédia (fr) — « Perseverance (rover) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-6",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Quelle comète, visible depuis la Terre environ tous les 76 ans, est passée près du Soleil pour la dernière fois en 1986 ?",
+      "reponse": "Comète de Halley",
+      "variantes": [
+        "Halley"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hale-Bopp",
+          "Encke",
+          "Hyakutake",
+          "Swift-Tuttle"
+        ]
+      },
+      "explication": "L'astronome anglais Edmond Halley comprit que les comètes observées en 1531, 1607 et 1682 étaient un seul et même astre, et annonça son retour pour 1758. Il mourut avant de le voir, mais la comète revint bien, confirmant la mécanique de Newton. En 1986, la sonde européenne Giotto a photographié son noyau de près, une première pour une comète.",
+      "anecdote": "Elle figure sur la tapisserie de Bayeux, qui montre son passage de 1066, peu avant la bataille d'Hastings.",
+      "source": "Wikipédia (fr) — « Comète de Halley »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-7",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Comment appelle-t-on une planète qui tourne autour d'une autre étoile que le Soleil ?",
+      "reponse": "Exoplanète",
+      "variantes": [
+        "Planète extrasolaire"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Planète naine",
+          "Protoplanète",
+          "Satellite"
+        ]
+      },
+      "explication": "La plupart des exoplanètes ne sont pas vues directement. On les repère à la légère baisse d'éclat de leur étoile quand elles passent devant, ou au faible va-et-vient qu'elles imposent à cette étoile. En 2025, le nombre d'exoplanètes confirmées a dépassé 6 000, des géantes gazeuses brûlantes aux planètes rocheuses de la taille de la Terre.",
+      "anecdote": "Le télescope spatial Kepler, en service de 2009 à 2018, en a découvert à lui seul plus de 2 600.",
+      "source": "Wikipédia (fr) — « Exoplanète »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-8",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Comment appelle-t-on l'hémisphère de la Lune que l'on ne voit jamais depuis la Terre ?",
+      "reponse": "Face cachée",
+      "variantes": [
+        "Face cachée de la Lune",
+        "Face invisible"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Face visible",
+          "Face sombre",
+          "Face nocturne"
+        ]
+      },
+      "explication": "La face cachée n'est pas plus sombre que l'autre : elle reçoit autant de lumière du Soleil, et elle est même entièrement éclairée à la nouvelle lune. Elle a été photographiée pour la première fois en 1959 par la sonde soviétique Luna 3. En 2019, la sonde chinoise Chang'e 4 y a réussi le premier atterrissage, grâce à un satellite relais, car la Lune bloque là toute liaison directe avec la Terre.",
+      "anecdote": "Elle compte beaucoup moins de « mers » sombres que la face visible, et sa croûte y est plus épaisse.",
+      "source": "Wikipédia (fr) — « Face cachée de la Lune »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-9",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Comment appelle-t-on la zone située entre Mars et Jupiter où circulent d'innombrables petits corps rocheux ?",
+      "reponse": "Ceinture d'astéroïdes",
+      "variantes": [
+        "Ceinture principale",
+        "Ceinture principale d'astéroïdes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ceinture de Kuiper",
+          "Nuage d'Oort",
+          "Anneau de Jupiter"
+        ]
+      },
+      "explication": "Contrairement aux films de science-fiction, cette ceinture est presque vide : ses objets sont en général séparés par des centaines de milliers de kilomètres, et les sondes la traversent sans difficulté. Sa masse totale ne représente que quelques pour cent de celle de la Lune. La gravité de Jupiter aurait empêché ces débris de s'assembler pour former une planète.",
+      "anecdote": "Cérès, le plus gros objet de la ceinture, est aussi le seul à y être classé planète naine.",
+      "source": "Wikipédia (fr) — « Ceinture d'astéroïdes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-03-10",
+      "categorie": "espace",
+      "niveau": 3,
+      "question": "Quel sigle désigne l'Agence spatiale européenne, fondée en 1975 ?",
+      "reponse": "ESA",
+      "variantes": [
+        "European Space Agency",
+        "ASE"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "NASA",
+          "CNES",
+          "ESO",
+          "EASA"
+        ],
+        "exact": true
+      },
+      "explication": "Créée le 30 mai 1975 par la fusion de deux organismes plus anciens, l'ESRO et l'ELDO, l'ESA a son siège à Paris. Ce n'est pas une institution de l'Union européenne : elle compte parmi ses membres la Suisse, la Norvège ou le Royaume-Uni. Elle conçoit des sondes et des satellites, et entraîne ses astronautes à Cologne, en Allemagne.",
+      "anecdote": "Le Canada, sans en être membre, participe à ses programmes grâce à un accord de coopération signé dès 1979.",
+      "source": "Wikipédia (fr) — « Agence spatiale européenne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-1",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Quel astronome polonais a proposé en 1543 de placer le Soleil, et non la Terre, au centre du monde ?",
+      "reponse": "Nicolas Copernic",
+      "variantes": [
+        "Nicolaus Copernicus",
+        "Mikołaj Kopernik"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Galilée",
+          "Johannes Kepler",
+          "Ptolémée",
+          "Tycho Brahe"
+        ]
+      },
+      "explication": "Son ouvrage « Des révolutions des orbes célestes » paraît en 1543, l'année de sa mort. En plaçant le Soleil au centre, Copernic explique simplement pourquoi certaines planètes semblent parfois reculer dans le ciel : c'est la Terre, en mouvement, qui les dépasse. Chanoine à Frombork, dans le nord de la Pologne, il était aussi médecin et s'est intéressé à la monnaie.",
+      "anecdote": "Selon la tradition, il aurait reçu un exemplaire imprimé de son livre sur son lit de mort.",
+      "source": "Wikipédia (fr) — « Nicolas Copernic »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-2",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Quelle est l'étoile la plus brillante du ciel nocturne ?",
+      "reponse": "Sirius",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Canopus",
+          "Véga",
+          "Arcturus",
+          "Bételgeuse",
+          "Étoile polaire"
+        ]
+      },
+      "explication": "Située dans la constellation du Grand Chien, à environ 8,6 années-lumière, Sirius doit son éclat à sa proximité et à sa luminosité, environ 25 fois celle du Soleil. C'est une étoile double : elle est accompagnée d'une naine blanche, Sirius B. Dans l'Égypte antique, sa réapparition à l'aube, juste avant le lever du Soleil, annonçait la crue du Nil.",
+      "anecdote": "Le mot « canicule » vient de Canicula, « petite chienne », nom latin de Sirius, qui se lève avec le Soleil au cœur de l'été.",
+      "source": "Wikipédia (fr) — « Sirius »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-3",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Dans quelle commune de Guyane se trouve la base de lancement des fusées européennes ?",
+      "reponse": "Kourou",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cayenne",
+          "Sinnamary",
+          "Saint-Laurent-du-Maroni"
+        ]
+      },
+      "explication": "Le Centre spatial guyanais, dont le premier tir date de 1968, profite de sa position proche de l'équateur, à environ 5 degrés de latitude nord. La rotation de la Terre y donne aux fusées un élan supplémentaire, ce qui économise du carburant, notamment pour atteindre l'orbite géostationnaire. Sa façade sur l'océan Atlantique permet aussi des lancements sans survoler de zones habitées.",
+      "source": "Wikipédia (fr) — « Centre spatial guyanais »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-4",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Quelle cosmonaute soviétique est devenue en 1963 la première femme à voyager dans l'espace ?",
+      "reponse": "Valentina Terechkova",
+      "variantes": [
+        "Valentina Tereshkova"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Svetlana Savitskaïa",
+          "Sally Ride",
+          "Claudie Haigneré"
+        ]
+      },
+      "explication": "Ouvrière dans le textile et parachutiste amateur, Valentina Terechkova a décollé le 16 juin 1963 à bord de Vostok 6. Elle a fait 48 fois le tour de la Terre en près de trois jours, davantage de temps en vol que tous les astronautes américains réunis jusque-là. Elle reste la seule femme à avoir accompli seule une mission spatiale.",
+      "anecdote": "Son indicatif radio était « Tchaïka », la mouette.",
+      "source": "Wikipédia (fr) — « Valentina Terechkova »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-5",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Comment appelle-t-on le moment de l'année, vers le 21 juin dans l'hémisphère Nord, où le jour est le plus long ?",
+      "reponse": "Solstice d'été",
+      "variantes": [
+        "Solstice",
+        "Solstice de juin"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Équinoxe",
+          "Équinoxe de printemps",
+          "Solstice d'hiver"
+        ]
+      },
+      "explication": "Ce jour-là, le Soleil atteint sa hauteur maximale dans le ciel de l'hémisphère Nord et passe à midi à la verticale du tropique du Cancer. Les saisons ne viennent pas de la distance au Soleil, mais de l'inclinaison de l'axe de la Terre, d'environ 23,4 degrés : notre planète est même au plus près du Soleil au début de janvier.",
+      "anecdote": "Le mot vient du latin solstitium, « arrêt du Soleil » : sa hauteur à midi semble alors stagner pendant quelques jours.",
+      "source": "Wikipédia (fr) — « Solstice »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-6",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Quelle grande galaxie spirale, à environ 2,5 millions d'années-lumière, est visible à l'œil nu depuis l'hémisphère Nord ?",
+      "reponse": "Galaxie d'Andromède",
+      "variantes": [
+        "Andromède",
+        "M31"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Galaxie du Triangle",
+          "Voie lactée",
+          "Galaxie du Sombrero",
+          "Nuages de Magellan"
+        ]
+      },
+      "explication": "Andromède est l'objet le plus lointain que l'on puisse facilement voir sans instrument : une petite tache floue dans la constellation du même nom. Elle compte environ mille milliards d'étoiles, davantage que la Voie lactée. En 1923, Edwin Hubble y repéra des étoiles variables dont il mesura la distance, prouvant qu'elle se trouvait bien au-delà de notre galaxie.",
+      "anecdote": "Le savant persan al-Soufi la décrivait déjà vers 964 comme un « petit nuage ».",
+      "source": "Wikipédia (fr) — « Galaxie d'Andromède »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-7",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Autour de quelle planète la sonde américaine Juno s'est-elle placée en orbite en 2016 ?",
+      "reponse": "Jupiter",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Saturne",
+          "Mars",
+          "Uranus",
+          "Neptune"
+        ]
+      },
+      "explication": "La sonde tient son nom de Junon, l'épouse de Jupiter dans la mythologie romaine, qui savait voir à travers les nuages dont le dieu s'entourait. Juno survole les pôles de la planète, jamais étudiés de près auparavant, et y a découvert des groupes de cyclones géants disposés en motifs géométriques. Elle cherche aussi à savoir si la planète possède un noyau solide.",
+      "anecdote": "Elle emporte trois figurines Lego représentant Galilée, Jupiter et Junon.",
+      "source": "Wikipédia (fr) — « Juno (sonde spatiale) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-8",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Comment appelle-t-on les zones plus sombres et moins chaudes qui apparaissent à la surface du Soleil ?",
+      "reponse": "Taches solaires",
+      "variantes": [
+        "Tache solaire"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Éruptions solaires",
+          "Protubérances",
+          "Facules"
+        ]
+      },
+      "explication": "Ces taches paraissent noires par contraste, mais elles restent à environ 3 500 à 4 000 °C, contre près de 5 500 °C pour le reste de la surface. Elles naissent là où d'intenses champs magnétiques freinent la remontée de la chaleur. Leur nombre varie selon un cycle d'environ onze ans, que les astronomes suivent depuis le XVIIIe siècle.",
+      "anecdote": "Certaines sont plus grandes que la Terre et peuvent être vues à l'œil nu, mais seulement avec une protection adaptée.",
+      "source": "Wikipédia (fr) — « Tache solaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-9",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Quel vaisseau russe, utilisé depuis 1967, transporte des équipages vers la Station spatiale internationale ?",
+      "reponse": "Soyouz",
+      "variantes": [
+        "Soyuz"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vostok",
+          "Progress",
+          "Bourane",
+          "Dragon",
+          "Shenzhou"
+        ]
+      },
+      "explication": "Le Soyouz a connu de nombreuses versions, mais garde la même architecture en trois parties : un module orbital, une capsule de descente et un module de service. Après l'arrêt des navettes américaines en 2011, il est resté pendant près de neuf ans le seul moyen d'envoyer des astronautes vers la station. Son nom signifie « union » en russe.",
+      "anecdote": "Le premier vol habité, Soyouz 1, s'est terminé tragiquement en 1967 par la mort du cosmonaute Vladimir Komarov.",
+      "source": "Wikipédia (fr) — « Soyouz (vaisseau spatial) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-04-10",
+      "categorie": "espace",
+      "niveau": 4,
+      "question": "Comment appelle-t-on l'explosion d'une étoile massive en fin de vie, qui peut briller autant qu'une galaxie entière ?",
+      "reponse": "Supernova",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nova",
+          "Kilonova",
+          "Nébuleuse"
+        ]
+      },
+      "explication": "Quand une étoile d'au moins huit fois la masse du Soleil épuise son combustible, son cœur s'effondre en une fraction de seconde et ses couches extérieures sont projetées dans l'espace. Ces explosions dispersent les éléments chimiques forgés dans les étoiles, comme le fer ou le calcium, qui entrent ensuite dans la formation de nouvelles planètes. Il reste un astre compact : étoile à neutrons ou trou noir.",
+      "anecdote": "La nébuleuse du Crabe est le reste d'une supernova observée en 1054 par des astronomes chinois.",
+      "source": "Wikipédia (fr) — « Supernova »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-1",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "Quel télescope spatial, lancé le 25 décembre 2021, observe surtout l'Univers dans l'infrarouge ?",
+      "reponse": "James Webb",
+      "variantes": [
+        "Télescope spatial James Webb",
+        "JWST",
+        "Webb"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hubble",
+          "Spitzer",
+          "Euclid",
+          "Herschel"
+        ]
+      },
+      "explication": "Fruit d'une collaboration entre la NASA, l'Agence spatiale européenne et l'agence spatiale canadienne, il a décollé de Kourou à bord d'une fusée Ariane 5. Son miroir de 6,5 mètres, formé de 18 segments hexagonaux dorés, a dû être replié pour tenir sous la coiffe. L'infrarouge lui permet de voir à travers les nuages de poussière et de capter la lumière des toutes premières galaxies.",
+      "anecdote": "Un pare-soleil de la taille d'un court de tennis maintient ses instruments à moins de −220 °C.",
+      "source": "Wikipédia (fr) — « James Webb Space Telescope »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-2",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "Quelle planète, découverte par William Herschel en 1781, tourne presque couchée sur le côté ?",
+      "reponse": "Uranus",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Neptune",
+          "Saturne",
+          "Jupiter"
+        ]
+      },
+      "explication": "Herschel, musicien d'origine allemande installé en Angleterre, la repéra avec un télescope de sa fabrication et crut d'abord à une comète. Ce fut la première planète découverte à l'aide d'un instrument. Son axe de rotation est incliné d'environ 98 degrés, sans doute à la suite d'une collision géante : chaque pôle connaît ainsi environ quarante-deux ans de jour, puis autant de nuit.",
+      "anecdote": "Herschel voulait l'appeler « Georgium Sidus », l'astre de George, en l'honneur du roi George III.",
+      "source": "Wikipédia (fr) — « Uranus (planète) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-3",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "Quelle navette spatiale américaine s'est désintégrée 73 secondes après son décollage, le 28 janvier 1986 ?",
+      "reponse": "Challenger",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Columbia",
+          "Discovery",
+          "Atlantis",
+          "Endeavour",
+          "Enterprise"
+        ]
+      },
+      "explication": "L'accident a coûté la vie aux sept membres d'équipage, dont l'enseignante Christa McAuliffe, qui devait donner des cours depuis l'espace. La commission d'enquête a établi qu'un joint torique d'un propulseur d'appoint avait perdu son étanchéité à cause du froid. Le physicien Richard Feynman l'a illustré en plongeant un échantillon de ce joint dans un verre d'eau glacée.",
+      "anecdote": "Les vols de navette n'ont repris qu'en septembre 1988.",
+      "source": "Wikipédia (fr) — « Accident de la navette spatiale Challenger »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-4",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "Quel physicien britannique a prédit en 1974 que les trous noirs émettent un faible rayonnement ?",
+      "reponse": "Stephen Hawking",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Roger Penrose",
+          "Kip Thorne",
+          "Paul Dirac"
+        ]
+      },
+      "explication": "Selon ce rayonnement, qui porte son nom, un trou noir perd lentement de l'énergie et pourrait finir par s'évaporer, sur des durées immensément longues. Atteint dès l'âge de 21 ans d'une maladie de Charcot, Stephen Hawking a longtemps communiqué grâce à une voix de synthèse. Son livre « Une brève histoire du temps », paru en 1988, s'est vendu à des millions d'exemplaires.",
+      "anecdote": "Il est mort le 14 mars 2018, jour anniversaire de la naissance d'Albert Einstein.",
+      "source": "Wikipédia (fr) — « Stephen Hawking »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-5",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "Quelle planète, la huitième en partant du Soleil, n'a été survolée que par une seule sonde, Voyager 2, en 1989 ?",
+      "reponse": "Neptune",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Uranus",
+          "Saturne",
+          "Pluton"
+        ]
+      },
+      "explication": "Neptune met environ 165 ans à faire le tour du Soleil : depuis sa découverte en 1846, elle n'a bouclé qu'une seule orbite, achevée en 2011. Elle abrite les vents les plus rapides mesurés dans le Système solaire, qui dépassent 2 000 km/h. Sa couleur bleue est due au méthane de son atmosphère, qui absorbe la lumière rouge.",
+      "anecdote": "Voyager 2 y a photographié une immense tempête, la Grande Tache sombre, qui avait disparu quelques années plus tard.",
+      "source": "Wikipédia (fr) — « Neptune (planète) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-6",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "Quel essaim d'étoiles filantes, à son maximum vers le 12 août, est surnommé les « larmes de saint Laurent » ?",
+      "reponse": "Perséides",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Léonides",
+          "Géminides",
+          "Quadrantides",
+          "Orionides"
+        ]
+      },
+      "explication": "Chaque été, la Terre traverse les poussières laissées sur son orbite par la comète Swift-Tuttle. Ces grains, souvent pas plus gros qu'un grain de sable, s'embrasent dans l'atmosphère à près de 60 kilomètres par seconde. Les étoiles filantes semblent alors jaillir d'un même point du ciel, situé dans la constellation de Persée, d'où leur nom.",
+      "anecdote": "Le surnom vient de saint Laurent, diacre martyrisé à Rome en 258 et fêté le 10 août.",
+      "source": "Wikipédia (fr) — « Perséides »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-7",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "Quel astrophysicien québécois, mort en 2023, a popularisé l'astronomie avec « Patience dans l'azur » ?",
+      "reponse": "Hubert Reeves",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Trinh Xuan Thuan",
+          "Jean-Pierre Luminet",
+          "Michel Cassé",
+          "Carl Sagan"
+        ]
+      },
+      "explication": "Né à Montréal en 1932, Hubert Reeves s'est installé en France, où il a mené ses recherches au CNRS sur l'origine des éléments chimiques. « Patience dans l'azur », paru en 1981, raconte l'histoire de l'Univers de façon accessible. Il a popularisé l'idée que nous sommes faits de « poussières d'étoiles », titre d'un autre de ses livres, et s'est engagé pour la biodiversité.",
+      "anecdote": "Il a présidé l'association Humanité et Biodiversité, consacrée à la protection de la nature.",
+      "source": "Wikipédia (fr) — « Hubert Reeves »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-8",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "Comment appelle-t-on une éclipse de Soleil où la Lune, trop éloignée pour le masquer entièrement, laisse un anneau lumineux ?",
+      "reponse": "Éclipse annulaire",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Éclipse totale",
+          "Éclipse partielle",
+          "Éclipse hybride"
+        ]
+      },
+      "explication": "L'orbite de la Lune est légèrement elliptique : sa distance à la Terre varie d'environ 356 000 à 407 000 kilomètres. Quand une éclipse survient alors que la Lune est loin, son disque apparent est un peu plus petit que celui du Soleil et ne peut le couvrir entièrement. Il reste un « anneau de feu », bien trop brillant pour être regardé sans protection.",
+      "anecdote": "Les éclipses hybrides, plus rares, sont annulaires en certains endroits du globe et totales en d'autres.",
+      "source": "Wikipédia (fr) — « Éclipse solaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-9",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "En quelle année une éclipse totale de Soleil a-t-elle traversé le nord de la France, un 11 août ?",
+      "reponse": "1999",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1999
+      },
+      "explication": "Ce jour-là, la bande de totalité est entrée en France par la Normandie, puis a traversé notamment Amiens, Reims, Metz et Strasbourg, avec un peu plus de deux minutes d'obscurité. Des millions de personnes s'étaient équipées de lunettes spéciales, mais les nuages ont gâché le spectacle dans bien des régions. La prochaine éclipse totale visible en France métropolitaine est attendue le 3 septembre 2081.",
+      "source": "Wikipédia (fr) — « Éclipse solaire du 11 août 1999 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-05-10",
+      "categorie": "espace",
+      "niveau": 5,
+      "question": "Quelle entreprise fondée par Elon Musk a transporté en 2020 les premiers astronautes envoyés vers la Station spatiale internationale par une société privée ?",
+      "reponse": "SpaceX",
+      "variantes": [
+        "Space Exploration Technologies"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Blue Origin",
+          "Virgin Galactic",
+          "Boeing",
+          "Tesla"
+        ]
+      },
+      "explication": "Le 30 mai 2020, la capsule Crew Dragon a décollé de Floride avec deux astronautes de la NASA, Doug Hurley et Bob Behnken. Fondée en 2002, SpaceX s'est distinguée en faisant atterrir puis revoler le premier étage de ses fusées Falcon 9, ce qui réduit fortement le coût des lancements. La NASA lui achète ses vols comme un service, au lieu de posséder ses propres vaisseaux.",
+      "anecdote": "Le nom du vaisseau Dragon serait un clin d'œil à la chanson « Puff, the Magic Dragon ».",
+      "source": "Wikipédia (fr) — « SpaceX »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-1",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Quel petit hélicoptère de la NASA a réalisé en 2021 le premier vol motorisé et contrôlé sur une autre planète ?",
+      "reponse": "Ingenuity",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Perseverance",
+          "Curiosity",
+          "Dragonfly",
+          "Sojourner"
+        ]
+      },
+      "explication": "Pesant à peine 1,8 kilo, Ingenuity a décollé le 19 avril 2021 dans le cratère martien Jezero, où il avait été déposé par le rover Perseverance. Ses pales tournaient à environ 2 400 tours par minute pour compenser une atmosphère environ cent fois moins dense que celle de la Terre. Prévu pour cinq vols d'essai, il en a finalement effectué 72, jusqu'en janvier 2024.",
+      "anecdote": "Il emportait un petit morceau de la toile de l'aile du Flyer, l'avion des frères Wright qui vola en 1903.",
+      "source": "Wikipédia (fr) — « Ingenuity (hélicoptère) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-2",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Quel astronome allemand a établi au début du XVIIe siècle que les planètes décrivent des ellipses autour du Soleil ?",
+      "reponse": "Johannes Kepler",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Tycho Brahe",
+          "Galilée",
+          "Nicolas Copernic",
+          "Isaac Newton"
+        ]
+      },
+      "explication": "Kepler a énoncé ses deux premières lois en 1609 dans « Astronomia nova », puis la troisième en 1619. Il s'est appuyé sur les observations très précises de la planète Mars réunies par Tycho Brahe, dont il fut l'assistant à Prague. Ses lois ont ensuite servi à Isaac Newton pour formuler la théorie de la gravitation universelle.",
+      "anecdote": "Il a aussi défendu sa mère, accusée de sorcellerie, lors d'un long procès qui s'est conclu par son acquittement.",
+      "source": "Wikipédia (fr) — « Johannes Kepler »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-3",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Quel pays a réussi en 2023 à poser la sonde Chandrayaan-3 près du pôle Sud de la Lune ?",
+      "reponse": "Inde",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chine",
+          "Japon",
+          "Pakistan",
+          "Russie"
+        ]
+      },
+      "explication": "L'atterrisseur Vikram s'est posé le 23 août 2023, faisant de l'Inde le quatrième pays à réussir un atterrissage en douceur sur la Lune, après l'Union soviétique, les États-Unis et la Chine, et le premier à le faire aussi près du pôle Sud lunaire. Cette région intéresse les agences spatiales, car des cratères jamais éclairés pourraient renfermer de la glace d'eau.",
+      "anecdote": "Quelques jours plus tôt, la sonde russe Luna 25 s'était écrasée en visant la même région.",
+      "source": "Wikipédia (fr) — « Chandrayaan-3 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-4",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Quelle station spatiale soviétique, puis russe, a été occupée de 1986 à 2000 avant de retomber dans le Pacifique en 2001 ?",
+      "reponse": "Mir",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Saliout",
+          "Skylab",
+          "Tiangong",
+          "ISS"
+        ],
+        "exact": true
+      },
+      "explication": "Assemblée module par module à partir de 1986, Mir a accueilli plus d'une centaine de visiteurs venus de nombreux pays, dont plusieurs Français. En 1997, elle a subi un incendie puis une collision avec un vaisseau de ravitaillement Progress, qui a percé l'un de ses modules. Devenue trop coûteuse, elle a été désorbitée et s'est abîmée dans le Pacifique Sud le 23 mars 2001.",
+      "anecdote": "Son nom signifie à la fois « paix » et « monde » en russe.",
+      "source": "Wikipédia (fr) — « Mir (station spatiale) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-5",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Quelle mission lunaire américaine a dû renoncer à se poser sur la Lune en avril 1970, après l'explosion d'un réservoir d'oxygène ?",
+      "reponse": "Apollo 13",
+      "variantes": [
+        "Apollo XIII"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Apollo 11",
+          "Apollo 12",
+          "Apollo 14",
+          "Apollo 1"
+        ]
+      },
+      "explication": "Près de 56 heures après le décollage, l'explosion prive le module de service d'oxygène et d'électricité. Les trois astronautes, Jim Lovell, Jack Swigert et Fred Haise, se réfugient dans le module lunaire, transformé en canot de sauvetage, contournent la Lune et regagnent la Terre le 17 avril. Ils ont dû bricoler un adaptateur pour filtrer le dioxyde de carbone.",
+      "anecdote": "La phrase « Houston, nous avons eu un problème » a été prononcée par Swigert, puis répétée par Lovell.",
+      "source": "Wikipédia (fr) — « Apollo 13 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-6",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Quelle est la plus grande lune de Saturne, la seule du Système solaire dotée d'une atmosphère épaisse ?",
+      "reponse": "Titan",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Encelade",
+          "Rhéa",
+          "Japet",
+          "Mimas",
+          "Ganymède",
+          "Triton"
+        ]
+      },
+      "explication": "Titan est enveloppée d'une atmosphère d'azote plus dense que celle de la Terre. Il y pleut du méthane et de l'éthane, qui forment des lacs et des mers, surtout près du pôle Nord. Le 14 janvier 2005, l'atterrisseur européen Huygens, largué par la sonde Cassini, s'y est posé : c'est l'atterrissage le plus lointain jamais réalisé par un engin humain.",
+      "anecdote": "Elle a été découverte en 1655 par l'astronome néerlandais Christiaan Huygens, qui a donné son nom à l'atterrisseur.",
+      "source": "Wikipédia (fr) — « Titan (lune) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-7",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Quelle astronaute est devenue en 1996 la première Française à aller dans l'espace ?",
+      "reponse": "Claudie Haigneré",
+      "variantes": [
+        "Claudie André-Deshays"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean-Pierre Haigneré",
+          "Thomas Pesquet",
+          "Sophie Adenot"
+        ],
+        "nomSeul": false
+      },
+      "explication": "Médecin rhumatologue, Claudie André-Deshays a séjourné seize jours à bord de la station Mir en 1996, lors de la mission franco-russe Cassiopée. En 2001, elle est devenue la première Européenne à se rendre sur la Station spatiale internationale. Elle a ensuite été ministre déléguée à la Recherche, puis aux Affaires européennes, avant de présider Universcience, qui gère la Cité des sciences.",
+      "anecdote": "Elle a épousé le spationaute Jean-Pierre Haigneré, qui a lui aussi séjourné à bord de Mir.",
+      "source": "Wikipédia (fr) — « Claudie Haigneré »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-8",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Quelle lune de Jupiter est le plus grand satellite naturel du Système solaire ?",
+      "reponse": "Ganymède",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Callisto",
+          "Io",
+          "Europe",
+          "Titan"
+        ]
+      },
+      "explication": "Avec environ 5 270 kilomètres de diamètre, Ganymède est plus grande que la planète Mercure. C'est aussi la seule lune connue à produire son propre champ magnétique. Elle cacherait sous sa croûte de glace un océan d'eau salée. La sonde européenne JUICE, lancée en 2023, doit se placer en orbite autour d'elle dans les années 2030, une première pour une lune autre que la nôtre.",
+      "source": "Wikipédia (fr) — « Ganymède (lune) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-9",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Combien de constellations officielles l'Union astronomique internationale reconnaît-elle ?",
+      "reponse": "88",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 88
+      },
+      "explication": "En 1922, l'Union astronomique internationale a arrêté la liste des 88 constellations, dont les frontières précises ont été tracées en 1930 par le Belge Eugène Delporte : chaque point du ciel appartient ainsi à une seule d'entre elles. Quarante-huit proviennent du catalogue de Ptolémée, au IIe siècle ; beaucoup d'autres, notamment dans le ciel austral, ont été ajoutées à l'époque moderne.",
+      "anecdote": "L'abbé Nicolas-Louis de La Caille, qui cartographia le ciel austral depuis Le Cap, en a baptisé quatorze, dont la Machine pneumatique et le Microscope.",
+      "source": "Wikipédia (fr) — « Constellation »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-06-10",
+      "categorie": "espace",
+      "niveau": 6,
+      "question": "Quel astronome américain a présenté en 1980 la série documentaire « Cosmos » ?",
+      "reponse": "Carl Sagan",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Neil deGrasse Tyson",
+          "Stephen Hawking",
+          "Frank Drake",
+          "Hubert Reeves"
+        ],
+        "nomSeul": true
+      },
+      "explication": "Carl Sagan a participé aux missions Mariner, Viking et Voyager, et défendu la recherche d'une vie extraterrestre. C'est à sa demande que Voyager 1 s'est retournée en 1990 pour photographier la Terre depuis environ six milliards de kilomètres. De ce cliché, où notre planète n'est qu'un minuscule point, il a tiré le livre « Pale Blue Dot » (« Un point bleu pâle »), paru en 1994.",
+      "anecdote": "Son roman « Contact » a été adapté au cinéma en 1997, avec Jodie Foster.",
+      "source": "Wikipédia (fr) — « Carl Sagan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-1",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "Quelle lune de Jupiter est l'astre le plus volcaniquement actif du Système solaire ?",
+      "reponse": "Io",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Europe",
+          "Callisto",
+          "Encelade",
+          "Triton"
+        ],
+        "exact": true
+      },
+      "explication": "Io compte plusieurs centaines de volcans actifs, dont certains projettent des panaches de soufre à plus de 300 kilomètres de hauteur. Cette activité vient des forces de marée : tiraillée entre Jupiter et ses voisines Europe et Ganymède, Io se déforme sans cesse, ce qui chauffe son intérieur. Ce volcanisme a été découvert en 1979 sur les images de la sonde Voyager 1.",
+      "anecdote": "Des chercheurs l'avaient prédit par le calcul quelques jours seulement avant l'arrivée de Voyager.",
+      "source": "Wikipédia (fr) — « Io (lune) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-2",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "Quel ingénieur allemand, concepteur des V2 nazis, a ensuite dirigé aux États-Unis la mise au point de la fusée Saturn V ?",
+      "reponse": "Wernher von Braun",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Sergueï Korolev",
+          "Robert Goddard",
+          "Hermann Oberth"
+        ],
+        "nom": "von Braun"
+      },
+      "explication": "Emmené aux États-Unis en 1945 avec une partie de son équipe, Wernher von Braun a d'abord travaillé pour l'armée, avant de diriger pour la NASA le centre Marshall de Huntsville, en Alabama. Haute de 110 mètres, la Saturn V reste l'une des fusées les plus puissantes jamais construites. Son passé de membre du parti nazi et de la SS a longtemps été passé sous silence.",
+      "anecdote": "Les V2 étaient assemblés dans l'usine souterraine de Mittelwerk par des déportés du camp de Dora, où des milliers sont morts.",
+      "source": "Wikipédia (fr) — « Wernher von Braun »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-3",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "Quel atterrisseur de la mission européenne Rosetta s'est posé en novembre 2014 sur la comète Tchourioumov-Guérassimenko ?",
+      "reponse": "Philae",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Huygens",
+          "Rosetta",
+          "Beagle 2",
+          "Hayabusa"
+        ]
+      },
+      "explication": "Le 12 novembre 2014, Philae a réussi le premier atterrissage sur le noyau d'une comète, mais ses harpons d'ancrage ne se sont pas déclenchés : il a rebondi deux fois avant de s'immobiliser à l'ombre d'une falaise. Privé de lumière pour ses panneaux solaires, il a tout de même transmis des données pendant une soixantaine d'heures, avant de s'endormir.",
+      "anecdote": "Son nom vient de l'île de Philae, sur le Nil, dont un obélisque aida Champollion à déchiffrer les hiéroglyphes, comme la pierre de Rosette.",
+      "source": "Wikipédia (fr) — « Philae (atterrisseur) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-4",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "Quelles galaxies naines, visibles à l'œil nu depuis l'hémisphère Sud, portent le nom d'un navigateur portugais ?",
+      "reponse": "Nuages de Magellan",
+      "variantes": [
+        "Grand et Petit Nuages de Magellan",
+        "Magellan"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Galaxie du Triangle",
+          "Nuage d'Oort",
+          "Galaxie d'Andromède"
+        ]
+      },
+      "explication": "Le Grand et le Petit Nuage de Magellan sont deux galaxies satellites de la Voie lactée, situées respectivement à environ 160 000 et 200 000 années-lumière. Ils doivent leur nom aux récits de l'expédition de Magellan, au XVIe siècle, même si les peuples de l'hémisphère Sud et des astronomes persans les connaissaient bien avant. En 1987, le Grand Nuage a abrité la supernova la plus proche observée depuis 1604.",
+      "source": "Wikipédia (fr) — « Nuages de Magellan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-5",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "Quel astronaute est devenu en mai 1961 le premier Américain dans l'espace, à bord de la capsule Freedom 7 ?",
+      "reponse": "Alan Shepard",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "John Glenn",
+          "Gus Grissom",
+          "Neil Armstrong",
+          "Buzz Aldrin"
+        ],
+        "nomSeul": true
+      },
+      "explication": "Le 5 mai 1961, moins d'un mois après Youri Gagarine, Alan Shepard a effectué un vol suborbital d'une quinzaine de minutes, montant à environ 187 kilomètres d'altitude sans faire le tour de la Terre. Le premier Américain en orbite fut John Glenn, en février 1962. Shepard a ensuite marché sur la Lune en 1971, lors de la mission Apollo 14.",
+      "anecdote": "Sur la Lune, il a frappé deux balles de golf avec un club de fortune.",
+      "source": "Wikipédia (fr) — « Alan Shepard »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-6",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "Quelles ondes, prédites par Einstein en 1916, ont été détectées directement pour la première fois en 2015 ?",
+      "reponse": "Ondes gravitationnelles",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ondes radio",
+          "Ondes électromagnétiques",
+          "Rayons gamma",
+          "Ondes de choc"
+        ]
+      },
+      "explication": "Ces vibrations de l'espace-temps ont été captées le 14 septembre 2015 par les deux détecteurs américains LIGO. Elles provenaient de la fusion de deux trous noirs, survenue à environ 1,3 milliard d'années-lumière. L'effet mesuré était infime : une variation de longueur des bras de 4 kilomètres bien inférieure à la taille d'un proton. Le prix Nobel de physique 2017 a récompensé cette découverte.",
+      "anecdote": "Le détecteur européen Virgo, installé près de Pise, a rejoint ces observations en 2017.",
+      "source": "Wikipédia (fr) — « Onde gravitationnelle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-7",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "En quelle année la navette spatiale américaine a-t-elle effectué son dernier vol ?",
+      "reponse": "2011",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 2011
+      },
+      "explication": "Le 21 juillet 2011, Atlantis s'est posée au centre spatial Kennedy, en Floride, au terme de la mission STS-135, la 135e du programme. En trente ans, depuis le premier vol de Columbia en 1981, les navettes ont notamment mis en orbite le télescope Hubble et assemblé une grande partie de la Station spatiale internationale. Deux accidents, en 1986 et en 2003, ont coûté la vie à quatorze astronautes.",
+      "anecdote": "Atlantis est exposée au complexe des visiteurs du centre spatial Kennedy.",
+      "source": "Wikipédia (fr) — « Navette spatiale américaine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-8",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "Dans quelle « mer » lunaire le module d'Apollo 11 s'est-il posé en juillet 1969 ?",
+      "reponse": "Mer de la Tranquillité",
+      "variantes": [
+        "Mare Tranquillitatis"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mer de la Sérénité",
+          "Océan des Tempêtes",
+          "Mer des Crises",
+          "Mer de la Fécondité"
+        ]
+      },
+      "explication": "Les « mers » lunaires n'ont jamais contenu d'eau : ce sont de vastes plaines de lave solidifiée, plus sombres que les reliefs alentour, que les premiers astronomes avaient prises pour des étendues d'eau. La mer de la Tranquillité avait été choisie pour son terrain relativement plat et sûr. Le site d'atterrissage a été baptisé Statio Tranquillitatis, la « base de la Tranquillité ».",
+      "anecdote": "Armstrong a dû piloter le module Eagle à la main pour éviter un champ de rochers, avec très peu de carburant restant.",
+      "source": "Wikipédia (fr) — « Mer de la Tranquillité »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-9",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "Comment s'appelle la vaste région de corps glacés située au-delà de l'orbite de Neptune, où circule Pluton ?",
+      "reponse": "Ceinture de Kuiper",
+      "variantes": [
+        "Kuiper"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nuage d'Oort",
+          "Ceinture d'astéroïdes",
+          "Héliopause"
+        ]
+      },
+      "explication": "Elle s'étend environ de 30 à 50 unités astronomiques du Soleil et porte le nom de l'astronome néerlando-américain Gerard Kuiper. Le premier objet de cette ceinture, après Pluton, n'a été découvert qu'en 1992. Le 1er janvier 2019, la sonde New Horizons y a survolé Arrokoth, devenu l'objet le plus lointain jamais visité par un engin humain.",
+      "anecdote": "Ironie de l'histoire, Kuiper pensait qu'une telle ceinture avait sans doute disparu depuis longtemps.",
+      "source": "Wikipédia (fr) — « Ceinture de Kuiper »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-07-10",
+      "categorie": "espace",
+      "niveau": 7,
+      "question": "Quel taïkonaute est devenu en 2003 le premier Chinois envoyé dans l'espace par son pays ?",
+      "reponse": "Yang Liwei",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Zhai Zhigang",
+          "Wang Yaping",
+          "Jing Haipeng"
+        ],
+        "nom": "Yang",
+        "prenom": "Liwei"
+      },
+      "explication": "Le 15 octobre 2003, Yang Liwei a décollé du désert de Gobi à bord de Shenzhou 5 et a fait quatorze fois le tour de la Terre en 21 heures. La Chine devenait ainsi le troisième pays à envoyer un être humain dans l'espace par ses propres moyens, après l'Union soviétique et les États-Unis. Elle a depuis assemblé sa propre station spatiale, Tiangong.",
+      "anecdote": "Le mot « taïkonaute » vient du chinois taikong, « grand vide », qui désigne l'espace.",
+      "source": "Wikipédia (fr) — « Yang Liwei »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-1",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Quel prêtre et physicien belge a proposé dès 1927 que l'Univers est en expansion ?",
+      "reponse": "Georges Lemaître",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Edwin Hubble",
+          "Alexandre Friedmann",
+          "George Gamow",
+          "Albert Einstein"
+        ]
+      },
+      "explication": "Chanoine et professeur à l'université de Louvain, Georges Lemaître a déduit de la relativité générale un Univers en expansion, et relevé que les galaxies s'éloignent d'autant plus vite qu'elles sont lointaines, deux ans avant Edwin Hubble. En 1931, il a proposé l'hypothèse de l'« atome primitif », ancêtre du Big Bang. Depuis 2018, cette loi s'appelle officiellement loi de Hubble-Lemaître.",
+      "anecdote": "Einstein aurait d'abord jugé ses calculs corrects, mais sa physique « abominable », avant de se rallier à l'expansion.",
+      "source": "Wikipédia (fr) — « Georges Lemaître »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-2",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Quel cosmonaute soviétique a réalisé en mars 1965 la première sortie dans l'espace ?",
+      "reponse": "Alexeï Leonov",
+      "variantes": [
+        "Alexei Leonov"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Ed White",
+          "Youri Gagarine",
+          "Pavel Beliaïev",
+          "Guerman Titov"
+        ]
+      },
+      "explication": "Le 18 mars 1965, lors de la mission Voskhod 2, Alexeï Leonov est resté une douzaine de minutes hors du vaisseau, relié par un câble. Sa combinaison s'est tellement gonflée dans le vide qu'il n'arrivait plus à regagner le sas : il a dû la dégonfler en partie, au risque de perdre connaissance. Le retour fut tout aussi mouvementé, avec un atterrissage en pleine forêt enneigée de l'Oural.",
+      "anecdote": "Peintre de talent, il a emporté des crayons de couleur et réalisé le premier dessin fait dans l'espace.",
+      "source": "Wikipédia (fr) — « Alexeï Leonov »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-3",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Quelle petite lune de Saturne projette dans l'espace des geysers de vapeur d'eau depuis son pôle Sud ?",
+      "reponse": "Encelade",
+      "variantes": [
+        "Enceladus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mimas",
+          "Titan",
+          "Europe",
+          "Triton",
+          "Téthys"
+        ]
+      },
+      "explication": "Ces panaches ont été découverts en 2005 par la sonde Cassini. Ils jaillissent de longues fractures surnommées « rayures de tigre » et proviennent d'un océan d'eau liquide caché sous la glace. Les analyses de Cassini y ont révélé du sel et des molécules organiques, ce qui fait de cette lune d'environ 500 kilomètres de diamètre l'un des lieux les plus prometteurs pour chercher une vie extraterrestre.",
+      "anecdote": "Sa surface glacée, très claire, renvoie presque toute la lumière qu'elle reçoit du Soleil.",
+      "source": "Wikipédia (fr) — « Encelade (lune) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-4",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Comment appelle-t-on la limite conventionnelle de l'espace, fixée à 100 kilomètres d'altitude par la Fédération aéronautique internationale ?",
+      "reponse": "Ligne de Kármán",
+      "variantes": [
+        "Ligne de Karman",
+        "Kármán"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Héliopause",
+          "Ligne Armstrong",
+          "Thermopause",
+          "Tropopause"
+        ]
+      },
+      "explication": "Elle porte le nom de l'ingénieur hongro-américain Theodore von Kármán, qui avait estimé l'altitude à partir de laquelle un avion devrait voler à vitesse orbitale pour se maintenir grâce à la portance. Ce n'est qu'une convention : l'armée de l'air et la NASA américaines retiennent plutôt 50 miles, soit environ 80 kilomètres, pour décerner le titre d'astronaute.",
+      "anecdote": "En juillet 2021, le vol touristique de Blue Origin a franchi cette ligne, mais pas celui de Virgin Galactic, monté à environ 86 kilomètres.",
+      "source": "Wikipédia (fr) — « Ligne de Kármán »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-5",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Quel astronome français a calculé en 1846 la position de Neptune avant même qu'elle soit observée ?",
+      "reponse": "Urbain Le Verrier",
+      "variantes": [
+        "Urbain Leverrier",
+        "Leverrier"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "John Couch Adams",
+          "Johann Galle",
+          "William Herschel",
+          "François Arago"
+        ],
+        "nom": "Le Verrier"
+      },
+      "explication": "Les irrégularités du mouvement d'Uranus laissaient soupçonner l'existence d'une planète inconnue. Le Verrier en a déduit la position par le calcul et l'a transmise à l'astronome allemand Johann Galle, qui l'a trouvée dès la nuit du 23 septembre 1846, à moins d'un degré de l'endroit prévu. Arago a salué un astre découvert « au bout de sa plume ».",
+      "anecdote": "Il a ensuite cherché une planète, Vulcain, entre Mercure et le Soleil, mais elle n'existe pas : la relativité générale a expliqué l'anomalie observée.",
+      "source": "Wikipédia (fr) — « Urbain Le Verrier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-6",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Comment appelle-t-on une étoile à neutrons en rotation rapide dont on capte des impulsions radio très régulières ?",
+      "reponse": "Pulsar",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Quasar",
+          "Magnétar",
+          "Naine blanche",
+          "Blazar"
+        ]
+      },
+      "explication": "Le premier pulsar a été découvert en 1967 par l'étudiante britannique Jocelyn Bell, qui avait repéré un signal se répétant environ toutes les 1,3 seconde. Sa régularité était telle qu'on l'a surnommé un temps « LGM-1 », pour Little Green Men, les « petits hommes verts ». Le prix Nobel de physique 1974 a récompensé son directeur de thèse, Antony Hewish, mais pas elle.",
+      "anecdote": "Certains pulsars tournent sur eux-mêmes plusieurs centaines de fois par seconde.",
+      "source": "Wikipédia (fr) — « Pulsar »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-7",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Quelle astronome américaine a découvert en 1912 la relation entre la période et la luminosité des étoiles céphéides ?",
+      "reponse": "Henrietta Leavitt",
+      "variantes": [
+        "Henrietta Swan Leavitt"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Annie Jump Cannon",
+          "Williamina Fleming",
+          "Cecilia Payne",
+          "Vera Rubin"
+        ]
+      },
+      "explication": "Employée à l'observatoire de Harvard pour analyser des plaques photographiques, Henrietta Leavitt a étudié les étoiles variables des Nuages de Magellan. Elle a remarqué que plus une céphéide est lumineuse, plus son éclat varie lentement. Il suffit donc de mesurer cette période pour connaître la luminosité réelle de l'étoile, et en déduire sa distance : cette loi a ouvert la voie à l'arpentage des galaxies.",
+      "source": "Wikipédia (fr) — « Henrietta Swan Leavitt »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-8",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Quel rayonnement, découvert par hasard en 1964 par Arno Penzias et Robert Wilson, est la plus ancienne lumière observable de l'Univers ?",
+      "reponse": "Fond diffus cosmologique",
+      "variantes": [
+        "Rayonnement fossile",
+        "CMB",
+        "Fond diffus",
+        "Rayonnement de fond cosmologique",
+        "Fond cosmologique"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rayonnement de Hawking",
+          "Rayons cosmiques",
+          "Vent solaire"
+        ]
+      },
+      "explication": "Les deux ingénieurs des laboratoires Bell cherchaient l'origine d'un bruit parasite capté par leur antenne, qu'ils ont d'abord attribué à des fientes de pigeons. Il s'agissait de la lumière émise environ 380 000 ans après le Big Bang, quand l'Univers est devenu transparent, et refroidie depuis à environ −270 °C. Leur découverte a été récompensée par le prix Nobel de physique 1978.",
+      "anecdote": "Une petite partie de la « neige » des anciens téléviseurs mal réglés provenait de ce rayonnement.",
+      "source": "Wikipédia (fr) — « Fond diffus cosmologique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-9",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Quelle planète naine, découverte en 2005 au-delà de Neptune, a poussé les astronomes à redéfinir le mot « planète » ?",
+      "reponse": "Éris",
+      "variantes": [
+        "Eris"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pluton",
+          "Sedna",
+          "Makemake",
+          "Haumea",
+          "Cérès"
+        ],
+        "exact": true
+      },
+      "explication": "Découverte par l'équipe de l'Américain Mike Brown, Éris est un peu plus petite que Pluton, mais environ un quart plus massive. Fallait-il en faire la dixième planète ? Plutôt que d'en multiplier le nombre, l'Union astronomique internationale a créé en 2006 la catégorie des planètes naines. Son nom, celui de la déesse grecque de la discorde, rappelle la querelle qu'elle a provoquée.",
+      "anecdote": "Sa lune s'appelle Dysnomie, du nom de la fille d'Éris, personnification de l'anarchie.",
+      "source": "Wikipédia (fr) — « Éris (planète naine) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-08-10",
+      "categorie": "espace",
+      "niveau": 8,
+      "question": "Autour de quelle étoile Michel Mayor et Didier Queloz ont-ils découvert en 1995 la première exoplanète en orbite autour d'une étoile semblable au Soleil ?",
+      "reponse": "51 Pegasi",
+      "variantes": [
+        "51 Peg",
+        "51 de Pégase",
+        "51 Pégase"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "47 Ursae Majoris",
+          "Proxima du Centaure",
+          "TRAPPIST-1",
+          "61 Cygni",
+          "51 Pegasi b"
+        ]
+      },
+      "explication": "La planète, 51 Pegasi b, est une géante gazeuse environ deux fois moins massive que Jupiter, qui fait le tour de son étoile en un peu plus de quatre jours. Personne n'imaginait une telle « Jupiter chaude » si proche de son étoile. Les deux astronomes de l'observatoire de Genève ont reçu pour cette découverte le prix Nobel de physique 2019.",
+      "anecdote": "La planète a reçu en 2015 le nom officiel de Dimidium, « moitié » en latin, en référence à sa masse.",
+      "source": "Wikipédia (fr) — « 51 Pegasi b »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-1",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Quel astronome danois a observé en 1572 une « nouvelle étoile » dans Cassiopée, preuve que le ciel n'était pas immuable ?",
+      "reponse": "Tycho Brahe",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Johannes Kepler",
+          "Ole Rømer",
+          "Nicolas Copernic"
+        ],
+        "prenomSeul": true
+      },
+      "explication": "Tycho Brahe a montré que cette étoile, en réalité une supernova, ne bougeait pas par rapport aux autres : elle se trouvait donc bien au-delà de la Lune, dans une région que l'on croyait parfaite et immuable depuis Aristote. Le roi de Danemark lui a ensuite offert l'île de Hven, où il a bâti l'observatoire d'Uraniborg et mesuré la position des astres avec une précision inégalée avant la lunette.",
+      "anecdote": "Ayant perdu une partie du nez lors d'un duel, il portait une prothèse en métal.",
+      "source": "Wikipédia (fr) — « Tycho Brahe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-2",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Quel astronome grec du IIe siècle av. J.-C. a découvert la précession des équinoxes ?",
+      "reponse": "Hipparque",
+      "variantes": [
+        "Hipparque de Nicée"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ptolémée",
+          "Ératosthène",
+          "Eudoxe",
+          "Aristarque"
+        ]
+      },
+      "explication": "En comparant ses observations à celles d'astronomes plus anciens d'environ 150 ans, Hipparque a constaté que la position des étoiles par rapport aux équinoxes avait légèrement glissé. Ce lent mouvement vient de l'axe de la Terre, qui décrit un cône en environ 26 000 ans. Il a aussi dressé l'un des premiers catalogues d'étoiles, classées selon leur éclat en « grandeurs ».",
+      "anecdote": "Le satellite européen Hipparcos, lancé en 1989 pour mesurer la position des étoiles, a été baptisé en son honneur.",
+      "source": "Wikipédia (fr) — « Hipparque »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-3",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Quelle astronome américaine a apporté dans les années 1970 des preuves décisives de la matière noire en étudiant la rotation des galaxies ?",
+      "reponse": "Vera Rubin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Henrietta Leavitt",
+          "Jocelyn Bell",
+          "Annie Jump Cannon"
+        ]
+      },
+      "explication": "Avec Kent Ford, Vera Rubin a mesuré la vitesse des étoiles dans les régions externes de galaxies spirales. Celles-ci tournaient aussi vite que les étoiles proches du centre, alors qu'elles auraient dû ralentir. Il fallait donc une grande quantité de masse invisible, la matière noire, dont la nature reste inconnue. Malgré l'importance de ses travaux, elle n'a jamais reçu le prix Nobel.",
+      "anecdote": "Un grand observatoire installé au Chili porte son nom ; ses premières images ont été dévoilées en 2025.",
+      "source": "Wikipédia (fr) — « Vera Rubin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-4",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Quel programme soviétique a réussi en 1970 le premier atterrissage d'une sonde en état de fonctionner sur une autre planète, Vénus ?",
+      "reponse": "Venera",
+      "variantes": [
+        "Venera 7",
+        "Vénéra"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mariner",
+          "Luna",
+          "Pioneer Venus",
+          "Vega",
+          "Vénus"
+        ]
+      },
+      "explication": "Le 15 décembre 1970, Venera 7 s'est posée sur Vénus et a transmis de faibles signaux pendant une vingtaine de minutes, malgré une température d'environ 475 °C. En 1975, Venera 9 a envoyé les premières photographies de la surface d'une autre planète. Écrasées par la pression et la chaleur, aucune de ces sondes n'a fonctionné au sol plus de deux heures environ.",
+      "anecdote": "Venera signifie simplement « Vénus » en russe.",
+      "source": "Wikipédia (fr) — « Programme Venera »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-5",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Comment appelle-t-on le cycle d'environ 18 ans au terme duquel les éclipses se reproduisent dans des conditions semblables ?",
+      "reponse": "Saros",
+      "variantes": [
+        "Cycle de saros"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cycle de Méton",
+          "Méton",
+          "Cycle métonique",
+          "Cycle de Callippe"
+        ]
+      },
+      "explication": "Un saros dure environ 18 ans, 11 jours et 8 heures : au bout de cette période, le Soleil, la Terre et la Lune retrouvent presque la même configuration. Les astronomes babyloniens connaissaient déjà cette périodicité pour prévoir les éclipses. Le tiers de journée supplémentaire décale chaque nouvelle éclipse de la série d'environ 120 degrés de longitude vers l'ouest.",
+      "anecdote": "Le mécanisme d'Anticythère, retrouvé dans une épave grecque, comporte un cadran permettant de suivre ce cycle.",
+      "source": "Wikipédia (fr) — « Saros »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-6",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Quelle sonde japonaise a rapporté sur Terre en 2020 des échantillons de l'astéroïde Ryugu ?",
+      "reponse": "Hayabusa2",
+      "variantes": [
+        "Hayabusa 2"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hayabusa",
+          "OSIRIS-REx",
+          "Rosetta",
+          "Akatsuki"
+        ]
+      },
+      "explication": "Lancée en 2014 par l'agence spatiale japonaise, la JAXA, Hayabusa2 a étudié Ryugu en 2018 et 2019, et y a même tiré un projectile pour creuser un cratère artificiel et prélever de la matière sous la surface. Sa capsule, contenant environ cinq grammes de poussière, a atterri en Australie en décembre 2020. Les chercheurs y ont trouvé des acides aminés.",
+      "anecdote": "Sa devancière, Hayabusa, avait rapporté en 2010 les premières poussières d'astéroïde, prélevées sur Itokawa.",
+      "source": "Wikipédia (fr) — « Hayabusa 2 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-7",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Autour de quel point de Lagrange, à environ 1,5 million de kilomètres de la Terre, le télescope James Webb a-t-il été placé ?",
+      "reponse": "L2",
+      "variantes": [
+        "Point L2",
+        "Point de Lagrange L2"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "L1",
+          "L3",
+          "L4",
+          "L5"
+        ],
+        "exact": true
+      },
+      "explication": "En ce point situé à l'opposé du Soleil par rapport à la Terre, les attractions combinées des deux astres permettent à un engin de tourner autour du Soleil au même rythme que notre planète, en restant aligné avec elle. Le télescope y garde le Soleil, la Terre et la Lune du même côté, derrière son pare-soleil. Les observatoires européens Planck, Gaia et Euclid ont aussi été envoyés dans cette région.",
+      "anecdote": "Ces points ont été décrits par le mathématicien Joseph-Louis Lagrange en 1772.",
+      "source": "Wikipédia (fr) — « Point de Lagrange »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-8",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Quel astronome français du XVIIIe siècle a dressé un catalogue de nébuleuses et d'amas d'étoiles, dont les numéros, comme M42, sont toujours utilisés ?",
+      "reponse": "Charles Messier",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pierre Méchain",
+          "Joseph-Jérôme de Lalande",
+          "Nicolas-Louis de La Caille",
+          "William Herschel"
+        ]
+      },
+      "explication": "Chasseur de comètes, Charles Messier voulait recenser les taches floues du ciel que l'on risquait de confondre avec elles. Son catalogue, dans sa version publiée en 1781, compte 103 objets, complétés plus tard jusqu'à 110. On y trouve la nébuleuse du Crabe (M1), la galaxie d'Andromède (M31), la nébuleuse d'Orion (M42) ou les Pléiades (M45).",
+      "anecdote": "Louis XV l'aurait surnommé le « furet des comètes ».",
+      "source": "Wikipédia (fr) — « Charles Messier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-9",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Comment appelle-t-on la phase d'expansion extrêmement rapide de l'Univers primordial, proposée par Alan Guth vers 1980 ?",
+      "reponse": "Inflation cosmique",
+      "variantes": [
+        "Inflation"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Big Crunch",
+          "Big Rip",
+          "Nucléosynthèse primordiale",
+          "Recombinaison"
+        ]
+      },
+      "explication": "Selon ce modèle, l'Univers aurait grossi d'un facteur gigantesque, au moins 10 puissance 26, en une infime fraction de seconde après sa naissance. L'inflation explique pourquoi l'Univers paraît si homogène et si plat à grande échelle, et pourquoi des régions du ciel très éloignées les unes des autres ont presque la même température. Elle reste toutefois une hypothèse sans preuve directe.",
+      "anecdote": "Andreï Linde et Alexeï Starobinsky ont aussi joué un rôle majeur dans l'élaboration de cette théorie.",
+      "source": "Wikipédia (fr) — « Inflation cosmique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-09-10",
+      "categorie": "espace",
+      "niveau": 9,
+      "question": "Comment appelle-t-on la distance minimale en deçà de laquelle un satellite est disloqué par les forces de marée de sa planète ?",
+      "reponse": "Limite de Roche",
+      "variantes": [
+        "Rayon de Roche"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sphère de Hill",
+          "Limite de Chandrasekhar",
+          "Point de Lagrange",
+          "Sphère de Roche"
+        ]
+      },
+      "explication": "Le mathématicien français Édouard Roche l'a calculée en 1848. Trop près d'une planète, l'attraction s'exerce bien plus fort sur la face proche d'un satellite que sur sa face éloignée, au point de l'étirer et de le briser s'il n'est tenu que par sa propre gravité. Les anneaux de Saturne se trouvent en grande partie à l'intérieur de cette limite.",
+      "anecdote": "Phobos, qui se rapproche lentement de Mars, devrait finir disloqué, peut-être en un anneau, dans quelques dizaines de millions d'années.",
+      "source": "Wikipédia (fr) — « Limite de Roche »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-1",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Quel prince timouride a fait construire au XVe siècle un grand observatoire à Samarcande ?",
+      "reponse": "Ulugh Beg",
+      "variantes": [
+        "Oulough Beg",
+        "Ulugh Bey",
+        "Ulug Beg"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tamerlan",
+          "Babur",
+          "Al-Biruni",
+          "Nasir al-Din al-Tusi"
+        ]
+      },
+      "explication": "Petit-fils de Tamerlan, Ulugh Beg gouvernait Samarcande, dans l'actuel Ouzbékistan. Son observatoire, achevé vers 1429, abritait un immense arc méridien creusé dans la roche, dont une partie est encore visible. Son catalogue de plus de mille étoiles fut le plus précis depuis l'Antiquité, et il a mesuré la durée de l'année sidérale avec une erreur d'environ une minute.",
+      "anecdote": "Il est mort assassiné en 1449, sur ordre de son propre fils.",
+      "source": "Wikipédia (fr) — « Ulugh Beg »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-2",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Comment appelle-t-on les zones presque vides de la ceinture d'astéroïdes, dues à des résonances avec l'orbite de Jupiter ?",
+      "reponse": "Lacunes de Kirkwood",
+      "variantes": [
+        "Kirkwood",
+        "Trous de Kirkwood"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Division de Cassini",
+          "Division d'Encke",
+          "Troyens"
+        ]
+      },
+      "explication": "L'Américain Daniel Kirkwood les a signalées en 1866. Un astéroïde qui y circulerait ferait, par exemple, exactement trois tours du Soleil pendant que Jupiter en fait un : il recevrait toujours au même endroit les mêmes poussées gravitationnelles, qui finiraient par déformer son orbite et l'éjecter. Les principales lacunes correspondent aux résonances 3:1, 5:2, 7:3 et 2:1.",
+      "anecdote": "Les divisions des anneaux de Saturne obéissent à un mécanisme comparable : la division de Cassini doit beaucoup à une résonance avec la lune Mimas.",
+      "source": "Wikipédia (fr) — « Lacunes de Kirkwood »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-3",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Quelle astronome américaine a établi au début du XXe siècle la classification spectrale des étoiles en types O, B, A, F, G, K, M ?",
+      "reponse": "Annie Jump Cannon",
+      "variantes": [
+        "Annie Cannon"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Henrietta Leavitt",
+          "Williamina Fleming",
+          "Antonia Maury",
+          "Cecilia Payne"
+        ],
+        "nom": "Cannon"
+      },
+      "explication": "À l'observatoire de Harvard, Annie Jump Cannon a réorganisé les classes spectrales existantes dans un ordre dont on comprendra plus tard qu'il correspond à la température des étoiles, des plus chaudes (O) aux plus froides (M). Elle a classé à la main des centaines de milliers d'étoiles pour le catalogue Henry Draper, à un rythme pouvant atteindre trois par minute.",
+      "anecdote": "Les étudiants anglophones retiennent cet ordre grâce à la phrase « Oh Be A Fine Girl, Kiss Me ».",
+      "source": "Wikipédia (fr) — « Annie Jump Cannon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-4",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Quel médecin cosmonaute russe a passé 437 jours d'affilée à bord de la station Mir, de janvier 1994 à mars 1995 ?",
+      "reponse": "Valeri Poliakov",
+      "variantes": [
+        "Valeri Polyakov",
+        "Valery Polyakov"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Sergueï Krikaliov",
+          "Oleg Kononenko",
+          "Guennadi Padalka",
+          "Sergueï Avdeïev"
+        ]
+      },
+      "explication": "Spécialiste de médecine spatiale, Valeri Poliakov voulait montrer que le corps humain pouvait supporter la durée d'un voyage vers Mars. Il a mené à bord de nombreuses expériences sur lui-même et sur ses collègues, notamment sur l'humeur et la fatigue. En 2025, son séjour restait le plus long vol spatial continu jamais réalisé. Il est mort en 2022, à 80 ans.",
+      "source": "Wikipédia (fr) — « Valeri Poliakov »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-5",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Quel nom hawaïen, signifiant « ciel immense », a été donné en 2014 au superamas de galaxies qui contient la Voie lactée ?",
+      "reponse": "Laniakea",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Groupe local",
+          "Superamas de la Vierge",
+          "Grand Attracteur",
+          "Mauna Kea"
+        ]
+      },
+      "explication": "L'équipe de l'astronome américain Brent Tully, avec notamment la Française Hélène Courtois, a délimité Laniakea en cartographiant le mouvement de milliers de galaxies, qui s'écoulent toutes vers un même bassin gravitationnel. Ce superamas mesure environ 500 millions d'années-lumière et rassemble quelque 100 000 galaxies. Le superamas de la Vierge, longtemps considéré comme notre « adresse » cosmique, n'en est qu'une partie.",
+      "anecdote": "Le nom a été proposé par Nawa'a Napoleon, professeure de langue hawaïenne.",
+      "source": "Wikipédia (fr) — « Laniakea »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-6",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Quelle astronome britannico-américaine a montré dans sa thèse de 1925 que les étoiles sont composées surtout d'hydrogène et d'hélium ?",
+      "reponse": "Cecilia Payne",
+      "variantes": [
+        "Cecilia Payne-Gaposchkin",
+        "Payne-Gaposchkin"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Annie Jump Cannon",
+          "Henrietta Leavitt",
+          "Vera Rubin"
+        ]
+      },
+      "explication": "En appliquant la physique de l'ionisation aux spectres stellaires de Harvard, Cecilia Payne a calculé que l'hydrogène y était bien plus abondant que ne le pensaient les astronomes. Henry Norris Russell, qui jugeait ce résultat impossible, l'a poussée à le présenter comme probablement erroné, avant de s'y rallier quelques années plus tard. Elle est devenue en 1956 la première femme professeure titulaire à Harvard.",
+      "anecdote": "L'astronome Otto Struve a qualifié sa thèse de « plus brillante jamais écrite en astronomie ».",
+      "source": "Wikipédia (fr) — « Cecilia Payne-Gaposchkin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-7",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Quelle sonde soviétique a réussi en février 1966 le premier atterrissage en douceur sur la Lune ?",
+      "reponse": "Luna 9",
+      "variantes": [
+        "Lunik 9"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Luna 2",
+          "Luna 3",
+          "Luna 10",
+          "Surveyor 1",
+          "Ranger 7"
+        ]
+      },
+      "explication": "Le 3 février 1966, Luna 9 s'est posée dans l'océan des Tempêtes et a transmis les premières images prises depuis la surface d'un autre astre. Elle prouvait que le sol lunaire pouvait supporter un engin, ce dont certains scientifiques doutaient, craignant une épaisse couche de poussière. La sonde américaine Surveyor 1 l'a imitée en juin de la même année.",
+      "anecdote": "Ses premières images ont été captées et publiées par l'observatoire britannique de Jodrell Bank, avant même les Soviétiques.",
+      "source": "Wikipédia (fr) — « Luna 9 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-8",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Quel astronome grec du IIIe siècle av. J.-C. a proposé le premier un système où la Terre tourne autour du Soleil ?",
+      "reponse": "Aristarque de Samos",
+      "variantes": [
+        "Aristarque"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hipparque",
+          "Ptolémée",
+          "Ératosthène",
+          "Pythagore",
+          "Copernic"
+        ]
+      },
+      "explication": "L'ouvrage où il exposait cette idée est perdu, mais Archimède la rapporte dans « L'Arénaire ». Dans son seul traité conservé, « Sur les grandeurs et les distances du Soleil et de la Lune », Aristarque tente de mesurer ces distances par la géométrie. Ses résultats étaient très inexacts, mais il avait compris que le Soleil est bien plus grand que la Terre, ce qui l'a peut-être conduit à le placer au centre.",
+      "anecdote": "Un cratère lunaire, parmi les plus brillants de la face visible, porte son nom.",
+      "source": "Wikipédia (fr) — « Aristarque de Samos »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-9",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Quel ingénieur, désigné en URSS par le seul titre de « constructeur en chef », a dirigé les programmes Spoutnik et Vostok ?",
+      "reponse": "Sergueï Korolev",
+      "variantes": [
+        "Sergei Korolev",
+        "Sergueï Koroliov"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Wernher von Braun",
+          "Konstantin Tsiolkovski",
+          "Valentin Glouchko"
+        ]
+      },
+      "explication": "Arrêté pendant les purges staliniennes, Sergueï Korolev a été envoyé au goulag de la Kolyma, avant de travailler dans une prison-bureau d'études. Libéré, il a conçu la fusée R-7, premier missile intercontinental, qui a lancé Spoutnik puis Youri Gagarine. Son identité, tenue secrète, n'a été révélée au public qu'à sa mort, en 1966, à la suite d'une opération chirurgicale.",
+      "anecdote": "Ses cendres reposent dans le mur du Kremlin, à Moscou.",
+      "source": "Wikipédia (fr) — « Sergueï Korolev »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "esp-10-10",
+      "categorie": "espace",
+      "niveau": 10,
+      "question": "Quel astronome allemand a trouvé fin 1915, sur le front russe, la première solution exacte des équations de la relativité générale ?",
+      "reponse": "Karl Schwarzschild",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Albert Einstein",
+          "Arthur Eddington",
+          "David Hilbert",
+          "Hermann Minkowski"
+        ]
+      },
+      "explication": "Officier d'artillerie pendant la Première Guerre mondiale, Karl Schwarzschild a envoyé ses calculs à Einstein, qui les a fait publier début 1916. Sa solution décrit la gravité autour d'un astre sphérique et fait apparaître un rayon critique, le rayon de Schwarzschild, en deçà duquel rien ne peut s'échapper : c'est la taille d'un trou noir. Il est mort quelques mois plus tard d'une maladie contractée au front.",
+      "anecdote": "Pour une masse égale à celle de la Terre, ce rayon ne serait que d'environ 9 millimètres.",
+      "source": "Wikipédia (fr) — « Karl Schwarzschild »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    }
+  ]
+}

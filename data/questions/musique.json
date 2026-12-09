@@ -2032,6 +2032,1105 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "mus-01-9",
+      "categorie": "musique",
+      "niveau": 1,
+      "question": "Quel compositeur autrichien, enfant prodige né à Salzbourg, a écrit l'opéra « La Flûte enchantée » ?",
+      "reponse": "Wolfgang Amadeus Mozart",
+      "variantes": [
+        "Mozart",
+        "Amadeus Mozart"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Beethoven",
+          "Ludwig van Beethoven",
+          "Haydn",
+          "Joseph Haydn",
+          "Salieri",
+          "Antonio Salieri",
+          "Schubert"
+        ]
+      },
+      "explication": "Créé à Vienne le 30 septembre 1791, l'opéra est chanté en allemand et mêle conte merveilleux, comédie et symboles maçonniques. Son librettiste, Emanuel Schikaneder, dirigeait le théâtre et jouait lui-même l'oiseleur Papageno. Mozart meurt à peine plus de deux mois après la création, le 5 décembre 1791, à 35 ans, alors que l'œuvre remporte un succès croissant.",
+      "anecdote": "L'air de la Reine de la nuit, « Der Hölle Rache », monte jusqu'à un contre-fa, l'une des notes les plus aiguës du répertoire lyrique.",
+      "source": "Wikipédia (fr) — « La Flûte enchantée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-01-10",
+      "categorie": "musique",
+      "niveau": 1,
+      "question": "Quel groupe britannique, mené par Mick Jagger et Keith Richards, a chanté « (I Can't Get No) Satisfaction » en 1965 ?",
+      "reponse": "The Rolling Stones",
+      "variantes": [
+        "Rolling Stones",
+        "Stones"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "The Beatles",
+          "Beatles",
+          "The Who",
+          "The Kinks",
+          "Led Zeppelin"
+        ]
+      },
+      "explication": "Formés à Londres en 1962, les Rolling Stones se posent en mauvais garçons face aux Beatles, plus sages en apparence. « Satisfaction » devient en 1965 leur premier numéro un aux États-Unis, grâce à son riff de guitare saturée. Le groupe a traversé les décennies malgré la mort de son fondateur Brian Jones en 1969, et reste l'un des plus durables de l'histoire du rock.",
+      "anecdote": "Keith Richards a raconté avoir trouvé le riff en pleine nuit, dans une chambre d'hôtel en Floride, et l'avoir enregistré au magnétophone avant de se rendormir.",
+      "source": "Wikipédia (fr) — « (I Can't Get No) Satisfaction »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-01-11",
+      "categorie": "musique",
+      "niveau": 1,
+      "question": "À quelle date la Fête de la musique a-t-elle lieu chaque année en France ?",
+      "reponse": "21 juin",
+      "variantes": [
+        "le 21 juin",
+        "vingt et un juin"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "20 juin",
+          "22 juin",
+          "14 juillet",
+          "1er juillet",
+          "21 juillet"
+        ]
+      },
+      "explication": "La première édition a eu lieu le 21 juin 1982, à l'initiative du ministre de la Culture Jack Lang et du directeur de la musique Maurice Fleuret. La date coïncide avec le solstice d'été, la nuit la plus courte de l'année. Le principe : inviter amateurs et professionnels à jouer gratuitement dans la rue. L'événement a depuis été repris dans de très nombreux pays.",
+      "anecdote": "Son nom joue sur l'homophonie avec l'injonction « Faites de la musique ! ».",
+      "source": "Wikipédia (fr) — « Fête de la musique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-01-12",
+      "categorie": "musique",
+      "niveau": 1,
+      "question": "Quelle chanteuse américaine, ancienne membre des Destiny's Child, a chanté « Single Ladies » et « Halo » ?",
+      "reponse": "Beyoncé",
+      "variantes": [
+        "Beyoncé Knowles",
+        "Beyonce",
+        "Queen B"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rihanna",
+          "Kelly Rowland",
+          "Alicia Keys",
+          "Solange",
+          "Mariah Carey"
+        ]
+      },
+      "explication": "Née à Houston en 1981, Beyoncé Knowles se fait connaître à la fin des années 1990 avec le groupe Destiny's Child, avant de lancer sa carrière solo en 2003 avec « Crazy in Love ». « Single Ladies » et « Halo » figurent sur l'album « I Am... Sasha Fierce », sorti en 2008. En février 2023, elle devient l'artiste la plus récompensée de l'histoire des Grammy Awards.",
+      "anecdote": "La chorégraphie du clip de « Single Ladies », en noir et blanc, s'inspire d'une séquence de danse de Bob Fosse datant de 1969.",
+      "source": "Wikipédia (fr) — « Beyoncé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-02-9",
+      "categorie": "musique",
+      "niveau": 2,
+      "question": "Combien de cordes compte un violon ?",
+      "reponse": "4",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 4,
+        "tolerance": 0
+      },
+      "explication": "Les quatre cordes du violon sont accordées en quintes : sol, ré, la, mi, de la plus grave à la plus aiguë. Le violoniste les fait vibrer avec un archet tendu de crins de cheval, frotté de colophane pour qu'il accroche. L'alto, le violoncelle et la contrebasse, ses cousins plus grands et plus graves, comptent eux aussi quatre cordes dans leur version la plus courante.",
+      "anecdote": "Les violons les plus recherchés ont été fabriqués à Crémone, en Italie, par Antonio Stradivari, mort en 1737.",
+      "source": "Wikipédia (fr) — « Violon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-02-10",
+      "categorie": "musique",
+      "niveau": 2,
+      "question": "Quel groupe irlandais, mené par le chanteur Bono, a sorti l'album « The Joshua Tree » en 1987 ?",
+      "reponse": "U2",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "The Cranberries",
+          "Coldplay",
+          "Simple Minds",
+          "UB40",
+          "The Pogues"
+        ]
+      },
+      "explication": "Fondé à Dublin en 1976 par quatre lycéens, U2 réunit Bono, le guitariste The Edge, le bassiste Adam Clayton et le batteur Larry Mullen Jr. « The Joshua Tree », nommé d'après un arbre des déserts américains, contient « With or Without You » et « Where the Streets Have No Name ». Il remporte le Grammy de l'album de l'année en 1988 et fait du groupe une star des stades.",
+      "anecdote": "En 2014, leur album « Songs of Innocence » a été ajouté d'office à la bibliothèque de quelque 500 millions d'utilisateurs d'iTunes, au grand agacement de beaucoup.",
+      "source": "Wikipédia (fr) — « U2 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-02-11",
+      "categorie": "musique",
+      "niveau": 2,
+      "question": "Quelle chanteuse colombienne a interprété « Waka Waka », la chanson officielle de la Coupe du monde de football 2010 ?",
+      "reponse": "Shakira",
+      "variantes": [
+        "Shakira Mebarak"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Jennifer Lopez",
+          "Karol G",
+          "Gloria Estefan",
+          "Thalía",
+          "Rihanna"
+        ]
+      },
+      "explication": "Née en 1977 à Barranquilla, sur la côte caraïbe de la Colombie, Shakira a un père d'origine libanaise, ce qui explique les influences orientales de sa danse. Enregistrée avec le groupe sud-africain Freshlyground pour le Mondial organisé en Afrique du Sud, « Waka Waka » devient un tube planétaire. La chanteuse avait déjà triomphé en 2006 avec « Hips Don't Lie ».",
+      "anecdote": "En février 2020, elle a partagé avec Jennifer Lopez la scène du spectacle de la mi-temps du Super Bowl, à Miami.",
+      "source": "Wikipédia (fr) — « Shakira »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-02-12",
+      "categorie": "musique",
+      "niveau": 2,
+      "question": "Quel instrument à percussion, fait de lames de bois frappées avec des baguettes, porte un nom grec signifiant « voix du bois » ?",
+      "reponse": "xylophone",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "vibraphone",
+          "glockenspiel",
+          "métallophone",
+          "marimba",
+          "saxophone",
+          "triangle"
+        ]
+      },
+      "explication": "Le nom associe les mots grecs « xylon », le bois, et « phônê », la voix ou le son. Les lames, de longueurs différentes, sont disposées comme les touches d'un piano. Saint-Saëns l'a rendu célèbre dans « Danse macabre » et dans « Fossiles », un mouvement du « Carnaval des animaux », où son claquement sec évoque des os qui s'entrechoquent.",
+      "anecdote": "Les instruments à lames métalliques, comme le glockenspiel ou le vibraphone, ne sont pas des xylophones, même si on les confond souvent.",
+      "source": "Wikipédia (fr) — « Xylophone »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-03-9",
+      "categorie": "musique",
+      "niveau": 3,
+      "question": "Quel compositeur polonais, installé à Paris en 1831, a écrit presque exclusivement pour le piano, dont des nocturnes et des polonaises ?",
+      "reponse": "Frédéric Chopin",
+      "variantes": [
+        "Fryderyk Chopin"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Franz Liszt",
+          "Liszt",
+          "Robert Schumann",
+          "Schumann",
+          "Paderewski"
+        ]
+      },
+      "explication": "Né en 1810 près de Varsovie, Chopin quitte la Pologne quelques semaines avant l'insurrection de novembre 1830 contre la Russie, bientôt écrasée, et ne la reverra jamais. À Paris, il préfère les salons aux grandes salles de concert et vit une longue liaison avec la romancière George Sand. Ses mazurkas et polonaises puisent dans les danses de son pays natal. Il meurt de la tuberculose en 1849, à 39 ans.",
+      "anecdote": "Il est enterré au Père-Lachaise, mais sa sœur a rapporté son cœur à Varsovie, où il repose dans l'église Sainte-Croix.",
+      "source": "Wikipédia (fr) — « Frédéric Chopin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-03-10",
+      "categorie": "musique",
+      "niveau": 3,
+      "question": "Quel groupe sud-coréen de K-pop à sept membres, dont RM et Jungkook, a atteint en 2020 la tête des ventes américaines avec « Dynamite » ?",
+      "reponse": "BTS",
+      "variantes": [
+        "Bangtan Boys",
+        "Bangtan Sonyeondan"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Blackpink",
+          "EXO",
+          "Big Bang",
+          "Stray Kids",
+          "Psy"
+        ]
+      },
+      "explication": "Lancé en 2013 par le label Big Hit, BTS conquiert un public mondial grâce aux réseaux sociaux et à une communauté de fans très organisée, l'« ARMY ». Chantée en anglais, « Dynamite » devient en septembre 2020 la première chanson d'un groupe entièrement sud-coréen à prendre la première place du classement Billboard Hot 100. Le groupe a aussi pris la parole à la tribune de l'ONU.",
+      "anecdote": "Leur nom vient du coréen « Bangtan Sonyeondan », que l'on peut traduire par « les scouts pare-balles ».",
+      "source": "Wikipédia (fr) — « BTS (groupe) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-03-11",
+      "categorie": "musique",
+      "niveau": 3,
+      "question": "Quelle clé, placée en début de portée, sert à noter les sons graves du violoncelle, du basson ou de la main gauche au piano ?",
+      "reponse": "clé de fa",
+      "variantes": [
+        "clef de fa",
+        "fa"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "clé de sol",
+          "clef de sol",
+          "clé d'ut",
+          "clef d'ut",
+          "clé de do",
+          "sol"
+        ]
+      },
+      "explication": "La clé indique quelle note se trouve sur une ligne précise de la portée. Dans sa forme courante, la clé de fa est posée sur la quatrième ligne, celle qui porte le fa situé sous le do central du piano. Elle évite ainsi d'empiler les petites lignes supplémentaires pour les instruments graves, comme la contrebasse ou le trombone. L'alto utilise, lui, la clé d'ut.",
+      "anecdote": "Le dessin de la clé de fa dérive d'une lettre F gothique ; ses deux points encadrent la ligne de la note fa.",
+      "source": "Wikipédia (fr) — « Clé (solfège) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-03-12",
+      "categorie": "musique",
+      "niveau": 3,
+      "question": "Quel appareil à balancier, breveté par Johann Nepomuk Maelzel en 1815, bat la mesure à un tempo réglable ?",
+      "reponse": "métronome",
+      "variantes": [
+        "metronome"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "diapason",
+          "chronomètre",
+          "sablier",
+          "pendule",
+          "tambour"
+        ]
+      },
+      "explication": "Le mécanisme avait été imaginé par le Hollandais Dietrich Nikolaus Winkel, mais c'est Maelzel qui le brevète et le commercialise. Le métronome indique le nombre de battements par minute : sur une partition, « MM = 60 » signifie soixante battements à la minute, les initiales renvoyant au « métronome de Maelzel ». Beethoven fut l'un des premiers compositeurs à ajouter de telles indications à ses œuvres.",
+      "anecdote": "Maelzel avait aussi fabriqué des cornets acoustiques pour Beethoven, qui souffrait de surdité.",
+      "source": "Wikipédia (fr) — « Métronome »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-04-9",
+      "categorie": "musique",
+      "niveau": 4,
+      "question": "Quel compositeur viennois, surnommé le « roi de la valse », a écrit « Le Beau Danube bleu » en 1867 ?",
+      "reponse": "Johann Strauss fils",
+      "variantes": [
+        "Johann Strauss II",
+        "Strauss fils",
+        "Johann Strauss"
+      ],
+      "validation": {
+        "type": "personne",
+        "nom": "Strauss",
+        "nomSeul": false,
+        "pieges": [
+          "Johann Strauss père",
+          "Johann Strauss I",
+          "Richard Strauss",
+          "Joseph Strauss",
+          "Franz Lehár"
+        ]
+      },
+      "explication": "Né en 1825, Johann Strauss fils fait carrière contre l'avis de son père, lui aussi compositeur de valses à succès. Écrit d'abord pour un chœur d'hommes, « Le Beau Danube bleu » triomphe dans sa version orchestrale à l'Exposition universelle de Paris en 1867. On le joue traditionnellement en bis du concert du Nouvel An de Vienne. Strauss a aussi signé l'opérette « La Chauve-Souris ».",
+      "anecdote": "Stanley Kubrick l'a placé sur la scène d'arrimage spatial de « 2001, l'Odyssée de l'espace », en 1968.",
+      "source": "Wikipédia (fr) — « Le Beau Danube bleu »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-04-10",
+      "categorie": "musique",
+      "niveau": 4,
+      "question": "Quel chanteur à la pipe et à la guitare, né à Sète, a écrit « La Mauvaise Réputation » et « Les Copains d'abord » ?",
+      "reponse": "Georges Brassens",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jacques Brel",
+          "Léo Ferré",
+          "Boby Lapointe",
+          "Paul Valéry",
+          "Charles Trenet"
+        ]
+      },
+      "explication": "Né en 1921, Georges Brassens est révélé en 1952 par la chanteuse Patachou, dans son cabaret de Montmartre. Ses chansons, d'une grande exigence littéraire, épinglent avec humour les gendarmes, les bigots et les bien-pensants. « Les Copains d'abord » est écrite en 1964 pour le film « Les Copains » d'Yves Robert. En 1967, l'Académie française lui décerne son grand prix de poésie.",
+      "anecdote": "Mort en 1981, il repose au cimetière Le Py de Sète, sa ville natale, qu'il évoque dans sa « Supplique pour être enterré à la plage de Sète ».",
+      "source": "Wikipédia (fr) — « Georges Brassens »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-04-11",
+      "categorie": "musique",
+      "niveau": 4,
+      "question": "Quel compositeur russe a écrit la musique des ballets « Le Lac des cygnes » et « Casse-Noisette » ?",
+      "reponse": "Piotr Ilitch Tchaïkovski",
+      "variantes": [
+        "Tchaïkovski",
+        "Tchaikovski",
+        "Tchaïkovsky",
+        "Tchaikovsky",
+        "Piotr Tchaïkovski"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Prokofiev",
+          "Sergueï Prokofiev",
+          "Rimski-Korsakov",
+          "Stravinsky",
+          "Rachmaninov",
+          "Moussorgski"
+        ]
+      },
+      "explication": "Créé au Bolchoï de Moscou en 1877, « Le Lac des cygnes » reçoit d'abord un accueil mitigé ; il ne triomphe qu'en 1895, dans la chorégraphie de Petipa et Ivanov, après la mort du compositeur. « Casse-Noisette », créé à Saint-Pétersbourg en décembre 1892, est devenu un classique des fêtes de fin d'année. Tchaïkovski a aussi signé « La Belle au bois dormant ».",
+      "anecdote": "Pour la « Danse de la fée Dragée », il utilise un instrument découvert à Paris, le célesta, dont il voulait garder la nouveauté secrète.",
+      "source": "Wikipédia (fr) — « Piotr Ilitch Tchaïkovski »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-04-12",
+      "categorie": "musique",
+      "niveau": 4,
+      "question": "Sur une partition, quel terme italien, abrégé par la lettre f, demande de jouer fort ?",
+      "reponse": "forte",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "fortissimo",
+          "mezzo forte",
+          "piano",
+          "pianissimo",
+          "sforzando",
+          "crescendo"
+        ]
+      },
+      "explication": "Les nuances musicales s'écrivent en italien, langue qui a dominé la musique européenne aux XVIIe et XVIIIe siècles. On redouble les lettres pour aller plus loin : ff pour fortissimo, pp pour pianissimo. Entre les deux, mezzo forte et mezzo piano désignent des intensités moyennes. Le piano tire d'ailleurs son nom du « pianoforte », capable de jouer doux comme fort, à l'inverse du clavecin.",
+      "anecdote": "Tchaïkovski a noté jusqu'à six p, pianissississimo, dans le premier mouvement de sa Sixième symphonie, dite « Pathétique ».",
+      "source": "Wikipédia (fr) — « Nuance (musique) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-05-9",
+      "categorie": "musique",
+      "niveau": 5,
+      "question": "Quelle chanteuse cap-verdienne, surnommée « la diva aux pieds nus », a fait connaître la morna avec « Sodade » ?",
+      "reponse": "Cesária Évora",
+      "variantes": [
+        "Cesaria Evora"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Mayra Andrade",
+          "Lura",
+          "Miriam Makeba",
+          "Angélique Kidjo",
+          "Amália Rodrigues"
+        ]
+      },
+      "explication": "Née à Mindelo, sur l'île de São Vicente, en 1941, Cesária Évora chante longtemps dans les bars du port avant d'être découverte sur le tard. L'album « Miss Perfumado », sorti en 1992 et porté par « Sodade », la rend célèbre en France puis dans le monde. Sa morna, chant mélancolique en créole, évoque l'exil et la nostalgie. Elle reçoit un Grammy en 2004.",
+      "anecdote": "Elle se produisait pieds nus, en solidarité avec les femmes et les enfants pauvres de son pays.",
+      "source": "Wikipédia (fr) — « Cesária Évora »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-05-10",
+      "categorie": "musique",
+      "niveau": 5,
+      "question": "Quel groupe britannique de hard rock a enregistré en 1971 « Stairway to Heaven », sur son quatrième album ?",
+      "reponse": "Led Zeppelin",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pink Floyd",
+          "Deep Purple",
+          "Black Sabbath",
+          "The Who",
+          "Queen"
+        ]
+      },
+      "explication": "Formé en 1968 autour du guitariste Jimmy Page, Led Zeppelin réunit le chanteur Robert Plant, le bassiste John Paul Jones et le batteur John Bonham. Longue de huit minutes, « Stairway to Heaven » passe de la ballade acoustique au déchaînement électrique. Elle n'est jamais sortie en single au Royaume-Uni ni aux États-Unis. La mort de Bonham, en 1980, entraîne la dissolution du groupe.",
+      "anecdote": "Leur nom viendrait d'une plaisanterie attribuée à Keith Moon, batteur des Who, qui prédisait au projet un succès de « ballon de plomb ».",
+      "source": "Wikipédia (fr) — « Stairway to Heaven »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-05-11",
+      "categorie": "musique",
+      "niveau": 5,
+      "question": "Quel pianiste et chef d'orchestre de jazz, compositeur de « Mood Indigo », a dirigé l'orchestre du Cotton Club de Harlem à partir de 1927 ?",
+      "reponse": "Duke Ellington",
+      "variantes": [
+        "Edward Kennedy Ellington",
+        "Ellington"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Count Basie",
+          "Cab Calloway",
+          "Benny Goodman",
+          "Fletcher Henderson",
+          "Louis Armstrong"
+        ]
+      },
+      "explication": "Né à Washington en 1899, Edward Kennedy Ellington doit son surnom de « Duke » à son élégance. Au Cotton Club, ses retransmissions radiophoniques le rendent célèbre dans tout le pays. Il écrit pour les timbres particuliers de chacun de ses musiciens, une méthode unique. Avec son complice Billy Strayhorn, auteur de « Take the A Train », il signe des centaines de pièces, des chansons aux suites symphoniques.",
+      "anecdote": "Quand il quitte le Cotton Club en 1931, c'est l'orchestre de Cab Calloway qui prend la relève.",
+      "source": "Wikipédia (fr) — « Duke Ellington »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-05-12",
+      "categorie": "musique",
+      "niveau": 5,
+      "question": "Quel instrument à vent des Aborigènes d'Australie est taillé dans une branche d'eucalyptus creusée par les termites ?",
+      "reponse": "didgeridoo",
+      "variantes": [
+        "didjeridoo",
+        "didjeridu",
+        "yidaki"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "cor des Alpes",
+          "rhombe",
+          "boomerang",
+          "conque",
+          "flûte de Pan"
+        ]
+      },
+      "explication": "Originaire du nord de l'Australie, notamment de la terre d'Arnhem, le didgeridoo produit un bourdon grave, enrichi par la voix et les mouvements de la langue du musicien. Les meilleurs joueurs pratiquent la respiration circulaire : ils inspirent par le nez tout en soufflant l'air stocké dans leurs joues, ce qui permet de jouer sans interruption. Chez le peuple Yolngu, il s'appelle yidaki.",
+      "anecdote": "Le mot « didgeridoo » ne vient pas d'une langue aborigène : ce serait une onomatopée forgée par des Occidentaux pour imiter le son de l'instrument.",
+      "source": "Wikipédia (fr) — « Didgeridoo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-06-9",
+      "categorie": "musique",
+      "niveau": 6,
+      "question": "Quel chanteur et pianiste américain, aveugle depuis l'enfance, a enregistré « Georgia on My Mind » en 1960 ?",
+      "reponse": "Ray Charles",
+      "variantes": [
+        "Ray Charles Robinson"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Stevie Wonder",
+          "Nat King Cole",
+          "Sam Cooke",
+          "James Brown",
+          "Fats Domino"
+        ]
+      },
+      "explication": "Né en 1930 en Géorgie, Ray Charles perd la vue vers l'âge de sept ans. En mêlant le gospel des églises au blues, il invente dans les années 1950 une musique bientôt appelée soul. Écrite en 1930 par Hoagy Carmichael et Stuart Gorrell, « Georgia on My Mind » devient numéro un aux États-Unis dans sa version. Il triomphe encore en 1961 avec « Hit the Road Jack ».",
+      "anecdote": "En 1979, la Géorgie a fait de « Georgia on My Mind » sa chanson officielle, et Ray Charles l'a interprétée devant les élus de l'État.",
+      "source": "Wikipédia (fr) — « Ray Charles »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-06-10",
+      "categorie": "musique",
+      "niveau": 6,
+      "question": "Quel compositeur français a écrit le « Prélude à l'après-midi d'un faune », créé en 1894 d'après un poème de Mallarmé ?",
+      "reponse": "Claude Debussy",
+      "variantes": [
+        "Achille-Claude Debussy"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Maurice Ravel",
+          "Ravel",
+          "Erik Satie",
+          "Gabriel Fauré",
+          "Paul Dukas"
+        ]
+      },
+      "explication": "L'œuvre s'ouvre sur une mélodie de flûte seule, sinueuse et sans pulsation nette, qui évoque la rêverie d'un faune un après-midi d'été. Sa liberté harmonique et ses couleurs d'orchestre en font l'une des portes d'entrée de la musique du XXe siècle. Debussy n'aimait pourtant pas qu'on le qualifie d'impressionniste, une étiquette empruntée à la peinture.",
+      "anecdote": "En 1912, la version dansée par Nijinski pour les Ballets russes fit scandale à Paris à cause de son geste final, jugé obscène.",
+      "source": "Wikipédia (fr) — « Prélude à l'après-midi d'un faune »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-06-11",
+      "categorie": "musique",
+      "niveau": 6,
+      "question": "Quelle soprano, née à New York de parents grecs en 1923, était surnommée « la Divina » ?",
+      "reponse": "Maria Callas",
+      "variantes": [
+        "La Callas",
+        "Callas"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Renata Tebaldi",
+          "Montserrat Caballé",
+          "Joan Sutherland",
+          "Nana Mouskouri",
+          "Kiri Te Kanawa"
+        ]
+      },
+      "explication": "Formée à Athènes pendant la guerre, Maria Callas s'impose dans les années 1950, notamment à la Scala de Milan. Plus qu'une voix, elle apporte au chant lyrique un véritable jeu d'actrice, qui redonne vie au bel canto de Bellini et Donizetti ; « Norma » et « Tosca » comptent parmi ses grands rôles. Sa liaison avec l'armateur Aristote Onassis a nourri la presse à scandale. Elle meurt à Paris en 1977.",
+      "anecdote": "Ses cendres ont été dispersées dans la mer Égée en 1979.",
+      "source": "Wikipédia (fr) — « Maria Callas »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-06-12",
+      "categorie": "musique",
+      "niveau": 6,
+      "question": "Quel trio de rap new-yorkais a repris « Walk This Way » avec le groupe de rock Aerosmith en 1986 ?",
+      "reponse": "Run-DMC",
+      "variantes": [
+        "Run DMC",
+        "Run-D.M.C."
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Beastie Boys",
+          "Public Enemy",
+          "LL Cool J",
+          "N.W.A",
+          "Wu-Tang Clan"
+        ]
+      },
+      "explication": "Originaire du quartier de Hollis, dans le Queens, Run-DMC réunit Joseph Simmons, Darryl McDaniels et le DJ Jam Master Jay. Leur version de « Walk This Way », avec Steven Tyler et Joe Perry, entre dans le top 5 américain et passe en boucle sur MTV : le rap s'ouvre au public du rock. Le groupe impose aussi un style vestimentaire, chapeaux noirs et baskets sans lacets.",
+      "anecdote": "Leur chanson « My Adidas » leur a valu un contrat avec la marque allemande, l'un des premiers partenariats entre un équipementier et des rappeurs.",
+      "source": "Wikipédia (fr) — « Run–DMC »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-07-9",
+      "categorie": "musique",
+      "niveau": 7,
+      "question": "Quel compositeur finlandais a écrit en 1899 le poème symphonique « Finlandia », devenu un symbole national ?",
+      "reponse": "Jean Sibelius",
+      "variantes": [
+        "Johan Julius Christian Sibelius"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Edvard Grieg",
+          "Grieg",
+          "Carl Nielsen",
+          "Nielsen",
+          "Einojuhani Rautavaara"
+        ]
+      },
+      "explication": "À la fin du XIXe siècle, la Finlande est un grand-duché sous domination russe, et la censure s'y durcit. « Finlandia », composé pour des spectacles patriotiques, est parfois joué sous des titres anodins pour échapper aux autorités. Sa mélodie centrale, apaisée, est devenue un hymne chanté. Sibelius a aussi laissé sept symphonies et un concerto pour violon.",
+      "anecdote": "Après le poème symphonique « Tapiola », en 1926, il ne publie plus d'œuvre majeure jusqu'à sa mort en 1957 ; on parle du « silence de Järvenpää ».",
+      "source": "Wikipédia (fr) — « Finlandia »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-07-10",
+      "categorie": "musique",
+      "niveau": 7,
+      "question": "Quel bandonéoniste argentin, auteur de « Libertango », a renouvelé le tango en créant le « tango nuevo » ?",
+      "reponse": "Astor Piazzolla",
+      "variantes": [
+        "Piazzola",
+        "Astor Piazzola"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Carlos Gardel",
+          "Gardel",
+          "Aníbal Troilo",
+          "Richard Galliano",
+          "Osvaldo Pugliese"
+        ]
+      },
+      "explication": "Né en 1921 à Mar del Plata, Astor Piazzolla passe une partie de son enfance à New York. En 1954, il vient étudier la composition à Paris auprès de Nadia Boulanger, qui l'encourage à revenir au tango plutôt qu'à imiter la musique savante européenne. Il y mêle dès lors jazz, fugue et dissonances, au risque de choquer les puristes. « Libertango » date de 1974.",
+      "anecdote": "Il a composé « Adiós Nonino » en 1959 à New York, en apprenant la mort de son père, surnommé « Nonino ».",
+      "source": "Wikipédia (fr) — « Astor Piazzolla »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-07-11",
+      "categorie": "musique",
+      "niveau": 7,
+      "question": "Quelle chanteuse de jazz, surnommée « Lady Day », a enregistré en 1939 « Strange Fruit », chanson contre les lynchages ?",
+      "reponse": "Billie Holiday",
+      "variantes": [
+        "Eleanora Fagan",
+        "Lady Day"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Ella Fitzgerald",
+          "Nina Simone",
+          "Sarah Vaughan",
+          "Bessie Smith",
+          "Etta James"
+        ]
+      },
+      "explication": "Le « fruit étrange » est le corps d'un Noir pendu à un arbre du Sud américain. Le texte est un poème d'Abel Meeropol, un enseignant new-yorkais. Billie Holiday le chante au Café Society, l'un des rares clubs de New York ouverts à un public mixte. Sa maison de disques, Columbia, refuse de l'enregistrer : le titre sort sur le petit label Commodore.",
+      "anecdote": "Son surnom lui a été donné par le saxophoniste Lester Young, qu'elle appelait en retour « Prez ».",
+      "source": "Wikipédia (fr) — « Strange Fruit »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-07-12",
+      "categorie": "musique",
+      "niveau": 7,
+      "question": "Comment appelle-t-on une gamme de cinq notes, comme celle que forment les seules touches noires du piano ?",
+      "reponse": "gamme pentatonique",
+      "variantes": [
+        "pentatonique",
+        "pentatonie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "heptatonique",
+          "hexatonique",
+          "chromatique",
+          "gamme par tons",
+          "diatonique"
+        ]
+      },
+      "explication": "La gamme pentatonique est l'une des plus répandues au monde : on la retrouve dans les musiques traditionnelles de Chine, d'Afrique de l'Ouest, d'Écosse ou des Andes, et elle sert de base aux improvisations du blues et du rock. Comme elle ne contient aucun demi-ton, presque toutes ses notes sonnent bien ensemble, ce qui en fait un terrain idéal pour les débutants.",
+      "anecdote": "La mélodie du cantique « Amazing Grace » n'utilise que les cinq notes d'une gamme pentatonique.",
+      "source": "Wikipédia (fr) — « Gamme pentatonique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-08-9",
+      "categorie": "musique",
+      "niveau": 8,
+      "question": "Quel compositeur américain a créé l'opéra « Einstein on the Beach » au festival d'Avignon en 1976, avec le metteur en scène Robert Wilson ?",
+      "reponse": "Philip Glass",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Steve Reich",
+          "John Adams",
+          "Terry Riley",
+          "John Cage",
+          "La Monte Young"
+        ]
+      },
+      "explication": "Long d'environ cinq heures sans entracte, l'opéra laisse le public entrer et sortir librement. Il ne raconte pas d'histoire : des motifs courts se répètent en évoluant très lentement, la marque de la musique dite minimaliste, une étiquette que Philip Glass récuse pourtant. Le compositeur a aussi écrit de nombreuses musiques de film, de « Koyaanisqatsi » à « The Hours ».",
+      "anecdote": "Pour vivre, Glass a longtemps exercé des petits métiers à New York, dont plombier et chauffeur de taxi, même après la création d'« Einstein on the Beach ».",
+      "source": "Wikipédia (fr) — « Einstein on the Beach »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-08-10",
+      "categorie": "musique",
+      "niveau": 8,
+      "question": "Quel saxophoniste a enregistré en décembre 1964 l'album spirituel « A Love Supreme », avec son quartette ?",
+      "reponse": "John Coltrane",
+      "variantes": [
+        "Coltrane",
+        "Trane"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Sonny Rollins",
+          "Charlie Parker",
+          "Pharoah Sanders",
+          "Wayne Shorter",
+          "Ornette Coleman"
+        ]
+      },
+      "explication": "Enregistré en une seule séance par John Coltrane, le pianiste McCoy Tyner, le contrebassiste Jimmy Garrison et le batteur Elvin Jones, l'album est une suite en quatre parties, conçue comme une prière d'action de grâce. Coltrane y psalmodie lui-même les mots du titre. Sorti en 1965, il devient l'un des disques de jazz les plus vendus. Le saxophoniste meurt en 1967, à 40 ans.",
+      "anecdote": "À San Francisco, une église lui est consacrée, la Saint John Coltrane Church, où sa musique accompagne les offices.",
+      "source": "Wikipédia (fr) — « A Love Supreme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-08-11",
+      "categorie": "musique",
+      "niveau": 8,
+      "question": "Quel ensemble instrumental indonésien, composé surtout de gongs et de métallophones de bronze, a fasciné Debussy à l'Exposition universelle de 1889 ?",
+      "reponse": "gamelan",
+      "variantes": [
+        "gamelang"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "gagaku",
+          "kecak",
+          "angklung",
+          "sitar",
+          "tabla"
+        ]
+      },
+      "explication": "Le gamelan est l'orchestre traditionnel de Java et de Bali. Ses musiciens superposent des motifs rythmiques et mélodiques imbriqués, sur des gammes différentes de celles de l'Occident. L'ensemble accompagne cérémonies, danses et théâtre d'ombres. Entendu à Paris en 1889, il a durablement marqué Debussy, puis d'autres compositeurs comme Benjamin Britten ou Olivier Messiaen.",
+      "anecdote": "Les instruments d'un gamelan sont accordés entre eux et forment un tout : on ne mélange pas les pièces de deux ensembles différents.",
+      "source": "Wikipédia (fr) — « Gamelan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-08-12",
+      "categorie": "musique",
+      "niveau": 8,
+      "question": "Quel compositeur américain a écrit « 4′33″ », pièce de 1952 pendant laquelle l'interprète ne joue aucune note ?",
+      "reponse": "John Cage",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Morton Feldman",
+          "Philip Glass",
+          "Steve Reich",
+          "Erik Satie",
+          "Edgard Varèse"
+        ]
+      },
+      "explication": "Créée le 29 août 1952 par le pianiste David Tudor à Woodstock, dans l'État de New York, l'œuvre comporte trois mouvements que l'interprète marque en ouvrant et refermant le couvercle du clavier. La musique, ce sont alors les bruits de la salle et du public. John Cage avait été marqué par une visite dans une chambre anéchoïque, où il entendit encore deux sons : son système nerveux et son sang.",
+      "anecdote": "Cage a aussi inventé le « piano préparé », en glissant vis, gommes et boulons entre les cordes pour en transformer le timbre.",
+      "source": "Wikipédia (fr) — « 4′33″ »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-09-9",
+      "categorie": "musique",
+      "niveau": 9,
+      "question": "Quelle abbesse bénédictine du XIIe siècle a composé « Ordo Virtutum », drame liturgique chanté sur le combat des vertus et du diable ?",
+      "reponse": "Hildegarde de Bingen",
+      "variantes": [
+        "Hildegard von Bingen",
+        "Hildegarde",
+        "Sainte Hildegarde"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Héloïse",
+          "Claire d'Assise",
+          "Christine de Pizan",
+          "Brigitte de Suède",
+          "Marie de France"
+        ]
+      },
+      "explication": "Née en 1098 en Rhénanie, Hildegarde fonde vers 1150 le monastère du Rupertsberg, près de Bingen. Visionnaire, elle écrit sur la théologie, la médecine et les plantes, et compose plus de soixante-dix chants liturgiques, aux mélodies amples. Son « Ordo Virtutum », où seul le diable parle sans chanter, compte parmi les plus anciens drames musicaux dont on connaît l'auteur.",
+      "anecdote": "En 2012, le pape Benoît XVI l'a proclamée docteure de l'Église, un titre porté par très peu de femmes.",
+      "source": "Wikipédia (fr) — « Hildegarde de Bingen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-09-10",
+      "categorie": "musique",
+      "niveau": 9,
+      "question": "Quel DJ d'origine jamaïcaine a animé le 11 août 1973, dans le Bronx, une fête considérée comme l'acte de naissance du hip-hop ?",
+      "reponse": "DJ Kool Herc",
+      "variantes": [
+        "Kool Herc",
+        "Clive Campbell"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Grandmaster Flash",
+          "Afrika Bambaataa",
+          "Grand Wizzard Theodore",
+          "Kurtis Blow",
+          "DJ Hollywood"
+        ]
+      },
+      "explication": "Ce soir-là, Clive Campbell anime la fête de rentrée organisée par sa sœur dans la salle commune d'un immeuble du 1520 Sedgwick Avenue. Il remarque que les danseurs s'animent surtout pendant les passages instrumentaux des disques funk, les « breaks ». Avec deux exemplaires du même vinyle, il les enchaîne en boucle : c'est le breakbeat, sur lequel naîtront le breakdance et le rap.",
+      "anecdote": "Né à Kingston, il s'est inspiré des « sound systems » jamaïcains, ces sonorisations mobiles géantes qui animaient les fêtes de rue de son enfance.",
+      "source": "Wikipédia (fr) — « DJ Kool Herc »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-09-11",
+      "categorie": "musique",
+      "niveau": 9,
+      "question": "Quel pianiste de jazz a improvisé en janvier 1975 « The Köln Concert », l'un des albums de piano solo les plus vendus ?",
+      "reponse": "Keith Jarrett",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Bill Evans",
+          "Herbie Hancock",
+          "Chick Corea",
+          "Brad Mehldau",
+          "Michel Petrucciani"
+        ]
+      },
+      "explication": "Le concert a lieu le 24 janvier 1975 à l'opéra de Cologne, en fin de soirée, organisé par une lycéenne de 17 ans, Vera Brandes. Le piano livré n'est pas le modèle de concert prévu, mais un petit instrument en mauvais état. Épuisé, Keith Jarrett joue malgré tout, en s'adaptant à ses limites, et livre une improvisation devenue légendaire, publiée par le label allemand ECM.",
+      "anecdote": "Pour compenser la faiblesse des aigus de ce piano, Jarrett s'est concentré sur le registre médian et des motifs répétés dans les graves.",
+      "source": "Wikipédia (fr) — « The Köln Concert »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-09-12",
+      "categorie": "musique",
+      "niveau": 9,
+      "question": "Comment appelle-t-on l'enchaînement du quatrième au premier degré, surnommé « cadence de l'Amen » car il conclut les hymnes ?",
+      "reponse": "cadence plagale",
+      "variantes": [
+        "plagale"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "cadence parfaite",
+          "demi-cadence",
+          "cadence rompue",
+          "cadence imparfaite",
+          "cadence évitée"
+        ]
+      },
+      "explication": "Une cadence est une formule d'accords qui ponctue une phrase musicale, comme une virgule ou un point. La cadence parfaite, de la dominante à la tonique, donne un sentiment de conclusion ferme. La cadence plagale, de la sous-dominante à la tonique, sonne plus douce, presque recueillie, d'où son emploi sur le mot « Amen » à la fin des chants religieux, notamment anglo-saxons.",
+      "anecdote": "Son nom renvoie aux modes « plagaux » du chant grégorien, dont l'étendue descend sous la note finale.",
+      "source": "Wikipédia (fr) — « Cadence (musique) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-10-9",
+      "categorie": "musique",
+      "niveau": 10,
+      "question": "Quel prince de Venosa, auteur de madrigaux aux audaces chromatiques, a fait tuer son épouse et l'amant de celle-ci en 1590 ?",
+      "reponse": "Carlo Gesualdo",
+      "variantes": [
+        "Gesualdo",
+        "Gesualdo da Venosa"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Claudio Monteverdi",
+          "Luca Marenzio",
+          "Luzzasco Luzzaschi",
+          "Cipriano de Rore",
+          "Orlande de Lassus"
+        ]
+      },
+      "explication": "En octobre 1590, à Naples, Carlo Gesualdo surprend sa femme, Maria d'Avalos, avec le duc d'Andria, Fabrizio Carafa, et les fait assassiner. Protégé par son rang, il n'est pas poursuivi. Retiré sur ses terres, il publie des livres de madrigaux aux enchaînements d'accords si audacieux qu'ils ne trouveront d'équivalent qu'au XIXe siècle. Il meurt en 1613.",
+      "anecdote": "Stravinsky l'admirait au point de lui rendre hommage en 1960 avec « Monumentum pro Gesualdo ».",
+      "source": "Wikipédia (fr) — « Carlo Gesualdo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-10-10",
+      "categorie": "musique",
+      "niveau": 10,
+      "question": "Quel compositeur anglais de la Renaissance a écrit « Spem in alium », motet pour quarante voix réelles ?",
+      "reponse": "Thomas Tallis",
+      "variantes": [
+        "Tallis"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "William Byrd",
+          "Byrd",
+          "John Dowland",
+          "Thomas Morley",
+          "John Taverner",
+          "Henry Purcell"
+        ]
+      },
+      "explication": "Le motet est écrit pour huit chœurs de cinq voix, qui se répondent et se rejoignent dans d'immenses masses sonores. Thomas Tallis a servi comme musicien de la chapelle royale sous quatre souverains, d'Henri VIII à Élisabeth Ire, en s'adaptant aux revirements religieux de l'Angleterre. En 1575, la reine lui accorde, avec son élève William Byrd, le monopole de l'impression musicale.",
+      "anecdote": "Ralph Vaughan Williams a écrit en 1910 une « Fantaisie sur un thème de Thomas Tallis », pour orchestre à cordes.",
+      "source": "Wikipédia (fr) — « Spem in alium »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-10-11",
+      "categorie": "musique",
+      "niveau": 10,
+      "question": "Quel chansonnier, futur communard, a écrit en 1866 les paroles du « Temps des cerises » ?",
+      "reponse": "Jean-Baptiste Clément",
+      "variantes": [
+        "J.-B. Clément",
+        "JB Clément"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Antoine Renard",
+          "Eugène Pottier",
+          "Pottier",
+          "Aristide Bruant",
+          "Pierre-Jean de Béranger",
+          "Louise Michel"
+        ]
+      },
+      "explication": "D'abord simple chanson d'amour, elle est mise en musique en 1868 par le ténor Antoine Renard. Elle prend un tout autre sens après la Commune de Paris, à laquelle Jean-Baptiste Clément participe en 1871 : la nostalgie des cerises devient celle d'un espoir écrasé lors de la Semaine sanglante. Exilé, il rentre en France après l'amnistie et milite dans le mouvement ouvrier.",
+      "anecdote": "Il l'a dédiée à « la vaillante citoyenne Louise, l'ambulancière de la rue Fontaine-au-Roi », rencontrée sur une barricade.",
+      "source": "Wikipédia (fr) — « Le Temps des cerises »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mus-10-12",
+      "categorie": "musique",
+      "niveau": 10,
+      "question": "Comment s'appelle le chant polyphonique traditionnel corse à trois voix, inscrit par l'UNESCO au patrimoine immatériel en 2009 ?",
+      "reponse": "paghjella",
+      "variantes": [
+        "cantu in paghjella",
+        "paghiella"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "lamentu",
+          "chjam'è rispondi",
+          "terzetti",
+          "voceru",
+          "cantu à tenore"
+        ]
+      },
+      "explication": "Chantée a cappella par des hommes, la paghjella superpose trois voix : la « segonda », qui lance le chant, le « bassu », qui l'assoit, et la « terza », la plus aiguë et la plus ornée. Elle accompagne aussi bien la messe que les fêtes profanes. Menacée par l'exode rural, elle a été inscrite sur la liste du patrimoine nécessitant une sauvegarde urgente.",
+      "anecdote": "Le renouveau des années 1970, le « Riacquistu », a fait connaître ces polyphonies grâce à des groupes comme Canta u Populu Corsu.",
+      "source": "Wikipédia (fr) — « Paghjella »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

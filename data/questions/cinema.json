@@ -2056,6 +2056,998 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "cin-01-9",
+      "categorie": "cinema",
+      "niveau": 1,
+      "question": "Quel méchant au crâne chauve, entouré de Minions jaunes, rêve de voler la Lune dans « Moi, moche et méchant » (2010) ?",
+      "reponse": "Gru",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vector",
+          "Nefario",
+          "Megamind",
+          "Dr Nefario"
+        ]
+      },
+      "explication": "Produit par Illumination, le studio de Chris Meledandri, le film a été en grande partie animé à Paris, au studio Mac Guff, dont Illumination a ensuite racheté la branche animation. En version française, le personnage parle avec la voix de Gad Elmaleh. Ses Minions, petits acolytes qui s'expriment dans un charabia mêlant plusieurs langues, ont eu leurs propres films à partir de 2015.",
+      "source": "Wikipédia (fr) — « Moi, moche et méchant »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-01-10",
+      "categorie": "cinema",
+      "niveau": 1,
+      "question": "Quel éléphanteau de Disney (1941), moqué pour ses oreilles immenses, découvre qu'elles lui permettent de voler ?",
+      "reponse": "Dumbo",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Babar",
+          "Bambi",
+          "Jumbo",
+          "Timothée"
+        ]
+      },
+      "explication": "Conçu après les coûteux « Pinocchio » et « Fantasia », le film devait rapporter vite et à moindres frais : il dure à peine plus d'une heure. Au cirque, son seul ami est la souris Timothée, qui lui fait croire qu'une plume « magique » lui donne le pouvoir de voler. Tim Burton en a réalisé une version en prises de vues réelles en 2019.",
+      "source": "Wikipédia (fr) — « Dumbo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-01-11",
+      "categorie": "cinema",
+      "niveau": 1,
+      "question": "Quel acteur américain incarne l'archéologue Indiana Jones à partir des « Aventuriers de l'arche perdue » (1981) ?",
+      "reponse": "Harrison Ford",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Tom Selleck",
+          "Sean Connery",
+          "Mark Hamill",
+          "Kevin Costner",
+          "Shia LaBeouf"
+        ]
+      },
+      "explication": "Steven Spielberg et George Lucas avaient d'abord choisi Tom Selleck, retenu par son contrat pour la série « Magnum ». Déjà Han Solo dans « Star Wars », Harrison Ford hérite ainsi du chapeau et du fouet. Il a incarné l'aventurier dans cinq films, jusqu'à « Indiana Jones et le Cadran de la destinée », sorti en 2023, alors qu'il avait 80 ans.",
+      "source": "Wikipédia (fr) — « Indiana Jones »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-01-12",
+      "categorie": "cinema",
+      "niveau": 1,
+      "question": "Quel acteur incarne Jacquouille la Fripouille, l'écuyer crasseux des « Visiteurs » (1993) ?",
+      "reponse": "Christian Clavier",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean Reno",
+          "Gérard Jugnot",
+          "Thierry Lhermitte",
+          "Jean-Marie Poiré",
+          "Michel Blanc"
+        ]
+      },
+      "explication": "Réalisé par Jean-Marie Poiré, qui l'a écrit avec son acteur, le film projette un chevalier du XIIe siècle, Godefroy de Montmirail, joué par Jean Reno, et son serviteur dans la France des années 1990. Avec près de quatorze millions d'entrées, il compte parmi les plus grands succès du cinéma français. Clavier y joue aussi Jacques-Henri Jacquart, lointain descendant de son personnage.",
+      "source": "Wikipédia (fr) — « Les Visiteurs »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-02-9",
+      "categorie": "cinema",
+      "niveau": 2,
+      "question": "Quel film de James Cameron (2009) se déroule sur Pandora, une lune habitée par les Na'vi à la peau bleue ?",
+      "reponse": "Avatar",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Avatar : La Voie de l'eau",
+          "Titanic",
+          "Abyss",
+          "Terminator",
+          "Dune"
+        ]
+      },
+      "explication": "Cameron portait ce projet depuis les années 1990, mais attendait que la capture de performance et la 3D soient assez au point. En 2010, le film dépasse « Titanic », du même réalisateur, au box-office mondial. « Avengers : Endgame » le devance en 2019, avant qu'une ressortie en Chine, en 2021, ne lui rende la première place. Sa suite, « La Voie de l'eau », est sortie en 2022.",
+      "source": "Wikipédia (fr) — « Avatar (film, 2009) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-02-10",
+      "categorie": "cinema",
+      "niveau": 2,
+      "question": "Quelle série sud-coréenne de Netflix (2021) oppose 456 joueurs endettés dans des jeux d'enfants mortels ?",
+      "reponse": "Squid Game",
+      "variantes": [
+        "Le Jeu du calmar"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Alice in Borderland",
+          "Kingdom",
+          "Hunger Games",
+          "Battle Royale",
+          "Parasite"
+        ]
+      },
+      "explication": "Créée par Hwang Dong-hyuk, qui en avait écrit le scénario une dizaine d'années plus tôt sans trouver de producteur, la série devient en quelques semaines la plus regardée de l'histoire de Netflix à sa sortie. Son titre désigne un jeu de cour d'école coréen. Lee Jung-jae obtient en 2022 l'Emmy du meilleur acteur dramatique, une première pour un rôle non anglophone.",
+      "source": "Wikipédia (fr) — « Squid Game »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-02-11",
+      "categorie": "cinema",
+      "niveau": 2,
+      "question": "Quel acteur incarne Forrest Gump dans le film de Robert Zemeckis (1994) ?",
+      "reponse": "Tom Hanks",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Gary Sinise",
+          "Robin Williams",
+          "Kevin Costner",
+          "Jim Carrey",
+          "Bill Murray"
+        ]
+      },
+      "explication": "Le rôle lui vaut un deuxième Oscar du meilleur acteur consécutif, après « Philadelphia » l'année précédente, un doublé que seul Spencer Tracy avait réalisé avant lui. Adapté d'un roman de Winston Groom, le film remporte six Oscars, dont celui du meilleur film. Sa réplique « La vie, c'est comme une boîte de chocolats » est devenue proverbiale.",
+      "source": "Wikipédia (fr) — « Forrest Gump »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-02-12",
+      "categorie": "cinema",
+      "niveau": 2,
+      "question": "Quelle récompense du cinéma français, remise depuis 1976, doit son nom au sculpteur qui en a créé la statuette ?",
+      "reponse": "César",
+      "variantes": [
+        "César du cinéma",
+        "Césars"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Molière",
+          "Oscar",
+          "Prix Lumière",
+          "Palme d'or",
+          "Victoire"
+        ]
+      },
+      "explication": "Créée par le publicitaire Georges Cravenne sur le modèle des Oscars américains, la cérémonie se tient pour la première fois le 3 avril 1976, présidée par Jean Gabin. La statuette est une compression de bronze signée du sculpteur César Baldaccini. Romy Schneider en fut la première lauréate dans la catégorie de la meilleure actrice, pour « L'important c'est d'aimer ».",
+      "source": "Wikipédia (fr) — « César du cinéma »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-03-9",
+      "categorie": "cinema",
+      "niveau": 3,
+      "question": "Quel film de Christopher Nolan (2010) suit des voleurs capables de s'infiltrer dans des rêves imbriqués ?",
+      "reponse": "Inception",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Interstellar",
+          "Tenet",
+          "Memento",
+          "Le Prestige",
+          "Matrix"
+        ]
+      },
+      "explication": "Leonardo DiCaprio y incarne Dom Cobb, chargé non plus de voler une idée mais d'en implanter une dans l'esprit d'un héritier. Pour vérifier qu'il ne rêve pas, il fait tourner une petite toupie ; le dernier plan, qui s'interrompt avant qu'elle ne tombe, a alimenté d'innombrables débats. Le film a obtenu quatre Oscars techniques, dont ceux de la photographie et des effets visuels.",
+      "source": "Wikipédia (fr) — « Inception »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-03-10",
+      "categorie": "cinema",
+      "niveau": 3,
+      "question": "Quel film Pixar (2017) entraîne le jeune Miguel au royaume des morts pendant la fête mexicaine des défunts ?",
+      "reponse": "Coco",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Encanto",
+          "Là-haut",
+          "Soul",
+          "Vice-versa",
+          "La Légende de Manolo"
+        ]
+      },
+      "explication": "Le titre est le surnom de la vieille arrière-grand-mère de Miguel, dont le souvenir de son père est la clé de l'intrigue. Pour préparer le film, l'équipe de Pixar a multiplié les voyages d'étude au Mexique, où il a connu un succès record. Il a remporté l'Oscar du meilleur film d'animation et celui de la meilleure chanson originale pour « Remember Me ».",
+      "source": "Wikipédia (fr) — « Coco (film, 2017) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-03-11",
+      "categorie": "cinema",
+      "niveau": 3,
+      "question": "Quelle série britannique suit Thomas Shelby et son gang de Birmingham, au lendemain de la Première Guerre mondiale ?",
+      "reponse": "Peaky Blinders",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Boardwalk Empire",
+          "Gangs of London",
+          "Taboo",
+          "Downton Abbey",
+          "Ripper Street"
+        ]
+      },
+      "explication": "Créée par Steven Knight et diffusée par la BBC de 2013 à 2022, la série s'inspire d'un véritable gang de la fin du XIXe siècle. Selon la légende, ses membres cachaient des lames de rasoir dans la visière de leur casquette, un détail que des historiens jugent exagéré. Cillian Murphy y tient le rôle principal, des années avant son Oscar pour « Oppenheimer ».",
+      "source": "Wikipédia (fr) — « Peaky Blinders (série télévisée) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-03-12",
+      "categorie": "cinema",
+      "niveau": 3,
+      "question": "Dans « Matrix » (1999), de quelle couleur est la pilule que Neo avale pour découvrir la vérité ?",
+      "reponse": "Rouge",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bleue",
+          "Bleu",
+          "Verte",
+          "Blanche",
+          "Noire"
+        ]
+      },
+      "explication": "Morpheus lui laisse le choix : la pilule bleue le ramène à une vie ordinaire dans l'illusion, l'autre lui montre « jusqu'où va le terrier du lapin blanc », clin d'œil à « Alice au pays des merveilles ». Le film des Wachowski a aussi popularisé le « bullet time », ralenti spectaculaire qui tourne autour de l'action, obtenu grâce à une rangée d'appareils photo.",
+      "source": "Wikipédia (fr) — « Matrix (film) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-04-9",
+      "categorie": "cinema",
+      "niveau": 4,
+      "question": "Quel cinéaste français a réalisé « Le Grand Bleu » (1988), « Nikita » (1990) et « Léon » (1994) ?",
+      "reponse": "Luc Besson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean-Jacques Beineix",
+          "Leos Carax",
+          "Jean-Pierre Jeunet",
+          "Jean Reno",
+          "Jacques Mayol"
+        ]
+      },
+      "explication": "Fils de moniteurs de plongée, il rêvait de devenir biologiste marin avant qu'un accident ne l'éloigne de la plongée. « Le Grand Bleu », sur la rivalité de deux apnéistes inspirés de Jacques Mayol et Enzo Maiorca, devient un film culte pour toute une génération. Il a aussi réalisé « Le Cinquième Élément » (1997) et fondé la société de production EuropaCorp.",
+      "source": "Wikipédia (fr) — « Luc Besson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-04-10",
+      "categorie": "cinema",
+      "niveau": 4,
+      "question": "Quelle série américaine (2004-2010) suit les rescapés du vol Oceanic 815, échoués sur une île mystérieuse ?",
+      "reponse": "Lost",
+      "variantes": [
+        "Lost : Les Disparus",
+        "Les Disparus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Yellowjackets",
+          "Manifest",
+          "Fringe",
+          "Seul au monde",
+          "Survivor"
+        ]
+      },
+      "explication": "Créée par J. J. Abrams, Damon Lindelof et Jeffrey Lieber pour la chaîne ABC, la série a rendu célèbres ses retours en arrière consacrés, chaque semaine, au passé d'un personnage. Son épisode pilote, tourné à Hawaï, fut l'un des plus chers de l'histoire de la télévision. La suite de nombres 4, 8, 15, 16, 23 et 42 a passionné les spectateurs.",
+      "source": "Wikipédia (fr) — « Lost : Les Disparus »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-04-11",
+      "categorie": "cinema",
+      "niveau": 4,
+      "question": "Quel petit garçon africain, « pas grand mais vaillant », affronte la sorcière Karaba dans le film de Michel Ocelot (1998) ?",
+      "reponse": "Kirikou",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Karaba",
+          "Azur",
+          "Asmar",
+          "Mowgli"
+        ]
+      },
+      "explication": "Michel Ocelot, qui a passé une partie de son enfance en Guinée, s'est inspiré d'un conte d'Afrique de l'Ouest. La musique est signée par le chanteur sénégalais Youssou N'Dour. Produit avec un budget modeste, le film a attiré plus d'un million de spectateurs en France et prouvé qu'un long métrage d'animation français pouvait connaître un grand succès.",
+      "source": "Wikipédia (fr) — « Kirikou et la Sorcière »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-04-12",
+      "categorie": "cinema",
+      "niveau": 4,
+      "question": "Quel cinéaste néo-zélandais a réalisé la trilogie du « Seigneur des anneaux » (2001-2003) ?",
+      "reponse": "Peter Jackson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Guillermo del Toro",
+          "Taika Waititi",
+          "Jane Campion",
+          "Sam Raimi",
+          "J. R. R. Tolkien"
+        ]
+      },
+      "explication": "Les trois films ont été tournés d'un seul tenant, en un peu plus d'un an, dans les paysages de Nouvelle-Zélande, devenue depuis une destination de pèlerinage pour les fans. Avant ce projet colossal, Jackson s'était fait connaître par des films gore à petit budget comme « Bad Taste » et « Braindead ». Il a ensuite adapté « Le Hobbit » en trois films.",
+      "source": "Wikipédia (fr) — « Peter Jackson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-05-9",
+      "categorie": "cinema",
+      "niveau": 5,
+      "question": "Quel acteur australien a reçu un Oscar posthume pour son interprétation du Joker dans « The Dark Knight » (2008) ?",
+      "reponse": "Heath Ledger",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Joaquin Phoenix",
+          "Jack Nicholson",
+          "Jared Leto",
+          "Christian Bale",
+          "Mel Gibson"
+        ]
+      },
+      "explication": "Mort en janvier 2008 d'une intoxication médicamenteuse accidentelle, quelques mois avant la sortie du film, il reçoit en 2009 l'Oscar du meilleur second rôle. C'est le deuxième Oscar posthume attribué à un acteur, après celui de Peter Finch pour « Network ». Pour préparer le rôle, il s'était isolé plusieurs semaines et tenait un journal du personnage.",
+      "source": "Wikipédia (fr) — « Heath Ledger »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-05-10",
+      "categorie": "cinema",
+      "niveau": 5,
+      "question": "Quel cinéaste espagnol, figure de la Movida, a reçu l'Oscar du meilleur film étranger pour « Tout sur ma mère » (1999) ?",
+      "reponse": "Pedro Almodóvar",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Luis Buñuel",
+          "Alejandro Amenábar",
+          "Carlos Saura",
+          "Antonio Banderas",
+          "Fernando Trueba"
+        ]
+      },
+      "explication": "Né dans la province de Ciudad Real, il travaille à la compagnie téléphonique nationale tout en tournant ses premiers courts métrages en super-8 dans le Madrid de l'après-franquisme. Ses films aux couleurs vives font une large place aux femmes et aux marginaux. Il reçoit aussi l'Oscar du meilleur scénario original pour « Parle avec elle » (2002).",
+      "source": "Wikipédia (fr) — « Pedro Almodóvar »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-05-11",
+      "categorie": "cinema",
+      "niveau": 5,
+      "question": "Quel film de Georges Méliès (1902) montre un obus lancé par des savants planté dans l'œil de la Lune ?",
+      "reponse": "Le Voyage dans la Lune",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "De la Terre à la Lune",
+          "Le Voyage à travers l'impossible",
+          "Les Premiers Hommes dans la Lune",
+          "L'Arrivée d'un train en gare de La Ciotat"
+        ]
+      },
+      "explication": "Prestidigitateur et directeur du théâtre Robert-Houdin, Méliès a construit à Montreuil l'un des premiers studios de cinéma. Librement inspiré de Jules Verne et de H. G. Wells, le film dure environ un quart d'heure, une longueur exceptionnelle pour l'époque. Une copie coloriée à la main, retrouvée en 1993 à Barcelone, a été restaurée et présentée à Cannes en 2011.",
+      "source": "Wikipédia (fr) — « Le Voyage dans la Lune »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-05-12",
+      "categorie": "cinema",
+      "niveau": 5,
+      "question": "Quelle série de France 2 (2015-2020) suit les agents de stars de l'agence ASK, chaque épisode accueillant une célébrité dans son propre rôle ?",
+      "reponse": "Dix pour cent",
+      "variantes": [
+        "10 pour cent",
+        "Call My Agent"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Engrenages",
+          "Fais pas ci, fais pas ça",
+          "Platane",
+          "Vingt pour cent"
+        ]
+      },
+      "explication": "Créée par Fanny Herrero sur une idée de Dominique Besnehard, ancien agent d'artistes, la série met en scène Juliette Binoche, Isabelle Adjani ou Jean Dujardin jouant leur propre rôle. Diffusée à l'étranger sous le titre « Call My Agent! », elle a été adaptée notamment au Royaume-Uni et en Inde. Son titre renvoie à la commission que touchent les agents sur les cachets.",
+      "source": "Wikipédia (fr) — « Dix pour cent (série télévisée) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-06-9",
+      "categorie": "cinema",
+      "niveau": 6,
+      "question": "Quel film d'Akira Kurosawa (1954) montre des paysans qui engagent des guerriers pour défendre leur village contre des bandits ?",
+      "reponse": "Les Sept Samouraïs",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rashōmon",
+          "Yojimbo",
+          "Les Sept Mercenaires",
+          "Ran",
+          "Kagemusha",
+          "La Forteresse cachée"
+        ]
+      },
+      "explication": "Long de plus de trois heures, le film a fixé de nombreux codes du cinéma d'action : recrutement d'une équipe, préparation de la défense, combat final sous une pluie battante. Toshirō Mifune y incarne Kikuchiyo, faux samouraï fanfaron. Hollywood l'a transposé en western dès 1960, avec « Les Sept Mercenaires » de John Sturges.",
+      "source": "Wikipédia (fr) — « Les Sept Samouraïs »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-06-10",
+      "categorie": "cinema",
+      "niveau": 6,
+      "question": "Quel film de Federico Fellini, Palme d'or 1960, montre Anita Ekberg se baignant dans la fontaine de Trevi ?",
+      "reponse": "La dolce vita",
+      "variantes": [
+        "La Douceur de vivre"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Huit et demi",
+          "La strada",
+          "Amarcord",
+          "Les Nuits de Cabiria",
+          "Roma"
+        ]
+      },
+      "explication": "Marcello Mastroianni y joue un chroniqueur mondain qui erre de fête en fête dans la Rome de la fin des années 1950. Jugé scandaleux par une partie de l'Église, le film fut un immense succès. Il a donné un nom commun au monde entier : celui de Paparazzo, photographe à l'affût des célébrités, devenu « paparazzi ».",
+      "source": "Wikipédia (fr) — « La dolce vita »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-06-11",
+      "categorie": "cinema",
+      "niveau": 6,
+      "question": "Quelle comédie de Billy Wilder (1959) se termine sur la réplique « Nobody's perfect » (« Personne n'est parfait ») ?",
+      "reponse": "Certains l'aiment chaud",
+      "variantes": [
+        "Some Like It Hot"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sept ans de réflexion",
+          "La Garçonnière",
+          "Boulevard du crépuscule",
+          "Sabrina",
+          "Irma la Douce"
+        ]
+      },
+      "explication": "Témoins du massacre de la Saint-Valentin à Chicago, en 1929, deux musiciens joués par Tony Curtis et Jack Lemmon se déguisent en femmes pour se cacher dans un orchestre féminin où chante Marilyn Monroe. Wilder l'a tourné en noir et blanc, notamment parce que le maquillage des deux acteurs passait mal en couleur. La réplique finale est prononcée par le milliardaire Osgood.",
+      "source": "Wikipédia (fr) — « Certains l'aiment chaud »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-06-12",
+      "categorie": "cinema",
+      "niveau": 6,
+      "question": "Quelle série d'animation de Netflix (2014-2020) suit un cheval anthropomorphe, ancienne star de sitcom déchue à Hollywood ?",
+      "reponse": "BoJack Horseman",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Big Mouth",
+          "Rick et Morty",
+          "Archer",
+          "Family Guy",
+          "F is for Family"
+        ]
+      },
+      "explication": "Créée par Raphael Bob-Waksberg, avec des personnages dessinés par Lisa Hanawalt, la série mêle gags visuels animaliers et portrait grave de la dépression et de l'addiction. Son héros a connu la gloire dans les années 1990 avec la sitcom familiale « Horsin' Around ». Dans la série, la célèbre enseigne « Hollywood » perd son « D » et devient « Hollywoo ».",
+      "source": "Wikipédia (fr) — « BoJack Horseman »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-07-9",
+      "categorie": "cinema",
+      "niveau": 7,
+      "question": "Quel film de Michael Haneke, avec Jean-Louis Trintignant et Emmanuelle Riva, a reçu la Palme d'or en 2012 ?",
+      "reponse": "Amour",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Le Ruban blanc",
+          "Caché",
+          "Funny Games",
+          "La Pianiste",
+          "Happy End"
+        ]
+      },
+      "explication": "Le film suit un couple d'anciens professeurs de musique octogénaires dans leur appartement parisien, après l'attaque cérébrale qui laisse la femme paralysée. C'est la deuxième Palme du cinéaste autrichien, après « Le Ruban blanc » en 2009. Emmanuelle Riva, alors âgée de 85 ans, fut nommée à l'Oscar de la meilleure actrice, et le film reçut celui du meilleur film en langue étrangère.",
+      "source": "Wikipédia (fr) — « Amour (film, 2012) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-07-10",
+      "categorie": "cinema",
+      "niveau": 7,
+      "question": "Quelle actrice, sœur aînée de Catherine Deneuve, partage avec elle l'affiche des « Demoiselles de Rochefort » (1967) ?",
+      "reponse": "Françoise Dorléac",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Sylvie Dorléac",
+          "Catherine Deneuve",
+          "Jeanne Moreau",
+          "Anouk Aimée",
+          "Danielle Darrieux"
+        ]
+      },
+      "explication": "Dans la comédie musicale de Jacques Demy, les deux sœurs incarnent les jumelles Delphine et Solange, sur une musique de Michel Legrand. Quelques mois après la sortie du film, Françoise Dorléac meurt à 25 ans dans un accident de voiture près de Nice. Elle avait notamment tourné « La Peau douce » de François Truffaut et « Cul-de-sac » de Roman Polanski.",
+      "source": "Wikipédia (fr) — « Françoise Dorléac »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-07-11",
+      "categorie": "cinema",
+      "niveau": 7,
+      "question": "Quel studio d'animation de Bristol a créé Wallace et Gromit et « Chicken Run » ?",
+      "reponse": "Aardman",
+      "variantes": [
+        "Aardman Animations"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pixar",
+          "Laika",
+          "DreamWorks",
+          "Illumination",
+          "Ghibli"
+        ]
+      },
+      "explication": "Fondé en 1972 par Peter Lord et David Sproxton, le studio s'est spécialisé dans l'animation image par image de figurines en pâte à modeler. Nick Park, qui l'a rejoint dans les années 1980, y a créé l'inventeur Wallace et son chien muet Gromit, couronnés par plusieurs Oscars. « Chicken Run » (2000) reste l'un des films d'animation en volume les plus rentables de l'histoire.",
+      "source": "Wikipédia (fr) — « Aardman Animations »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-07-12",
+      "categorie": "cinema",
+      "niveau": 7,
+      "question": "Quelle série britannique de Phoebe Waller-Bridge, tirée de son seul-en-scène, voit son héroïne s'adresser directement à la caméra ?",
+      "reponse": "Fleabag",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Killing Eve",
+          "Chewing Gum",
+          "I May Destroy You",
+          "Girls",
+          "Sex Education"
+        ]
+      },
+      "explication": "Née d'un spectacle créé au festival d'Édimbourg en 2013, la série en deux saisons suit une trentenaire londonienne caustique et endeuillée, qui commente ses déboires en regardant le spectateur. Phoebe Waller-Bridge, qui écrit et joue le rôle-titre, a aussi créé « Killing Eve ». En 2019, la seconde saison a remporté les Emmy Awards de la meilleure comédie, de l'actrice et du scénario.",
+      "source": "Wikipédia (fr) — « Fleabag »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-08-9",
+      "categorie": "cinema",
+      "niveau": 8,
+      "question": "Quel film de Robert Wiene (1920), aux décors peints et tordus, est l'emblème de l'expressionnisme allemand ?",
+      "reponse": "Le Cabinet du docteur Caligari",
+      "variantes": [
+        "Le Cabinet du Dr Caligari",
+        "Caligari"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nosferatu",
+          "Metropolis",
+          "M le maudit",
+          "Le Golem",
+          "Docteur Mabuse"
+        ]
+      },
+      "explication": "Un forain, le docteur Caligari, y exhibe un somnambule, Cesare, qu'il pousse au meurtre. Les décors aux perspectives faussées et aux ombres peintes sur la toile traduisent l'esprit tourmenté du narrateur, dont un retournement final remet en cause tout le récit. Conrad Veidt, interprète de Cesare, inspirera plus tard l'apparence du Joker par son rôle dans « L'Homme qui rit ».",
+      "source": "Wikipédia (fr) — « Le Cabinet du docteur Caligari »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-08-10",
+      "categorie": "cinema",
+      "niveau": 8,
+      "question": "Quel cinéaste iranien a reçu l'Oscar du meilleur film étranger pour « Une séparation » (2011), puis pour « Le Client » (2016) ?",
+      "reponse": "Asghar Farhadi",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Abbas Kiarostami",
+          "Jafar Panahi",
+          "Mohsen Makhmalbaf",
+          "Majid Majidi"
+        ]
+      },
+      "explication": "« Une séparation », qui suit un couple de Téhéran en instance de divorce, avait déjà remporté l'Ours d'or à Berlin. Farhadi construit ses drames comme des enquêtes morales où chaque personnage a ses raisons. En 2017, il refuse de se rendre à la cérémonie des Oscars, en protestation contre le décret américain restreignant l'entrée des ressortissants de plusieurs pays musulmans.",
+      "source": "Wikipédia (fr) — « Asghar Farhadi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-08-11",
+      "categorie": "cinema",
+      "niveau": 8,
+      "question": "Quelle série danoise suit Birgitte Nyborg, qui devient la première femme Première ministre de son pays ?",
+      "reponse": "Borgen",
+      "variantes": [
+        "Borgen, une femme au pouvoir"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "The Killing",
+          "Forbrydelsen",
+          "Bron",
+          "Baron noir",
+          "House of Cards"
+        ]
+      },
+      "explication": "Créée par Adam Price et diffusée à partir de 2010, la série plonge dans les coulisses des coalitions parlementaires et des médias. Son titre, « le château », est le surnom de Christiansborg, palais de Copenhague qui abrite le Parlement, les services du Premier ministre et la Cour suprême. Dans la réalité, Helle Thorning-Schmidt est devenue la première femme à diriger le gouvernement danois en 2011.",
+      "source": "Wikipédia (fr) — « Borgen, une femme au pouvoir »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-08-12",
+      "categorie": "cinema",
+      "niveau": 8,
+      "question": "Quel cinéaste hongkongais a réalisé « In the Mood for Love » (2000), avec Maggie Cheung et Tony Leung ?",
+      "reponse": "Wong Kar-wai",
+      "variantes": [
+        "Wong Kar Wai"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "John Woo",
+          "Johnnie To",
+          "Ang Lee",
+          "Zhang Yimou",
+          "Tsui Hark"
+        ]
+      },
+      "explication": "Dans le Hong Kong de 1962, deux voisins découvrent que leurs conjoints ont une liaison et se rapprochent sans jamais se l'avouer. Les robes de Maggie Cheung et la valse obsédante de Shigeru Umebayashi ont fait la célébrité du film. Tony Leung y a remporté le prix d'interprétation à Cannes. Le cinéaste, reconnaissable à ses lunettes noires, tourne souvent sans scénario achevé.",
+      "source": "Wikipédia (fr) — « In the Mood for Love »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-09-9",
+      "categorie": "cinema",
+      "niveau": 9,
+      "question": "Quel film d'Andreï Tarkovski (1979) suit un guide qui conduit un écrivain et un scientifique dans la mystérieuse « Zone » ?",
+      "reponse": "Stalker",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Solaris",
+          "Le Miroir",
+          "Andreï Roublev",
+          "Nostalghia",
+          "Le Sacrifice"
+        ]
+      },
+      "explication": "Le scénario est adapté par les frères Arcadi et Boris Strougatski de leur propre roman, « Pique-nique au bord du chemin ». La Zone renferme une chambre censée exaucer les désirs les plus profonds. Le tournage fut un calvaire : une grande partie des prises de la première année, abîmée lors du développement de la pellicule, dut être refaite. Le titre a inspiré une série de jeux vidéo.",
+      "source": "Wikipédia (fr) — « Stalker (film) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-09-10",
+      "categorie": "cinema",
+      "niveau": 9,
+      "question": "Quel cinéaste mauritanien a réalisé « Timbuktu », couronné par sept César en 2015 ?",
+      "reponse": "Abderrahmane Sissako",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Souleymane Cissé",
+          "Ousmane Sembène",
+          "Mahamat-Saleh Haroun",
+          "Idrissa Ouédraogo",
+          "Med Hondo"
+        ]
+      },
+      "explication": "Le film montre la vie d'habitants de Tombouctou sous le joug de djihadistes qui interdisent la musique et le football ; une scène célèbre montre des garçons disputant un match sans ballon. Il s'inspire notamment de la lapidation d'un couple à Aguelhok, au Mali, en 2012. Sissako, qui a grandi au Mali, a étudié le cinéma à Moscou.",
+      "source": "Wikipédia (fr) — « Timbuktu (film) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-09-11",
+      "categorie": "cinema",
+      "niveau": 9,
+      "question": "Quel cinéaste suédois a remporté la Palme d'or avec « The Square » (2017), puis avec « Sans filtre » (2022) ?",
+      "reponse": "Ruben Östlund",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Roy Andersson",
+          "Lukas Moodysson",
+          "Thomas Vinterberg",
+          "Joachim Trier",
+          "Ingmar Bergman"
+        ]
+      },
+      "explication": "Ancien réalisateur de films de ski, il se fait connaître avec « Snow Therapy » (2014), où un père fuit en abandonnant sa famille face à une avalanche. Ses satires mettent le spectateur mal à l'aise en décortiquant les comportements sociaux de la bourgeoisie. « Sans filtre » embarque influenceurs et milliardaires sur une croisière de luxe qui tourne au naufrage.",
+      "source": "Wikipédia (fr) — « Ruben Östlund »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-09-12",
+      "categorie": "cinema",
+      "niveau": 9,
+      "question": "Quel film d'Hirokazu Kore-eda, Palme d'or 2018, met en scène une famille pauvre de Tokyo qui vit de petits larcins ?",
+      "reponse": "Une affaire de famille",
+      "variantes": [
+        "Shoplifters"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tel père, tel fils",
+          "Nobody Knows",
+          "Notre petite sœur",
+          "Les Bonnes Étoiles",
+          "Still Walking"
+        ]
+      },
+      "explication": "Le film suit des marginaux réunis sous un même toit, qui recueillent une fillette délaissée par ses parents. Venu du documentaire télévisé, Kore-eda explore depuis ses débuts ce qui fonde une famille au-delà des liens du sang, comme dans « Nobody Knows » ou « Tel père, tel fils ». Son film suivant, « La Vérité » (2019), l'a conduit en France avec Catherine Deneuve.",
+      "source": "Wikipédia (fr) — « Une affaire de famille »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-10-9",
+      "categorie": "cinema",
+      "niveau": 10,
+      "question": "Quel film de Chantal Akerman a été désigné en 2022 meilleur film de tous les temps par le sondage critique de la revue « Sight and Sound » ?",
+      "reponse": "Jeanne Dielman",
+      "variantes": [
+        "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sueurs froides",
+          "Vertigo",
+          "Citizen Kane",
+          "News from Home",
+          "Les Rendez-vous d'Anna"
+        ]
+      },
+      "explication": "Réalisé en 1975 par la jeune cinéaste belge, le film observe pendant plus de trois heures les gestes domestiques d'une veuve, jouée par Delphine Seyrig, qui se prostitue chez elle l'après-midi. Il détrône « Sueurs froides » d'Alfred Hitchcock, premier en 2012, et devient le premier film réalisé par une femme à occuper la tête de ce classement décennal.",
+      "source": "Wikipédia (fr) — « Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-10-10",
+      "categorie": "cinema",
+      "niveau": 10,
+      "question": "Quel film d'Ousmane Sembène (1966), sur une jeune Sénégalaise employée comme bonne à Antibes, est souvent présenté comme le premier long métrage d'Afrique subsaharienne ?",
+      "reponse": "La Noire de…",
+      "variantes": [
+        "La Noire de"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Borom Sarret",
+          "Le Mandat",
+          "Xala",
+          "Moolaadé",
+          "Touki Bouki"
+        ]
+      },
+      "explication": "Adapté d'une de ses nouvelles, le film suit Diouana, qui accompagne ses employeurs français sur la Côte d'Azur et s'y retrouve isolée, réduite à sa condition de domestique. Ancien tirailleur et docker à Marseille, Sembène était d'abord romancier, auteur des « Bouts de bois de Dieu ». Le film obtient le prix Jean-Vigo en 1966 ; son auteur est souvent appelé « le père du cinéma africain ».",
+      "source": "Wikipédia (fr) — « La Noire de… »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-10-11",
+      "categorie": "cinema",
+      "niveau": 10,
+      "question": "Quel cinéaste thaïlandais a reçu la Palme d'or 2010 pour « Oncle Boonmee (celui qui se souvient de ses vies antérieures) » ?",
+      "reponse": "Apichatpong Weerasethakul",
+      "variantes": [
+        "Apichatpong"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pen-Ek Ratanaruang",
+          "Wong Kar-wai",
+          "Hou Hsiao-hsien",
+          "Tsai Ming-liang"
+        ]
+      },
+      "explication": "Le jury présidé par Tim Burton couronne un film où un homme mourant reçoit la visite du fantôme de sa femme et de son fils disparu, revenu sous la forme d'un singe-esprit aux yeux rouges. Ses films, lents et sensoriels, mêlent rêves, croyances populaires et mémoire du nord-est de la Thaïlande. Il a ensuite tourné « Memoria » en Colombie, avec Tilda Swinton.",
+      "source": "Wikipédia (fr) — « Apichatpong Weerasethakul »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "cin-10-12",
+      "categorie": "cinema",
+      "niveau": 10,
+      "question": "Quel animateur russe a réalisé « Le Hérisson dans le brouillard » (1975), souvent cité parmi les plus beaux courts métrages d'animation ?",
+      "reponse": "Iouri Norstein",
+      "variantes": [
+        "Youri Norstein",
+        "Yuri Norstein"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Alexandre Petrov",
+          "Garri Bardine",
+          "Fiodor Khitrouk",
+          "Ladislas Starewitch",
+          "Lev Atamanov"
+        ]
+      },
+      "explication": "Réalisé au studio Soyouzmoultfilm, le film suit un petit hérisson qui se perd dans le brouillard en allant retrouver son ami l'ourson. Norstein anime des papiers découpés sur plusieurs plaques de verre superposées, ce qui crée une profondeur vaporeuse. Son « Conte des contes » (1979) a été élu meilleur film d'animation de tous les temps lors d'un vote international en 1984.",
+      "anecdote": "Depuis le début des années 1980, il travaille à une adaptation du « Manteau » de Gogol, toujours inachevée.",
+      "source": "Wikipédia (fr) — « Iouri Norstein »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

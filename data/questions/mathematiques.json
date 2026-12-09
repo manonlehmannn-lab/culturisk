@@ -1,0 +1,2280 @@
+{
+  "categorie": "mathematiques",
+  "questions": [
+    {
+      "id": "mat-01-1",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Combien de côtés possède un hexagone ?",
+      "reponse": "6",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 6
+      },
+      "explication": "Le mot hexagone vient du grec hex, « six », et gônia, « angle ». En France, il désigne aussi le territoire métropolitain, dont la silhouette évoque cette figure. Les abeilles construisent des alvéoles hexagonales : parmi toutes les façons de découper un plan en cellules de même aire, le pavage hexagonal est celui qui demande le moins de bordure, comme l'a démontré l'Américain Thomas Hales en 1999.",
+      "anecdote": "Les flocons de neige présentent eux aussi une symétrie d'ordre six, liée à la structure des cristaux de glace.",
+      "source": "Wikipédia (fr) — « Hexagone »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-01-2",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Combien font 7 × 8 ?",
+      "reponse": "56",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 56
+      },
+      "explication": "Le produit 7 × 8 passe pour l'un des plus difficiles à retenir de la table de multiplication. Une astuce consiste à remarquer la suite 5, 6, 7, 8 : on écrit 56 = 7 × 8. Les tables de multiplication sont très anciennes : des tablettes d'argile mésopotamiennes vieilles de près de 4 000 ans en conservent déjà, gravées par des scribes en apprentissage.",
+      "source": "Wikipédia (fr) — « Table de multiplication »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-01-3",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Quel instrument de géométrie sert à mesurer les angles ?",
+      "reponse": "Rapporteur",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Compas",
+          "Équerre",
+          "Règle",
+          "Boussole"
+        ]
+      },
+      "explication": "Le rapporteur est un demi-cercle ou un cercle gradué en degrés, de 0 à 180 ou de 0 à 360. Pour mesurer un angle, on place son centre sur le sommet de l'angle et l'un de ses bords le long d'un côté, puis on lit la graduation traversée par l'autre côté. Les arpenteurs utilisaient autrefois un instrument voisin, monté sur pied, le graphomètre, pour lever des plans sur le terrain.",
+      "source": "Wikipédia (fr) — « Rapporteur (géométrie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-01-4",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Combien de degrés mesure un angle droit ?",
+      "reponse": "90",
+      "variantes": [
+        "90 degrés",
+        "90°"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 90
+      },
+      "explication": "Un angle droit correspond au quart d'un tour complet. On le signale sur les figures par un petit carré dessiné au sommet, et deux droites qui se coupent en formant un tel angle sont dites perpendiculaires. Les bâtisseurs du Moyen Âge le traçaient avec une corde à treize nœuds : tendue en triangle de côtés 3, 4 et 5 intervalles, elle forme un angle droit parfait.",
+      "source": "Wikipédia (fr) — « Angle droit »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-01-5",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Combien de zéros compte l'écriture en chiffres d'un million ?",
+      "reponse": "6",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 6
+      },
+      "explication": "Un million s'écrit 1 000 000, soit 10 puissance 6, c'est-à-dire mille fois mille. Le mot vient de l'italien milione, « grand millier ». Viennent ensuite en français le milliard, avec neuf zéros, puis le billion, avec douze zéros. En anglais américain, en revanche, billion désigne notre milliard, source fréquente d'erreurs de traduction dans les articles économiques.",
+      "source": "Wikipédia (fr) — « Million »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-01-6",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Comment appelle-t-on la longueur du contour d'une figure géométrique ?",
+      "reponse": "Périmètre",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Aire",
+          "Surface",
+          "Diamètre",
+          "Volume",
+          "Rayon"
+        ]
+      },
+      "explication": "Le périmètre se mesure en unités de longueur, comme le mètre ou le centimètre, alors que l'aire, qui mesure la surface intérieure, s'exprime en unités carrées. Pour un carré, il vaut quatre fois le côté ; pour un cercle, on parle plutôt de circonférence. Le mot vient du grec peri, « autour », et metron, « mesure ». Deux figures de même périmètre peuvent avoir des aires très différentes.",
+      "source": "Wikipédia (fr) — « Périmètre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-01-7",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Combien de faces possède un cube ?",
+      "reponse": "6",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 6
+      },
+      "explication": "Les faces d'un cube sont des carrés identiques, et trois d'entre elles se rejoignent à chaque coin. Le mot vient du grec kubos, qui désignait un dé à jouer. En calcul, « élever au cube » signifie multiplier un nombre trois fois par lui-même : c'est ainsi qu'on obtient le volume d'un cube à partir de la longueur de son arête, par exemple 27 centimètres cubes pour une arête de 3 centimètres.",
+      "source": "Wikipédia (fr) — « Cube »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-01-8",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Comment appelle-t-on le segment qui relie le centre d'un cercle à un point de ce cercle ?",
+      "reponse": "Rayon",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Diamètre",
+          "Corde",
+          "Circonférence",
+          "Périmètre",
+          "Arc"
+        ]
+      },
+      "explication": "Le rayon vaut la moitié du diamètre, segment qui traverse le cercle en passant par son centre. Tous les points d'un cercle sont situés à la même distance du centre : c'est la définition même de la figure. L'aire d'un disque s'obtient en multipliant π par le carré du rayon. Avec un compas, l'écartement entre la pointe et la mine correspond au rayon du cercle tracé.",
+      "source": "Wikipédia (fr) — « Cercle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-01-9",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Quel solide a la forme d'une boîte de conserve ?",
+      "reponse": "Cylindre",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cône",
+          "Prisme",
+          "Pavé",
+          "Sphère",
+          "Cube"
+        ]
+      },
+      "explication": "Un cylindre droit est formé de deux disques identiques et parallèles, reliés par une surface courbe. Son volume s'obtient en multipliant l'aire de la base par la hauteur. Archimède était si fier d'avoir montré qu'une sphère occupe les deux tiers du cylindre qui l'enveloppe qu'il aurait souhaité voir cette figure gravée sur sa tombe.",
+      "anecdote": "Cicéron affirme avoir retrouvé cette tombe à Syracuse, envahie par les ronces, grâce à la sphère et au cylindre sculptés.",
+      "source": "Wikipédia (fr) — « Cylindre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-01-10",
+      "categorie": "mathematiques",
+      "niveau": 1,
+      "question": "Quel est le résultat de 12 multiplié par 12 ?",
+      "reponse": "144",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 144
+      },
+      "explication": "Douze douzaines forment une « grosse », soit 144 unités, ancienne mesure du commerce longtemps utilisée pour les boutons, les crayons ou les plumes. Compter par douze était pratique, car 12 se divise par 2, 3, 4 et 6, ce qui facilite les partages. Ce système survit dans les douze mois de l'année, les douze heures du cadran ou les boîtes de douze œufs.",
+      "source": "Wikipédia (fr) — « Système duodécimal »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-1",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Quel polygone à huit côtés donne sa forme au panneau stop ?",
+      "reponse": "Octogone",
+      "variantes": [
+        "Octogone régulier"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hexagone",
+          "Pentagone",
+          "Décagone",
+          "Heptagone",
+          "Octaèdre"
+        ]
+      },
+      "explication": "Le panneau stop octogonal est né aux États-Unis au début du XXe siècle ; sa forme, unique dans la signalisation, permet de le reconnaître même de dos ou couvert de neige. La convention de Vienne sur la signalisation routière, signée en 1968, l'a retenu comme modèle international, rouge à lettres blanches. Le mot octogone vient du grec oktô, « huit », et gônia, « angle ».",
+      "source": "Wikipédia (fr) — « Octogone »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-2",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Combien de degrés vaut la somme des trois angles d'un triangle ?",
+      "reponse": "180",
+      "variantes": [
+        "180 degrés",
+        "180°"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 180
+      },
+      "explication": "Ce résultat de géométrie plane découle des propriétés des droites parallèles. Il ne vaut plus sur une surface courbe : sur une sphère, un triangle formé par deux méridiens et l'équateur peut posséder trois angles droits, soit 270 degrés au total. Ces géométries dites non euclidiennes, explorées au XIXe siècle, ont servi à Albert Einstein pour décrire l'espace courbé par la gravitation.",
+      "source": "Wikipédia (fr) — « Somme des angles d'un triangle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-3",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Comment appelle-t-on un nombre entier supérieur à 1 qui n'est divisible que par 1 et par lui-même ?",
+      "reponse": "Nombre premier",
+      "variantes": [
+        "Premier"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nombre pair",
+          "Nombre impair",
+          "Nombre parfait",
+          "Nombre entier",
+          "Nombre rationnel"
+        ]
+      },
+      "explication": "Les nombres premiers, comme 7, 13 ou 31, sont les briques de base de l'arithmétique : tout entier supérieur à 1 se décompose de façon unique en produit de nombres premiers. Dès l'Antiquité, les Grecs ont démontré qu'il en existe une infinité. Ils jouent un rôle central en cryptographie : la sécurité des paiements en ligne repose sur la difficulté de décomposer de très grands nombres.",
+      "source": "Wikipédia (fr) — « Nombre premier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-4",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Combien font 15 % de 200 ?",
+      "reponse": "30",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 30
+      },
+      "explication": "Pour calculer un pourcentage de tête, on peut passer par 10 % : ici 20, auquel on ajoute la moitié, 10, pour obtenir 15 %. Le symbole % dérive d'une abréviation italienne de per cento, « pour cent », qui s'est peu à peu déformée au fil des copies manuscrites, à partir du XVe siècle. Le pour mille, noté ‰, s'écrit avec un petit rond supplémentaire.",
+      "source": "Wikipédia (fr) — « Pourcentage »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-5",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Quelle notion mathématique représente le symbole ∞, en forme de 8 couché ?",
+      "reponse": "Infini",
+      "variantes": [
+        "L'infini"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Zéro",
+          "Pi",
+          "Éternité",
+          "Huit"
+        ]
+      },
+      "explication": "Le symbole ∞ a été introduit en 1655 par le mathématicien anglais John Wallis. Son origine reste discutée : il pourrait dériver d'une ancienne graphie romaine du nombre 1 000, ou de la lettre grecque oméga, dernière de l'alphabet. Sa forme rappelle une courbe étudiée par Jacques Bernoulli, la lemniscate, dont le nom vient du latin lemniscus, « ruban ».",
+      "source": "Wikipédia (fr) — « Infini »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-6",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Quel nombre complète la suite 2, 4, 8, 16… ?",
+      "reponse": "32",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 32
+      },
+      "explication": "Chaque terme est le double du précédent : ce sont les puissances de 2. Cette croissance dite exponentielle dépasse vite l'intuition. Selon une légende indienne, l'inventeur des échecs demanda un grain de blé sur la première case, deux sur la deuxième, quatre sur la troisième, et ainsi de suite : la dernière case aurait dû recevoir plus de 9 milliards de milliards de grains.",
+      "source": "Wikipédia (fr) — « Puissance de deux »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-7",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Dans une fraction, comment appelle-t-on le nombre écrit sous la barre ?",
+      "reponse": "Dénominateur",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Numérateur",
+          "Diviseur",
+          "Quotient",
+          "Dividende"
+        ]
+      },
+      "explication": "Le dénominateur indique en combien de parts égales on partage l'unité. Son nom vient du latin denominare, « nommer » : c'est lui qui donne son nom à la fraction, qu'on parle de tiers, de quarts ou de cinquièmes. Le numérateur, placé au-dessus, compte le nombre de parts prises. La barre de fraction horizontale a été transmise à l'Europe médiévale par les mathématiciens du monde arabe.",
+      "source": "Wikipédia (fr) — « Fraction (mathématiques) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-8",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Comment appelle-t-on un triangle qui possède deux côtés de même longueur ?",
+      "reponse": "Isocèle",
+      "variantes": [
+        "Triangle isocèle"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Équilatéral",
+          "Rectangle",
+          "Scalène",
+          "Obtus"
+        ]
+      },
+      "explication": "Le mot vient du grec isos, « égal », et skelos, « jambe » : un triangle isocèle a deux « jambes » égales, et ses deux angles à la base sont égaux eux aussi. Au Moyen Âge, la démonstration de cette propriété dans l'œuvre d'Euclide était surnommée pons asinorum, le « pont aux ânes », car les élèves peu doués y butaient. L'expression a gardé en français le sens de difficulté qui ne devrait arrêter personne.",
+      "source": "Wikipédia (fr) — « Triangle isocèle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-9",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Quelle est la valeur du nombre π arrondie au centième ?",
+      "reponse": "3,14",
+      "variantes": [
+        "3.14"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 3.14
+      },
+      "explication": "Les décimales de π se poursuivent sans fin et sans motif qui se répète : on ne peut donc en donner qu'une valeur approchée. Les Grecs utilisaient souvent 22/7, soit environ 3,1428. Pour retenir les premières décimales, une phrase française compte les lettres de chaque mot : « Que j'aime à faire apprendre un nombre utile aux sages ! », qui donne 3,1415926535.",
+      "source": "Wikipédia (fr) — « Pi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-02-10",
+      "categorie": "mathematiques",
+      "niveau": 2,
+      "question": "Comment appelle-t-on une égalité contenant une ou plusieurs inconnues, comme 2x + 3 = 7 ?",
+      "reponse": "Équation",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Inéquation",
+          "Fonction",
+          "Formule",
+          "Expression",
+          "Identité"
+        ]
+      },
+      "explication": "Résoudre une équation, c'est trouver les valeurs de l'inconnue qui rendent l'égalité vraie : ici, x vaut 2. Les scribes babyloniens savaient déjà résoudre certaines équations du second degré il y a près de 4 000 ans, en les formulant comme des problèmes de longueurs et de surfaces de champs. Il ne faut pas la confondre avec l'inéquation, qui compare deux expressions à l'aide des signes < ou >.",
+      "source": "Wikipédia (fr) — « Équation »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-1",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Quel est le seul nombre premier pair ?",
+      "reponse": "2",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 2
+      },
+      "explication": "Tout autre nombre pair est divisible par 2 et possède donc au moins trois diviseurs. Le nombre 2 est aussi le plus petit nombre premier : 1 n'en fait pas partie, car un nombre premier doit avoir exactement deux diviseurs distincts. Les nombres premiers séparés de 2, comme 11 et 13 ou 17 et 19, sont dits jumeaux : on conjecture qu'il en existe une infinité, sans avoir pu le démontrer.",
+      "source": "Wikipédia (fr) — « Nombre premier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-2",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Combien d'arêtes possède un cube ?",
+      "reponse": "12",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 12
+      },
+      "explication": "Chacun des 8 sommets du cube relie trois arêtes, et chaque arête joint deux sommets : 8 × 3 ÷ 2 donne bien 12. Ce raisonnement par double comptage est un outil classique de la combinatoire. Le cube partage ce nombre d'arêtes avec l'octaèdre, son solide « dual », que l'on obtient en reliant les centres de ses faces voisines.",
+      "source": "Wikipédia (fr) — « Cube »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-3",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Quel mathématicien grec d'Alexandrie est l'auteur des « Éléments », traité de géométrie en treize livres ?",
+      "reponse": "Euclide",
+      "variantes": [
+        "Euclide d'Alexandrie",
+        "Euclid"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pythagore",
+          "Archimède",
+          "Thalès",
+          "Ératosthène",
+          "Eudoxe"
+        ]
+      },
+      "explication": "Rédigés vers 300 avant notre ère, les Éléments partent de quelques définitions et postulats pour démontrer pas à pas des centaines de propositions. Ils ont servi de manuel de géométrie pendant plus de deux mille ans et compteraient parmi les livres les plus édités de l'histoire. On ne sait presque rien, en revanche, de la vie de leur auteur.",
+      "anecdote": "Selon Proclus, Euclide aurait répondu au roi Ptolémée qu'il n'existait pas de « voie royale » pour apprendre la géométrie.",
+      "source": "Wikipédia (fr) — « Éléments d'Euclide »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-4",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Quelle est la racine carrée de 169 ?",
+      "reponse": "13",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 13
+      },
+      "explication": "On vérifie que 13 × 13 = 169. Le symbole √ apparaît en 1525 dans un ouvrage d'algèbre de l'Allemand Christoph Rudolff ; il dériverait d'un r stylisé, initiale du latin radix, « racine ». Connaître les carrés des nombres jusqu'à 20 aide beaucoup en calcul mental : 169, 196, 225, 256, 289, 324, 361 et 400 complètent la liste au-delà de 144.",
+      "source": "Wikipédia (fr) — « Racine carrée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-5",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Comment qualifie-t-on un angle qui mesure plus de 90 degrés et moins de 180 degrés ?",
+      "reponse": "Obtus",
+      "variantes": [
+        "Angle obtus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Aigu",
+          "Droit",
+          "Plat",
+          "Rentrant"
+        ]
+      },
+      "explication": "Obtus vient du latin obtusus, « émoussé », par opposition à l'angle aigu, inférieur à 90 degrés, qui est « pointu ». Un angle de 90 degrés est droit, un angle de 180 degrés est plat, et un angle compris entre 180 et 360 degrés est dit rentrant. Un triangle qui possède un angle obtus est appelé triangle obtusangle.",
+      "source": "Wikipédia (fr) — « Angle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-6",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Quel philosophe et mathématicien français a donné son nom aux coordonnées dites « cartésiennes » ?",
+      "reponse": "René Descartes",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Blaise Pascal",
+          "Pierre de Fermat",
+          "Pascal",
+          "Fermat",
+          "Gaspard Monge"
+        ]
+      },
+      "explication": "Dans La Géométrie, publiée en 1637 en annexe du Discours de la méthode, Descartes relie l'algèbre et la géométrie : un point du plan se repère par des nombres, et une courbe se décrit par une équation. L'adjectif cartésien vient de Cartesius, forme latinisée de son nom. Pierre de Fermat a développé des idées voisines à la même époque, de façon indépendante.",
+      "source": "Wikipédia (fr) — « René Descartes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-7",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Combien de sommets possède une pyramide à base carrée ?",
+      "reponse": "5",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 5
+      },
+      "explication": "Une pyramide à base carrée possède quatre sommets à la base et un cinquième au sommet, appelé apex. Elle compte aussi 5 faces, quatre triangles et un carré, ainsi que 8 arêtes. La grande pyramide de Khéops, à Gizeh, en est l'exemple le plus célèbre : sa base mesure environ 230 mètres de côté, avec une précision remarquable pour une construction vieille de plus de 4 500 ans.",
+      "source": "Wikipédia (fr) — « Pyramide de Khéops »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-8",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Un article coûtant 80 euros est soldé à −25 %. Quel est son nouveau prix, en euros ?",
+      "reponse": "60",
+      "variantes": [
+        "60 euros",
+        "60 €"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 60
+      },
+      "explication": "Une remise de 25 %, c'est un quart du prix : on retire 20 euros à 80 euros. Attention aux pourcentages successifs : une baisse de 25 % suivie d'une hausse de 25 % ne ramène pas au prix de départ, mais à 75 euros, car la hausse s'applique sur une base plus petite. C'est pourquoi une action qui perd 50 % doit ensuite doubler pour retrouver sa valeur.",
+      "source": "Wikipédia (fr) — « Pourcentage »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-9",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Comment appelle-t-on le système de numération en base 2, qui n'utilise que les chiffres 0 et 1 ?",
+      "reponse": "Binaire",
+      "variantes": [
+        "Système binaire",
+        "Base binaire"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Décimal",
+          "Hexadécimal",
+          "Octal",
+          "Booléen",
+          "Ternaire"
+        ]
+      },
+      "explication": "En binaire, chaque position vaut le double de la précédente : 1, 2, 4, 8, 16… Ainsi, 101 en binaire correspond à 4 + 0 + 1, soit 5. Les ordinateurs l'utilisent parce que leurs circuits ne connaissent que deux états, comme le passage ou l'absence de courant. Le mot bit, contraction de l'anglais binary digit, désigne justement un chiffre binaire.",
+      "source": "Wikipédia (fr) — « Système binaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-03-10",
+      "categorie": "mathematiques",
+      "niveau": 3,
+      "question": "Combien de mois de l'année comportent un 28e jour ?",
+      "reponse": "12",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 12
+      },
+      "explication": "Tous les mois comptent au moins 28 jours : février en a 28, ou 29 les années bissextiles, et les autres 30 ou 31. Beaucoup répondent « un seul » en pensant à février. Pour retrouver les mois de 31 jours, on peut compter sur les bosses des jointures de ses poings fermés : chaque bosse correspond à un mois long, chaque creux à un mois court.",
+      "source": "Wikipédia (fr) — « Mois »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-1",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Sous quel surnom connaît-on Léonard de Pise, qui a donné son nom à la suite 1, 1, 2, 3, 5, 8, 13… ?",
+      "reponse": "Fibonacci",
+      "variantes": [
+        "Leonardo Fibonacci"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pascal",
+          "Galilée",
+          "Cardan",
+          "Tartaglia",
+          "Pythagore"
+        ]
+      },
+      "explication": "Dans son Liber abaci, publié en 1202, Fibonacci pose un problème de couples de lapins qui se reproduisent chaque mois : leur nombre suit une suite où chaque terme est la somme des deux précédents. Le même ouvrage a contribué à répandre en Europe les chiffres que nous utilisons, qu'il avait appris dans sa jeunesse auprès de marchands, à Béjaïa, en Afrique du Nord, où travaillait son père.",
+      "source": "Wikipédia (fr) — « Suite de Fibonacci »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-2",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Combien vaut 2 puissance 10 ?",
+      "reponse": "1024",
+      "variantes": [
+        "1 024"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1024
+      },
+      "explication": "Cette valeur proche de 1 000 explique une ambiguïté informatique : un kilooctet a longtemps désigné 1 024 octets. Pour lever la confusion, la Commission électrotechnique internationale a créé en 1998 le kibioctet, noté Kio, qui vaut exactement 1 024 octets, le kilooctet revenant à 1 000. Plier dix fois une feuille de papier en deux donnerait ainsi une pile de 1 024 épaisseurs.",
+      "source": "Wikipédia (fr) — « Préfixe binaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-3",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Quelle année s'écrit MCMXCIX en chiffres romains ?",
+      "reponse": "1999",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1999
+      },
+      "explication": "M vaut 1 000 ; CM signifie 1 000 moins 100, soit 900 ; XC vaut 100 moins 10, soit 90 ; IX vaut 9. Ce principe soustractif, où un symbole plus petit placé avant un plus grand se retranche, s'est généralisé tardivement : les Romains écrivaient souvent IIII plutôt que IV, une graphie encore visible sur de nombreux cadrans d'horloge.",
+      "source": "Wikipédia (fr) — « Numération romaine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-4",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Dans un triangle rectangle, comment appelle-t-on le côté opposé à l'angle droit ?",
+      "reponse": "Hypoténuse",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cathète",
+          "Médiane",
+          "Hauteur",
+          "Bissectrice",
+          "Diagonale"
+        ]
+      },
+      "explication": "L'hypoténuse est toujours le plus long côté d'un triangle rectangle. Son nom vient du grec hupoteinousa, « qui se tend sous », car elle sous-tend l'angle droit. Les deux autres côtés sont parfois appelés cathètes. Le cercle circonscrit à un triangle rectangle a pour diamètre l'hypoténuse : le milieu de celle-ci est donc à égale distance des trois sommets.",
+      "source": "Wikipédia (fr) — « Hypoténuse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-5",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Quel savant grec de Milet a donné son nom au théorème sur les longueurs proportionnelles découpées par des droites parallèles ?",
+      "reponse": "Thalès",
+      "variantes": [
+        "Thalès de Milet"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pythagore",
+          "Euclide",
+          "Archimède",
+          "Anaximandre",
+          "Ptolémée"
+        ]
+      },
+      "explication": "Selon la tradition, Thalès aurait mesuré la hauteur d'une pyramide d'Égypte en comparant son ombre à celle d'un bâton, au moment où l'ombre de chaque objet égale sa hauteur. Le théorème qui porte son nom en France est désigné autrement ailleurs : en Allemagne, le « théorème de Thalès » concerne le triangle inscrit dans un demi-cercle, qui est toujours rectangle.",
+      "source": "Wikipédia (fr) — « Théorème de Thalès »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-6",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Quel nom donne-t-on au nombre (1 + √5) / 2, environ égal à 1,618 ?",
+      "reponse": "Nombre d'or",
+      "variantes": [
+        "Divine proportion",
+        "Section dorée",
+        "Proportion dorée",
+        "Phi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nombre d'Euler",
+          "Pi",
+          "Constante de Néper",
+          "Nombre d'argent"
+        ]
+      },
+      "explication": "Le nombre d'or est le rapport pour lequel le tout est à la grande partie ce que la grande partie est à la petite. Euclide le décrivait déjà comme le partage en « extrême et moyenne raison ». En 1509, le moine Luca Pacioli lui consacre De divina proportione, illustré par Léonard de Vinci. Sa présence systématique dans l'art et la nature relève pourtant souvent du mythe.",
+      "source": "Wikipédia (fr) — « Nombre d'or »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-7",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Quel savant français a donné son nom au triangle arithmétique où chaque nombre est la somme des deux nombres situés au-dessus ?",
+      "reponse": "Blaise Pascal",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pierre de Fermat",
+          "René Descartes",
+          "Fermat",
+          "Descartes",
+          "Fibonacci"
+        ]
+      },
+      "explication": "Pascal rédige en 1654 son Traité du triangle arithmétique, qui lui sert notamment pour ses calculs de probabilités sur les jeux de hasard. Le triangle était pourtant connu bien avant lui : le mathématicien chinois Yang Hui le présente au XIIIe siècle, et on l'appelle en Chine « triangle de Yang Hui ». En Italie, on parle plutôt de triangle de Tartaglia.",
+      "source": "Wikipédia (fr) — « Triangle de Pascal »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-8",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Comment appelle-t-on la droite perpendiculaire à un segment qui passe par son milieu ?",
+      "reponse": "Médiatrice",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Médiane",
+          "Bissectrice",
+          "Hauteur",
+          "Diagonale",
+          "Tangente"
+        ]
+      },
+      "explication": "Tout point de la médiatrice est situé à égale distance des deux extrémités du segment. Dans un triangle, les trois médiatrices se coupent en un même point, centre du cercle qui passe par les trois sommets, appelé cercle circonscrit. Il ne faut pas la confondre avec la médiane, qui relie un sommet au milieu du côté opposé.",
+      "source": "Wikipédia (fr) — « Médiatrice »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-9",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Pendant une course, vous dépassez le coureur classé juste derrière le leader. Quelle est désormais votre place ?",
+      "reponse": "Deuxième",
+      "variantes": [
+        "2e",
+        "Second",
+        "Seconde"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 2,
+        "pieges": [
+          "Premier",
+          "Première",
+          "Troisième"
+        ]
+      },
+      "explication": "Le réflexe est de répondre « premier », mais en doublant celui qui était deuxième, on prend simplement sa place, et le leader reste devant. Cette énigme exploite notre tendance à répondre vite, avant de raisonner. Une variante demande quelle place on occupe en doublant le dernier : la situation est impossible, puisque personne ne se trouve derrière lui.",
+      "source": "Raisonnement logique, vérifiable par le calcul",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-04-10",
+      "categorie": "mathematiques",
+      "niveau": 4,
+      "question": "Quel jour de l'année célèbre-t-on la journée de π, en raison de l'écriture américaine de cette date ?",
+      "reponse": "14 mars",
+      "variantes": [
+        "14/03",
+        "3/14"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "22 juillet",
+          "3 mars",
+          "14 avril",
+          "31 mars",
+          "13 mars"
+        ]
+      },
+      "explication": "Aux États-Unis, le 14 mars s'écrit 3/14, comme les premiers chiffres de π. La fête a été lancée en 1988 à l'Exploratorium de San Francisco par le physicien Larry Shaw, et l'UNESCO en a fait en 2019 la Journée internationale des mathématiques. On y mange volontiers des tartes, car pie, « tarte » en anglais, se prononce comme pi.",
+      "anecdote": "Albert Einstein est né un 14 mars, en 1879, et Stephen Hawking est mort un 14 mars, en 2018.",
+      "source": "Wikipédia (fr) — « Journée de pi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-1",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "Quel signe mathématique a été introduit en 1557 par le Gallois Robert Recorde, sous la forme de deux traits parallèles ?",
+      "reponse": "Signe égal",
+      "variantes": [
+        "Égal",
+        "Égalité",
+        "Signe d'égalité",
+        "Signe égale"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Signe plus",
+          "Signe moins",
+          "Signe multiplié",
+          "Parallèle"
+        ]
+      },
+      "explication": "Dans The Whetstone of Witte, Recorde explique qu'aucune chose ne peut être plus égale que deux droites parallèles de même longueur. Ses traits étaient d'ailleurs bien plus longs que les nôtres. Le signe ne s'est imposé que lentement : au XVIIe siècle, Descartes notait encore l'égalité par un autre symbole, inspiré du latin aequalis.",
+      "source": "Wikipédia (fr) — « Robert Recorde »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-2",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "Combien de faces possède un dodécaèdre ?",
+      "reponse": "12",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 12
+      },
+      "explication": "Le dodécaèdre régulier est formé de 12 pentagones identiques, avec 20 sommets et 30 arêtes ; son nom vient du grec dôdeka, « douze ». Des dodécaèdres romains en bronze, creux et percés de trous de tailles différentes, ont été retrouvés par dizaines dans le nord-ouest de l'Europe. Leur usage reste une énigme pour les archéologues, qui ont tour à tour évoqué un instrument de mesure, un jouet ou un objet rituel.",
+      "source": "Wikipédia (fr) — « Dodécaèdre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-3",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "Si 3 chats attrapent 3 souris en 3 minutes, combien de minutes faut-il à 100 chats pour attraper 100 souris ?",
+      "reponse": "3",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 3
+      },
+      "explication": "Chaque chat met 3 minutes pour attraper une souris. Avec 100 chats qui chassent en même temps, chacun attrape la sienne dans le même délai. L'énigme piège ceux qui appliquent une proportionnalité automatique et se laissent tenter par 100. Elle appartient à la grande famille des problèmes de « travail en parallèle », comme ceux des robinets qui remplissent une baignoire.",
+      "source": "Raisonnement logique, vérifiable par le calcul",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-4",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "Quelle lettre grecque majuscule, Σ, sert à noter une somme de plusieurs termes ?",
+      "reponse": "Sigma",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pi",
+          "Delta",
+          "Epsilon",
+          "Oméga",
+          "Lambda"
+        ]
+      },
+      "explication": "Σ correspond à notre S, initiale de « somme ». Sous et au-dessus du signe, on indique les bornes de l'indice, ce qui permet d'écrire de longues additions en une seule ligne ; la notation s'est répandue au XVIIIe siècle. La majuscule Π désigne de même un produit, et le delta majuscule Δ une variation. En statistique, la minuscule σ note l'écart type.",
+      "source": "Wikipédia (fr) — « Sigma »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-5",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "Quelle branche des mathématiques tire son nom du mot arabe al-jabr, signifiant « réduction » ou « restauration » ?",
+      "reponse": "Algèbre",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Algorithme",
+          "Arithmétique",
+          "Géométrie",
+          "Alchimie",
+          "Analyse"
+        ]
+      },
+      "explication": "Le mot vient du titre d'un traité rédigé à Bagdad vers 820, qui expose des méthodes pour résoudre les équations du premier et du second degré. Al-jabr y désigne l'opération qui consiste à faire passer un terme soustrait de l'autre côté de l'égalité. En espagnol ancien, un algebrista était aussi un rebouteux, qui « remettait » les os en place.",
+      "source": "Wikipédia (fr) — « Algèbre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-6",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "Quel adjectif désigne un nombre réel qui ne peut pas s'écrire comme le quotient de deux entiers, tel √2 ?",
+      "reponse": "Irrationnel",
+      "variantes": [
+        "Nombre irrationnel"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rationnel",
+          "Imaginaire",
+          "Transcendant",
+          "Complexe",
+          "Décimal",
+          "Entier"
+        ]
+      },
+      "explication": "La découverte que la diagonale d'un carré de côté 1, égale à √2, ne peut s'exprimer par une fraction est attribuée aux pythagoriciens, vers le Ve siècle avant notre ère. Elle aurait ébranlé leur doctrine selon laquelle tout s'explique par les nombres entiers. Une légende raconte qu'Hippase de Métaponte périt noyé pour l'avoir divulguée. Les nombres π et e sont eux aussi irrationnels.",
+      "source": "Wikipédia (fr) — « Nombre irrationnel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-7",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "Quelle distinction, souvent présentée comme le « Nobel des mathématiques », est remise tous les quatre ans à des chercheurs de moins de 40 ans ?",
+      "reponse": "Médaille Fields",
+      "variantes": [
+        "Fields",
+        "Prix Fields"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Prix Abel",
+          "Prix Nobel",
+          "Prix Wolf",
+          "Prix Turing",
+          "Prix Crafoord"
+        ]
+      },
+      "explication": "Créée à l'initiative du Canadien John Charles Fields, elle a été décernée pour la première fois en 1936, à Oslo. Elle récompense deux à quatre lauréats lors du Congrès international des mathématiciens. La limite d'âge vise à distinguer des chercheurs encore jeunes. Alfred Nobel n'avait prévu aucun prix pour les mathématiques, ce qui a nourri bien des légendes, sans fondement, sur ses raisons.",
+      "source": "Wikipédia (fr) — « Médaille Fields »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-8",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "Dans quel pays sont nés les chiffres que nous appelons « arabes », zéro compris ?",
+      "reponse": "Inde",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Arabie",
+          "Égypte",
+          "Chine",
+          "Irak",
+          "Perse",
+          "Grèce"
+        ]
+      },
+      "explication": "La numération de position à dix chiffres, zéro compris, s'est formée en Inde au cours du premier millénaire. Les savants du monde arabe l'ont adoptée, notamment à Bagdad, puis transmise à l'Europe médiévale, d'où l'appellation de chiffres arabes. Le mot chiffre vient d'ailleurs de l'arabe sifr, « vide », qui désignait le zéro, tout comme le mot zéro lui-même, passé par l'italien.",
+      "source": "Wikipédia (fr) — « Chiffres arabes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-9",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "En lançant deux dés à six faces, quel total a le plus de chances de sortir ?",
+      "reponse": "7",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 7
+      },
+      "explication": "Sur les 36 combinaisons possibles, six donnent 7 : 1 + 6, 2 + 5, 3 + 4 et leurs inverses. Les totaux 2 et 12, eux, n'apparaissent qu'une fois sur 36. C'est pourquoi, dans le jeu Les Colons de Catane, aucun terrain ne porte le 7, qui déclenche à la place le voleur. Galilée s'est intéressé à des problèmes de dés voisins au début du XVIIe siècle.",
+      "source": "Wikipédia (fr) — « Dé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-05-10",
+      "categorie": "mathematiques",
+      "niveau": 5,
+      "question": "Quel mathématicien français, lauréat de la médaille Fields en 2010, est reconnaissable à sa lavallière et à sa broche en forme d'araignée ?",
+      "reponse": "Cédric Villani",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Alain Connes",
+          "Laurent Lafforgue",
+          "Ngô Bảo Châu",
+          "Wendelin Werner",
+          "Jean-Pierre Serre"
+        ]
+      },
+      "explication": "Cédric Villani a été récompensé pour ses travaux sur l'équation de Boltzmann, qui décrit le comportement des gaz, et sur l'amortissement Landau dans les plasmas. Il a dirigé l'Institut Henri-Poincaré, à Paris, puis a été élu député de l'Essonne en 2017. Il a raconté la genèse d'une démonstration dans un livre grand public, « Théorème vivant », paru en 2012.",
+      "source": "Wikipédia (fr) — « Cédric Villani »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-1",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Quel savant persan du IXe siècle, actif à Bagdad, a donné par son nom le mot « algorithme » ?",
+      "reponse": "Al-Khwârizmî",
+      "variantes": [
+        "Al-Khwarizmi",
+        "Al Khwarizmi",
+        "Khwarizmi",
+        "Al-Kharezmi",
+        "Muhammad ibn Musa al-Khwarizmi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Avicenne",
+          "Omar Khayyam",
+          "Al-Kindi",
+          "Averroès",
+          "Al-Biruni"
+        ]
+      },
+      "explication": "Muhammad ibn Musa al-Khwârizmî travaillait à la Maison de la sagesse, foyer savant de Bagdad sous les califes abbassides. Traduit en latin au XIIe siècle, son traité sur le calcul indien commençait par « Dixit Algorismi », « Algorismi a dit » : son nom latinisé a donné algorisme, puis algorithme. Il est aussi l'auteur du traité d'où vient le mot algèbre.",
+      "source": "Wikipédia (fr) — « Al-Khwârizmî »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-2",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Combien existe-t-il de polyèdres réguliers convexes, appelés solides de Platon ?",
+      "reponse": "5",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 5
+      },
+      "explication": "Leurs faces sont des polygones réguliers identiques, triangles, carrés ou pentagones, et chaque sommet réunit le même nombre de faces. Euclide démontre à la fin des Éléments qu'il ne peut en exister d'autres. Dans le Timée, Platon en associait quatre aux éléments, le feu, l'air, l'eau et la terre, et le dernier à l'univers tout entier.",
+      "source": "Wikipédia (fr) — « Solide de Platon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-3",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Combien vaut la somme de tous les nombres entiers de 1 à 100 ?",
+      "reponse": "5050",
+      "variantes": [
+        "5 050"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 5050
+      },
+      "explication": "Une anecdote célèbre veut que le jeune Carl Friedrich Gauss ait trouvé ce résultat en quelques instants à l'école : en associant 1 et 100, 2 et 99, 3 et 98, et ainsi de suite, on obtient 50 paires valant chacune 101. La formule générale, n × (n + 1) / 2, donne la somme des n premiers entiers ; ces sommes sont appelées nombres triangulaires.",
+      "source": "Wikipédia (fr) — « Nombre triangulaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-4",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Quelle mathématicienne et philosophe d'Alexandrie a été assassinée par une foule de chrétiens au début du Ve siècle ?",
+      "reponse": "Hypatie",
+      "variantes": [
+        "Hypatia",
+        "Hypatie d'Alexandrie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sappho",
+          "Aspasie",
+          "Théano",
+          "Cléopâtre",
+          "Diotime"
+        ]
+      },
+      "explication": "Fille du mathématicien Théon d'Alexandrie, Hypatie enseignait les mathématiques, l'astronomie et la philosophie néoplatonicienne. On lui attribue des commentaires des œuvres de Diophante et d'Apollonius sur les coniques. Sa mort violente, en 415 selon la plupart des sources, en a fait une figure symbolique ; le film Agora, d'Alejandro Amenábar, lui a été consacré en 2009.",
+      "source": "Wikipédia (fr) — « Hypatie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-5",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Quel mathématicien suisse du XVIIIe siècle a choisi la lettre e pour noter la base des logarithmes naturels, environ 2,718 ?",
+      "reponse": "Leonhard Euler",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jacques Bernoulli",
+          "Daniel Bernoulli",
+          "Bernoulli",
+          "John Napier",
+          "Carl Friedrich Gauss"
+        ]
+      },
+      "explication": "Euler est l'un des auteurs les plus prolifiques de l'histoire des mathématiques : ses œuvres complètes dépassent 70 volumes. Le nombre e apparaît notamment dans le calcul des intérêts composés, étudié avant lui par Jacques Bernoulli. Euler a aussi réuni e, π, i, 1 et 0 dans l'égalité e^(iπ) + 1 = 0, souvent qualifiée de plus belle formule des mathématiques.",
+      "source": "Wikipédia (fr) — « E (nombre) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-6",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Combien de couleurs suffisent toujours pour colorier une carte plane sans que deux régions voisines aient la même couleur ?",
+      "reponse": "4",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 4
+      },
+      "explication": "Le théorème des quatre couleurs, conjecturé en 1852 par Francis Guthrie, a été démontré en 1976 par Kenneth Appel et Wolfgang Haken. Leur preuve reposait sur l'examen par ordinateur de près de 2 000 configurations, une première qui a longtemps divisé les mathématiciens. Une démonstration entièrement vérifiée par un logiciel de preuve a été achevée en 2005.",
+      "source": "Wikipédia (fr) — « Théorème des quatre couleurs »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-7",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Dans quelle base comptaient les Babyloniens, système dont nous avons hérité pour diviser les heures en minutes et en secondes ?",
+      "reponse": "60",
+      "variantes": [
+        "Base 60",
+        "Sexagésimale",
+        "Base sexagésimale"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 60
+      },
+      "explication": "La numération sexagésimale, née en Mésopotamie il y a plus de 4 000 ans, tire parti des nombreux diviseurs de 60 : 2, 3, 4, 5, 6, 10, 12, 15, 20 et 30. Elle survit dans la mesure du temps et dans celle des angles, avec les degrés, minutes et secondes d'arc. Les scribes n'utilisaient que deux signes cunéiformes, un clou pour l'unité et un chevron pour la dizaine.",
+      "source": "Wikipédia (fr) — « Système sexagésimal »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-8",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Comment appelle-t-on la surface obtenue en recollant une bande de papier après lui avoir fait faire un demi-tour, et qui n'a qu'une seule face ?",
+      "reponse": "Ruban de Möbius",
+      "variantes": [
+        "Bande de Möbius",
+        "Möbius",
+        "Ruban de Moebius",
+        "Bande de Moebius"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bouteille de Klein",
+          "Tore",
+          "Anneau",
+          "Hélice"
+        ]
+      },
+      "explication": "Décrit en 1858 par l'Allemand August Ferdinand Möbius, et indépendamment par Johann Benedict Listing, ce ruban n'a qu'un seul bord : une fourmi qui le parcourt revient à son point de départ après avoir longé les deux « côtés ». Coupé en son milieu dans le sens de la longueur, il ne se sépare pas en deux, mais forme un seul ruban plus long. Le logo du recyclage s'en inspire.",
+      "source": "Wikipédia (fr) — « Ruban de Möbius »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-9",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Quel mathématicien franco-américain a inventé en 1975 le mot « fractale » ?",
+      "reponse": "Benoît Mandelbrot",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Gaston Julia",
+          "Julia",
+          "Helge von Koch",
+          "Georg Cantor",
+          "René Thom"
+        ]
+      },
+      "explication": "Benoît Mandelbrot a forgé le mot à partir du latin fractus, « brisé ». Une fractale présente des motifs semblables à toutes les échelles, comme le chou romanesco, les fougères ou les côtes rocheuses. Dans un article de 1967, il se demandait quelle était la longueur de la côte de la Grande-Bretagne : elle augmente à mesure que l'on mesure plus finement. L'ensemble qui porte son nom est devenu une icône de l'informatique graphique.",
+      "source": "Wikipédia (fr) — « Benoît Mandelbrot »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-06-10",
+      "categorie": "mathematiques",
+      "niveau": 6,
+      "question": "Une batte et une balle coûtent 1,10 € en tout, et la batte coûte 1 € de plus que la balle. Combien coûte la balle, en centimes ?",
+      "reponse": "5",
+      "variantes": [
+        "5 centimes"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 5
+      },
+      "explication": "La réponse intuitive, 10 centimes, est fausse : la batte coûterait alors 1,10 €, et le total 1,20 €. Avec une balle à 5 centimes, la batte vaut 1,05 € et le compte est bon. Cette question ouvre le test de réflexion cognitive publié en 2005 par le chercheur Shane Frederick : plus de la moitié des étudiants de grandes universités américaines s'y trompaient.",
+      "source": "Shane Frederick, « Cognitive Reflection and Decision Making », Journal of Economic Perspectives, 2005",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-1",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Quel polyèdre régulier possède 20 faces en forme de triangles équilatéraux ?",
+      "reponse": "Icosaèdre",
+      "variantes": [
+        "Icosaèdre régulier"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dodécaèdre",
+          "Octaèdre",
+          "Tétraèdre",
+          "Icositétraèdre",
+          "Dodécagone"
+        ]
+      },
+      "explication": "Son nom vient du grec eikosi, « vingt », et hedra, « siège » ou « face ». Il compte 12 sommets, où se rejoignent cinq triangles, et 30 arêtes. Le dé à 20 faces des jeux de rôle en est un exemple familier, et la capside de nombreux virus présente une symétrie icosaédrique. Le ballon de football classique dérive d'un icosaèdre dont on a tronqué les sommets.",
+      "source": "Wikipédia (fr) — « Icosaèdre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-2",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Comment appelle-t-on un entier égal à la somme de ses diviseurs autres que lui-même, comme 6 = 1 + 2 + 3 ou 28 ?",
+      "reponse": "Nombre parfait",
+      "variantes": [
+        "Parfait"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Nombre premier",
+          "Nombre amical",
+          "Nombre abondant",
+          "Nombre triangulaire",
+          "Nombre d'or"
+        ]
+      },
+      "explication": "Les nombres parfaits suivants sont 496 et 8 128, puis ils deviennent très rares. Euclide a montré comment en construire à partir de certains nombres premiers, et Euler a prouvé, deux mille ans plus tard, que tous les nombres parfaits pairs sont de cette forme. On ignore encore s'il existe un seul nombre parfait impair : c'est l'une des plus vieilles questions ouvertes des mathématiques.",
+      "source": "Wikipédia (fr) — « Nombre parfait »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-3",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Combien de « problèmes du millénaire » l'institut Clay a-t-il dotés, en 2000, d'un million de dollars chacun ?",
+      "reponse": "7",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 7
+      },
+      "explication": "Annoncés à Paris en mai 2000, ces problèmes touchent à la théorie des nombres, à la topologie, à la physique mathématique et à l'informatique, avec la célèbre question « P = NP ». En 2024, un seul avait été résolu : la conjecture de Poincaré, démontrée par le Russe Grigori Perelman, qui a refusé la récompense en 2010.",
+      "source": "Wikipédia (fr) — « Problèmes du prix du millénaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-4",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Quelle conjecture affirme que tout nombre pair supérieur à 2 est la somme de deux nombres premiers ?",
+      "reponse": "Conjecture de Goldbach",
+      "variantes": [
+        "Goldbach"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Conjecture de Syracuse",
+          "Syracuse",
+          "Hypothèse de Riemann",
+          "Conjecture de Fermat",
+          "Conjecture d'Euler"
+        ]
+      },
+      "explication": "Christian Goldbach l'a formulée en 1742 dans une lettre à Leonhard Euler. Par exemple, 28 = 5 + 23 = 11 + 17. Vérifiée par ordinateur jusqu'à 4 milliards de milliards, elle n'avait toujours pas été démontrée en 2024. Sa version dite faible, qui porte sur les nombres impairs et trois nombres premiers, a été démontrée en 2013 par le Péruvien Harald Helfgott.",
+      "source": "Wikipédia (fr) — « Conjecture de Goldbach »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-5",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Dans quel pays est décerné chaque année le prix Abel, l'une des plus hautes distinctions en mathématiques ?",
+      "reponse": "Norvège",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Suède",
+          "Danemark",
+          "Finlande",
+          "Islande",
+          "Suisse"
+        ]
+      },
+      "explication": "Le prix porte le nom de Niels Henrik Abel, mathématicien norvégien mort en 1829 à 26 ans. Créé pour le bicentenaire de sa naissance, il est remis depuis 2003 par l'Académie norvégienne des sciences et des lettres. Contrairement à la médaille Fields, il n'impose aucune limite d'âge. Le Français Jean-Pierre Serre en a été le premier lauréat.",
+      "source": "Wikipédia (fr) — « Prix Abel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-6",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Quel mathématicien français, mort en 1832 à 20 ans des suites d'un duel, a posé les bases de la théorie des groupes ?",
+      "reponse": "Évariste Galois",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Niels Henrik Abel",
+          "Abel",
+          "Augustin Cauchy",
+          "Cauchy",
+          "Joseph Liouville"
+        ]
+      },
+      "explication": "Républicain fougueux, Évariste Galois fut emprisonné à Sainte-Pélagie sous Louis-Philippe. La veille de son duel, il écrivit une longue lettre à son ami Auguste Chevalier pour résumer ses découvertes sur la résolution des équations par radicaux. Ses travaux, publiés par Joseph Liouville en 1846, n'ont été pleinement compris que bien après sa mort.",
+      "source": "Wikipédia (fr) — « Évariste Galois »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-7",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Dix personnes se serrent toutes la main, deux à deux, une seule fois. Combien de poignées de main sont échangées ?",
+      "reponse": "45",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 45
+      },
+      "explication": "Chacune des dix personnes serre 9 mains, ce qui donne 90, mais chaque poignée de main est alors comptée deux fois : il faut diviser par 2. La formule n × (n − 1) / 2 donne le nombre de paires que l'on peut former dans un groupe de n éléments. C'est aussi le nombre de matchs d'un championnat où chaque équipe rencontre une fois toutes les autres.",
+      "source": "Wikipédia (fr) — « Coefficient binomial »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-8",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Un escargot grimpe un mur de 10 mètres : il monte de 3 mètres le jour et glisse de 2 mètres la nuit. En combien de jours atteint-il le sommet ?",
+      "reponse": "8",
+      "variantes": [
+        "8 jours"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 8
+      },
+      "explication": "Le piège consiste à compter un mètre gagné par jour et à répondre 10. Or, au matin du huitième jour, l'escargot se trouve à 7 mètres de hauteur : en grimpant de 3 mètres, il atteint le sommet avant d'avoir à glisser de nouveau. On retrouve cette énigme sous d'autres formes, par exemple avec une grenouille au fond d'un puits.",
+      "source": "Raisonnement logique, vérifiable par le calcul",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-9",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Quel savant allemand a disputé à Isaac Newton la paternité du calcul infinitésimal ?",
+      "reponse": "Gottfried Wilhelm Leibniz",
+      "variantes": [
+        "Gottfried Leibniz"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Leonhard Euler",
+          "Euler",
+          "Johann Bernoulli",
+          "Bernoulli",
+          "Christian Huygens"
+        ]
+      },
+      "explication": "Newton et Leibniz ont mis au point le calcul différentiel et intégral indépendamment, dans les années 1660 à 1680. La querelle de priorité, envenimée par un rapport de la Royal Society, que présidait Newton, a longtemps opposé mathématiciens anglais et continentaux. Les notations de Leibniz, comme dx et le signe intégral ∫, un S allongé pour « somme », se sont finalement imposées.",
+      "source": "Wikipédia (fr) — « Gottfried Wilhelm Leibniz »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-07-10",
+      "categorie": "mathematiques",
+      "niveau": 7,
+      "question": "Quel mathématicien britannique a donné son nom à l'algèbre logique fondée sur les seules valeurs vrai et faux ?",
+      "reponse": "George Boole",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Augustus De Morgan",
+          "De Morgan",
+          "Alan Turing",
+          "Charles Babbage",
+          "John Venn"
+        ]
+      },
+      "explication": "Dans Les Lois de la pensée, publié en 1854, George Boole traduit les raisonnements logiques en calculs, avec des opérations comme ET, OU et NON. En 1937, l'Américain Claude Shannon a montré que cette algèbre décrivait parfaitement les circuits électriques à interrupteurs, ouvrant la voie à l'électronique numérique. Les variables « booléennes » des langages informatiques lui rendent hommage.",
+      "source": "Wikipédia (fr) — « George Boole »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-1",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Quel mathématicien allemand a formulé en 1859 une hypothèse sur les zéros de la fonction zêta, devenue l'un des problèmes du millénaire ?",
+      "reponse": "Bernhard Riemann",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Carl Friedrich Gauss",
+          "Gauss",
+          "David Hilbert",
+          "Hilbert",
+          "Leonhard Euler"
+        ]
+      },
+      "explication": "Dans un court article de 1859, Bernhard Riemann relie la répartition des nombres premiers aux zéros d'une fonction déjà étudiée par Euler. Son hypothèse affirme que tous les zéros dits non triviaux ont une partie réelle égale à 1/2. Des milliards de zéros ont été vérifiés par ordinateur, mais en 2024 aucune démonstration générale n'avait été trouvée.",
+      "anecdote": "Riemann a aussi fondé la géométrie des espaces courbes qu'Einstein utilisera pour la relativité générale.",
+      "source": "Wikipédia (fr) — « Hypothèse de Riemann »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-2",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Quel mathématicien allemand a présenté une célèbre liste de 23 problèmes au congrès international des mathématiciens de Paris, en 1900 ?",
+      "reponse": "David Hilbert",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Henri Poincaré",
+          "Poincaré",
+          "Felix Klein",
+          "Klein",
+          "Georg Cantor"
+        ]
+      },
+      "explication": "Lors de sa conférence du 8 août 1900, David Hilbert n'expose qu'une dizaine de problèmes, mais la version publiée en compte 23. Cette liste a orienté une grande partie des recherches du XXe siècle ; certains problèmes ont été résolus, d'autres restent ouverts, comme l'hypothèse de Riemann, qui en est le huitième. Hilbert voulait fonder les mathématiques sur des axiomes sûrs.",
+      "anecdote": "Sa devise, « Nous devons savoir, nous saurons », est gravée sur sa tombe à Göttingen.",
+      "source": "Wikipédia (fr) — « Problèmes de Hilbert »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-3",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Quelle mathématicienne iranienne est devenue en 2014 la première femme lauréate de la médaille Fields ?",
+      "reponse": "Maryam Mirzakhani",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Karen Uhlenbeck",
+          "Maryna Viazovska",
+          "Emmy Noether",
+          "Sophie Germain",
+          "Ingrid Daubechies"
+        ]
+      },
+      "explication": "Née à Téhéran en 1977, Maryam Mirzakhani s'est d'abord illustrée aux Olympiades internationales de mathématiques, avec deux médailles d'or. Professeure à Stanford, elle a été récompensée pour ses travaux sur la géométrie des surfaces de Riemann. Elle est morte d'un cancer en 2017, à 40 ans. La deuxième femme médaillée, l'Ukrainienne Maryna Viazovska, a été distinguée en 2022.",
+      "source": "Wikipédia (fr) — « Maryam Mirzakhani »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-4",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Quelle mathématicienne française a correspondu avec Carl Friedrich Gauss sous le pseudonyme masculin de « Monsieur Le Blanc » ?",
+      "reponse": "Sophie Germain",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Émilie du Châtelet",
+          "Ada Lovelace",
+          "Hypatie",
+          "Marie Curie",
+          "Sofia Kovalevskaïa"
+        ]
+      },
+      "explication": "Les femmes étant exclues de l'École polytechnique, Sophie Germain s'en procurait les cours et envoyait ses travaux sous le nom d'un ancien élève, Antoine-Auguste Le Blanc. Elle a obtenu en 1816 le grand prix de l'Académie des sciences pour un mémoire sur la vibration des surfaces élastiques. Certains nombres premiers portent aujourd'hui son nom.",
+      "anecdote": "Gauss découvrit sa véritable identité en 1807, lorsqu'elle intercéda en sa faveur auprès d'un général français pendant l'occupation de Brunswick.",
+      "source": "Wikipédia (fr) — « Sophie Germain »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-5",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Quel logicien autrichien a publié en 1931 ses théorèmes d'incomplétude ?",
+      "reponse": "Kurt Gödel",
+      "variantes": [
+        "Kurt Godel",
+        "Kurt Goedel"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Ludwig Wittgenstein",
+          "Bertrand Russell",
+          "Alan Turing",
+          "David Hilbert",
+          "Hilbert"
+        ]
+      },
+      "explication": "Le jeune Kurt Gödel démontre que tout système axiomatique cohérent, assez riche pour contenir l'arithmétique, comporte des énoncés vrais qu'il ne peut ni prouver ni réfuter, et qu'il ne peut établir sa propre cohérence. Ce résultat ruinait l'espoir de Hilbert de fonder solidement toutes les mathématiques. Installé à Princeton, Gödel fut un proche ami d'Albert Einstein.",
+      "source": "Wikipédia (fr) — « Théorèmes d'incomplétude de Gödel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-6",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Quel mathématicien allemand, fondateur de la théorie des ensembles, a montré qu'il existe des infinis de tailles différentes ?",
+      "reponse": "Georg Cantor",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Richard Dedekind",
+          "Dedekind",
+          "David Hilbert",
+          "Kurt Gödel",
+          "Gottlob Frege"
+        ]
+      },
+      "explication": "Georg Cantor prouve à partir de 1874 qu'on ne peut pas numéroter les nombres réels avec les entiers : il y a « plus » de réels que d'entiers, alors qu'il y a autant d'entiers pairs que d'entiers. Son argument de la diagonale est devenu un classique. Ses idées ont suscité une vive hostilité, notamment de Leopold Kronecker, mais Hilbert déclara que nul ne chasserait les mathématiciens du « paradis créé par Cantor ».",
+      "source": "Wikipédia (fr) — « Georg Cantor »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-7",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Sous quel pseudonyme collectif un groupe de mathématiciens surtout français a-t-il publié, à partir de 1939, des « Éléments de mathématique » ?",
+      "reponse": "Nicolas Bourbaki",
+      "variantes": [
+        "Bourbaki"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Oulipo",
+          "André Weil",
+          "Henri Cartan",
+          "Jean Dieudonné"
+        ]
+      },
+      "explication": "Fondé en 1934-1935 par de jeunes normaliens comme André Weil, Henri Cartan et Jean Dieudonné, le groupe voulait réécrire les mathématiques de manière rigoureuse et unifiée. Le nom aurait été emprunté au général Charles Bourbaki, héros malheureux de la guerre de 1870. Ses membres, renouvelés au fil du temps, quittaient traditionnellement le groupe à 50 ans.",
+      "source": "Wikipédia (fr) — « Nicolas Bourbaki »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-8",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Combien de personnes faut-il réunir au minimum pour avoir plus d'une chance sur deux que deux d'entre elles partagent le même anniversaire ?",
+      "reponse": "23",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 23
+      },
+      "explication": "Ce résultat surprenant, appelé paradoxe des anniversaires, s'explique par le grand nombre de paires possibles : 23 personnes forment 253 paires. Avec 57 personnes, la probabilité dépasse 99 %. Le calcul suppose des naissances réparties uniformément sur 365 jours. Le même principe sert à évaluer la résistance des fonctions de hachage utilisées en cryptographie.",
+      "source": "Wikipédia (fr) — « Paradoxe des anniversaires »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-9",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Combien existe-t-il de nombres premiers inférieurs à 100 ?",
+      "reponse": "25",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 25
+      },
+      "explication": "Ils vont de 2 à 97. Le crible d'Ératosthène permet de tous les trouver en barrant successivement, dans la liste des entiers, les multiples de 2, de 3, de 5 et de 7. Les nombres premiers se raréfient ensuite : on en compte 168 en dessous de 1 000. Gauss avait remarqué, adolescent, que leur densité autour d'un nombre n est d'environ 1 divisé par le logarithme de n.",
+      "source": "Wikipédia (fr) — « Liste de nombres premiers »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-08-10",
+      "categorie": "mathematiques",
+      "niveau": 8,
+      "question": "Combien de fois écrit-on le chiffre 9 en notant tous les nombres entiers de 1 à 100 ?",
+      "reponse": "20",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 20
+      },
+      "explication": "Le 9 apparaît dix fois comme chiffre des unités, dans 9, 19, 29 et ainsi de suite jusqu'à 99, et dix fois comme chiffre des dizaines, de 90 à 99. Le nombre 99 compte donc pour deux. Beaucoup répondent 10 ou 19, en oubliant l'une des deux positions. Ce dénombrement par position est au cœur de la numération décimale, où la valeur d'un chiffre dépend de sa place.",
+      "source": "Raisonnement logique, vérifiable par le calcul",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-1",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Quel est le plus petit entier qui s'écrit de deux façons différentes comme somme de deux cubes d'entiers positifs ?",
+      "reponse": "1729",
+      "variantes": [
+        "1 729"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1729
+      },
+      "explication": "1729 = 1³ + 12³ = 9³ + 10³. Le mathématicien britannique G. H. Hardy raconte avoir rendu visite à Srinivasa Ramanujan, malade, dans un taxi numéroté 1729, nombre qu'il jugeait banal. Ramanujan lui aurait aussitôt répondu qu'il était au contraire très intéressant, pour cette raison précise. On parle depuis du nombre de Hardy-Ramanujan.",
+      "source": "Wikipédia (fr) — « 1729 (nombre) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-2",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Quel mathématicien, médaillé Fields en 1966, a quitté le monde académique et vécu reclus en Ariège jusqu'à sa mort en 2014 ?",
+      "reponse": "Alexandre Grothendieck",
+      "variantes": [
+        "Alexander Grothendieck"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean-Pierre Serre",
+          "Serre",
+          "René Thom",
+          "Laurent Schwartz",
+          "Jean-Louis Verdier"
+        ]
+      },
+      "explication": "Né à Berlin en 1928, longtemps apatride, Alexandre Grothendieck a profondément renouvelé la géométrie algébrique à l'Institut des hautes études scientifiques, à Bures-sur-Yvette. Il l'a quitté en 1970, notamment après avoir appris qu'une partie de son financement venait du ministère de la Défense. Il a refusé le prix Crafoord en 1988, avant de se retirer dans les Pyrénées.",
+      "source": "Wikipédia (fr) — « Alexandre Grothendieck »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-3",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Quel mathématicien indien a énoncé en 628 les premières règles de calcul connues avec le zéro ?",
+      "reponse": "Brahmagupta",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Aryabhata",
+          "Bhaskara",
+          "Ramanujan",
+          "Al-Khwarizmi",
+          "Madhava"
+        ]
+      },
+      "explication": "Dans le Brahmasphutasiddhanta, Brahmagupta traite le zéro comme un nombre à part entière : un nombre moins lui-même donne zéro, et zéro multiplié par n'importe quel nombre donne zéro. Il manipule aussi les nombres négatifs, qu'il présente comme des dettes face aux fortunes positives. Seule la division par zéro lui résiste : il affirmait que zéro divisé par zéro valait zéro.",
+      "source": "Wikipédia (fr) — « Brahmagupta »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-4",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Combien de ponts comptait le problème de Königsberg, dont Euler a montré en 1736 qu'on ne pouvait les traverser chacun une seule fois en une promenade ?",
+      "reponse": "7",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 7
+      },
+      "explication": "Euler a compris que seule comptait la façon dont les quatre zones de la ville étaient reliées, et non les distances. Une telle promenade exige qu'au plus deux zones soient reliées par un nombre impair de ponts ; or les quatre l'étaient. Ce raisonnement est considéré comme l'acte de naissance de la théorie des graphes. La ville s'appelle Kaliningrad depuis 1946.",
+      "source": "Wikipédia (fr) — « Problème des sept ponts de Königsberg »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-5",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Quel papyrus égyptien, copié par le scribe Ahmès vers 1650 avant notre ère, est l'un des plus anciens recueils de problèmes mathématiques ?",
+      "reponse": "Papyrus Rhind",
+      "variantes": [
+        "Rhind",
+        "Papyrus d'Ahmès",
+        "Papyrus Ahmès"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Papyrus de Moscou",
+          "Papyrus Ebers",
+          "Papyrus de Turin",
+          "Pierre de Rosette"
+        ]
+      },
+      "explication": "Il doit son nom à l'Écossais Alexander Henry Rhind, qui l'acheta à Louxor en 1858 ; il est conservé au British Museum. Ses 84 problèmes portent sur les fractions, le partage de pains, les surfaces des champs et les volumes des greniers. On y trouve une méthode de calcul de l'aire du disque qui revient à prendre pour π une valeur d'environ 3,16.",
+      "source": "Wikipédia (fr) — « Papyrus Rhind »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-6",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Quelle mathématicienne allemande a publié en 1918 un théorème reliant les symétries d'un système physique à ses lois de conservation ?",
+      "reponse": "Emmy Noether",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Sophie Germain",
+          "Sofia Kovalevskaïa",
+          "Lise Meitner",
+          "Marie Curie",
+          "Maryam Mirzakhani"
+        ]
+      },
+      "explication": "Le théorème de Noether établit par exemple que l'invariance des lois physiques dans le temps entraîne la conservation de l'énergie. Emmy Noether a aussi renouvelé l'algèbre abstraite. À Göttingen, elle a longtemps enseigné sans salaire ni titre officiel, parce qu'elle était une femme ; chassée par les nazis en 1933 parce que juive, elle s'est exilée aux États-Unis, où elle est morte en 1935.",
+      "source": "Wikipédia (fr) — « Emmy Noether »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-7",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Quel nom de ville porte la conjecture selon laquelle, en divisant un pair par 2 ou en triplant un impair puis en ajoutant 1, on atteint toujours 1 ?",
+      "reponse": "Syracuse",
+      "variantes": [
+        "Conjecture de Syracuse"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Königsberg",
+          "Collatz",
+          "Göttingen",
+          "Alexandrie",
+          "Kakutani"
+        ]
+      },
+      "explication": "Énoncée par l'Allemand Lothar Collatz dans les années 1930, la conjecture tient son nom français de l'université de Syracuse, dans l'État de New York, où elle a circulé au milieu du XXe siècle. Partant de 7, on passe par 22, 11, 34, 17, 52 et 26 avant de redescendre jusqu'à 1. Vérifiée par ordinateur sur d'immenses plages de nombres, elle résiste à toute démonstration.",
+      "source": "Wikipédia (fr) — « Conjecture de Syracuse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-8",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Quel mathématicien français a remporté en 1889 le prix du roi Oscar II de Suède pour un mémoire sur le problème des trois corps ?",
+      "reponse": "Henri Poincaré",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Raymond Poincaré",
+          "Joseph-Louis Lagrange",
+          "Lagrange",
+          "Pierre-Simon de Laplace",
+          "Laplace"
+        ]
+      },
+      "explication": "En étudiant le mouvement de trois astres soumis à leur attraction mutuelle, Henri Poincaré découvre qu'une infime variation des conditions initiales peut bouleverser l'évolution du système : c'est l'une des premières intuitions de ce qu'on appellera la théorie du chaos. Une erreur repérée après l'attribution du prix l'obligea à faire détruire l'édition imprimée de son mémoire et à le corriger, à ses frais.",
+      "source": "Wikipédia (fr) — « Problème à N corps »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-9",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Quel savant persan du XIe siècle, célèbre pour ses quatrains, a étudié la résolution géométrique des équations du troisième degré ?",
+      "reponse": "Omar Khayyam",
+      "variantes": [
+        "Omar Khayyâm",
+        "Khayyam",
+        "Omar Khayam"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Al-Khwarizmi",
+          "Avicenne",
+          "Hafez",
+          "Rumi",
+          "Ferdowsi"
+        ]
+      },
+      "explication": "Omar Khayyam a classé les équations du troisième degré et montré comment les résoudre par l'intersection de coniques, comme un cercle et une parabole. Astronome, il a participé à la réforme du calendrier persan, d'une précision comparable à celle du calendrier grégorien. En Europe, sa célébrité tient surtout aux Rubaïyat, ses quatrains traduits en anglais par Edward FitzGerald en 1859.",
+      "source": "Wikipédia (fr) — « Omar Khayyam »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-09-10",
+      "categorie": "mathematiques",
+      "niveau": 9,
+      "question": "Combien de côtés possède un polygone convexe dont la somme des angles intérieurs vaut 1 440 degrés ?",
+      "reponse": "10",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 10
+      },
+      "explication": "Un polygone convexe à n côtés se découpe, à partir d'un sommet, en n − 2 triangles, chacun apportant 180 degrés. Ici, 1 440 divisé par 180 donne 8 triangles, donc 10 côtés : c'est un décagone. Dans un décagone régulier, chaque angle intérieur mesure 144 degrés. Quel que soit le nombre de côtés, la somme des angles extérieurs vaut toujours 360 degrés.",
+      "source": "Wikipédia (fr) — « Polygone »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-1",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Avec des polygones réguliers de combien de côtés, inscrits et circonscrits au cercle, Archimède a-t-il encadré la valeur de π ?",
+      "reponse": "96",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 96
+      },
+      "explication": "Partant d'hexagones, Archimède double quatre fois le nombre de côtés : 12, 24, 48 puis 96. Il obtient l'encadrement 3 + 10/71 < π < 3 + 1/7, soit environ 3,1408 et 3,1429. Cette méthode des polygones, poussée toujours plus loin, est restée la principale façon de calculer π jusqu'à l'invention du calcul infinitésimal, au XVIIe siècle.",
+      "source": "Wikipédia (fr) — « Approximation de π »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-2",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Sous quel nom de pape Gerbert d'Aurillac, qui contribua à diffuser en Occident les chiffres indo-arabes, a-t-il régné de 999 à 1003 ?",
+      "reponse": "Sylvestre II",
+      "variantes": [
+        "Silvestre II",
+        "Sylvester II"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sylvestre Ier",
+          "Sylvestre III",
+          "Grégoire V",
+          "Benoît VIII",
+          "Jean XIII"
+        ]
+      },
+      "explication": "Formé en Catalogne, au contact du savoir venu d'al-Andalus, Gerbert enseigna à l'école cathédrale de Reims, où il utilisait un abaque à jetons marqués de chiffres. Il fut le premier pape français. Ses chiffres, sans zéro, n'ont pourtant pas supplanté les chiffres romains : il faudra attendre plusieurs siècles et l'essor du calcul écrit pour qu'ils s'imposent.",
+      "source": "Wikipédia (fr) — « Sylvestre II »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-3",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Combien de carrés de toutes tailles, du 1 × 1 au 8 × 8, peut-on compter sur un échiquier ?",
+      "reponse": "204",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 204
+      },
+      "explication": "On compte 64 carrés de 1 × 1, 49 de 2 × 2, 36 de 3 × 3, et ainsi de suite jusqu'à un seul carré de 8 × 8. Le total est la somme des carrés des nombres de 1 à 8, soit 1 + 4 + 9 + 16 + 25 + 36 + 49 + 64. La formule n(n + 1)(2n + 1)/6, appliquée à n = 8, donne directement le résultat : ces sommes sont appelées nombres pyramidaux carrés.",
+      "source": "Wikipédia (fr) — « Nombre pyramidal carré »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-4",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Par combien de zéros se termine l'écriture du nombre 25! (factorielle de 25) ?",
+      "reponse": "6",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 6
+      },
+      "explication": "Chaque zéro final provient d'un facteur 10, c'est-à-dire d'un 2 et d'un 5. Les facteurs 2 étant bien plus nombreux, il suffit de compter les 5 : les multiples de 5 jusqu'à 25 en apportent cinq, et 25, qui vaut 5 × 5, en apporte un supplémentaire. Le nombre 25! dépasse 15 millions de milliards de milliards.",
+      "source": "Wikipédia (fr) — « Factorielle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-5",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Quel mathématicien allemand a démontré en 1882 que π est transcendant, ce qui rend impossible la quadrature du cercle ?",
+      "reponse": "Ferdinand von Lindemann",
+      "variantes": [
+        "Ferdinand Lindemann"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Charles Hermite",
+          "Hermite",
+          "Jean-Henri Lambert",
+          "Lambert",
+          "David Hilbert"
+        ]
+      },
+      "explication": "Un nombre transcendant n'est solution d'aucune équation polynomiale à coefficients entiers. Or, à la règle et au compas, on ne construit que certaines longueurs algébriques : construire un carré de même aire qu'un cercle donné, problème posé depuis l'Antiquité, est donc impossible. Lindemann s'est appuyé sur la méthode de Charles Hermite, qui avait prouvé en 1873 la transcendance du nombre e.",
+      "source": "Wikipédia (fr) — « Quadrature du cercle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-6",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Quel religieux de l'ordre des Minimes, au XVIIe siècle, a donné son nom aux nombres premiers de la forme 2ⁿ − 1 ?",
+      "reponse": "Marin Mersenne",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pierre de Fermat",
+          "Fermat",
+          "Blaise Pascal",
+          "Pierre Gassendi",
+          "Gassendi"
+        ]
+      },
+      "explication": "Depuis son couvent parisien, le père Marin Mersenne entretenait une immense correspondance avec Descartes, Fermat ou Pascal, jouant le rôle d'une revue scientifique avant l'heure. Les nombres de Mersenne premiers, comme 3, 7, 31 ou 127, fournissent régulièrement les plus grands nombres premiers connus, découverts par un projet de calcul partagé sur internet, le GIMPS.",
+      "source": "Wikipédia (fr) — « Marin Mersenne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-7",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Quel nombre, dit constante de Kaprekar, obtient-on en soustrayant sans fin le plus petit arrangement des chiffres d'un nombre à quatre chiffres de son plus grand ?",
+      "reponse": "6174",
+      "variantes": [
+        "6 174"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 6174
+      },
+      "explication": "Prenons 3524 : 5432 − 2345 = 3087, puis 8730 − 0378 = 8352, puis 8532 − 2358 = 6174, et 7641 − 1467 redonne 6174. Le mathématicien indien D. R. Kaprekar a décrit cette propriété en 1949 ; elle vaut pour tout nombre dont les chiffres ne sont pas tous identiques, en sept étapes au plus.",
+      "anecdote": "Pour les nombres à trois chiffres, le même procédé aboutit toujours à 495.",
+      "source": "Wikipédia (fr) — « Algorithme de Kaprekar »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-8",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Quel mathématicien est devenu en 1950 le premier Français récompensé par la médaille Fields ?",
+      "reponse": "Laurent Schwartz",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean-Pierre Serre",
+          "Serre",
+          "René Thom",
+          "Alexandre Grothendieck",
+          "André Weil"
+        ]
+      },
+      "explication": "Laurent Schwartz a été distingué pour sa théorie des distributions, qui donne un sens rigoureux à des objets utilisés par les physiciens, comme la « fonction » de Dirac. Professeur à l'École polytechnique, il fut aussi un militant engagé, notamment contre la torture pendant la guerre d'Algérie. Passionné d'entomologie, il a réuni une importante collection de papillons.",
+      "source": "Wikipédia (fr) — « Laurent Schwartz »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-9",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Combien de polygones réguliers permettent, à eux seuls et sans être mélangés, de paver entièrement un plan ?",
+      "reponse": "3",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 3
+      },
+      "explication": "Seuls le triangle équilatéral, le carré et l'hexagone régulier conviennent, car leur angle intérieur, de 60, 90 ou 120 degrés, divise exactement les 360 degrés qui entourent chaque sommet. Le pentagone régulier, avec ses angles de 108 degrés, laisse forcément des trous. En combinant plusieurs polygones réguliers, on obtient huit autres pavages, dits semi-réguliers ou archimédiens.",
+      "source": "Wikipédia (fr) — « Pavage par des polygones réguliers »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "mat-10-10",
+      "categorie": "mathematiques",
+      "niveau": 10,
+      "question": "Quel mathématicien hongrois, auteur d'environ 1 500 articles, a donné son nom à un nombre mesurant la distance de collaboration entre chercheurs ?",
+      "reponse": "Paul Erdős",
+      "variantes": [
+        "Pál Erdős",
+        "Paul Erdos"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "John von Neumann",
+          "Von Neumann",
+          "George Pólya",
+          "Pólya",
+          "Srinivasa Ramanujan"
+        ]
+      },
+      "explication": "Sans domicile fixe, Paul Erdős voyageait de collègue en collègue avec une simple valise, pour travailler sur des problèmes communs. Ses coauteurs ont un nombre d'Erdős égal à 1, leurs propres coauteurs un nombre égal à 2, et ainsi de suite. Il offrait aussi des récompenses en dollars, de quelques dizaines à plusieurs milliers, pour la solution des problèmes qu'il posait.",
+      "source": "Wikipédia (fr) — « Nombre d'Erdős »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    }
+  ]
+}

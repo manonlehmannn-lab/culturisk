@@ -1,7 +1,7 @@
 // Petits composants HTML partagés : échappement, pictogrammes, compteurs, tableau des thèmes.
 
 import { LEVELS, categoryById, pointsFor } from '../engine/categories.js';
-import { nextLevel, exhausted } from '../engine/game.js';
+import { nextLevel, exhausted, themesLeft } from '../engine/game.js';
 
 export function esc(s) {
   return String(s == null ? '' : s)
@@ -40,6 +40,17 @@ const PATHS = {
   inventions: '<path d="M9 17.5h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.8 10.6c.6.6.8 1.2.8 2v1.9h6v-1.9c0-.8.2-1.4.8-2A6 6 0 0 0 12 3z"/><path d="M12 7.5v3l1.5 1.5"/>',
   television: '<rect x="3" y="7.5" width="18" height="12.5" rx="2"/><path d="m8 3 4 4.5L16 3"/><path d="M17.5 11v5"/>',
   marques: '<path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7a1 1 0 0 1 .7.3l8.2 8.2a1 1 0 0 1 0 1.4l-7.7 7.7a1 1 0 0 1-1.4 0l-8.2-8.2a1 1 0 0 1-.3-.7z"/><circle cx="8.3" cy="8.3" r="1.6"/>',
+  philosophie: '<path d="M6 4.5 8.5 7h7L18 4.5v9.5a6 6 0 0 1-12 0z"/><circle cx="9.6" cy="11" r="1.8"/><circle cx="14.4" cy="11" r="1.8"/><path d="m11.2 14.2.8 1.1.8-1.1"/>',
+  geopolitique: '<path d="M5.5 21V3.5"/><path d="M5.5 4.5h12.5l-2.8 3.8 2.8 3.8H5.5"/>',
+  politique: '<rect x="4" y="11" width="16" height="9.5" rx="1.5"/><path d="M8.5 11V3.5h7V11"/><path d="M10.5 7h3M9 15.5h6"/>',
+  espace: '<path d="M12 3c3 2.2 4.5 5.5 4.5 9.5L14.5 16h-5l-2-3.5C7.5 8.5 9 5.2 12 3z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M9.5 16 8 20.5l2.5-1.5M14.5 16l1.5 4.5-2.5-1.5"/>',
+  medecine: '<path d="M3 12.5h4l2-5.5 4 11 2-5.5h6"/>',
+  mathematiques: '<path d="M4.5 7.5h6M7.5 4.5v6M13.5 7.5h6M5 15l5 5M10 15l-5 5M13.5 16h6M13.5 19.5h6"/>',
+  architecture: '<path d="M4 21V9.5l8-5.5 8 5.5V21"/><path d="M9.5 21v-4.5a2.5 2.5 0 0 1 5 0V21M2.5 21h19"/>',
+  mode: '<path d="M10 5.5a2 2 0 1 1 2 2v1.7l-8.3 6.4a1 1 0 0 0 .6 1.8h15.4a1 1 0 0 0 .6-1.8L12 9.2"/>',
+  timer: '<circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5M19 6.5l-1.5-1.5"/>',
+  undo: '<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>',
+  alert: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5.5M12 16.3v.2"/>',
   lock: '<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
   check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
   cross: '<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>',
@@ -103,15 +114,18 @@ export function boardRows(game, { selectable = [], selected = null, current = nu
     const done = exhausted(game, cat);
     const locked = game.turn.left.includes(cat);
     const can = selectable.includes(cat);
+    // Limite de thèmes du tour atteinte : les autres thèmes sont fermés jusqu'au prochain tour.
+    const capped = !done && !locked && cat !== current && game.step.kind === 'choose' && themesLeft(game) === 0;
     const lv = nextLevel(game, cat);
     let state = '';
     if (done) state = '<span class="row-state">Complet</span>';
     else if (locked) state = `<span class="row-state locked">${icon('lock')}Verrouillé ce tour</span>`;
+    else if (capped) state = `<span class="row-state locked">${icon('lock')}Limite du tour</span>`;
     else if (cat === current) state = '<span class="row-state live">En cours</span>';
     const pts = done ? '' : `<span class="row-pts">${pointsFor(lv)}<small>pts</small></span>`;
-    return `<button class="cat-row${done ? ' is-done' : ''}${locked ? ' is-locked' : ''}${cat === selected ? ' is-selected' : ''}${cat === current ? ' is-current' : ''}"
+    return `<button class="cat-row${done ? ' is-done' : ''}${locked || capped ? ' is-locked' : ''}${cat === selected ? ' is-selected' : ''}${cat === current ? ' is-current' : ''}"
       style="${catStyle(cat)}" data-cat="${cat}" ${can ? '' : 'disabled'} aria-pressed="${cat === selected}"
-      aria-label="${esc(c.nom)}${done ? ', complet' : `, niveau ${lv}, ${pointsFor(lv)} points`}${locked ? ', verrouillé pour ce tour' : ''}">
+      aria-label="${esc(c.nom)}${done ? ', complet' : `, niveau ${lv}, ${pointsFor(lv)} points`}${locked ? ', verrouillé pour ce tour' : ''}${capped ? ', limite de thèmes du tour atteinte' : ''}">
       <span class="row-ico">${icon(c.icone)}</span>
       <span class="row-main">
         <span class="row-name">${esc(c.nom)}${state}</span>

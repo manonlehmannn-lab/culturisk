@@ -1,7 +1,7 @@
 // Écrans de la partie : choix du thème, question, arbitrage, « Le saviez-vous ? », fin de tour, fin de partie.
 
-import { app, play, ui, render, openOverlay, closeOverlay, confirmBox, go, quitGame, updateSettings, tap } from '../core.js';
-import { available, nextLevel, recap, standings } from '../../engine/game.js';
+import { app, play, ui, render, openOverlay, closeOverlay, confirmBox, go, quitGame, updateSettings, tap, undo, undoLabel } from '../core.js';
+import { available, nextLevel, recap, standings, contestable, themesLeft } from '../../engine/game.js';
 import { categoryById, pointsFor } from '../../engine/categories.js';
 import { RAISONS } from '../../engine/validation.js';
 import { sfx } from '../sound.js';
@@ -16,7 +16,7 @@ function frame(g, { id, cls = '', style = '', body, actions = '', banner = '' })
     id,
     html: `<main class="screen game ${cls}" style="${style}">
       ${scoreboard(g)}
-      <div class="banner-row">${banner || roundBanner(g)}<button class="icon-btn" data-act="menu" aria-label="Menu">${icon('menu')}</button></div>
+      <div class="banner-row">${banner || roundBanner(g)}${app.past.length ? `<button class="icon-btn" data-act="undo" aria-label="Revenir en arrière">${icon('undo')}</button>` : ''}<button class="icon-btn" data-act="menu" aria-label="Menu">${icon('menu')}</button></div>
       <div class="scroll">${body}</div>
       ${actions ? `<footer class="actionbar">${actions}</footer>` : ''}
     </main>`,
@@ -29,6 +29,21 @@ function bindMenu(el) {
     tap();
     openOverlay('menu');
   };
+  el.querySelectorAll('[data-act="undo"]').forEach((u) => {
+    u.onclick = askUndo;
+  });
+}
+
+// Retour en arrière, après confirmation : annule la dernière action (réponse validée par erreur, mauvais thème…).
+async function askUndo() {
+  tap();
+  if (!app.past.length) return;
+  const ok = await confirmBox({
+    title: 'Revenir en arrière ?',
+    text: `Cela annule ${esc(undoLabel())}. Les scores reviennent à leur état précédent.`,
+    ok: 'Revenir en arrière',
+  });
+  if (ok) undo();
 }
 
 // ------------------------------------------------------------------ choix du thème
@@ -40,17 +55,22 @@ export function step_choose(g) {
   if (s.selected === undefined) s.selected = current && can.includes(current) ? current : null;
   const sel = s.selected;
   const turnPts = g.turn.log.reduce((n, e) => n + (e.team === g.active ? e.points : 0), 0);
+  const left = themesLeft(g);
+  const limitTxt = g.maxThemes ? `${g.maxThemes} thème${g.maxThemes > 1 ? 's' : ''} maximum par tour` : '';
 
   let lead;
   if (!g.turn.log.length) {
-    lead = `<h2 class="lead-title">À vous, ${teamTag(g, g.active)} !</h2><p class="lead-sub">Choisissez un thème : vous jouerez son prochain niveau.</p>`;
+    lead = `<h2 class="lead-title">À vous, ${teamTag(g, g.active)} !</h2><p class="lead-sub">Choisissez un thème : vous jouerez son prochain niveau.${limitTxt ? ` <span class="limit-note">${icon('lock')}${limitTxt}</span>` : ''}</p>`;
   } else {
     lead = `<h2 class="lead-title">On continue ?</h2>
-      <p class="lead-sub">Ce tour : <b class="t${g.active}-ink">+${turnPts} pts</b>. Montez d'un niveau, changez de thème ou passez la main pour mettre vos points à l'abri.</p>`;
+      <p class="lead-sub">Ce tour : <b class="t${g.active}-ink">+${turnPts} pts</b>. ${left === 0 ? `Limite de ${g.maxThemes} thème${g.maxThemes > 1 ? 's' : ''} atteinte : montez d'un niveau ou passez la main.` : "Montez d'un niveau, changez de thème ou passez la main pour mettre vos points à l'abri."}</p>
+      ${g.maxThemes ? `<p class="limit-meter" aria-label="Thèmes joués ce tour">${Array.from({ length: g.maxThemes }, (_, i) => `<i class="${i < g.maxThemes - left ? 'on' : ''}"></i>`).join('')}<span>${g.maxThemes - left}/${g.maxThemes} thème${g.maxThemes > 1 ? 's' : ''} ce tour</span></p>` : ''}`;
   }
   let hint = '';
   if (sel && current && sel !== current && can.includes(current)) {
-    hint = `<p class="switch-hint">${icon('lock')} Quitter <b>${esc(categoryById(current).nom)}</b> la verrouillera jusqu'à la fin de votre tour.</p>`;
+    const after = left - 1;
+    const rest = g.maxThemes ? (after > 0 ? ` Il vous restera ${after} autre${after > 1 ? 's' : ''} thème${after > 1 ? 's' : ''} possible${after > 1 ? 's' : ''}.` : ' Ce sera votre dernier thème de ce tour.') : '';
+    hint = `<p class="switch-hint">${icon('lock')}<span>Quitter <b>${esc(categoryById(current).nom)}</b> la verrouillera jusqu'à la fin de votre tour.${rest}</span></p>`;
   }
   const selCat = sel && categoryById(sel);
   const lv = sel ? nextLevel(g, sel) : 0;
@@ -126,6 +146,12 @@ export function step_ask(g) {
     ? `<p class="notice notice-precise" role="alert">${icon('star')} ${RAISONS['nom-ambigu']} Une seule précision possible.</p>`
     : '';
 
+  // Chrono facultatif : l'échéance est fixée à l'affichage de la question et survit aux rafraîchissements.
+  if (g.timer && !s.deadline) s.deadline = Date.now() + g.timer * 1000;
+  const timer = g.timer
+    ? `<div class="q-timer" role="timer" aria-label="Temps restant">${icon('timer')}<span class="qt-bar"><i></i></span><b class="qt-sec">${g.timer}</b></div>`
+    : '';
+
   const inputMode = v.type === 'nombre' ? 'decimal' : 'text';
   const autocap = v.type === 'personne' ? 'words' : 'off';
   const body = `
@@ -134,6 +160,7 @@ export function step_ask(g) {
     <article class="q-card" style="${catStyle(st.cat)}">
       <p class="q-text">${typo(q.question)}</p>
     </article>
+    ${timer}
     ${precise}
     <form class="answer t${team}" autocomplete="off" novalidate>
       <label for="answer-input" class="answer-label">Réponse de ${teamTag(g, team)}</label>
@@ -186,8 +213,7 @@ export function step_ask(g) {
       sync();
       input.focus();
     };
-    submit.onclick = () => {
-      if (busy || performance.now() < armedAt || !input.value.trim()) return;
+    const send = () => {
       busy = true;
       input.blur();
       submit.disabled = true;
@@ -196,6 +222,41 @@ export function step_ask(g) {
       sfx('validate');
       setTimeout(() => play({ type: 'answer', text: input.value }), app.settings.reduceMotion ? 150 : 650);
     };
+    submit.onclick = () => {
+      if (busy || performance.now() < armedAt || !input.value.trim()) return;
+      send();
+    };
+    if (g.timer) {
+      const bar = el.querySelector('.qt-bar i');
+      const sec = el.querySelector('.qt-sec');
+      const box = el.querySelector('.q-timer');
+      let lastShown = null;
+      const tick = () => {
+        // L'écran a été redessiné (menu, confirmation…) : ce minuteur s'arrête, le nouveau prend le relais.
+        if (!el.isConnected) return clearInterval(handle);
+        const ms = Math.max(0, s.deadline - Date.now());
+        const left = Math.ceil(ms / 1000);
+        bar.style.transform = `scaleX(${ms / (g.timer * 1000)})`;
+        if (left !== lastShown) {
+          sec.textContent = left;
+          box.classList.toggle('is-low', left <= 5);
+          if (lastShown != null && left <= 5 && left > 0) sfx('tick');
+          lastShown = left;
+        }
+        if (ms > 0 || busy || app.modal || app.overlay) return;
+        clearInterval(handle);
+        // Temps écoulé : la saisie en cours est proposée telle quelle ; sans saisie, la question est passée.
+        sfx('timeout');
+        input.blur();
+        if (input.value.trim()) send();
+        else {
+          busy = true;
+          play({ type: 'pass' });
+        }
+      };
+      const handle = setInterval(tick, 200);
+      tick();
+    }
     el.querySelector('[data-act="skip"]').onclick = async () => {
       tap();
       const ok = await confirmBox({
@@ -293,12 +354,13 @@ export function step_reveal(g) {
   const st = g.step;
   const q = app.bank.byId.get(st.qid);
   let ribbon;
+  const forced = st.contested ? ' · validée après contestation' : '';
   if (st.outcome === 'correct') {
     ribbon = `<div class="verdict good" style="${catStyle(st.cat)}"><span class="v-icon">${icon('check')}</span>
-      <span class="v-text"><b>Bonne réponse\u202f!</b><small>« ${esc(st.saisie)} »</small></span><span class="v-pts t${st.winner}-ink">+${st.points}</span></div>`;
+      <span class="v-text"><b>Bonne réponse\u202f!</b><small>« ${esc(st.saisie)} »${forced}</small></span><span class="v-pts t${st.winner}-ink">+${st.points}</span></div>`;
   } else if (st.outcome === 'vol') {
     ribbon = `<div class="verdict steal t${st.winner}" style="${catStyle(st.cat)}"><span class="v-icon">${icon('bolt')}</span>
-      <span class="v-text"><b>Interception\u202f!</b><small>Retournement pour ${teamName(g, st.winner)}</small></span><span class="v-pts"><em>×2</em> +${st.points}</span></div>`;
+      <span class="v-text"><b>Interception\u202f!</b><small>${st.contested ? `« ${esc(st.saisie)} »${forced}` : `Retournement pour ${teamName(g, st.winner)}`}</small></span><span class="v-pts"><em>×2</em> +${st.points}</span></div>`;
   } else {
     ribbon = `<div class="verdict lost"><span class="v-icon">${icon('cross')}</span>
       <span class="v-text"><b>Personne ne marque</b><small>La question est consommée</small></span><span class="v-pts">0</span></div>`;
@@ -307,17 +369,47 @@ export function step_reveal(g) {
     st.outcome === 'correct'
       ? 'Continuer'
       : 'Voir le bilan du tour';
+  // Contestation : une réponse refusée (faute d'orthographe, formulation…) peut être validée de force
+  // maintenant que la solution est visible.
+  const claims = contestable(g);
+  const contest = claims.length
+    ? `<section class="contest">
+        <p class="contest-title">${icon('alert')}<span><b>Une réponse refusée à tort\u202f?</b> Faute d'orthographe, formulation… Les deux équipes peuvent la valider de force.</span></p>
+        <div class="contest-list">${claims
+          .map((c) => `<button class="contest-btn t${c.team}" data-contest="${c.who}">
+              <span class="cb-who">${teamName(g, c.team)}${c.who === 'steal' ? ' · interception' : ''}</span>
+              <span class="cb-ans">« ${esc(c.saisie)} »</span>
+              <span class="cb-pts">Valider · +${c.who === 'first' ? pointsFor(st.level) : pointsFor(st.level) * 2}</span>
+            </button>`)
+          .join('')}</div>
+      </section>`
+    : '';
   const scr = frame(g, {
     id: `reveal-${st.qid}`,
     cls: 'step-reveal',
     style: catStyle(st.cat),
-    body: `${ribbon}${learnCard(q, st.cat)}
+    body: `${ribbon}${learnCard(q, st.cat)}${contest}
       <section class="mini-wrap"><h3 class="mini-title">Le tableau</h3>${miniBoard(g, { active: st.cat, flash: { cat: st.cat, level: st.level } })}</section>`,
     actions: `<button class="btn btn-primary" data-act="continue">${next}${icon('arrow')}</button>`,
   });
   scr.mount = (el) => {
     bindMenu(el);
     el.querySelector('[data-act="continue"]').onclick = () => play({ type: 'continue' });
+    el.querySelectorAll('[data-contest]').forEach((b) => {
+      b.onclick = async () => {
+        tap();
+        const c = claims.find((x) => x.who === b.dataset.contest);
+        const pts = c.who === 'first' ? pointsFor(st.level) : pointsFor(st.level) * 2;
+        const undoStolen = st.outcome === 'vol' ? ` Les ${st.points} points de l'interception sont retirés à ${teamName(g, st.winner)}.` : '';
+        const goOn = c.who === 'first' ? ` ${teamName(g, c.team)} garde la main.` : '';
+        const ok = await confirmBox({
+          title: 'Valider cette réponse ?',
+          text: `« ${esc(c.saisie)} » est comptée comme juste : <b>+${pts} points</b> pour ${teamTag(g, c.team)}.${undoStolen}${goOn}`,
+          ok: 'Valider la réponse',
+        });
+        if (ok) play({ type: 'contest', who: c.who });
+      };
+    });
   };
   return scr;
 }
@@ -404,7 +496,7 @@ export function step_over(g) {
           <div class="final-scores">
             ${[0, 1].map((i) => `<div class="final t${i}${winner === i ? ' is-winner' : ''}"><span>${teamName(g, i)}</span>${digits(scores[i])}${winner === i ? `<em>${icon('star')}</em>` : ''}</div>`).join('')}
           </div>
-          <p class="podium-sub">${r.played} question${r.played > 1 ? 's' : ''} jouée${r.played > 1 ? 's' : ''} · ${g.arbitrages.length} arbitrage${g.arbitrages.length > 1 ? 's' : ''}</p>
+          <p class="podium-sub">${r.played} question${r.played > 1 ? 's' : ''} jouée${r.played > 1 ? 's' : ''} · ${g.arbitrages.length} arbitrage${g.arbitrages.length > 1 ? 's' : ''}${r.contests ? ` · ${r.contests} contestation${r.contests > 1 ? 's' : ''}` : ''}</p>
         </section>
         <section class="recap">
           <h2 class="section-title">Les moments forts</h2>
@@ -417,6 +509,7 @@ export function step_over(g) {
           ${catRows ? `<h2 class="section-title">Points par thème</h2><ul class="cat-recap">${catRows}</ul>` : ''}
           <h2 class="section-title">Le tableau final</h2>
           ${miniBoard(g)}
+          ${app.past.length ? `<button class="link-btn undo-link" data-act="undo">${icon('undo')}Revenir en arrière</button>` : ''}
         </section>
       </div>
       <footer class="actionbar">
@@ -425,6 +518,7 @@ export function step_over(g) {
       </footer>
     </main>`,
     mount(el) {
+      bindMenu(el);
       el.querySelector('[data-act="home"]').onclick = () => quitGame({ erase: true });
       el.querySelector('[data-act="again"]').onclick = () => {
         quitGame({ erase: true });
@@ -444,6 +538,7 @@ export function overlay_menu() {
       <header class="drawer-head"><h2>Menu</h2><button class="icon-btn" data-act="close" aria-label="Fermer">${icon('close')}</button></header>
       <div class="scroll">
         <button class="menu-item" data-act="close">${icon('arrow')}Reprendre la partie</button>
+        ${app.past.length ? `<button class="menu-item" data-act="undo">${icon('undo')}<span>Revenir en arrière<small>Annule ${esc(undoLabel())}</small></span></button>` : ''}
         <button class="menu-item" data-act="sound">${icon(app.settings.sound ? 'sound' : 'mute')}Son : ${app.settings.sound ? 'activé' : 'coupé'}</button>
         <button class="menu-item" data-act="rules">${icon('litterature')}Règles du jeu</button>
         <button class="menu-item" data-act="home">${icon('back')}Accueil (partie sauvegardée)</button>
@@ -458,6 +553,8 @@ export function overlay_menu() {
           closeOverlay();
         };
       });
+      const u = el.querySelector('[data-act="undo"]');
+      if (u) u.onclick = askUndo;
       el.querySelector('[data-act="sound"]').onclick = () => updateSettings({ sound: !app.settings.sound });
       el.querySelector('[data-act="rules"]').onclick = () => {
         const r = el.querySelector('.drawer-rules');

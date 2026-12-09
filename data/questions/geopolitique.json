@@ -1,0 +1,2515 @@
+{
+  "categorie": "geopolitique",
+  "questions": [
+    {
+      "id": "gpo-01-1",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Dans quelle ville se trouve le siège de l'Organisation des Nations unies ?",
+      "reponse": "New York",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Genève",
+          "Washington",
+          "Paris",
+          "Bruxelles",
+          "Vienne"
+        ]
+      },
+      "explication": "Le siège de l'ONU se dresse à Manhattan, au bord de l'East River, sur un terrain acheté grâce à un don de John D. Rockefeller Jr. Le bâtiment du Secrétariat, achevé en 1952, a été conçu par un comité international d'architectes dont faisaient partie Le Corbusier et Oscar Niemeyer. Un accord de siège signé en 1947 avec les États-Unis place le site sous l'autorité de l'Organisation.",
+      "anecdote": "Les drapeaux des États membres y sont alignés selon l'ordre alphabétique de leur nom en anglais.",
+      "source": "Wikipédia (fr) — « Siège des Nations unies »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-01-2",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Quelle alliance militaire, fondée en 1949, unit les États-Unis, le Canada et de nombreux pays européens ?",
+      "reponse": "OTAN",
+      "variantes": [
+        "NATO",
+        "Organisation du traité de l'Atlantique Nord"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "ONU",
+          "Pacte de Varsovie",
+          "OTASE",
+          "UE"
+        ]
+      },
+      "explication": "Le traité de l'Atlantique Nord a été signé à Washington le 4 avril 1949 par douze pays fondateurs, dont la France. Son article 5 prévoit qu'une attaque contre un membre est une attaque contre tous : il n'a été invoqué qu'une seule fois, après les attentats du 11 septembre 2001 contre les États-Unis. Le siège de l'Alliance se trouve à Bruxelles.",
+      "anecdote": "En 1966, de Gaulle retire la France du commandement militaire intégré ; elle n'y revient qu'en 2009, sous Nicolas Sarkozy.",
+      "source": "Wikipédia (fr) — « Organisation du traité de l'Atlantique nord »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-01-3",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Comment appelle-t-on l'affrontement indirect entre les États-Unis et l'URSS, de 1947 à 1991 ?",
+      "reponse": "Guerre froide",
+      "variantes": [
+        "Cold War"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Guerre de Corée",
+          "Guerre du Vietnam",
+          "Détente",
+          "Rideau de fer"
+        ]
+      },
+      "explication": "Les deux superpuissances ne se sont jamais combattues directement, en partie à cause de la dissuasion nucléaire. Leur rivalité s'est exprimée par la course aux armements, la conquête spatiale, l'espionnage et des guerres par pays interposés, comme en Corée, au Vietnam ou en Afghanistan. L'expression a été popularisée en 1947 par le journaliste américain Walter Lippmann.",
+      "anecdote": "Le « téléphone rouge » installé en 1963 entre Washington et Moscou était en réalité une liaison par téléscripteur, pas un téléphone.",
+      "source": "Wikipédia (fr) — « Guerre froide »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-01-4",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Quel pays la Russie a-t-elle envahi à grande échelle le 24 février 2022 ?",
+      "reponse": "Ukraine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Biélorussie",
+          "Géorgie",
+          "Moldavie",
+          "Pologne",
+          "Crimée"
+        ]
+      },
+      "explication": "Cette invasion prolonge un conflit commencé en 2014 avec l'annexion de la Crimée par la Russie et la guerre dans le Donbass, à l'est du pays. C'est la plus grande guerre entre États sur le sol européen depuis 1945. Elle a provoqué des millions de déplacés, de lourdes sanctions occidentales contre Moscou et un profond bouleversement des alliances en Europe.",
+      "source": "Wikipédia (fr) — « Invasion de l'Ukraine par la Russie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-01-5",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Combien d'étoiles dorées figurent sur le drapeau européen ?",
+      "reponse": "12",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 12
+      },
+      "explication": "Contrairement à une idée répandue, ce nombre ne correspond pas à celui des États membres et ne change pas au fil des élargissements. Le cercle de douze étoiles symbolise l'unité, la solidarité et l'harmonie entre les peuples d'Europe. Le drapeau a été adopté par le Conseil de l'Europe en 1955, puis par les Communautés européennes en 1985.",
+      "anecdote": "Les étoiles sont disposées comme les heures sur le cadran d'une montre.",
+      "source": "Wikipédia (fr) — « Drapeau européen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-01-6",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Quelle ville accueille le siège de la Commission européenne ?",
+      "reponse": "Bruxelles",
+      "variantes": [
+        "Brussels",
+        "Brussel"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Strasbourg",
+          "Luxembourg",
+          "Francfort",
+          "Paris",
+          "Bruges"
+        ]
+      },
+      "explication": "La Commission siège dans le Berlaymont, un bâtiment en forme de croix du quartier européen. Les institutions de l'Union sont toutefois dispersées : le Parlement européen a son siège officiel à Strasbourg, la Cour de justice à Luxembourg et la Banque centrale européenne à Francfort. La capitale belge accueille aussi le Conseil de l'Union européenne et le siège de l'OTAN.",
+      "source": "Wikipédia (fr) — « Commission européenne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-01-7",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Quel pays a quitté l'Union européenne le 31 janvier 2020 ?",
+      "reponse": "Royaume-Uni",
+      "variantes": [
+        "UK",
+        "Grande-Bretagne"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Irlande",
+          "Grèce",
+          "Norvège",
+          "Suisse",
+          "Irlande du Nord"
+        ]
+      },
+      "explication": "Le Brexit fait suite au référendum du 23 juin 2016, remporté par le camp du départ avec environ 52 % des voix. Entré dans la Communauté économique européenne en 1973, le Royaume-Uni est le premier État membre à avoir quitté l'Union. La frontière entre l'Irlande du Nord et la république d'Irlande a été l'un des points les plus délicats des négociations.",
+      "source": "Wikipédia (fr) — « Brexit »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-01-8",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Quel État fédéral communiste a été dissous en décembre 1991, donnant naissance à quinze pays ?",
+      "reponse": "URSS",
+      "variantes": [
+        "Union soviétique",
+        "Union des républiques socialistes soviétiques"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Yougoslavie",
+          "Tchécoslovaquie",
+          "Russie",
+          "RDA"
+        ]
+      },
+      "explication": "Le 8 décembre 1991, les dirigeants de la Russie, de l'Ukraine et de la Biélorussie signent les accords de Belovej, qui constatent la fin de l'Union soviétique. Mikhaïl Gorbatchev démissionne le 25 décembre. La Russie reprend alors le siège de membre permanent de l'URSS au Conseil de sécurité de l'ONU, ainsi que ses ambassades à l'étranger.",
+      "source": "Wikipédia (fr) — « Dislocation de l'URSS »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-01-9",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Quel fonds des Nations unies est chargé de défendre les droits et la santé des enfants ?",
+      "reponse": "UNICEF",
+      "variantes": [
+        "Fonds des Nations unies pour l'enfance"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "UNESCO",
+          "OMS",
+          "HCR",
+          "UNHCR",
+          "PNUD"
+        ]
+      },
+      "explication": "L'UNICEF a été créé le 11 décembre 1946 pour secourir les enfants victimes de la Seconde Guerre mondiale en Europe. Son mandat est devenu permanent en 1953, quand il a pris le nom de Fonds des Nations unies pour l'enfance, tout en gardant son sigle d'origine. Il a reçu le prix Nobel de la paix en 1965 et son siège est à New York.",
+      "source": "Wikipédia (fr) — « Fonds des Nations unies pour l'enfance »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-01-10",
+      "categorie": "geopolitique",
+      "niveau": 1,
+      "question": "Quel surnom donne-t-on aux soldats des opérations de maintien de la paix de l'ONU ?",
+      "reponse": "Casques bleus",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bérets verts",
+          "Casques blancs",
+          "Bérets rouges",
+          "Bérets noirs"
+        ]
+      },
+      "explication": "Les Casques bleus sont des militaires prêtés par les États membres, car l'ONU ne dispose pas d'armée propre. La première force armée de maintien de la paix a été déployée en 1956, lors de la crise de Suez. Les forces de maintien de la paix ont reçu collectivement le prix Nobel de la paix en 1988. Leur bleu clair est celui du drapeau des Nations unies.",
+      "source": "Wikipédia (fr) — « Casque bleu »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-1",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Dans quelle ville suisse le palais des Nations accueille-t-il le principal siège de l'ONU en Europe ?",
+      "reponse": "Genève",
+      "variantes": [
+        "Geneva",
+        "Genf"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lausanne",
+          "Berne",
+          "Zurich",
+          "Bâle",
+          "Vienne"
+        ]
+      },
+      "explication": "Le palais des Nations a été construit entre 1929 et 1936 pour la Société des Nations, l'ancêtre de l'ONU née après la Première Guerre mondiale. Il est devenu en 1946 l'Office des Nations unies à Genève. La ville accueille aussi de nombreuses organisations internationales, comme le Haut-Commissariat pour les réfugiés, l'Organisation internationale du travail ou le Comité international de la Croix-Rouge.",
+      "anecdote": "Devant le palais se dresse « Broken Chair », une chaise géante au pied brisé qui dénonce les mines antipersonnel.",
+      "source": "Wikipédia (fr) — « Palais des Nations »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-2",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Quelle expression Winston Churchill a-t-il popularisée en 1946 pour désigner la coupure de l'Europe entre l'Est et l'Ouest ?",
+      "reponse": "Rideau de fer",
+      "variantes": [
+        "Iron Curtain"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mur de Berlin",
+          "Guerre froide",
+          "Ligne Maginot"
+        ]
+      },
+      "explication": "Le 5 mars 1946, à Fulton, dans le Missouri, Churchill déclare : « De Stettin dans la Baltique à Trieste dans l'Adriatique, un rideau de fer s'est abattu sur le continent. » Il n'est alors plus Premier ministre. L'expression désigne la frontière, de plus en plus fermée, entre les démocraties occidentales et les pays passés sous l'influence soviétique.",
+      "source": "Wikipédia (fr) — « Rideau de fer »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-3",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Combien de membres permanents compte le Conseil de sécurité de l'ONU ?",
+      "reponse": "5",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 5
+      },
+      "explication": "Les cinq membres permanents sont la Chine, les États-Unis, la France, le Royaume-Uni et la Russie, vainqueurs de la Seconde Guerre mondiale. Chacun dispose d'un droit de veto sur les résolutions de fond. Le Conseil compte en outre dix membres non permanents, élus pour deux ans par l'Assemblée générale : ils n'étaient que six avant la réforme entrée en vigueur en 1965.",
+      "source": "Wikipédia (fr) — « Conseil de sécurité des Nations unies »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-4",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Quelle île, gouvernée depuis 1949 par la République de Chine, Pékin revendique-t-il comme partie de son territoire ?",
+      "reponse": "Taïwan",
+      "variantes": [
+        "Formose"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hong Kong",
+          "Hainan",
+          "Macao",
+          "Okinawa"
+        ]
+      },
+      "explication": "En 1949, vaincu par les communistes de Mao Zedong, le gouvernement nationaliste de Tchang Kaï-chek se replie sur l'île. Jusqu'en 1971, c'est lui qui occupe le siège de la Chine à l'ONU, avant que la République populaire ne le récupère. En 2024, seule une douzaine d'États reconnaissent officiellement Taïwan, devenue une puissance majeure des semi-conducteurs.",
+      "source": "Wikipédia (fr) — « Taïwan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-5",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Quel pays a envahi le Koweït en août 1990, déclenchant la guerre du Golfe ?",
+      "reponse": "Irak",
+      "variantes": [
+        "Iraq"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Iran",
+          "Arabie saoudite",
+          "Syrie",
+          "Jordanie"
+        ]
+      },
+      "explication": "Le 2 août 1990, l'armée de Saddam Hussein envahit le Koweït, riche en pétrole, et l'annexe. Le Conseil de sécurité autorise le recours à la force, et une coalition d'environ trente-cinq pays menée par les États-Unis lance l'opération Tempête du désert en janvier 1991. Le Koweït est libéré fin février, mais les troupes irakiennes incendient des centaines de puits de pétrole en se retirant.",
+      "source": "Wikipédia (fr) — « Guerre du Golfe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-6",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Quel canal, restitué par les États-Unis à son pays hôte le 31 décembre 1999, relie l'Atlantique au Pacifique ?",
+      "reponse": "Canal de Panama",
+      "variantes": [
+        "Panama"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Canal de Suez",
+          "Suez",
+          "Canal de Kiel",
+          "Nicaragua",
+          "Canal de Corinthe"
+        ]
+      },
+      "explication": "Le canal a été achevé par les États-Unis et inauguré en 1914, après l'échec d'une première tentative française menée par Ferdinand de Lesseps. Les traités Torrijos-Carter, signés en 1977, ont organisé son transfert progressif. Il évite aux navires le long détour par le cap Horn et a été agrandi en 2016 pour accueillir des bateaux beaucoup plus grands.",
+      "source": "Wikipédia (fr) — « Canal de Panama »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-7",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Quelle agence de l'ONU, installée à Genève, coordonne l'action internationale en matière de santé publique ?",
+      "reponse": "OMS",
+      "variantes": [
+        "Organisation mondiale de la santé",
+        "WHO"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "OMC",
+          "UNICEF",
+          "OIT",
+          "ONUSIDA"
+        ]
+      },
+      "explication": "Sa constitution est entrée en vigueur le 7 avril 1948, date célébrée depuis chaque année comme Journée mondiale de la santé. L'OMS a coordonné la campagne qui a conduit à l'éradication de la variole, déclarée en 1980 : c'est la première maladie humaine éradiquée. Elle a qualifié de pandémie l'épidémie de Covid-19 en mars 2020.",
+      "source": "Wikipédia (fr) — « Organisation mondiale de la santé »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-8",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Quelle péninsule ukrainienne de la mer Noire la Russie a-t-elle annexée en 2014 ?",
+      "reponse": "Crimée",
+      "variantes": [
+        "Crimea"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Donbass",
+          "Kertch",
+          "Kaliningrad",
+          "Kamtchatka",
+          "Odessa"
+        ]
+      },
+      "explication": "L'annexion suit l'intervention de soldats russes sans insignes et un référendum organisé en mars 2014, non reconnu par l'Assemblée générale de l'ONU, qui a réaffirmé l'intégrité territoriale de l'Ukraine. La péninsule abrite à Sébastopol la base de la flotte russe de la mer Noire. Elle avait été transférée de la Russie à l'Ukraine, au sein de l'URSS, en 1954.",
+      "source": "Wikipédia (fr) — « Annexion de la Crimée par la Russie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-9",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Quel pays, divisé depuis 1949, a retrouvé son unité le 3 octobre 1990 ?",
+      "reponse": "Allemagne",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Corée",
+          "Autriche",
+          "Vietnam",
+          "Yémen",
+          "RDA",
+          "RFA"
+        ]
+      },
+      "explication": "Moins d'un an après la chute du mur de Berlin, les Länder reconstitués de la RDA rejoignent la République fédérale. Le traité « Deux plus Quatre », signé en septembre 1990 avec les États-Unis, l'URSS, le Royaume-Uni et la France, rend à l'Allemagne unifiée sa pleine souveraineté. Le 3 octobre est devenu la fête nationale allemande.",
+      "source": "Wikipédia (fr) — « Réunification allemande »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-02-10",
+      "categorie": "geopolitique",
+      "niveau": 2,
+      "question": "Quel accord sur le climat, adopté en décembre 2015 lors de la COP21, vise à limiter le réchauffement « bien en dessous de 2 °C » ?",
+      "reponse": "Accord de Paris",
+      "variantes": [
+        "Paris"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Protocole de Kyoto",
+          "Kyoto",
+          "Accord de Copenhague",
+          "Protocole de Montréal"
+        ]
+      },
+      "explication": "Négocié au Bourget, près de Paris, l'accord est entré en vigueur dès novembre 2016. Chaque pays y fixe lui-même ses objectifs de réduction des émissions et doit les réviser régulièrement, en principe tous les cinq ans. Il succède au protocole de Kyoto de 1997, qui n'imposait des engagements chiffrés qu'aux pays industrialisés. Les États-Unis l'ont quitté une première fois en 2020, avant de le réintégrer en 2021.",
+      "source": "Wikipédia (fr) — « Accord de Paris sur le climat »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-1",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "Quelle organisation, fondée à Bagdad en 1960, regroupe de grands pays producteurs de pétrole ?",
+      "reponse": "OPEP",
+      "variantes": [
+        "OPEC",
+        "Organisation des pays exportateurs de pétrole"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "OPAEP",
+          "OCDE",
+          "AIE"
+        ]
+      },
+      "explication": "Ses cinq fondateurs sont l'Arabie saoudite, l'Iran, l'Irak, le Koweït et le Venezuela. Installée à Vienne depuis 1965, l'organisation cherche à peser sur les cours en fixant des quotas de production. En 1973, l'embargo décidé par les pays arabes producteurs contre les soutiens d'Israël provoque le premier choc pétrolier : le prix du baril quadruple en quelques mois.",
+      "source": "Wikipédia (fr) — « Organisation des pays exportateurs de pétrole »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-2",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "Quel détroit, entre l'Iran et la péninsule Arabique, voit passer une part considérable du pétrole mondial ?",
+      "reponse": "Ormuz",
+      "variantes": [
+        "Hormuz",
+        "Détroit d'Ormuz",
+        "Hormoz"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bab-el-Mandeb",
+          "Malacca",
+          "Bosphore",
+          "Gibraltar",
+          "Aden"
+        ]
+      },
+      "explication": "Ce bras de mer relie le golfe Persique au golfe d'Oman et à l'océan Indien. Large d'une quarantaine de kilomètres en son point le plus étroit, il voit transiter environ un cinquième de la consommation mondiale de pétrole, ainsi qu'une grande partie du gaz naturel liquéfié du Qatar. L'Iran a menacé à plusieurs reprises de le fermer en cas de conflit.",
+      "source": "Wikipédia (fr) — « Détroit d'Ormuz »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-3",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "Quelle alliance militaire, créée en 1955, réunissait l'URSS et les démocraties populaires d'Europe de l'Est ?",
+      "reponse": "Pacte de Varsovie",
+      "variantes": [
+        "Traité de Varsovie",
+        "Varsovie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "OTAN",
+          "Comecon",
+          "CAEM",
+          "Kominform"
+        ]
+      },
+      "explication": "Le pacte a été signé le 14 mai 1955, quelques jours après l'entrée de la République fédérale d'Allemagne dans l'OTAN. En août 1968, des troupes du pacte ont envahi la Tchécoslovaquie pour écraser le Printemps de Prague, et l'Albanie l'a quitté la même année. L'alliance a été officiellement dissoute le 1er juillet 1991, quelques mois avant l'URSS elle-même.",
+      "source": "Wikipédia (fr) — « Pacte de Varsovie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-4",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "Quel programme américain d'aide a financé la reconstruction de l'Europe de l'Ouest à partir de 1948 ?",
+      "reponse": "Plan Marshall",
+      "variantes": [
+        "Marshall",
+        "European Recovery Program"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Plan Dawes",
+          "Plan Young",
+          "Plan Schuman",
+          "New Deal"
+        ]
+      },
+      "explication": "Annoncé par le secrétaire d'État George Marshall dans un discours à l'université Harvard, le 5 juin 1947, le plan a apporté environ 13 milliards de dollars aux pays d'Europe de l'Ouest entre 1948 et 1952. L'URSS l'a refusé et a contraint les pays de sa zone d'influence à faire de même. Pour répartir cette aide est née l'Organisation européenne de coopération économique, ancêtre de l'OCDE.",
+      "anecdote": "George Marshall, ancien chef d'état-major de l'armée américaine, a reçu le prix Nobel de la paix en 1953.",
+      "source": "Wikipédia (fr) — « Plan Marshall »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-5",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "Quel pays européen, hôte de nombreuses organisations internationales, n'est devenu membre de l'ONU qu'en 2002 ?",
+      "reponse": "Suisse",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Autriche",
+          "Liechtenstein",
+          "Monaco",
+          "Vatican",
+          "Norvège"
+        ]
+      },
+      "explication": "Attachée à sa neutralité, la Suisse a longtemps hésité : en 1986, ses électeurs avaient rejeté l'adhésion à environ 75 %. Elle est finalement approuvée par référendum le 3 mars 2002, à une courte majorité, et le pays devient le 190e membre de l'Organisation en septembre. Genève accueillait pourtant l'Office européen des Nations unies depuis 1946.",
+      "source": "Wikipédia (fr) — « États membres de l'Organisation des Nations unies »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-6",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "En 2024, combien d'États membres compte l'Union européenne ?",
+      "reponse": "27",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 27
+      },
+      "explication": "L'Union est passée de 28 à 27 membres avec le départ du Royaume-Uni en 2020. Le dernier pays à l'avoir rejointe est la Croatie, en 2013. Tout candidat doit respecter les critères de Copenhague, définis en 1993 : des institutions démocratiques stables, une économie de marché viable et la capacité de reprendre l'ensemble du droit européen.",
+      "source": "Wikipédia (fr) — « Union européenne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-7",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "En 2024, quel ancien Premier ministre portugais est secrétaire général de l'ONU ?",
+      "reponse": "António Guterres",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Ban Ki-moon",
+          "Kofi Annan",
+          "José Manuel Barroso"
+        ]
+      },
+      "explication": "Neuvième secrétaire général de l'Organisation, il a pris ses fonctions le 1er janvier 2017 et a été reconduit pour un second mandat en 2021. Auparavant, il a dirigé pendant dix ans le Haut-Commissariat des Nations unies pour les réfugiés, de 2005 à 2015. Socialiste, il avait été chef du gouvernement portugais de 1995 à 2002.",
+      "source": "Wikipédia (fr) — « António Guterres »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-8",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "Quel immense territoire autonome du royaume de Danemark le président Donald Trump a-t-il proposé d'acheter en 2019 ?",
+      "reponse": "Groenland",
+      "variantes": [
+        "Greenland",
+        "Kalaallit Nunaat"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Islande",
+          "Svalbard",
+          "Alaska",
+          "Féroé"
+        ]
+      },
+      "explication": "Copenhague a jugé l'idée absurde, et Donald Trump a annulé une visite officielle au Danemark. L'intérêt américain n'est pas nouveau : en 1946, Washington avait déjà proposé 100 millions de dollars pour l'île, où il exploite depuis la guerre froide la base de Thulé, rebaptisée Pituffik. La fonte des glaces aiguise aussi les convoitises sur ses ressources minières.",
+      "anecdote": "En 1867, les États-Unis avaient acheté l'Alaska à la Russie pour 7,2 millions de dollars.",
+      "source": "Wikipédia (fr) — « Groenland »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-9",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "En 2023, quel pays assurait près de 70 % de l'extraction mondiale de terres rares ?",
+      "reponse": "Chine",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "États-Unis",
+          "Australie",
+          "Russie",
+          "Birmanie",
+          "Inde"
+        ]
+      },
+      "explication": "Les terres rares sont dix-sept métaux indispensables aux aimants des éoliennes et des moteurs électriques, aux écrans ou à l'armement. La Chine domine plus encore leur raffinage. Le gisement de Bayan Obo, en Mongolie-Intérieure, est le plus grand du monde. Pékin a déjà utilisé ces métaux comme levier, en freinant ses exportations vers le Japon lors d'une crise diplomatique en 2010.",
+      "anecdote": "« Le Moyen-Orient a le pétrole, la Chine a les terres rares », aurait déclaré Deng Xiaoping en 1992.",
+      "source": "Wikipédia (fr) — « Terres rares »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-03-10",
+      "categorie": "geopolitique",
+      "niveau": 3,
+      "question": "Quel territoire britannique de la pointe sud de l'Espagne Madrid revendique-t-il depuis sa cession au traité d'Utrecht, en 1713 ?",
+      "reponse": "Gibraltar",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ceuta",
+          "Melilla",
+          "Malte",
+          "Tanger",
+          "Minorque"
+        ]
+      },
+      "explication": "Le Rocher commande l'entrée de la Méditerranée, d'où son intérêt militaire pour le Royaume-Uni. Ses habitants ont rejeté tout changement de statut lors de référendums en 1967 puis en 2002, à plus de 98 %. Franco a fermé la frontière terrestre en 1969 ; elle n'a été entièrement rouverte qu'en 1985. Le Brexit a relancé les négociations sur la circulation entre le territoire et l'Espagne.",
+      "source": "Wikipédia (fr) — « Gibraltar »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-1",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "Quel tribunal, installé au palais de la Paix à La Haye, est l'organe judiciaire principal des Nations unies ?",
+      "reponse": "Cour internationale de justice",
+      "variantes": [
+        "CIJ",
+        "ICJ"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cour pénale internationale",
+          "CPI",
+          "Cour permanente d'arbitrage",
+          "Cour européenne des droits de l'homme"
+        ]
+      },
+      "explication": "Créée en 1945 par la Charte des Nations unies, la Cour règle les différends juridiques entre États et rend des avis consultatifs. Elle compte quinze juges élus pour neuf ans. Il ne faut pas la confondre avec la Cour pénale internationale, également installée à La Haye, qui juge des individus pour génocide, crimes de guerre ou crimes contre l'humanité.",
+      "source": "Wikipédia (fr) — « Cour internationale de justice »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-2",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "Quel pays nordique, longtemps neutre, est devenu en avril 2023 le 31e membre de l'OTAN ?",
+      "reponse": "Finlande",
+      "variantes": [
+        "Suomi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Suède",
+          "Norvège",
+          "Danemark",
+          "Islande",
+          "Estonie"
+        ]
+      },
+      "explication": "La Finlande et la Suède ont demandé leur adhésion en mai 2022, quelques mois après l'invasion de l'Ukraine par la Russie. La Finlande partage avec la Russie une frontière d'environ 1 340 kilomètres, ce qui a à peu près doublé la longueur de la frontière entre l'OTAN et la Russie. La Suède a suivi en mars 2024, devenant le 32e membre.",
+      "source": "Wikipédia (fr) — « Organisation du traité de l'Atlantique nord »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-3",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "Quelle organisation a remplacé en 2002 l'Organisation de l'unité africaine ?",
+      "reponse": "Union africaine",
+      "variantes": [
+        "UA",
+        "AU"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "CEDEAO",
+          "OUA",
+          "Ligue arabe",
+          "SADC"
+        ]
+      },
+      "explication": "L'Organisation de l'unité africaine avait été fondée en 1963 à Addis-Abeba, au temps des indépendances. L'Union africaine, lancée à Durban en 2002, garde son siège dans la capitale éthiopienne et s'inspire en partie du modèle européen, avec une commission, un parlement panafricain et un conseil de paix et de sécurité. En 2023, elle est devenue membre permanent du G20.",
+      "source": "Wikipédia (fr) — « Union africaine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-4",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "Quel plateau syrien Israël occupe-t-il depuis la guerre des Six Jours, en 1967 ?",
+      "reponse": "Golan",
+      "variantes": [
+        "Plateau du Golan",
+        "Hauteurs du Golan"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sinaï",
+          "Cisjordanie",
+          "Gaza",
+          "Liban"
+        ]
+      },
+      "explication": "Le plateau domine le nord d'Israël et le lac de Tibériade, et il commande des ressources en eau essentielles pour la région. Israël l'a annexé de fait en 1981, décision jugée nulle et non avenue par le Conseil de sécurité de l'ONU. En 2019, les États-Unis sont devenus le premier pays à reconnaître la souveraineté israélienne sur ce territoire.",
+      "source": "Wikipédia (fr) — « Plateau du Golan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-5",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "Quel pays a été écarté du G8 en 2014, après l'annexion de la Crimée ?",
+      "reponse": "Russie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chine",
+          "Biélorussie",
+          "Ukraine",
+          "Iran"
+        ]
+      },
+      "explication": "Le groupe est né en 1975 au château de Rambouillet, à l'initiative de Valéry Giscard d'Estaing, sous la forme d'un sommet de six grandes économies. Le Canada l'a rejoint l'année suivante, puis la Russie y a été associée dans les années 1990, formant le G8. Depuis la mise à l'écart de Moscou, le groupe est redevenu le G7.",
+      "source": "Wikipédia (fr) — « G8 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-6",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "Dans quel village luxembourgeois a été signé en 1985 l'accord supprimant progressivement les contrôles aux frontières intérieures européennes ?",
+      "reponse": "Schengen",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Maastricht",
+          "Luxembourg",
+          "Lisbonne",
+          "Strasbourg",
+          "Rome"
+        ]
+      },
+      "explication": "Le 14 juin 1985, cinq pays (la France, la RFA, la Belgique, les Pays-Bas et le Luxembourg) signent le texte à bord d'un bateau sur la Moselle, près du point où se rejoignent les frontières de la France, de l'Allemagne et du Luxembourg. Les contrôles ne disparaissent qu'en 1995. L'espace Schengen inclut aussi des pays extérieurs à l'Union, comme la Suisse, la Norvège et l'Islande.",
+      "source": "Wikipédia (fr) — « Accord de Schengen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-7",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "En quelle année le Royaume-Uni a-t-il rétrocédé Hong Kong à la Chine ?",
+      "reponse": "1997",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1997
+      },
+      "explication": "La rétrocession, le 1er juillet 1997, applique la déclaration conjointe signée en 1984 par Margaret Thatcher et le Premier ministre chinois Zhao Ziyang. Hong Kong devient une région administrative spéciale selon le principe « un pays, deux systèmes », censé garantir ses libertés pendant cinquante ans. En 1999, le Portugal rend à son tour Macao à la Chine.",
+      "source": "Wikipédia (fr) — « Rétrocession de Hong Kong »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-8",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "Quel archipel de l'Atlantique Sud a été l'enjeu d'une guerre entre l'Argentine et le Royaume-Uni en 1982 ?",
+      "reponse": "Îles Malouines",
+      "variantes": [
+        "Malouines",
+        "Falklands",
+        "Îles Falkland",
+        "Malvinas"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Géorgie du Sud",
+          "Shetland",
+          "Kerguelen",
+          "Sandwich du Sud"
+        ]
+      },
+      "explication": "Le 2 avril 1982, la junte militaire argentine débarque sur l'archipel, sous souveraineté britannique depuis 1833. Margaret Thatcher envoie une flotte à quelque 13 000 kilomètres, et les troupes argentines capitulent le 14 juin. Cette défaite précipite la chute de la dictature argentine. Buenos Aires maintient sa revendication, mais les habitants ont voté en 2013 à plus de 99 % pour rester britanniques.",
+      "anecdote": "Leur nom français vient des marins de Saint-Malo qui les fréquentaient au XVIIIe siècle.",
+      "source": "Wikipédia (fr) — « Guerre des Malouines »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-9",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "Quel acronyme, forgé en 2001 par l'économiste Jim O'Neill, désignait le Brésil, la Russie, l'Inde et la Chine ?",
+      "reponse": "BRIC",
+      "variantes": [
+        "BRICS"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "G4",
+          "MINT",
+          "G20"
+        ]
+      },
+      "explication": "Économiste chez Goldman Sachs, Jim O'Neill voulait signaler le poids croissant de ces grandes économies émergentes. Le terme est devenu un club politique : les quatre pays tiennent leur premier sommet en 2009 à Iekaterinbourg, puis accueillent l'Afrique du Sud, qui ajoute un S. Le groupe s'est encore élargi en 2024, notamment à l'Égypte, à l'Éthiopie, à l'Iran et aux Émirats arabes unis.",
+      "source": "Wikipédia (fr) — « BRICS »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-04-10",
+      "categorie": "geopolitique",
+      "niveau": 4,
+      "question": "En 2024, quel est le plus récent État membre de l'ONU, indépendant depuis juillet 2011 ?",
+      "reponse": "Soudan du Sud",
+      "variantes": [
+        "South Sudan"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Soudan",
+          "Érythrée",
+          "Kosovo",
+          "Timor oriental",
+          "Monténégro"
+        ]
+      },
+      "explication": "Son indépendance, le 9 juillet 2011, fait suite à un référendum où près de 99 % des votants ont choisi la séparation d'avec le Soudan, après des décennies de guerre civile. Le pays, dont la capitale est Djouba, est devenu le 193e membre de l'ONU. Il détient d'importantes réserves de pétrole, mais doit l'exporter par un oléoduc qui traverse le Soudan.",
+      "source": "Wikipédia (fr) — « Soudan du Sud »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-1",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Quelle doctrine américaine de 1823 s'oppose à toute nouvelle intervention européenne sur le continent américain ?",
+      "reponse": "Doctrine Monroe",
+      "variantes": [
+        "Monroe"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Doctrine Truman",
+          "Doctrine Carter",
+          "Destinée manifeste"
+        ]
+      },
+      "explication": "Le président James Monroe l'énonce dans son message au Congrès du 2 décembre 1823, alors que les colonies espagnoles d'Amérique latine accèdent à l'indépendance. Elle est souvent résumée par la formule « l'Amérique aux Américains ». En 1904, le « corollaire Roosevelt » s'en sert pour justifier les interventions des États-Unis dans les affaires des pays d'Amérique latine.",
+      "anecdote": "Le texte a été largement rédigé par le secrétaire d'État John Quincy Adams, futur président des États-Unis.",
+      "source": "Wikipédia (fr) — « Doctrine Monroe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-2",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Le long de quel parallèle la péninsule coréenne a-t-elle été partagée en 1945 entre zones soviétique et américaine ?",
+      "reponse": "38e parallèle",
+      "variantes": [
+        "38e",
+        "38",
+        "38e parallèle nord"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "17e parallèle",
+          "17e",
+          "49e parallèle"
+        ]
+      },
+      "explication": "La ligne a été choisie à la hâte en août 1945 par deux officiers américains, dont le futur secrétaire d'État Dean Rusk, pour délimiter les zones où Soviétiques et Américains recevraient la reddition japonaise. Après la guerre de Corée (1950-1953), la frontière suit la ligne de front, qui coupe le parallèle en biais, bordée d'une zone démilitarisée.",
+      "source": "Wikipédia (fr) — « 38e parallèle nord »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-3",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Quel traité, ouvert à la signature en 1968, vise à empêcher la diffusion des armes nucléaires ?",
+      "reponse": "Traité de non-prolifération",
+      "variantes": [
+        "TNP",
+        "NPT",
+        "Traité sur la non-prolifération des armes nucléaires",
+        "Non-prolifération"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Traité FNI",
+          "START",
+          "TICE",
+          "Traité d'interdiction complète des essais nucléaires"
+        ]
+      },
+      "explication": "Le traité ne reconnaît que cinq États dotés de l'arme nucléaire, ceux qui avaient procédé à un essai avant le 1er janvier 1967 : les États-Unis, l'URSS, le Royaume-Uni, la France et la Chine. Les autres signataires renoncent à s'en doter. L'Inde, le Pakistan et Israël ne l'ont jamais signé, et la Corée du Nord a annoncé son retrait en 2003.",
+      "source": "Wikipédia (fr) — « Traité sur la non-prolifération des armes nucléaires »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-4",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Quelle mer, où se trouvent les îles Spratleys et Paracels, fait l'objet de revendications concurrentes, notamment de la Chine, du Vietnam et des Philippines ?",
+      "reponse": "Mer de Chine méridionale",
+      "variantes": [
+        "Mer de Chine du Sud",
+        "South China Sea"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mer de Chine orientale",
+          "Mer Jaune",
+          "Mer de Java",
+          "Mer des Philippines"
+        ]
+      },
+      "explication": "Pékin revendique la majeure partie de cette mer en s'appuyant sur une « ligne en neuf traits » tracée sur ses cartes. En 2016, un tribunal arbitral saisi par les Philippines a jugé ces prétentions historiques sans fondement juridique, décision que la Chine rejette. Elle y a construit des îles artificielles dotées de pistes d'aviation, sur une route qui voit passer une part majeure du commerce maritime mondial.",
+      "source": "Wikipédia (fr) — « Mer de Chine méridionale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-5",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Quel territoire des Balkans a proclamé en 2008 son indépendance vis-à-vis de la Serbie ?",
+      "reponse": "Kosovo",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Monténégro",
+          "Bosnie-Herzégovine",
+          "Macédoine du Nord",
+          "Albanie",
+          "Voïvodine"
+        ]
+      },
+      "explication": "L'indépendance, proclamée le 17 février 2008, fait suite à la guerre de 1998-1999, à l'intervention de l'OTAN contre la Serbie, puis à neuf ans d'administration par l'ONU. La Serbie, la Russie et la Chine ne la reconnaissent pas, pas plus que cinq États de l'Union européenne, dont l'Espagne. En 2010, la Cour internationale de justice a estimé que la déclaration ne violait pas le droit international.",
+      "source": "Wikipédia (fr) — « Kosovo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-6",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Quel gazoduc sous-marin, reliant la Russie à l'Allemagne par la Baltique, a été endommagé par des explosions en septembre 2022 ?",
+      "reponse": "Nord Stream",
+      "variantes": [
+        "Nord Stream 2"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "South Stream",
+          "TurkStream",
+          "Yamal",
+          "Droujba"
+        ]
+      },
+      "explication": "Le premier gazoduc a été mis en service en 2011 ; le second, Nord Stream 2, achevé en 2021, n'a jamais été exploité : l'Allemagne a suspendu sa certification en février 2022, après la reconnaissance par Moscou des républiques séparatistes du Donbass. Les explosions du 26 septembre 2022, près de l'île danoise de Bornholm, ont mis hors d'usage trois des quatre conduites.",
+      "source": "Wikipédia (fr) — « Nord Stream »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-7",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Quels accords, négociés secrètement en Norvège, ont été scellés par une poignée de main entre Yitzhak Rabin et Yasser Arafat en 1993 ?",
+      "reponse": "Accords d'Oslo",
+      "variantes": [
+        "Oslo"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Accords de Camp David",
+          "Camp David",
+          "Accords d'Abraham",
+          "Wye Plantation"
+        ]
+      },
+      "explication": "Le 13 septembre 1993, à la Maison-Blanche, sous le regard de Bill Clinton, Israël et l'Organisation de libération de la Palestine se reconnaissent mutuellement. Les accords prévoient une autonomie palestinienne progressive à Gaza et en Cisjordanie, confiée à une nouvelle Autorité palestinienne. Rabin, Shimon Peres et Arafat reçoivent le prix Nobel de la paix en 1994 ; Rabin est assassiné en 1995.",
+      "source": "Wikipédia (fr) — « Accords d'Oslo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-8",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Quel président égyptien a nationalisé le canal de Suez en juillet 1956 ?",
+      "reponse": "Gamal Abdel Nasser",
+      "variantes": [
+        "Nasser"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Anouar el-Sadate",
+          "Sadate",
+          "Hosni Moubarak",
+          "Farouk"
+        ],
+        "nom": "Nasser"
+      },
+      "explication": "La nationalisation, annoncée le 26 juillet 1956, doit financer le haut barrage d'Assouan après le retrait des crédits américains. La France, le Royaume-Uni et Israël lancent alors une expédition militaire, mais les pressions conjointes des États-Unis et de l'URSS les contraignent à se retirer. Cette crise marque le déclin des puissances coloniales européennes au Moyen-Orient.",
+      "source": "Wikipédia (fr) — « Crise du canal de Suez »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-9",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Quel président américain a annoncé en 1947 une doctrine d'aide aux « peuples libres » face à la pression communiste ?",
+      "reponse": "Harry Truman",
+      "variantes": [
+        "Harry S. Truman"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Franklin Roosevelt",
+          "Dwight Eisenhower",
+          "George Marshall"
+        ]
+      },
+      "explication": "Le 12 mars 1947, devant le Congrès, Truman demande 400 millions de dollars pour soutenir la Grèce, en pleine guerre civile, et la Turquie, sous pression soviétique. Ce discours fonde la politique d'« endiguement » du communisme, qui guidera la diplomatie américaine pendant toute la guerre froide. Le plan Marshall en constitue le volet économique, annoncé quelques mois plus tard.",
+      "source": "Wikipédia (fr) — « Doctrine Truman »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-05-10",
+      "categorie": "geopolitique",
+      "niveau": 5,
+      "question": "Quel émirat du Golfe a subi de 2017 à 2021 un blocus imposé par l'Arabie saoudite et plusieurs de ses alliés ?",
+      "reponse": "Qatar",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bahreïn",
+          "Koweït",
+          "Oman",
+          "Émirats arabes unis",
+          "Yémen"
+        ]
+      },
+      "explication": "En juin 2017, l'Arabie saoudite, les Émirats arabes unis, Bahreïn et l'Égypte rompent leurs relations avec Doha, l'accusant de soutenir des groupes terroristes et de se rapprocher de l'Iran. Ils ferment leurs frontières et leur espace aérien aux appareils qatariens. Le petit émirat tient bon grâce à ses revenus gaziers, et la crise prend fin en janvier 2021 avec la déclaration d'Al-Ula.",
+      "source": "Wikipédia (fr) — « Qatar »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-1",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Selon l'OPEP, quel pays possédait en 2023 les plus grandes réserves prouvées de pétrole au monde ?",
+      "reponse": "Venezuela",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Arabie saoudite",
+          "Iran",
+          "Irak",
+          "Canada",
+          "Russie"
+        ]
+      },
+      "explication": "Ses réserves, estimées à environ 300 milliards de barils, dépassent celles de l'Arabie saoudite. Elles sont surtout constituées de pétrole extra-lourd, concentré dans la ceinture de l'Orénoque, coûteux à extraire et à raffiner. Malgré cette richesse, la production vénézuélienne s'est effondrée dans les années 2010, sous l'effet de la crise économique, du manque d'investissements et des sanctions américaines.",
+      "source": "Wikipédia (fr) — « Venezuela »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-2",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Quel continent est régi par un traité signé en 1959 qui y interdit toute activité militaire ?",
+      "reponse": "Antarctique",
+      "variantes": [
+        "Antarctica",
+        "Antarctide"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Arctique",
+          "Groenland",
+          "Océanie"
+        ]
+      },
+      "explication": "Signé à Washington par douze pays, le traité gèle les revendications territoriales de sept États, dont la France avec la terre Adélie, et réserve le continent à la paix et à la recherche scientifique. Le protocole de Madrid, adopté en 1991, y a ajouté l'interdiction de toute exploitation des ressources minérales. Le continent n'a pas de population permanente, seulement des scientifiques en station.",
+      "source": "Wikipédia (fr) — « Traité sur l'Antarctique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-3",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Sous quel nom désigne-t-on couramment le vaste programme chinois d'infrastructures lancé par Xi Jinping en 2013 ?",
+      "reponse": "Nouvelles routes de la soie",
+      "variantes": [
+        "Routes de la soie",
+        "Belt and Road",
+        "Initiative la Ceinture et la Route",
+        "La Ceinture et la Route",
+        "BRI"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Made in China 2025",
+          "Grand Bond en avant",
+          "Collier de perles"
+        ]
+      },
+      "explication": "Annoncé lors de discours au Kazakhstan puis en Indonésie, le programme associe des routes terrestres à travers l'Asie centrale et une route maritime vers l'Afrique et l'Europe. Ports, voies ferrées et centrales sont financés par des prêts chinois, ce qui alimente des critiques sur l'endettement de certains pays. L'Italie, seul pays du G7 à y avoir adhéré, en 2019, s'en est retirée fin 2023.",
+      "source": "Wikipédia (fr) — « Nouvelles routes de la soie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-4",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Quel marché commun sud-américain a été créé en 1991 par le traité d'Asunción ?",
+      "reponse": "Mercosur",
+      "variantes": [
+        "Mercosul",
+        "Marché commun du Sud"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "ALENA",
+          "ALBA",
+          "Communauté andine",
+          "UNASUR"
+        ]
+      },
+      "explication": "Ses fondateurs sont l'Argentine, le Brésil, le Paraguay et l'Uruguay. Le Venezuela, admis en 2012, est suspendu depuis 2016, tandis que la Bolivie est devenue membre à part entière en 2024. Les négociations d'un accord de libre-échange avec l'Union européenne, entamées en 1999, ont longtemps buté sur les craintes des agriculteurs européens, notamment français.",
+      "source": "Wikipédia (fr) — « Mercosur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-5",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Quel territoire, ancienne colonie espagnole, est disputé entre le Maroc et le Front Polisario ?",
+      "reponse": "Sahara occidental",
+      "variantes": [
+        "Western Sahara"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mauritanie",
+          "Rif",
+          "Ifni",
+          "Tindouf"
+        ]
+      },
+      "explication": "Lorsque l'Espagne se retire, en 1975, le Maroc organise la « marche verte », qui mobilise environ 350 000 civils. Le Front Polisario, soutenu par l'Algérie, proclame en 1976 la République arabe sahraouie démocratique. Un cessez-le-feu conclu en 1991 sous l'égide de l'ONU prévoyait un référendum d'autodétermination, jamais organisé. Les Nations unies classent ce territoire parmi les territoires non autonomes.",
+      "source": "Wikipédia (fr) — « Sahara occidental »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-6",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Quelle enclave russe, coincée entre la Pologne et la Lituanie, abrite le quartier général de la flotte de la Baltique ?",
+      "reponse": "Kaliningrad",
+      "variantes": [
+        "Oblast de Kaliningrad",
+        "Königsberg"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mourmansk",
+          "Saint-Pétersbourg",
+          "Transnistrie",
+          "Narva"
+        ]
+      },
+      "explication": "Ville prussienne sous le nom de Königsberg, patrie du philosophe Emmanuel Kant, elle est attribuée à l'URSS en 1945 par la conférence de Potsdam, puis rebaptisée en 1946 en l'honneur du dirigeant soviétique Mikhaïl Kalinine. Depuis l'indépendance des pays baltes, elle est séparée du reste de la Russie. Moscou y a déployé des missiles Iskander, capables d'emporter des charges nucléaires.",
+      "source": "Wikipédia (fr) — « Oblast de Kaliningrad »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-7",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Quel mouvement, fondé à Belgrade en 1961, réunissait des États refusant de rallier l'un des deux blocs de la guerre froide ?",
+      "reponse": "Mouvement des non-alignés",
+      "variantes": [
+        "Non-alignés",
+        "Non-alignement",
+        "Pays non alignés"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tiers-mondisme",
+          "Pacte de Bagdad",
+          "G77",
+          "Groupe des 77"
+        ]
+      },
+      "explication": "Le mouvement est porté par le Yougoslave Tito, l'Égyptien Nasser, l'Indien Nehru, l'Indonésien Soekarno et le Ghanéen Nkrumah. Il prolonge la conférence de Bandung de 1955, qui avait réuni des pays d'Asie et d'Afrique récemment décolonisés. Fort de quelque cent vingt membres, il a survécu à la fin de la guerre froide.",
+      "source": "Wikipédia (fr) — « Mouvement des non-alignés »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-8",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Dans quelle résidence présidentielle américaine Sadate et Begin ont-ils conclu en 1978 des accords ouvrant la voie à la paix israélo-égyptienne ?",
+      "reponse": "Camp David",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Maison-Blanche",
+          "Mar-a-Lago",
+          "Wye Plantation",
+          "Dayton"
+        ]
+      },
+      "explication": "Pendant treize jours de septembre 1978, Jimmy Carter réunit dans cette retraite du Maryland le président égyptien Anouar el-Sadate et le Premier ministre israélien Menahem Begin. Le traité de paix signé en 1979 prévoit la restitution du Sinaï à l'Égypte, achevée en 1982. L'Égypte est alors suspendue de la Ligue arabe, et Sadate est assassiné en 1981.",
+      "source": "Wikipédia (fr) — « Accords de Camp David »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-9",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Quelle région séparatiste de Géorgie a été au cœur de la guerre russo-géorgienne d'août 2008 ?",
+      "reponse": "Ossétie du Sud",
+      "variantes": [
+        "South Ossetia"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Abkhazie",
+          "Ossétie du Nord",
+          "Tchétchénie",
+          "Adjarie"
+        ]
+      },
+      "explication": "Dans la nuit du 7 au 8 août 2008, l'armée géorgienne lance une offensive sur Tskhinvali, la capitale de la région ; la Russie riposte massivement et pénètre en territoire géorgien. Après cinq jours de combats, un cessez-le-feu est négocié par Nicolas Sarkozy, dont le pays préside alors le Conseil de l'Union européenne. Moscou reconnaît ensuite l'indépendance de la région et de l'Abkhazie.",
+      "source": "Wikipédia (fr) — « Guerre russo-géorgienne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-06-10",
+      "categorie": "geopolitique",
+      "niveau": 6,
+      "question": "Quel pays a perdu son accès à l'océan Pacifique lors d'une guerre contre le Chili, entre 1879 et 1884 ?",
+      "reponse": "Bolivie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pérou",
+          "Paraguay",
+          "Argentine",
+          "Équateur"
+        ]
+      },
+      "explication": "Lors de la guerre du Pacifique, le Chili s'empare du littoral bolivien et de provinces péruviennes, riches en salpêtre et en guano. Devenue enclavée, la Bolivie n'a jamais renoncé à un accès souverain à la mer. En 2018, la Cour internationale de justice a toutefois jugé que le Chili n'était pas obligé de négocier. La Bolivie entretient une marine, active notamment sur le lac Titicaca.",
+      "source": "Wikipédia (fr) — « Guerre du Pacifique (1879-1884) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-1",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Dans quelle ville de l'Ohio ont été négociés en 1995 les accords mettant fin à la guerre de Bosnie-Herzégovine ?",
+      "reponse": "Dayton",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cleveland",
+          "Columbus",
+          "Cincinnati",
+          "Camp David",
+          "Rambouillet"
+        ]
+      },
+      "explication": "Les négociations se tiennent sur une base aérienne militaire, sous la pression du diplomate américain Richard Holbrooke, entre le Serbe Slobodan Milošević, le Croate Franjo Tuđman et le Bosniaque Alija Izetbegović. L'accord est signé officiellement à Paris le 14 décembre 1995. Il divise la Bosnie-Herzégovine en deux entités : la Fédération croato-musulmane et la République serbe.",
+      "source": "Wikipédia (fr) — « Accords de Dayton »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-2",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Quel détroit relie la mer Rouge au golfe d'Aden ?",
+      "reponse": "Bab-el-Mandeb",
+      "variantes": [
+        "Bab el-Mandeb",
+        "Bab al-Mandab",
+        "Bab-el-Mandab"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ormuz",
+          "Tiran",
+          "Suez",
+          "Aden",
+          "Socotra"
+        ]
+      },
+      "explication": "Son nom arabe signifie à peu près « la porte des lamentations », en raison des dangers de la navigation. Large d'une trentaine de kilomètres, il sépare le Yémen de Djibouti et de l'Érythrée et commande l'accès au canal de Suez. À partir de la fin 2023, les attaques des rebelles houthis contre des navires marchands ont poussé de nombreux armateurs à contourner l'Afrique par le cap de Bonne-Espérance.",
+      "source": "Wikipédia (fr) — « Bab-el-Mandeb »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-3",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Quelle expression anglaise, forgée par Joseph Nye, désigne la capacité d'un État à influencer par l'attrait de sa culture et de ses valeurs ?",
+      "reponse": "Soft power",
+      "variantes": [
+        "Puissance douce"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hard power",
+          "Smart power",
+          "Sharp power"
+        ]
+      },
+      "explication": "Le politologue américain l'a théorisée en 1990, dans son livre « Bound to Lead ». Elle s'oppose au « hard power », la puissance fondée sur la contrainte militaire ou économique. Le cinéma hollywoodien, les universités ou la diffusion d'une langue en sont des instruments classiques. Joseph Nye a ensuite parlé de « smart power » pour désigner la combinaison habile des deux.",
+      "source": "Wikipédia (fr) — « Soft power »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-4",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Depuis 1974, quelle capitale européenne est coupée en deux par une zone tampon surveillée par l'ONU ?",
+      "reponse": "Nicosie",
+      "variantes": [
+        "Nicosia",
+        "Lefkosia"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Famagouste",
+          "Belgrade",
+          "Mostar",
+          "Berlin",
+          "Limassol"
+        ]
+      },
+      "explication": "En juillet 1974, un coup d'État soutenu par la junte grecque provoque l'intervention de l'armée turque, qui occupe le nord de Chypre. L'île reste divisée : la République turque de Chypre du Nord, proclamée en 1983, n'est reconnue que par la Turquie. Chypre a rejoint l'Union européenne en 2004, peu après le rejet par les Chypriotes grecs du plan de réunification proposé par l'ONU.",
+      "anecdote": "La ligne de démarcation de la ville, dite « ligne verte », tirerait son nom du crayon vert utilisé par un officier britannique pour la tracer, en 1963.",
+      "source": "Wikipédia (fr) — « Nicosie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-5",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Quel petit pays de la Corne de l'Afrique accueille à la fois des bases militaires française, américaine, chinoise et japonaise ?",
+      "reponse": "Djibouti",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Érythrée",
+          "Somalie",
+          "Somaliland",
+          "Yémen"
+        ]
+      },
+      "explication": "Sa position à l'entrée de la mer Rouge, face au Yémen, en fait un poste d'observation idéal sur l'une des routes maritimes les plus fréquentées du globe. La France y stationne des troupes depuis l'indépendance de 1977. Les États-Unis y ont installé le camp Lemonnier après 2001, le Japon sa première base à l'étranger depuis 1945 en 2011, et la Chine sa première base militaire outre-mer en 2017.",
+      "source": "Wikipédia (fr) — « Djibouti »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-6",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Quel État d'Asie, annexé par l'Indonésie en 1976, est devenu indépendant en 2002 après un référendum organisé par l'ONU ?",
+      "reponse": "Timor oriental",
+      "variantes": [
+        "Timor-Leste",
+        "Timor Est"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Timor occidental",
+          "Papouasie",
+          "Aceh",
+          "Brunei"
+        ]
+      },
+      "explication": "Ancienne colonie portugaise, le territoire est envahi par l'armée indonésienne en décembre 1975, puis annexé. L'occupation fait des dizaines de milliers de morts. Lors du référendum du 30 août 1999, près de 80 % des votants choisissent l'indépendance, ce qui déclenche les violences des milices pro-indonésiennes et l'envoi d'une force internationale menée par l'Australie.",
+      "source": "Wikipédia (fr) — « Timor oriental »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-7",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Jusqu'à combien de milles marins des côtes s'étend au maximum une zone économique exclusive ?",
+      "reponse": "200",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 200
+      },
+      "explication": "La convention des Nations unies sur le droit de la mer, signée en 1982 à Montego Bay, en Jamaïque, accorde à chaque État côtier des droits exclusifs sur les ressources de cette zone : pêche, pétrole, minerais. Au-delà s'étend la haute mer. Grâce à ses territoires d'outre-mer, la France dispose de la deuxième zone économique exclusive du monde, derrière celle des États-Unis.",
+      "anecdote": "Deux cents milles marins représentent environ 370 kilomètres ; la mer territoriale, elle, ne dépasse pas 12 milles.",
+      "source": "Wikipédia (fr) — « Zone économique exclusive »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-8",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Quelle région séparatiste de Moldavie, sur la rive gauche du Dniestr, accueille des troupes russes depuis le début des années 1990 ?",
+      "reponse": "Transnistrie",
+      "variantes": [
+        "Transdniestrie",
+        "Pridnestrovie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gagaouzie",
+          "Bessarabie",
+          "Abkhazie",
+          "Bucovine"
+        ]
+      },
+      "explication": "La région, peuplée de Russes, d'Ukrainiens et de Moldaves, proclame son indépendance en 1990, par crainte d'un rapprochement de la Moldavie avec la Roumanie. Une courte guerre, en 1992, se solde par un cessez-le-feu et le maintien de soldats russes. Sa capitale est Tiraspol. Aucun État membre de l'ONU, pas même la Russie, ne reconnaît son indépendance.",
+      "source": "Wikipédia (fr) — « Transnistrie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-9",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Quel pacte de sécurité, annoncé en 2021, prévoit de doter l'Australie de sous-marins à propulsion nucléaire avec l'aide des États-Unis et du Royaume-Uni ?",
+      "reponse": "AUKUS",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "ANZUS",
+          "Quad",
+          "Five Eyes",
+          "OTASE"
+        ]
+      },
+      "explication": "Son nom associe les initiales des trois pays en anglais. Pour rejoindre ce partenariat, l'Australie a renoncé au contrat de sous-marins conventionnels conclu avec le groupe français Naval Group, ce qui a déclenché une crise diplomatique : Paris a rappelé ses ambassadeurs à Washington et à Canberra, une première entre alliés. Le pacte vise surtout à contrer la puissance navale chinoise dans l'Indo-Pacifique.",
+      "source": "Wikipédia (fr) — « AUKUS »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-07-10",
+      "categorie": "geopolitique",
+      "niveau": 7,
+      "question": "Quel nom allemand désigne la politique de rapprochement avec le bloc de l'Est menée par le chancelier Willy Brandt ?",
+      "reponse": "Ostpolitik",
+      "variantes": [
+        "Neue Ostpolitik"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Realpolitik",
+          "Weltpolitik",
+          "Détente",
+          "Lebensraum"
+        ]
+      },
+      "explication": "Chancelier de la RFA de 1969 à 1974, Willy Brandt signe en 1970 des traités avec l'URSS et la Pologne, reconnaissant de fait les frontières issues de la guerre, puis un traité fondamental avec la RDA en 1972. Le 7 décembre 1970, il s'agenouille devant le mémorial du ghetto de Varsovie, un geste resté célèbre. Il reçoit le prix Nobel de la paix en 1971.",
+      "source": "Wikipédia (fr) — « Ostpolitik »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-1",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "Quelle ligne de démarcation militaire, ainsi nommée depuis l'accord de Simla de 1972, divise le Cachemire entre l'Inde et le Pakistan ?",
+      "reponse": "Ligne de contrôle",
+      "variantes": [
+        "LoC",
+        "Line of Control"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ligne Durand",
+          "Ligne McMahon",
+          "Ligne Radcliffe",
+          "Ligne de contrôle effectif"
+        ]
+      },
+      "explication": "Elle prolonge la ligne de cessez-le-feu établie en 1949 sous l'égide de l'ONU, après la première guerre indo-pakistanaise. L'accord de Simla, signé après la guerre de 1971 par Indira Gandhi et Zulfikar Ali Bhutto, la rebaptise et engage les deux pays à régler leur différend par la négociation. La Chine contrôle de son côté une autre partie de l'ancien État princier, l'Aksai Chin.",
+      "source": "Wikipédia (fr) — « Ligne de contrôle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-2",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "Quel grand barrage éthiopien sur le Nil Bleu, mis en eau à partir de 2020, inquiète l'Égypte ?",
+      "reponse": "Barrage de la Renaissance",
+      "variantes": [
+        "Grand barrage de la Renaissance",
+        "Grand barrage de la Renaissance éthiopienne",
+        "GERD",
+        "Renaissance"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Barrage d'Assouan",
+          "Haut barrage d'Assouan",
+          "Barrage des Trois-Gorges",
+          "Gibe III"
+        ]
+      },
+      "explication": "Lancé en 2011, l'ouvrage est le plus puissant barrage hydroélectrique d'Afrique et doit fournir l'électricité qui manque à une grande partie de la population éthiopienne. L'Égypte, qui tire l'essentiel de son eau douce du Nil, craint une baisse du débit, en particulier pendant les années de sécheresse. Le Soudan, situé entre les deux pays, se trouve lui aussi au cœur de ce différend.",
+      "source": "Wikipédia (fr) — « Grand barrage de la Renaissance »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-3",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "Quelle organisation régionale, fondée en 2001, réunit notamment la Chine, la Russie et plusieurs pays d'Asie centrale ?",
+      "reponse": "Organisation de coopération de Shanghai",
+      "variantes": [
+        "OCS",
+        "SCO"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "OTSC",
+          "ASEAN",
+          "Union économique eurasiatique",
+          "CEI"
+        ]
+      },
+      "explication": "Elle succède au « groupe de Shanghai », créé en 1996 pour régler des questions de frontières entre la Chine, la Russie, le Kazakhstan, le Kirghizistan et le Tadjikistan ; l'Ouzbékistan les rejoint lors de la fondation. L'organisation s'est ensuite élargie à l'Inde et au Pakistan en 2017, puis à l'Iran en 2023, ce qui en fait l'une des plus peuplées au monde.",
+      "source": "Wikipédia (fr) — « Organisation de coopération de Shanghai »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-4",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "Quel pays est le seul à avoir démantelé volontairement l'arme nucléaire qu'il avait lui-même mise au point ?",
+      "reponse": "Afrique du Sud",
+      "variantes": [
+        "South Africa"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ukraine",
+          "Kazakhstan",
+          "Libye",
+          "Biélorussie",
+          "Brésil",
+          "Argentine"
+        ]
+      },
+      "explication": "Sous l'apartheid, Pretoria a fabriqué en secret six bombes atomiques dans les années 1980. Le président Frederik de Klerk les fait démanteler à partir de 1989, avant que le pays ne rejoigne le traité de non-prolifération en 1991. Il n'en révèle l'existence qu'en 1993. L'Ukraine, la Biélorussie et le Kazakhstan ont eux aussi renoncé à des armes nucléaires, mais héritées de l'URSS.",
+      "source": "Wikipédia (fr) — « Frederik de Klerk »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-5",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "Quel étroit couloir de la frontière polono-lituanienne, entre Kaliningrad et la Biélorussie, passe pour le point faible de l'OTAN ?",
+      "reponse": "Corridor de Suwałki",
+      "variantes": [
+        "Suwałki",
+        "Trouée de Suwałki"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Corridor de Dantzig",
+          "Trouée de Fulda",
+          "Corridor de Latchine"
+        ]
+      },
+      "explication": "Cette bande de terre d'une soixantaine de kilomètres est la seule liaison terrestre entre les pays baltes et le reste de l'Alliance. Si la Russie et la Biélorussie la coupaient, l'Estonie, la Lettonie et la Lituanie se retrouveraient isolées. L'OTAN y a renforcé sa présence depuis 2014, notamment par des bataillons multinationaux déployés en Pologne et dans les pays baltes.",
+      "anecdote": "Pendant la guerre froide, l'OTAN redoutait une percée soviétique par la trouée de Fulda, en Allemagne de l'Ouest.",
+      "source": "Wikipédia (fr) — « Corridor de Suwałki »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-6",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "Quelle île, restée française après l'indépendance des Comores en 1975, est revendiquée par l'Union des Comores ?",
+      "reponse": "Mayotte",
+      "variantes": [
+        "Maore"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Anjouan",
+          "Mohéli",
+          "Grande Comore",
+          "La Réunion",
+          "Glorieuses"
+        ]
+      },
+      "explication": "Lors de la consultation de 1974, les trois autres îles de l'archipel ont voté massivement pour l'indépendance, mais une majorité de Mahorais a choisi de rester française, choix confirmé par un nouveau référendum en 1976. L'Assemblée générale de l'ONU a condamné la présence française, et la France a opposé son veto à une résolution du Conseil de sécurité sur la question, en 1976.",
+      "source": "Wikipédia (fr) — « Mayotte »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-7",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "Quel secrétaire général de l'ONU, suédois, a trouvé la mort en 1961 dans un accident d'avion en Afrique ?",
+      "reponse": "Dag Hammarskjöld",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Trygve Lie",
+          "U Thant",
+          "Kofi Annan",
+          "Boutros Boutros-Ghali"
+        ]
+      },
+      "explication": "Deuxième secrétaire général, de 1953 à 1961, il a donné son autonomie et son prestige à la fonction. Il meurt dans la nuit du 17 au 18 septembre 1961, près de Ndola, en Rhodésie du Nord (l'actuelle Zambie), alors qu'il tente une médiation dans la crise du Congo. Il reçoit à titre posthume le prix Nobel de la paix, un cas unique dans l'histoire de ce prix.",
+      "source": "Wikipédia (fr) — « Dag Hammarskjöld »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-8",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "Dans quelle capitale a été signé en 1975 l'acte final de la Conférence sur la sécurité et la coopération en Europe ?",
+      "reponse": "Helsinki",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Stockholm",
+          "Vienne",
+          "Genève",
+          "Oslo",
+          "Copenhague"
+        ]
+      },
+      "explication": "Signé le 1er août 1975 par trente-cinq États, dont les États-Unis, le Canada et l'URSS, l'acte reconnaît l'inviolabilité des frontières européennes, ce que souhaitait Moscou. En échange, les Occidentaux obtiennent des engagements sur les droits de l'homme, sur lesquels s'appuieront les dissidents de l'Est, comme ceux de la Charte 77. La conférence est devenue en 1995 l'OSCE, installée à Vienne.",
+      "source": "Wikipédia (fr) — « Acte final d'Helsinki »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-9",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "Quel détroit, franchi depuis 2018 par un pont routier et ferroviaire, sépare la Crimée de la Russie ?",
+      "reponse": "Kertch",
+      "variantes": [
+        "Détroit de Kertch",
+        "Kerch"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bosphore",
+          "Dardanelles",
+          "Azov",
+          "Perekop",
+          "Sébastopol"
+        ]
+      },
+      "explication": "Le détroit relie la mer Noire à la mer d'Azov. Le pont de Crimée, long d'environ 19 kilomètres, est le plus long d'Europe : il a été ouvert aux voitures en 2018, puis aux trains en 2019. L'Ukraine l'a frappé à plusieurs reprises depuis 2022. En novembre 2018, la marine russe y avait déjà arraisonné trois navires militaires ukrainiens.",
+      "source": "Wikipédia (fr) — « Pont de Crimée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-08-10",
+      "categorie": "geopolitique",
+      "niveau": 8,
+      "question": "De quelle organisation régionale le Mali, le Burkina Faso et le Niger ont-ils annoncé leur retrait en janvier 2024 ?",
+      "reponse": "CEDEAO",
+      "variantes": [
+        "ECOWAS",
+        "Communauté économique des États de l'Afrique de l'Ouest"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "UEMOA",
+          "Union africaine",
+          "OIF",
+          "Alliance des États du Sahel",
+          "AES",
+          "CEEAC"
+        ]
+      },
+      "explication": "Fondée en 1975 par le traité de Lagos, la CEDEAO a son siège à Abuja, au Nigeria. Après les coups d'État militaires dans ces trois pays, elle avait imposé des sanctions, en particulier au Niger en 2023. Les trois régimes ont alors fondé l'Alliance des États du Sahel, transformée en confédération en juillet 2024. Leur départ est devenu effectif en janvier 2025.",
+      "source": "Wikipédia (fr) — « Communauté économique des États de l'Afrique de l'Ouest »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-1",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "Quelle frontière, tracée en 1893 par un diplomate britannique, sépare l'Afghanistan du Pakistan ?",
+      "reponse": "Ligne Durand",
+      "variantes": [
+        "Durand"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ligne McMahon",
+          "Ligne de contrôle",
+          "Ligne Radcliffe",
+          "Ligne Curzon"
+        ]
+      },
+      "explication": "Elle doit son nom à sir Mortimer Durand, qui négocie son tracé avec l'émir Abdur Rahman Khan pour délimiter l'Afghanistan et l'Inde britannique. Longue d'environ 2 600 kilomètres, elle coupe en deux les territoires des Pachtounes. Aucun gouvernement afghan, y compris celui des talibans, ne l'a officiellement reconnue comme frontière internationale.",
+      "source": "Wikipédia (fr) — « Ligne Durand »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-2",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "Quel géographe britannique a théorisé en 1904 le « Heartland », cœur continental de l'Eurasie ?",
+      "reponse": "Halford Mackinder",
+      "variantes": [
+        "Halford John Mackinder"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Alfred Mahan",
+          "Nicholas Spykman",
+          "Karl Haushofer"
+        ]
+      },
+      "explication": "Dans un article intitulé « Le pivot géographique de l'histoire », il soutient que la puissance qui dominerait le cœur de l'Eurasie, de la Volga à la Sibérie, pourrait dominer le monde. Il résume sa thèse en 1919 : qui tient l'Europe de l'Est commande le Heartland, qui tient le Heartland commande l'« Île-Monde », qui tient l'Île-Monde commande le monde.",
+      "source": "Wikipédia (fr) — « Halford John Mackinder »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-3",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "Quel diplomate américain a théorisé en 1947 l'endiguement de l'URSS dans un article signé « X » ?",
+      "reponse": "George Kennan",
+      "variantes": [
+        "George F. Kennan",
+        "George Frost Kennan"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Dean Acheson",
+          "Henry Kissinger",
+          "George Marshall",
+          "John Foster Dulles"
+        ]
+      },
+      "explication": "En poste à Moscou, il avait déjà analysé en 1946 la logique soviétique dans un célèbre « long télégramme ». Son article « The Sources of Soviet Conduct », paru dans la revue Foreign Affairs, recommande de contenir l'expansion soviétique avec patience et fermeté. Kennan regrettera plus tard l'interprétation très militaire qui en a été faite, lui qui pensait d'abord à une réponse politique.",
+      "source": "Wikipédia (fr) — « George F. Kennan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-4",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "En 2024, à quel pays le Royaume-Uni a-t-il accepté de céder la souveraineté de l'archipel des Chagos ?",
+      "reponse": "Maurice",
+      "variantes": [
+        "Île Maurice",
+        "République de Maurice",
+        "Mauritius"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Seychelles",
+          "Maldives",
+          "Madagascar",
+          "Comores",
+          "Inde"
+        ]
+      },
+      "explication": "Le Royaume-Uni avait détaché l'archipel de Maurice en 1965, trois ans avant son indépendance, puis expulsé ses habitants pour permettre aux États-Unis d'installer une base militaire sur l'île de Diego Garcia. En 2019, la Cour internationale de justice a jugé cette séparation illicite. L'accord annoncé en octobre 2024 prévoit le maintien de la base pour au moins 99 ans.",
+      "source": "Wikipédia (fr) — « Archipel des Chagos »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-5",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "Sous quel nom la Chine revendique-t-elle les îles Senkaku, administrées par le Japon en mer de Chine orientale ?",
+      "reponse": "Diaoyu",
+      "variantes": [
+        "Îles Diaoyu",
+        "Diaoyutai",
+        "Diaoyu Dao"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Spratleys",
+          "Paracels",
+          "Kouriles",
+          "Ryukyu"
+        ]
+      },
+      "explication": "Le Japon a intégré ces îlots inhabités à son territoire en 1895. Placés sous administration américaine après la Seconde Guerre mondiale, ils lui sont rendus en 1972 avec Okinawa. La Chine et Taïwan les revendiquent, d'autant plus depuis qu'une étude menée sous l'égide de l'ONU a évoqué, à la fin des années 1960, la présence possible d'hydrocarbures. En 2012, leur rachat partiel par l'État japonais a provoqué de violentes manifestations en Chine.",
+      "source": "Wikipédia (fr) — « Îles Senkaku »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-6",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "Quelle convention de 1936 régit le passage des navires par le Bosphore et les Dardanelles ?",
+      "reponse": "Convention de Montreux",
+      "variantes": [
+        "Montreux"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Traité de Lausanne",
+          "Lausanne",
+          "Traité de Sèvres",
+          "Convention de Constantinople"
+        ]
+      },
+      "explication": "Signée le 20 juillet 1936 dans cette ville suisse, elle rend à la Turquie le contrôle militaire des détroits, garantit la libre circulation des navires de commerce et limite strictement le passage des navires de guerre, en particulier ceux des pays qui ne bordent pas la mer Noire. En 2022, Ankara s'en est prévalue pour fermer les détroits aux bâtiments de guerre russes et ukrainiens.",
+      "source": "Wikipédia (fr) — « Convention de Montreux »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-7",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "Quel port pakistanais, exploité par une entreprise chinoise, est le débouché maritime du corridor économique Chine-Pakistan ?",
+      "reponse": "Gwadar",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Karachi",
+          "Chabahar",
+          "Hambantota",
+          "Djibouti"
+        ]
+      },
+      "explication": "Situé au Baloutchistan, sur la mer d'Arabie, non loin de l'entrée du golfe Persique, le port offre à la Chine un accès à l'océan Indien qui évite le détroit de Malacca. Il est exploité depuis 2013 par une société d'État chinoise. Le projet suscite l'hostilité de séparatistes baloutches, auteurs de plusieurs attaques contre des intérêts chinois. L'Inde, de son côté, développe en Iran le port concurrent de Chabahar.",
+      "source": "Wikipédia (fr) — « Gwadar »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-8",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "Quel cours d'eau, formé par la réunion du Tigre et de l'Euphrate, a été un enjeu de la guerre Iran-Irak ?",
+      "reponse": "Chatt-el-Arab",
+      "variantes": [
+        "Chatt al-Arab",
+        "Shatt al-Arab",
+        "Arvand Rud",
+        "Chott el-Arab"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Karoun",
+          "Jourdain",
+          "Oronte",
+          "Euphrate"
+        ]
+      },
+      "explication": "L'accord d'Alger, signé en 1975 entre l'Iran du chah et l'Irak, avait fixé la frontière au milieu du chenal navigable. En septembre 1980, Saddam Hussein le dénonce, puis lance l'invasion de l'Iran. La guerre dure huit ans et fait des centaines de milliers de morts sans modifier les frontières. Le fleuve est vital pour les ports de Bassorah, en Irak, et d'Abadan, en Iran.",
+      "source": "Wikipédia (fr) — « Chatt-el-Arab »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-9",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "Quel processus de certification, lancé en 2003, vise à empêcher le commerce des « diamants de sang » ?",
+      "reponse": "Processus de Kimberley",
+      "variantes": [
+        "Kimberley"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "ITIE",
+          "Accord de Cotonou",
+          "Processus de Barcelone"
+        ]
+      },
+      "explication": "Il tire son nom de la ville minière sud-africaine où les pays producteurs se sont réunis pour la première fois en 2000. Les diamants bruts doivent être accompagnés d'un certificat attestant qu'ils ne financent pas de rébellion armée, comme en Sierra Leone ou en Angola dans les années 1990. Le système est critiqué pour ignorer les violences commises par des États ou des armées régulières.",
+      "source": "Wikipédia (fr) — « Processus de Kimberley »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-09-10",
+      "categorie": "geopolitique",
+      "niveau": 9,
+      "question": "Quel archipel arctique norvégien est régi par un traité de 1920 permettant aux autres signataires d'y exploiter des ressources ?",
+      "reponse": "Svalbard",
+      "variantes": [
+        "Spitzberg"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Jan Mayen",
+          "Terre François-Joseph",
+          "Nouvelle-Zemble",
+          "Lofoten"
+        ]
+      },
+      "explication": "Le traité, signé à Paris le 9 février 1920, reconnaît la souveraineté de la Norvège, mais garantit aux ressortissants des pays signataires un accès égal aux activités économiques. La Russie y exploite ainsi une mine de charbon à Barentsburg. L'archipel est démilitarisé et abrite à Longyearbyen une réserve mondiale de semences, creusée dans le pergélisol.",
+      "source": "Wikipédia (fr) — « Traité du Svalbard »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-1",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Quel géographe allemand a théorisé le « Lebensraum », ou « espace vital », dans un essai paru en 1901 ?",
+      "reponse": "Friedrich Ratzel",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Karl Haushofer",
+          "Halford Mackinder",
+          "Rudolf Kjellén",
+          "Alexander von Humboldt"
+        ]
+      },
+      "explication": "Auteur d'une « Géographie politique » parue en 1897, Ratzel compare l'État à un organisme vivant qui a besoin d'espace pour croître. Son essai « Der Lebensraum » prolonge cette réflexion. Le concept sera repris et déformé par Karl Haushofer, puis par l'idéologie nazie, pour justifier la conquête de territoires à l'est de l'Europe.",
+      "source": "Wikipédia (fr) — « Friedrich Ratzel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-2",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Quel politologue suédois a employé le premier le mot « géopolitique », en 1899 ?",
+      "reponse": "Rudolf Kjellén",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Friedrich Ratzel",
+          "Halford Mackinder",
+          "Karl Haushofer"
+        ]
+      },
+      "explication": "Professeur à Göteborg puis à Uppsala, et député conservateur, Kjellén définit la géopolitique comme l'étude de l'État en tant qu'organisme géographique. Disciple de Ratzel, il développe ces idées dans « L'État comme forme de vie », publié en 1916. Son vocabulaire est repris en Allemagne dans l'entre-deux-guerres, où la « Geopolitik » de Karl Haushofer se compromet avec le nazisme.",
+      "source": "Wikipédia (fr) — « Rudolf Kjellén »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-3",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Quel juriste britannique, qui n'avait jamais mis les pieds en Inde, a tracé en 1947 la frontière entre l'Inde et le Pakistan ?",
+      "reponse": "Cyril Radcliffe",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Louis Mountbatten",
+          "Mountbatten",
+          "Mortimer Durand",
+          "Lord Curzon"
+        ],
+        "nomSeul": true
+      },
+      "explication": "Chargé de présider les commissions de partage du Pendjab et du Bengale, il dispose d'à peine cinq semaines et de cartes souvent dépassées. La ligne n'est rendue publique que le 17 août 1947, deux jours après les indépendances. La partition s'accompagne de violences et d'exodes massifs : de l'ordre de quinze millions de personnes sont déplacées.",
+      "anecdote": "Radcliffe aurait refusé d'être payé pour ce travail, et brûlé ses notes avant de quitter l'Inde.",
+      "source": "Wikipédia (fr) — « Ligne Radcliffe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-4",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Quelle petite île de l'Arctique, objet d'une « guerre du whisky », le Canada et le Danemark se sont-ils partagée en 2022 ?",
+      "reponse": "Île Hans",
+      "variantes": [
+        "Hans",
+        "Hans Island",
+        "Tartupaluk"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Île d'Ellesmere",
+          "Île de Baffin",
+          "Île Herschel",
+          "Île Devon"
+        ]
+      },
+      "explication": "Ce rocher inhabité d'environ 1,3 km², situé dans le détroit de Nares entre l'île d'Ellesmere et le Groenland, était revendiqué par les deux pays. Depuis les années 1980, militaires et responsables y plantaient tour à tour leur drapeau et y laissaient une bouteille : whisky canadien ou schnaps danois. L'accord de juin 2022 a coupé l'île en deux, créant une frontière terrestre entre le Canada et le Danemark.",
+      "source": "Wikipédia (fr) — « Île Hans »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-5",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Quelle expression latine désigne le principe de maintien des frontières coloniales lors de l'accès à l'indépendance ?",
+      "reponse": "Uti possidetis",
+      "variantes": [
+        "Uti possidetis juris",
+        "Uti possidetis iuris"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pacta sunt servanda",
+          "Rebus sic stantibus",
+          "Terra nullius",
+          "Jus cogens"
+        ]
+      },
+      "explication": "Signifiant « comme vous possédez », le principe a d'abord été appliqué au XIXe siècle par les républiques d'Amérique latine issues de l'empire espagnol. L'Organisation de l'unité africaine l'a consacré en 1964, au Caire, en proclamant l'intangibilité des frontières héritées de la colonisation. La Cour internationale de justice y voit un principe général du droit international.",
+      "source": "Wikipédia (fr) — « Uti possidetis juris »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-6",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Quelle doctrine israélienne, du nom d'un Premier ministre, vise à empêcher par la force tout ennemi régional de se doter de l'arme nucléaire ?",
+      "reponse": "Doctrine Begin",
+      "variantes": [
+        "Begin"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Doctrine Dahiya",
+          "Doctrine Ben Gourion",
+          "Doctrine Carter",
+          "Doctrine Rabin"
+        ]
+      },
+      "explication": "Elle est formulée après l'opération Opéra du 7 juin 1981, au cours de laquelle l'aviation israélienne détruit près de Bagdad le réacteur irakien d'Osirak, construit avec l'aide de la France. Menahem Begin justifie le raid au nom de la prévention. La même logique a guidé en 2007 la destruction d'un réacteur en construction en Syrie, qu'Israël n'a reconnue officiellement qu'en 2018.",
+      "source": "Wikipédia (fr) — « Doctrine Begin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-7",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Avec la Grande et la Petite Tumb, quelle île du golfe Persique, contrôlée par l'Iran depuis 1971, est revendiquée par les Émirats arabes unis ?",
+      "reponse": "Abou Moussa",
+      "variantes": [
+        "Abu Musa",
+        "Bu Musa"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Qeshm",
+          "Kish",
+          "Bahreïn",
+          "Ormuz",
+          "Larak"
+        ]
+      },
+      "explication": "L'Iran du chah prend le contrôle de ces îles le 30 novembre 1971, à la veille du retrait britannique du Golfe et de la naissance des Émirats arabes unis. Pour Abou Moussa, un protocole d'accord avait été conclu avec l'émirat de Charjah, prévoyant une forme de partage. Proches du détroit d'Ormuz, ces îles ont une grande valeur stratégique, et le différend est régulièrement évoqué par les pays du Golfe.",
+      "source": "Wikipédia (fr) — « Abou Moussa »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-8",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Quelle ligne, proposée en 1919-1920 par les Britanniques, a servi de base à la frontière orientale de la Pologne après 1945 ?",
+      "reponse": "Ligne Curzon",
+      "variantes": [
+        "Curzon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ligne Oder-Neisse",
+          "Ligne Durand",
+          "Ligne Maginot",
+          "Ligne Molotov"
+        ]
+      },
+      "explication": "Elle porte le nom de lord Curzon, chef de la diplomatie britannique, qui la propose en juillet 1920 comme ligne d'armistice pendant la guerre soviéto-polonaise. Les Polonais, victorieux, obtiennent finalement une frontière plus à l'est. En 1945, Staline impose un tracé proche de la ligne Curzon, et la Pologne est compensée à l'ouest par des territoires allemands, jusqu'à la ligne Oder-Neisse.",
+      "source": "Wikipédia (fr) — « Ligne Curzon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-9",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Quel officier de marine américain a théorisé la puissance maritime dans « The Influence of Sea Power upon History », en 1890 ?",
+      "reponse": "Alfred Mahan",
+      "variantes": [
+        "Alfred Thayer Mahan"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Halford Mackinder",
+          "Chester Nimitz",
+          "Nicholas Spykman",
+          "Julian Corbett"
+        ]
+      },
+      "explication": "Selon lui, la grandeur d'une nation repose sur la maîtrise des mers : une flotte de guerre puissante, une marine marchande et des bases outre-mer. Il appuie sa démonstration sur l'essor de la puissance britannique aux XVIIe et XVIIIe siècles. Son livre a influencé Theodore Roosevelt et l'empereur allemand Guillaume II, et nourri la course aux armements navals avant 1914.",
+      "source": "Wikipédia (fr) — « Alfred Thayer Mahan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gpo-10-10",
+      "categorie": "geopolitique",
+      "niveau": 10,
+      "question": "Quelle doctrine américaine de 1980 proclame que toute tentative de prendre le contrôle du golfe Persique sera repoussée par la force ?",
+      "reponse": "Doctrine Carter",
+      "variantes": [
+        "Carter"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Doctrine Truman",
+          "Doctrine Monroe",
+          "Doctrine Reagan",
+          "Doctrine Eisenhower",
+          "Doctrine Nixon"
+        ]
+      },
+      "explication": "Le président Jimmy Carter l'énonce dans son discours sur l'état de l'Union du 23 janvier 1980, un mois après l'invasion soviétique de l'Afghanistan et en pleine crise des otages en Iran. Il s'agit de protéger l'accès au pétrole du Golfe. Une force d'intervention rapide est créée dans la foulée ; elle est l'ancêtre du commandement central américain, le CENTCOM, établi en 1983.",
+      "source": "Wikipédia (fr) — « Doctrine Carter »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    }
+  ]
+}

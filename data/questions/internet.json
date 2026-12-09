@@ -1944,6 +1944,1109 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "web-01-9",
+      "categorie": "internet",
+      "niveau": 1,
+      "question": "Quelle application, au logo de petit fantôme blanc sur fond jaune, a popularisé les photos qui s'effacent après lecture ?",
+      "reponse": "Snapchat",
+      "variantes": [
+        "Snap"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Instagram",
+          "WhatsApp",
+          "TikTok",
+          "BeReal",
+          "Telegram"
+        ]
+      },
+      "explication": "Snapchat naît en 2011 à l'université Stanford, imaginée par Evan Spiegel, Bobby Murphy et Reggie Brown, sous le nom de Picaboo. Son principe, des images éphémères, séduit immédiatement les adolescents. En 2013, l'application lance les « stories », des publications visibles vingt-quatre heures, un format qu'Instagram copie en 2016, puis Facebook et WhatsApp. Ses filtres de réalité augmentée ont aussi fait école.",
+      "anecdote": "En 2013, Evan Spiegel aurait refusé une offre de rachat de Facebook d'environ trois milliards de dollars.",
+      "source": "Wikipédia (fr) — « Snapchat »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-01-10",
+      "categorie": "internet",
+      "niveau": 1,
+      "question": "Comment s'appelle, en français, le bouton en forme de pouce levé que Facebook a introduit en février 2009 ?",
+      "reponse": "J'aime",
+      "variantes": [
+        "Like",
+        "bouton J'aime",
+        "bouton Like"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Partager",
+          "Poke",
+          "Commenter",
+          "Suivre",
+          "Favori"
+        ]
+      },
+      "explication": "Le bouton permet d'approuver une publication d'un simple clic, sans écrire de commentaire. Lors de sa conception, les ingénieurs de Facebook l'avaient d'abord baptisé « Awesome », c'est-à-dire « génial ». Il est vite devenu un outil essentiel pour classer les contenus du fil d'actualité. En 2016, il est complété par des « réactions » comme « J'adore », « Haha » ou « Grrr ».",
+      "anecdote": "À partir de 2010, Facebook a proposé aux autres sites d'intégrer ce bouton, qui s'est répandu sur des millions de pages web.",
+      "source": "Wikipédia (fr) — « Bouton J'aime »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-01-11",
+      "categorie": "internet",
+      "niveau": 1,
+      "question": "Comment appelle-t-on le code-barres carré, fait de petits pixels noirs, qu'on scanne avec son smartphone pour ouvrir un lien ?",
+      "reponse": "QR code",
+      "variantes": [
+        "code QR",
+        "QR",
+        "flashcode"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "code-barres",
+          "code EAN",
+          "NFC",
+          "Bluetooth",
+          "hashtag"
+        ]
+      },
+      "explication": "Le QR code a été inventé en 1994 par l'ingénieur Masahiro Hara, de la société japonaise Denso Wave, du groupe Toyota, pour suivre les pièces détachées automobiles. « QR » signifie « Quick Response », réponse rapide. Il stocke bien plus d'informations qu'un code-barres classique et reste lisible même partiellement abîmé. La pandémie de Covid-19, en 2020, a généralisé son usage, des menus de restaurant aux passes sanitaires.",
+      "anecdote": "Son inventeur dit s'être inspiré des pierres noires et blanches du jeu de go.",
+      "source": "Wikipédia (fr) — « Code QR »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-01-12",
+      "categorie": "internet",
+      "niveau": 1,
+      "question": "Comment appelle-t-on le logiciel, comme Safari ou Edge, qui sert à afficher les pages des sites web ?",
+      "reponse": "navigateur",
+      "variantes": [
+        "navigateur web",
+        "navigateur internet",
+        "browser",
+        "fureteur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "moteur de recherche",
+          "système d'exploitation",
+          "serveur",
+          "explorateur de fichiers",
+          "application"
+        ]
+      },
+      "explication": "On confond souvent le navigateur et le moteur de recherche : le premier est le programme installé sur l'appareil, le second un site qui répertorie les pages web, comme Google ou Bing. Le navigateur télécharge le code des pages, puis l'interprète pour afficher textes, images et vidéos. Au Québec, on emploie aussi le joli terme « fureteur ».",
+      "anecdote": "Safari, le navigateur d'Apple, est sorti en 2003 ; Edge, celui de Microsoft, en 2015.",
+      "source": "Wikipédia (fr) — « Navigateur web »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-02-9",
+      "categorie": "internet",
+      "niveau": 2,
+      "question": "Quel réseau social professionnel, où l'on publie son CV et son parcours, Microsoft a-t-il racheté en 2016 ?",
+      "reponse": "LinkedIn",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Viadeo",
+          "Indeed",
+          "Facebook",
+          "Glassdoor",
+          "Monster"
+        ]
+      },
+      "explication": "Fondé en 2002 par Reid Hoffman, un ancien dirigeant de PayPal, LinkedIn est mis en ligne en mai 2003. Le site permet de se constituer un réseau de contacts professionnels, de chercher un emploi ou de recruter. Microsoft le rachète en 2016 pour environ 26 milliards de dollars, sa plus grosse acquisition de l'époque. En France, il a éclipsé son concurrent Viadeo.",
+      "anecdote": "Le logo associe le mot « Linked » au sigle « in » inscrit dans un carré bleu.",
+      "source": "Wikipédia (fr) — « LinkedIn »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-02-10",
+      "categorie": "internet",
+      "niveau": 2,
+      "question": "Quel mot anglais désigne le stockage de fichiers et l'utilisation de services sur des serveurs distants, accessibles par internet ?",
+      "reponse": "cloud",
+      "variantes": [
+        "cloud computing",
+        "informatique en nuage",
+        "le nuage"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "serveur",
+          "data center",
+          "streaming",
+          "disque dur",
+          "Wi-Fi"
+        ]
+      },
+      "explication": "Le terme vient du petit nuage que les ingénieurs dessinaient sur leurs schémas pour représenter un réseau dont le détail importait peu. Concrètement, le « nuage » repose sur d'immenses centres de données remplis de serveurs. Amazon a lancé en 2006 ses services d'hébergement en ligne, suivi par Microsoft et Google. En France, l'expression recommandée est « informatique en nuage ».",
+      "anecdote": "Une simple photo sauvegardée « dans le cloud » est souvent copiée dans plusieurs centres de données, parfois sur des continents différents, pour éviter toute perte.",
+      "source": "Wikipédia (fr) — « Cloud computing »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-02-11",
+      "categorie": "internet",
+      "niveau": 2,
+      "question": "Quel service de cartographie en ligne de Google permet de se promener virtuellement dans les rues grâce à Street View ?",
+      "reponse": "Google Maps",
+      "variantes": [
+        "Maps"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Google Earth",
+          "Waze",
+          "Plans",
+          "Apple Plans",
+          "Mappy",
+          "OpenStreetMap"
+        ]
+      },
+      "explication": "Google Maps est lancé en février 2005 aux États-Unis. Deux ans plus tard, en 2007, Street View ajoute des vues panoramiques prises au niveau du sol par des voitures équipées de caméras à 360 degrés, sur le toit. Les visages et les plaques d'immatriculation sont floutés automatiquement. Le service s'est étendu à des lieux inattendus, des sentiers de montagne aux fonds marins.",
+      "anecdote": "Pour photographier le désert de Liwa, aux Émirats arabes unis, Google a fixé une caméra sur le dos d'un dromadaire.",
+      "source": "Wikipédia (fr) — « Google Maps »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-02-12",
+      "categorie": "internet",
+      "niveau": 2,
+      "question": "Quel service de visioconférence, fondé en 2011 par Eric Yuan, est devenu omniprésent pendant les confinements de 2020 ?",
+      "reponse": "Zoom",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Skype",
+          "Teams",
+          "Microsoft Teams",
+          "Google Meet",
+          "Webex",
+          "FaceTime"
+        ]
+      },
+      "explication": "Ancien ingénieur de la société de visioconférence Webex, Eric Yuan, né en Chine, fonde Zoom en Californie en 2011. Au printemps 2020, la pandémie de Covid-19 fait exploser l'usage du service : cours, réunions, apéritifs et même procès s'y tiennent à distance. Cet afflux révèle aussi des failles, comme le « zoombombing », l'intrusion d'inconnus dans des réunions mal protégées.",
+      "anecdote": "Eric Yuan a raconté avoir eu l'idée, étudiant, en rêvant d'un moyen de voir sa petite amie sans les dix heures de train qui les séparaient.",
+      "source": "Wikipédia (fr) — « Zoom (logiciel) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-03-9",
+      "categorie": "internet",
+      "niveau": 3,
+      "question": "Quel chat pixélisé, au corps de biscuit fourré, volant en laissant derrière lui un arc-en-ciel, est devenu un mème en 2011 ?",
+      "reponse": "Nyan Cat",
+      "variantes": [
+        "Nyancat",
+        "Pop-Tart Cat"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Grumpy Cat",
+          "Keyboard Cat",
+          "Pusheen",
+          "Longcat",
+          "Hello Kitty"
+        ]
+      },
+      "explication": "L'image animée a été dessinée par l'Américain Christopher Torres. En avril 2011, une internaute l'associe sur YouTube à une chanson japonaise entêtante, où une voix de synthèse répète « nyan », l'onomatopée japonaise du miaulement. La vidéo, qui boucle à l'infini, est vue des dizaines de millions de fois et inspire d'innombrables parodies, jeux et déclinaisons.",
+      "anecdote": "En 2021, Christopher Torres a vendu l'animation originale sous forme de NFT pour l'équivalent d'environ 590 000 dollars.",
+      "source": "Wikipédia (fr) — « Nyan Cat »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-03-10",
+      "categorie": "internet",
+      "niveau": 3,
+      "question": "Comment appelle-t-on le petit fichier qu'un site web enregistre dans le navigateur pour mémoriser des informations sur l'internaute ?",
+      "reponse": "cookie",
+      "variantes": [
+        "témoin de connexion",
+        "témoin",
+        "traceur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "cache",
+          "virus",
+          "pixel",
+          "historique",
+          "favori"
+        ]
+      },
+      "explication": "Le cookie a été inventé en 1994 par Lou Montulli, programmeur chez Netscape, pour qu'un site de commerce se souvienne du contenu d'un panier. Il sert aussi à rester connecté ou à mémoriser une langue. Mais les cookies déposés par des régies publicitaires permettent de suivre un internaute de site en site, d'où les bandeaux de consentement imposés en Europe.",
+      "anecdote": "Le nom reprend celui des « magic cookies », de petits paquets de données échangés entre programmes, bien connus des informaticiens.",
+      "source": "Wikipédia (fr) — « Cookie (informatique) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-03-11",
+      "categorie": "internet",
+      "niveau": 3,
+      "question": "Quelle abréviation anglaise de trois lettres, omniprésente dans les messages, est l'équivalent du français « MDR » ?",
+      "reponse": "LOL",
+      "variantes": [
+        "Laughing out loud"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "OMG",
+          "XD",
+          "PTDR",
+          "LMAO",
+          "ROFL",
+          "BRB"
+        ]
+      },
+      "explication": "LOL abrège « laughing out loud », c'est-à-dire « rire à voix haute ». L'abréviation circule dès les années 1980 sur les messageries et forums, puis se répand avec les SMS, où chaque caractère compte. En mars 2011, l'Oxford English Dictionary l'a fait entrer dans ses pages, en même temps qu'OMG. En français, on lui préfère souvent MDR, « mort de rire », ou PTDR.",
+      "anecdote": "Le film français « LOL », de Lisa Azuelos, sorti en 2009, en a fait un titre ; il a été adapté aux États-Unis avec Miley Cyrus.",
+      "source": "Wikipédia (fr) — « LOL (Internet) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-03-12",
+      "categorie": "internet",
+      "niveau": 3,
+      "question": "Comment surnomme-t-on l'internaute qui poste volontairement des messages provocateurs pour déclencher des polémiques ?",
+      "reponse": "troll",
+      "variantes": [
+        "trolleur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "hater",
+          "spammeur",
+          "hacker",
+          "geek",
+          "bot",
+          "lurker"
+        ]
+      },
+      "explication": "Le terme se répand sur les forums Usenet à la fin des années 1980 et au début des années 1990. Il joue sur deux sens : le monstre des légendes scandinaves et, en anglais, la pêche à la traîne, qui consiste à promener un appât derrière un bateau en attendant qu'un poisson morde. Le troll lance ainsi sa provocation et attend que d'autres réagissent, pour faire dérailler la discussion.",
+      "anecdote": "D'où le conseil devenu proverbial sur les forums : « Ne nourrissez pas le troll », autrement dit, ne lui répondez pas.",
+      "source": "Wikipédia (fr) — « Troll (Internet) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-04-9",
+      "categorie": "internet",
+      "niveau": 4,
+      "question": "Quel règlement européen sur les données personnelles, désigné par un sigle de quatre lettres, s'applique depuis le 25 mai 2018 ?",
+      "reponse": "RGPD",
+      "variantes": [
+        "GDPR",
+        "Règlement général sur la protection des données"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "CNIL",
+          "DSA",
+          "DMA",
+          "LCEN",
+          "Hadopi"
+        ]
+      },
+      "explication": "Le règlement général sur la protection des données, adopté en avril 2016, impose aux entreprises de recueillir un consentement clair, de limiter la collecte et de permettre à chacun d'accéder à ses données ou de les faire effacer. Les sanctions peuvent atteindre 4 % du chiffre d'affaires mondial. En janvier 2019, la CNIL a ainsi infligé une amende de 50 millions d'euros à Google.",
+      "anecdote": "Il s'applique aussi aux entreprises situées hors d'Europe dès lors qu'elles traitent des données de résidents européens.",
+      "source": "Wikipédia (fr) — « Règlement général sur la protection des données »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-04-10",
+      "categorie": "internet",
+      "niveau": 4,
+      "question": "Quel site communautaire américain, fondé en 2005, se présentait comme « la page d'accueil d'internet » et fait voter ses membres pour ou contre chaque publication ?",
+      "reponse": "Reddit",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Digg",
+          "4chan",
+          "Quora",
+          "Tumblr",
+          "Slashdot"
+        ]
+      },
+      "explication": "Reddit est fondé en juin 2005 par deux jeunes diplômés de l'université de Virginie, Steve Huffman et Alexis Ohanian. Les utilisateurs y publient liens, textes et images dans des communautés thématiques, et votent pour faire monter ou descendre les contenus. Ses séances de questions-réponses, les « AMA » pour « Ask Me Anything », ont accueilli des célébrités. L'entreprise est entrée en Bourse en mars 2024.",
+      "anecdote": "En août 2012, Barack Obama s'est prêté à un « AMA », pendant sa campagne pour un second mandat.",
+      "source": "Wikipédia (fr) — « Reddit »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-04-11",
+      "categorie": "internet",
+      "niveau": 4,
+      "question": "Quel code d'erreur s'affiche lorsqu'une page web demandée est introuvable ?",
+      "reponse": "404",
+      "variantes": [
+        "erreur 404"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 404,
+        "tolerance": 0
+      },
+      "explication": "Ce code fait partie des réponses normalisées du protocole HTTP : ceux qui commencent par 2 signalent un succès, par 4 une erreur côté client, par 5 une erreur du serveur. Le 404 signifie « Not Found » : le serveur répond, mais la page n'existe pas ou plus. Beaucoup de sites personnalisent cette page d'erreur avec humour, dessins ou mini-jeux.",
+      "anecdote": "Contrairement à une légende tenace, le nom ne vient pas d'un bureau 404 du CERN où aurait été installé le premier serveur web.",
+      "source": "Wikipédia (fr) — « Erreur HTTP 404 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-04-12",
+      "categorie": "internet",
+      "niveau": 4,
+      "question": "Quel site, fondé en 2006 par Julian Assange, a diffusé en 2010 des centaines de milliers de télégrammes diplomatiques américains ?",
+      "reponse": "WikiLeaks",
+      "variantes": [
+        "Wiki Leaks"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Wikipédia",
+          "The Intercept",
+          "Mediapart",
+          "Anonymous",
+          "Pirate Bay"
+        ]
+      },
+      "explication": "En 2010, WikiLeaks publie des documents militaires sur les guerres d'Afghanistan et d'Irak, puis, avec plusieurs grands journaux dont Le Monde, environ 250 000 câbles diplomatiques américains, transmis par l'analyste militaire Chelsea Manning. Réfugié à partir de 2012 à l'ambassade d'Équateur à Londres, Julian Assange y est arrêté en 2019. Il est libéré en juin 2024 après un accord avec la justice américaine.",
+      "anecdote": "En avril 2010, la vidéo « Collateral Murder », montrant une frappe meurtrière d'un hélicoptère américain à Bagdad en 2007, avait déjà rendu le site célèbre.",
+      "source": "Wikipédia (fr) — « WikiLeaks »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-05-9",
+      "categorie": "internet",
+      "niveau": 5,
+      "question": "Quel rançongiciel a infecté en mai 2017 des centaines de milliers d'ordinateurs, paralysant notamment des hôpitaux britanniques ?",
+      "reponse": "WannaCry",
+      "variantes": [
+        "WannaCrypt",
+        "WanaCrypt0r",
+        "Wanna Cry"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "NotPetya",
+          "Petya",
+          "Stuxnet",
+          "ILOVEYOU",
+          "Conficker",
+          "Locky"
+        ]
+      },
+      "explication": "À partir du 12 mai 2017, WannaCry chiffre les fichiers de ses victimes et réclame une rançon en bitcoins. Il se propage seul grâce à EternalBlue, une faille de Windows exploitée par un outil de la NSA dérobé puis divulgué par des pirates. Le NHS britannique doit annuler des opérations, et Renault arrête certaines usines. Les États-Unis et le Royaume-Uni ont attribué l'attaque à la Corée du Nord.",
+      "anecdote": "Un jeune chercheur britannique, Marcus Hutchins, a freiné l'épidémie en enregistrant un nom de domaine qui servait d'interrupteur d'arrêt au programme.",
+      "source": "Wikipédia (fr) — « WannaCry »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-05-10",
+      "categorie": "internet",
+      "niveau": 5,
+      "question": "Selon quelle « loi », énoncée en 1990, plus une discussion en ligne dure, plus une comparaison avec Hitler ou les nazis devient probable ?",
+      "reponse": "loi de Godwin",
+      "variantes": [
+        "Godwin",
+        "point Godwin"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "loi de Murphy",
+          "loi de Moore",
+          "loi de Poe",
+          "loi de Brandolini",
+          "effet Streisand"
+        ]
+      },
+      "explication": "L'avocat américain Mike Godwin formule cette « loi » sur Usenet : la probabilité d'une telle comparaison tend vers 1 à mesure que la discussion s'allonge. Son but était de dénoncer la banalisation de ces références, qui finissent par vider de sens le souvenir de la Shoah. En français, on dit d'un débat qu'il a atteint le « point Godwin » lorsque l'argument surgit, souvent en signe d'échec du dialogue.",
+      "anecdote": "Godwin lui-même a précisé que sa loi n'interdit pas les comparaisons pertinentes, quand l'actualité les justifie vraiment.",
+      "source": "Wikipédia (fr) — « Loi de Godwin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-05-11",
+      "categorie": "internet",
+      "niveau": 5,
+      "question": "Quel service de messagerie de Google, annoncé le 1er avril 2004 avec un gigaoctet de stockage, fut d'abord pris pour un poisson d'avril ?",
+      "reponse": "Gmail",
+      "variantes": [
+        "Google Mail"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hotmail",
+          "Yahoo Mail",
+          "Outlook",
+          "Google Mail Beta",
+          "Inbox"
+        ]
+      },
+      "explication": "À l'époque, Hotmail et Yahoo! Mail n'offraient que quelques mégaoctets : un gigaoctet gratuit semblait trop beau pour être vrai. Conçu par l'ingénieur Paul Buchheit, Gmail propose aussi une recherche rapide dans les messages et le regroupement en conversations. Longtemps accessible uniquement sur invitation, ce qui faisait de ces invitations un objet de convoitise, il ne perd son étiquette « bêta » qu'en 2009.",
+      "anecdote": "Google avait l'habitude des canulars du 1er avril, ce qui a renforcé le doute des journalistes ce jour-là.",
+      "source": "Wikipédia (fr) — « Gmail »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-05-12",
+      "categorie": "internet",
+      "niveau": 5,
+      "question": "Quelle plateforme de blogs, lancée en 2002 par une radio musicale, était le repaire des adolescents français des années 2000 ?",
+      "reponse": "Skyblog",
+      "variantes": [
+        "Skyblogs",
+        "Skyrock Blog",
+        "Skyrock"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "MySpace",
+          "Blogger",
+          "OverBlog",
+          "Caramail",
+          "Tumblr"
+        ]
+      },
+      "explication": "Lancés en décembre 2002 par la radio Skyrock, les Skyblogs permettaient de créer gratuitement une page personnelle et d'y publier photos, textes et musique. Paillettes, polices fantaisistes et commentaires réclamés en masse ont marqué toute une génération : la plateforme a compté des millions de blogs. Supplantée par Facebook puis Instagram, elle a fermé en août 2023.",
+      "anecdote": "Les formules « lâchez vos com's » ou « kiffe mon blog », qui fleurissaient sur ces pages, sont devenues des marqueurs nostalgiques de l'époque.",
+      "source": "Wikipédia (fr) — « Skyrock.com »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-06-9",
+      "categorie": "internet",
+      "niveau": 6,
+      "question": "Quelle chaîne de blocs, imaginée en 2013 par le jeune programmeur Vitalik Buterin, a popularisé les « contrats intelligents » ?",
+      "reponse": "Ethereum",
+      "variantes": [
+        "Ether",
+        "ETH"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bitcoin",
+          "Dogecoin",
+          "Solana",
+          "Litecoin",
+          "Tether"
+        ]
+      },
+      "explication": "Né en Russie en 1994 et élevé au Canada, Vitalik Buterin a 19 ans lorsqu'il décrit son projet. Lancé en juillet 2015, Ethereum ne se limite pas à une monnaie, l'ether : il permet d'exécuter des programmes, les contrats intelligents, qui ont servi de base aux NFT et à la finance décentralisée. En septembre 2022, une refonte baptisée « The Merge » a réduit sa consommation d'énergie de plus de 99 %.",
+      "anecdote": "Avant de se lancer, Buterin avait cofondé un magazine consacré au bitcoin, Bitcoin Magazine.",
+      "source": "Wikipédia (fr) — « Ethereum »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-06-10",
+      "categorie": "internet",
+      "niveau": 6,
+      "question": "Quel consortium international, fondé en 1994 par Tim Berners-Lee, élabore les standards du Web comme HTML et CSS ?",
+      "reponse": "W3C",
+      "variantes": [
+        "World Wide Web Consortium"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "ICANN",
+          "IETF",
+          "ISO",
+          "IEEE",
+          "WWW",
+          "CERN"
+        ]
+      },
+      "explication": "Le World Wide Web Consortium voit le jour en octobre 1994 au MIT, près de Boston, peu après le départ de Tim Berners-Lee du CERN. Il réunit entreprises, universités et organismes publics pour s'accorder sur des « recommandations » techniques, afin qu'un site s'affiche de la même façon dans tous les navigateurs. L'Inria, en France, en a été l'un des premiers hôtes européens.",
+      "anecdote": "Depuis janvier 2023, le W3C est devenu une organisation indépendante à but non lucratif.",
+      "source": "Wikipédia (fr) — « World Wide Web Consortium »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-06-11",
+      "categorie": "internet",
+      "niveau": 6,
+      "question": "Quel réseau d'anonymisation, dont le logo évoque un oignon, fait transiter les connexions par plusieurs relais chiffrés ?",
+      "reponse": "Tor",
+      "variantes": [
+        "The Onion Router",
+        "Tor Browser",
+        "réseau Tor"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "VPN",
+          "I2P",
+          "Freenet",
+          "Proxy",
+          "Signal"
+        ]
+      },
+      "explication": "Le nom abrège « The Onion Router » : chaque message est enveloppé de plusieurs couches de chiffrement, retirées une à une par les relais successifs, si bien qu'aucun ne connaît à la fois l'expéditeur et le destinataire. Le routage en oignon a été conçu dans les années 1990 au laboratoire de recherche de la marine américaine. Tor sert aux journalistes et dissidents, mais aussi aux sites illégaux.",
+      "anecdote": "Les sites accessibles uniquement par ce réseau ont une adresse se terminant par « .onion ».",
+      "source": "Wikipédia (fr) — « Tor (réseau) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-06-12",
+      "categorie": "internet",
+      "niveau": 6,
+      "question": "Quelle grenouille verte, née en 2005 dans la bande dessinée « Boy's Club » de Matt Furie, est devenue un mème omniprésent ?",
+      "reponse": "Pepe",
+      "variantes": [
+        "Pepe the Frog",
+        "Pepe la grenouille",
+        "Pépé"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Kermit",
+          "Wojak",
+          "Doge",
+          "Froggy",
+          "Trollface"
+        ]
+      },
+      "explication": "Personnage nonchalant d'une bande dessinée publiée en ligne, Pepe se fait connaître par sa réplique « Feels good, man ». Ses déclinaisons, triste, suffisant ou en colère, envahissent les forums comme 4chan. En 2016, son détournement par l'extrême droite américaine conduit une organisation antiraciste à le classer parmi les symboles de haine. Matt Furie a lutté pour reprendre la main sur son personnage.",
+      "anecdote": "En 2017, son créateur a dessiné les funérailles de Pepe ; le documentaire « Feels Good Man », sorti en 2020, raconte son combat.",
+      "source": "Wikipédia (fr) — « Pepe the Frog »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-07-9",
+      "categorie": "internet",
+      "niveau": 7,
+      "question": "Quelle bibliothèque numérique à but non lucratif, fondée en 1996 par Brewster Kahle, archive le Web grâce à sa « Wayback Machine » ?",
+      "reponse": "Internet Archive",
+      "variantes": [
+        "archive.org"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Wikipédia",
+          "Gallica",
+          "Archive.today",
+          "Google Books",
+          "Project Gutenberg"
+        ]
+      },
+      "explication": "Installée à San Francisco, Internet Archive enregistre régulièrement des copies des pages web pour en garder la trace, même après leur disparition. Sa Wayback Machine, ouverte au public en 2001, permet de consulter des centaines de milliards de pages archivées. L'organisation conserve aussi des livres numérisés, des films, des enregistrements sonores et d'anciens logiciels.",
+      "anecdote": "Le nom « Wayback Machine » vient de la machine à remonter le temps du chien savant Peabody, héros d'un dessin animé américain.",
+      "source": "Wikipédia (fr) — « Internet Archive »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-07-10",
+      "categorie": "internet",
+      "niveau": 7,
+      "question": "Quelle autorité française, créée en 2009 pour lutter contre le téléchargement illégal par la « riposte graduée », a fusionné avec le CSA en 2022 ?",
+      "reponse": "Hadopi",
+      "variantes": [
+        "Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Arcom",
+          "CNIL",
+          "CSA",
+          "Arcep",
+          "Sacem"
+        ]
+      },
+      "explication": "Créée par la loi « Création et Internet », la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet envoyait d'abord des courriels d'avertissement aux abonnés repérés sur les réseaux de pair à pair, puis une lettre recommandée, avant une éventuelle transmission à la justice. Le 1er janvier 2022, elle a fusionné avec le Conseil supérieur de l'audiovisuel pour former l'Arcom.",
+      "anecdote": "En 2009, le Conseil constitutionnel avait censuré la première version de la loi, qui confiait à cette autorité le pouvoir de couper elle-même l'accès à internet.",
+      "source": "Wikipédia (fr) — « Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-07-11",
+      "categorie": "internet",
+      "niveau": 7,
+      "question": "Quel logiciel de partage de musique en pair à pair, créé en 1999 par l'étudiant Shawn Fanning, a été fermé en 2001 après des procès ?",
+      "reponse": "Napster",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Kazaa",
+          "eMule",
+          "LimeWire",
+          "BitTorrent",
+          "Spotify",
+          "Deezer"
+        ]
+      },
+      "explication": "Napster permettait d'échanger gratuitement des fichiers MP3 directement entre ordinateurs, grâce à un annuaire central qui indiquait qui possédait quel morceau. Des millions d'internautes l'adoptent en quelques mois. Le groupe Metallica, le rappeur Dr. Dre et les maisons de disques l'attaquent en justice : contraint de fermer son service en 2001, Napster fait faillite l'année suivante.",
+      "anecdote": "Le nom vient du surnom de Shawn Fanning, « Napster », moquant ses cheveux crépus, « nap » en argot anglais.",
+      "source": "Wikipédia (fr) — « Napster »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-07-12",
+      "categorie": "internet",
+      "niveau": 7,
+      "question": "Quel algorithme, dont le nom joue sur celui de Larry Page, classait les pages web selon les liens qu'elles recevaient d'autres sites ?",
+      "reponse": "PageRank",
+      "variantes": [
+        "Page Rank"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "BackRub",
+          "Panda",
+          "Penguin",
+          "Hummingbird",
+          "RankBrain"
+        ]
+      },
+      "explication": "Mis au point à Stanford par Larry Page et Sergey Brin à la fin des années 1990, PageRank considère chaque lien comme un vote : une page citée par de nombreux sites, eux-mêmes bien cotés, est jugée importante. Cette idée, inspirée des citations entre articles scientifiques, a donné à Google des résultats bien plus pertinents que ceux de ses concurrents de l'époque.",
+      "anecdote": "Le brevet appartenait à l'université Stanford, qui a accordé à Google une licence exclusive en échange d'actions de l'entreprise.",
+      "source": "Wikipédia (fr) — « PageRank »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-08-9",
+      "categorie": "internet",
+      "niveau": 8,
+      "question": "De quelle marque était l'ordinateur sur lequel Tim Berners-Lee a fait tourner le premier serveur web, au CERN ?",
+      "reponse": "NeXT",
+      "variantes": [
+        "NeXTcube",
+        "NeXT Computer"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Apple",
+          "Macintosh",
+          "IBM",
+          "Sun",
+          "Commodore",
+          "Compaq"
+        ]
+      },
+      "explication": "NeXT est l'entreprise fondée en 1985 par Steve Jobs après son éviction d'Apple. Ses machines, coûteuses, se vendent peu, mais leur système d'exploitation, NeXTSTEP, facilite le développement d'applications : Tim Berners-Lee y programme en quelques mois le premier navigateur et le premier serveur. En décembre 1996, Apple annonce le rachat de NeXT, ce qui ramène Steve Jobs dans l'entreprise, dont il reprend bientôt la tête ; NeXTSTEP deviendra la base de macOS.",
+      "anecdote": "Une étiquette collée sur la machine avertissait : « Cette machine est un serveur. NE PAS ÉTEINDRE !! ».",
+      "source": "Wikipédia (fr) — « NeXT »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-08-10",
+      "categorie": "internet",
+      "niveau": 8,
+      "question": "Dans quel magazine américain a paru en 1993 le dessin de Peter Steiner « Sur internet, personne ne sait que tu es un chien » ?",
+      "reponse": "The New Yorker",
+      "variantes": [
+        "New Yorker"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Time",
+          "Wired",
+          "Mad",
+          "Newsweek",
+          "The New York Times",
+          "Playboy"
+        ]
+      },
+      "explication": "Publié le 5 juillet 1993, le dessin montre un chien assis devant un ordinateur, expliquant la situation à un autre chien. Il résume avec malice l'une des promesses du jeune internet : l'anonymat, qui permet à chacun de se présenter comme il le souhaite. Il est devenu l'un des dessins les plus reproduits de l'histoire du magazine, et une référence dans les débats sur la vie privée en ligne.",
+      "source": "Wikipédia (fr) — « On the Internet, nobody knows you're a dog »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-08-11",
+      "categorie": "internet",
+      "niveau": 8,
+      "question": "Quel romancier a popularisé le mot « cyberespace » avec « Neuromancien », paru en 1984 ?",
+      "reponse": "William Gibson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Philip K. Dick",
+          "Neal Stephenson",
+          "Isaac Asimov",
+          "Bruce Sterling",
+          "Arthur C. Clarke"
+        ]
+      },
+      "explication": "Américain installé au Canada, William Gibson avait forgé le mot dès 1982, dans la nouvelle « Burning Chrome ». « Neuromancien », roman fondateur du courant cyberpunk, imagine un pirate informatique qui plonge, par une connexion neuronale, dans une « hallucination consensuelle » de données. Il remporte en 1985 les prix Hugo, Nebula et Philip K. Dick, devenant le premier roman à réunir ces trois récompenses.",
+      "anecdote": "Gibson a écrit « Neuromancien » sur une machine à écrire mécanique, sans posséder d'ordinateur.",
+      "source": "Wikipédia (fr) — « Neuromancien »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-08-12",
+      "categorie": "internet",
+      "niveau": 8,
+      "question": "Quel éditeur américain a popularisé l'expression « Web 2.0 » en organisant une conférence sur ce thème en 2004 ?",
+      "reponse": "Tim O'Reilly",
+      "variantes": [
+        "O'Reilly"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Tim Berners-Lee",
+          "Berners-Lee",
+          "Marc Andreessen",
+          "Kevin Kelly",
+          "Jeff Bezos"
+        ]
+      },
+      "explication": "L'expression avait été employée dès 1999 par la consultante Darcy DiNucci, mais elle s'impose avec la conférence organisée en octobre 2004 par la maison d'édition de Tim O'Reilly. Elle désigne un Web où les internautes ne se contentent plus de lire : ils publient, commentent et partagent, sur des blogs, des wikis ou des réseaux sociaux. O'Reilly en précise la définition dans un article de 2005.",
+      "anecdote": "Ses manuels d'informatique sont reconnaissables à leurs couvertures ornées de gravures d'animaux ; celui du langage Perl est surnommé « le livre au chameau ».",
+      "source": "Wikipédia (fr) — « Web 2.0 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-09-9",
+      "categorie": "internet",
+      "niveau": 9,
+      "question": "Quel code d'état HTTP, issu d'un poisson d'avril de 1998, signifie « Je suis une théière » ?",
+      "reponse": "418",
+      "variantes": [
+        "erreur 418"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 418,
+        "tolerance": 0
+      },
+      "explication": "Le 1er avril 1998, un document technique de l'IETF, la RFC 2324, décrit un « protocole de contrôle des cafetières », parodie des normes d'internet. Une théière sollicitée pour faire du café doit y répondre par le code 418, « I'm a teapot ». La plaisanterie a été reprise dans de nombreux logiciels, au point qu'une tentative de la supprimer, en 2017, a suscité une campagne pour la sauver.",
+      "anecdote": "Pour éviter toute confusion, le code 418 a été officiellement réservé, afin qu'aucune norme sérieuse ne puisse l'utiliser.",
+      "source": "Wikipédia (fr) — « Hyper Text Coffee Pot Control Protocol »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-09-10",
+      "categorie": "internet",
+      "niveau": 9,
+      "question": "Quel numéro porte la section de la loi américaine de 1996 qui protège les plateformes de la responsabilité des contenus publiés par leurs utilisateurs ?",
+      "reponse": "230",
+      "variantes": [
+        "section 230"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 230,
+        "tolerance": 0
+      },
+      "explication": "Intégrée au Communications Decency Act, la section 230 prévoit qu'un service en ligne ne peut être traité comme l'éditeur des propos de ses utilisateurs. Elle l'autorise aussi à modérer de bonne foi sans perdre cette protection. Cette règle a permis l'essor des forums, des réseaux sociaux et des sites d'avis, mais elle est régulièrement contestée aux États-Unis, à gauche comme à droite.",
+      "anecdote": "Le juriste Jeff Kosseff lui a consacré en 2019 un livre au titre explicite : « Les Vingt-Six Mots qui ont créé internet ».",
+      "source": "Jeff Kosseff, « The Twenty-Six Words That Created the Internet », Cornell University Press, 2019",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-09-11",
+      "categorie": "internet",
+      "niveau": 9,
+      "question": "Quel programme expérimental de 1971, souvent cité comme le premier ver informatique, affichait « Attrape-moi si tu peux » sur les machines d'ARPANET ?",
+      "reponse": "Creeper",
+      "variantes": [
+        "The Creeper"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Reaper",
+          "Brain",
+          "Elk Cloner",
+          "Morris",
+          "Rabbit"
+        ]
+      },
+      "explication": "Écrit par Bob Thomas, ingénieur de la société BBN, Creeper passait d'un ordinateur à l'autre du réseau ARPANET en affichant « I'M THE CREEPER : CATCH ME IF YOU CAN ». Inoffensif, il ne faisait que démontrer qu'un programme pouvait se déplacer seul. Pour s'en débarrasser, un second programme, Reaper, fut écrit pour le pourchasser et l'effacer : on le présente souvent comme le premier antivirus.",
+      "anecdote": "Creeper tournait sur des ordinateurs PDP-10 utilisant le système d'exploitation TENEX.",
+      "source": "Wikipédia (en) — « Creeper and Reaper »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-09-12",
+      "categorie": "internet",
+      "niveau": 9,
+      "question": "Quelle entreprise américaine, pionnière des services en ligne, a créé le format d'image GIF en 1987 ?",
+      "reponse": "CompuServe",
+      "variantes": [
+        "Compuserve"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "AOL",
+          "Adobe",
+          "Microsoft",
+          "Prodigy",
+          "Apple",
+          "Kodak"
+        ]
+      },
+      "explication": "Le GIF, pour « Graphics Interchange Format », a été conçu par une équipe dirigée par Steve Wilhite pour échanger des images en couleur sur le réseau de CompuServe. Sa compression reposait sur l'algorithme LZW, breveté par la société Unisys : lorsque celle-ci réclama des redevances, au milieu des années 1990, les développeurs créèrent un format libre, le PNG. Les GIF animés sont devenus un langage du Web.",
+      "anecdote": "Steve Wilhite a toujours affirmé qu'il fallait prononcer « jif », avec un j, ce qui n'a jamais clos le débat.",
+      "source": "Wikipédia (fr) — « Graphics Interchange Format »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-10-9",
+      "categorie": "internet",
+      "niveau": 10,
+      "question": "Quel informaticien britannique du National Physical Laboratory a forgé dans les années 1960 le terme « paquet » pour les blocs de données transmis en réseau ?",
+      "reponse": "Donald Davies",
+      "variantes": [
+        "Donald Watts Davies"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paul Baran",
+          "Baran",
+          "Leonard Kleinrock",
+          "Vint Cerf",
+          "Alan Turing"
+        ]
+      },
+      "explication": "Vers 1965, Donald Davies imagine de découper les messages en petits blocs, acheminés séparément puis réassemblés à l'arrivée : c'est la commutation de paquets, sur laquelle repose tout internet. L'Américain Paul Baran avait eu une idée proche au début des années 1960, de façon indépendante. Davies construit ensuite un réseau local de ce type au National Physical Laboratory, et ses travaux influencent les concepteurs d'ARPANET.",
+      "anecdote": "Au même laboratoire, en 1947, le jeune Davies avait travaillé avec Alan Turing sur la conception de l'ordinateur ACE.",
+      "source": "Wikipédia (fr) — « Donald Davies »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-10-10",
+      "categorie": "internet",
+      "niveau": 10,
+      "question": "Quel opérateur américain a payé la bannière « Have you ever clicked your mouse right here? You will », publiée en 1994 sur le site HotWired ?",
+      "reponse": "AT&T",
+      "variantes": [
+        "ATT",
+        "American Telephone and Telegraph"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "IBM",
+          "Microsoft",
+          "Verizon",
+          "Netscape",
+          "Apple"
+        ]
+      },
+      "explication": "Mise en ligne le 27 octobre 1994 sur HotWired, le site du magazine Wired, cette publicité est souvent présentée comme la première bannière publicitaire du Web. Elle prolongeait la campagne télévisée « You Will » d'AT&T, qui promettait des technologies futuristes. Elle aurait été cliquée par environ 44 % des visiteurs qui l'ont vue, un taux inimaginable pour les bannières actuelles.",
+      "anecdote": "Le clic ne menait pas à une boutique, mais à une page présentant des musées du monde entier, pour montrer ce que permettait internet.",
+      "source": "Wikipédia (en) — « Web banner »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-10-11",
+      "categorie": "internet",
+      "niveau": 10,
+      "question": "Quel informaticien norvégien a proposé en 1994, au CERN, les feuilles de style CSS qui mettent en forme les pages web ?",
+      "reponse": "Håkon Wium Lie",
+      "variantes": [
+        "Hakon Wium Lie",
+        "Wium Lie",
+        "Håkon Lie",
+        "Hakon Lie"
+      ],
+      "validation": {
+        "type": "personne",
+        "nom": "Wium Lie",
+        "pieges": [
+          "Bert Bos",
+          "Tim Berners-Lee",
+          "Berners-Lee",
+          "Brendan Eich",
+          "Robert Cailliau"
+        ]
+      },
+      "explication": "Le 10 octobre 1994, Håkon Wium Lie publie une proposition pour séparer le contenu d'une page, décrit en HTML, de sa présentation : couleurs, polices, marges. Rejoint par le Néerlandais Bert Bos, il voit la première version de CSS devenir une recommandation du W3C en décembre 1996. Il devient ensuite directeur technique de l'éditeur de navigateurs norvégien Opera Software.",
+      "anecdote": "Le « en cascade » du nom rappelle que plusieurs feuilles de style peuvent se combiner, celles de l'auteur du site comme celles du lecteur.",
+      "source": "Wikipédia (fr) — « Håkon Wium Lie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "web-10-12",
+      "categorie": "internet",
+      "niveau": 10,
+      "question": "Quel sigle désignait les mini-ordinateurs Honeywell que la société BBN installa à partir de 1969 pour relier les sites d'ARPANET ?",
+      "reponse": "IMP",
+      "variantes": [
+        "Interface Message Processor",
+        "IMPs"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "NCP",
+          "TCP",
+          "PDP",
+          "BBN",
+          "TIP",
+          "IBM"
+        ]
+      },
+      "explication": "Chaque Interface Message Processor faisait office de routeur : il recevait les données de l'ordinateur de son site, les découpait en paquets et les relayait vers les autres nœuds. Le premier fut livré à l'université de Californie à Los Angeles fin août 1969, le deuxième au Stanford Research Institute peu après. Ces machines robustes, dérivées d'un modèle Honeywell DDP-516, ont été les ancêtres des routeurs actuels.",
+      "anecdote": "Dans un télégramme de félicitations, le sénateur Ted Kennedy salua par erreur un « Interfaith Message Processor », un processeur de messages œcuménique.",
+      "source": "Wikipédia (fr) — « Interface Message Processor »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

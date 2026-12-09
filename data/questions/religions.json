@@ -2243,6 +2243,1099 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "rel-01-9",
+      "categorie": "religions",
+      "niveau": 1,
+      "question": "Dans la mythologie romaine, quel dieu de l'amour, souvent figuré en enfant ailé, décoche des flèches qui rendent amoureux ?",
+      "reponse": "Cupidon",
+      "variantes": [
+        "Amor",
+        "Cupido"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Éros",
+          "Apollon",
+          "Mercure",
+          "Vénus",
+          "Psyché"
+        ]
+      },
+      "explication": "Son nom latin, Cupido, signifie « désir » ; c'est l'équivalent romain du dieu grec Éros. Fils de Vénus, il porte un arc et un carquois. Dans les Métamorphoses d'Ovide, ses flèches à pointe d'or font naître l'amour, tandis que celles à pointe de plomb le font fuir. Les peintres de la Renaissance et de l'époque baroque l'ont multiplié sous la forme d'angelots joufflus, les putti.",
+      "anecdote": "Dans L'Âne d'or d'Apulée, Cupidon tombe lui-même amoureux d'une mortelle, Psyché, qu'il ne visite que la nuit en lui interdisant de voir son visage.",
+      "source": "Wikipédia (fr) — « Cupidon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-01-10",
+      "categorie": "religions",
+      "niveau": 1,
+      "question": "Selon les Évangiles, combien d'apôtres Jésus a-t-il choisis ?",
+      "reponse": "12",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 12
+      },
+      "explication": "Ce nombre fait écho aux douze tribus d'Israël. Plusieurs de ces disciples étaient des pêcheurs du lac de Tibériade, en Galilée. Après la trahison et la mort de Judas Iscariote, les Actes des Apôtres racontent que les onze restants tirèrent au sort son remplaçant, Matthias, afin de reconstituer le groupe. Le mot « apôtre » vient du grec apostolos, « envoyé ».",
+      "anecdote": "Dans La Cène de Léonard de Vinci, à Milan, les douze apôtres sont répartis en quatre groupes de trois, de part et d'autre du Christ.",
+      "source": "Wikipédia (fr) — « Apôtre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-01-11",
+      "categorie": "religions",
+      "niveau": 1,
+      "question": "Comment appelle-t-on le lieu de culte où les musulmans se rassemblent pour prier ?",
+      "reponse": "Mosquée",
+      "variantes": [
+        "Masjid"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Synagogue",
+          "Minaret",
+          "Médina",
+          "Madrasa",
+          "Temple"
+        ]
+      },
+      "explication": "Le mot vient de l'arabe masjid, « lieu où l'on se prosterne ». Dans la salle de prière, une niche creusée dans le mur, le mihrab, indique la direction de La Mecque, et l'imam dirige la prière devant les rangs des fidèles. Le vendredi midi, la grande prière collective s'accompagne d'un sermon prononcé depuis une chaire, le minbar. Les fidèles font leurs ablutions avant d'entrer.",
+      "source": "Wikipédia (fr) — « Mosquée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-01-12",
+      "categorie": "religions",
+      "niveau": 1,
+      "question": "Selon les Évangiles, quel est le prénom de la mère de Jésus ?",
+      "reponse": "Marie",
+      "variantes": [
+        "Vierge Marie",
+        "Maryam",
+        "Myriam"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Marthe",
+          "Marie-Madeleine",
+          "Élisabeth",
+          "Anne",
+          "Ève"
+        ]
+      },
+      "explication": "Selon l'Évangile de Luc, l'ange Gabriel annonce à Marie, jeune fille de Nazareth fiancée à Joseph, qu'elle concevra un fils : c'est l'Annonciation, fêtée le 25 mars, neuf mois avant Noël. Sous le nom de Maryam, elle tient aussi une grande place dans l'islam : c'est la seule femme désignée par son nom dans le Coran, dont la sourate 19 porte son nom.",
+      "anecdote": "Le 15 août, l'Église catholique célèbre l'Assomption, l'élévation de Marie au ciel, dont le pape Pie XII a fait un dogme en 1950.",
+      "source": "Wikipédia (fr) — « Marie (mère de Jésus) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-02-9",
+      "categorie": "religions",
+      "niveau": 2,
+      "question": "Quelle déesse grecque de l'amour et de la beauté serait née de l'écume de la mer ?",
+      "reponse": "Aphrodite",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Héra",
+          "Athéna",
+          "Artémis",
+          "Vénus",
+          "Perséphone"
+        ]
+      },
+      "explication": "Selon la Théogonie d'Hésiode, Aphrodite naît de l'écume formée autour du sexe d'Ouranos, tranché par son fils Cronos et jeté à la mer ; son nom a d'ailleurs été rapproché du grec aphros, « écume ». Elle aborde ensuite à Cythère, puis à Chypre, d'où son surnom de Cypris. Épouse du forgeron Héphaïstos, elle le trompe avec Arès, le dieu de la guerre.",
+      "anecdote": "Chez Homère, la déesse a une tout autre origine : elle est la fille de Zeus et de Dioné.",
+      "source": "Wikipédia (fr) — « Aphrodite »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-02-10",
+      "categorie": "religions",
+      "niveau": 2,
+      "question": "Selon la Bible, quel prophète reçoit de Dieu les Tables de la Loi sur le mont Sinaï ?",
+      "reponse": "Moïse",
+      "variantes": [
+        "Moshe",
+        "Moussa",
+        "Musa"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Abraham",
+          "Aaron",
+          "Josué",
+          "Noé",
+          "Élie"
+        ]
+      },
+      "explication": "Selon le livre de l'Exode, Moïse conduit les Hébreux hors d'Égypte, puis gravit le Sinaï, où Dieu lui remet deux tables de pierre portant les Dix Commandements. Redescendu de la montagne, il découvre le peuple en train d'adorer un veau d'or et brise les tables de colère ; de nouvelles tables sont gravées ensuite. Moïse est aussi un prophète majeur de l'islam, sous le nom de Moussa.",
+      "anecdote": "Le Moïse sculpté par Michel-Ange pour le tombeau de Jules II porte des cornes, héritées d'une traduction latine qui rendait « rayonnant » par « cornu ».",
+      "source": "Wikipédia (fr) — « Moïse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-02-11",
+      "categorie": "religions",
+      "niveau": 2,
+      "question": "Quel animal est considéré comme sacré par de nombreux hindous, au point que son abattage est interdit dans une grande partie de l'Inde ?",
+      "reponse": "Vache",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Éléphant",
+          "Singe",
+          "Cobra",
+          "Tigre",
+          "Buffle"
+        ]
+      },
+      "explication": "Dans l'hindouisme, la vache symbolise la générosité de la Terre, qui nourrit sans rien demander en retour. Elle est associée à Krishna, le dieu berger, et à Kamadhenu, la vache céleste qui exauce tous les vœux. Ses produits, comme le lait et le ghee, un beurre clarifié, servent aux rituels. L'abattage des vaches est interdit ou restreint par la loi dans la plupart des États indiens.",
+      "anecdote": "Le taureau Nandi, monture du dieu Shiva, garde l'entrée de nombreux temples shivaïtes, assis face au sanctuaire.",
+      "source": "Wikipédia (fr) — « Vache sacrée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-02-12",
+      "categorie": "religions",
+      "niveau": 2,
+      "question": "Quel titre porte le chef de l'Église catholique, évêque de Rome ?",
+      "reponse": "Pape",
+      "variantes": [
+        "Souverain pontife",
+        "Saint-Père"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cardinal",
+          "Patriarche",
+          "Archevêque",
+          "Évêque",
+          "Abbé"
+        ]
+      },
+      "explication": "Le pape est élu par les cardinaux de moins de quatre-vingts ans, réunis en conclave dans la chapelle Sixtine. Après chaque tour de scrutin, on brûle les bulletins : une fumée noire signale l'absence d'accord, une fumée blanche annonce l'élection. Le pape est aussi le souverain de l'État de la Cité du Vatican, le plus petit État du monde, créé par les accords du Latran en 1929.",
+      "anecdote": "En 2013, Benoît XVI est devenu le premier pape à renoncer à sa charge depuis près de six siècles.",
+      "source": "Wikipédia (fr) — « Pape »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-03-9",
+      "categorie": "religions",
+      "niveau": 3,
+      "question": "Quel jour de la semaine est consacré au shabbat, le jour de repos du judaïsme ?",
+      "reponse": "Samedi",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vendredi",
+          "Dimanche",
+          "Lundi",
+          "Jeudi"
+        ]
+      },
+      "explication": "Le shabbat commence le vendredi au coucher du soleil et s'achève le samedi à la tombée de la nuit, car le jour juif court d'un soir à l'autre. Il rappelle le septième jour de la Création, où Dieu se reposa selon la Genèse. À son entrée, on allume des bougies, puis on bénit le vin et deux pains tressés, les hallot ; on s'abstient ensuite de tout travail.",
+      "anecdote": "Le mot shabbat, tiré d'une racine hébraïque signifiant « cesser », a donné le nom du samedi dans plusieurs langues, comme l'italien sabato ou l'espagnol sábado.",
+      "source": "Wikipédia (fr) — « Chabbat »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-03-10",
+      "categorie": "religions",
+      "niveau": 3,
+      "question": "Quel héros grec, plongé enfant dans le Styx par sa mère, n'était vulnérable qu'au talon ?",
+      "reponse": "Achille",
+      "variantes": [
+        "Akhilleus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ulysse",
+          "Hector",
+          "Héraclès",
+          "Patrocle",
+          "Persée"
+        ]
+      },
+      "explication": "Fils de la nymphe Thétis et du roi Pélée, Achille est le plus redoutable des guerriers grecs devant Troie. L'épisode du bain dans le Styx est tardif : on le trouve chez le poète latin Stace, au Ier siècle, alors qu'Homère l'ignore. Le héros meurt d'une flèche tirée par Pâris et guidée par Apollon, qui l'atteint précisément au talon, d'où l'expression « talon d'Achille ».",
+      "anecdote": "Le tendon qui relie les muscles du mollet à l'os du talon porte son nom : c'est le tendon d'Achille.",
+      "source": "Wikipédia (fr) — « Achille »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-03-11",
+      "categorie": "religions",
+      "niveau": 3,
+      "question": "Comment appelle-t-on l'homme chargé d'appeler les musulmans à la prière, souvent du haut d'un minaret ?",
+      "reponse": "Muezzin",
+      "variantes": [
+        "Muadhdhin",
+        "Moueddine"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Imam",
+          "Mufti",
+          "Calife",
+          "Ayatollah",
+          "Marabout"
+        ]
+      },
+      "explication": "Cinq fois par jour, le muezzin lance l'appel à la prière, l'adhan, qui commence par « Allah akbar », « Dieu est le plus grand ». Selon la tradition, le premier à remplir ce rôle fut Bilal, un esclave affranchi d'origine abyssine, choisi par le prophète Mahomet pour la beauté de sa voix. L'appel est désormais souvent diffusé par des haut-parleurs installés sur le minaret.",
+      "source": "Wikipédia (fr) — « Muezzin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-03-12",
+      "categorie": "religions",
+      "niveau": 3,
+      "question": "Quelle ville espagnole, qui abriterait le tombeau de l'apôtre Jacques, est l'un des grands lieux de pèlerinage de la chrétienté ?",
+      "reponse": "Saint-Jacques-de-Compostelle",
+      "variantes": [
+        "Compostelle",
+        "Santiago de Compostela",
+        "Santiago"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lourdes",
+          "Saragosse",
+          "Tolède",
+          "Séville",
+          "Fatima"
+        ]
+      },
+      "explication": "Selon la tradition, le tombeau de l'apôtre Jacques le Majeur fut découvert en Galice au IXe siècle, et une cathédrale s'éleva sur le site. Au Moyen Âge, les pèlerins venus de toute l'Europe s'y rendaient par de grandes routes, comme celles qui partent du Puy-en-Velay ou de Vézelay. Ils en rapportaient une coquille, devenue l'emblème du pèlerinage.",
+      "anecdote": "Les chemins de Saint-Jacques en France sont inscrits au patrimoine mondial de l'UNESCO depuis 1998.",
+      "source": "Wikipédia (fr) — « Saint-Jacques-de-Compostelle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-04-9",
+      "categorie": "religions",
+      "niveau": 4,
+      "question": "Quelle déesse égyptienne, souvent représentée sous la forme d'une chatte, était vénérée à Bubastis ?",
+      "reponse": "Bastet",
+      "variantes": [
+        "Bast"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sekhmet",
+          "Isis",
+          "Hathor",
+          "Nout",
+          "Maât"
+        ]
+      },
+      "explication": "D'abord figurée en lionne, Bastet prend peu à peu l'apparence d'une chatte ou d'une femme à tête de chat, déesse douce et protectrice du foyer, de la fécondité et des naissances. Son grand sanctuaire se trouvait à Bubastis, dans le delta du Nil. Au Ve siècle av. J.-C., l'historien grec Hérodote y décrit une fête joyeuse qui attirait des foules immenses, venues en bateau.",
+      "anecdote": "Des centaines de milliers de chats momifiés ont été retrouvés en Égypte ; à la fin du XIXe siècle, des tonnes de ces momies furent expédiées en Angleterre pour servir d'engrais.",
+      "source": "Wikipédia (fr) — « Bastet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-04-10",
+      "categorie": "religions",
+      "niveau": 4,
+      "question": "Selon le livre de Josué, quelle ville voit ses murailles s'effondrer au son des trompettes des Hébreux ?",
+      "reponse": "Jéricho",
+      "variantes": [
+        "Jericho"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Jérusalem",
+          "Babylone",
+          "Ninive",
+          "Sodome",
+          "Bethléem"
+        ]
+      },
+      "explication": "Pendant six jours, les Hébreux font chaque jour le tour de la ville en portant l'arche d'alliance, précédés de prêtres sonnant de la trompe. Le septième jour, ils en font sept fois le tour, poussent un grand cri, et les murailles s'écroulent. Située en Cisjordanie, près du Jourdain, Jéricho est l'une des plus anciennes villes habitées du monde, occupée depuis plus de dix mille ans.",
+      "anecdote": "Située à plus de 250 mètres sous le niveau de la mer, Jéricho passe aussi pour la ville la plus basse du monde.",
+      "source": "Wikipédia (fr) — « Jéricho »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-04-11",
+      "categorie": "religions",
+      "niveau": 4,
+      "question": "Quel dieu hindou forme la Trimurti avec Brahma, le créateur, et Vishnou, le protecteur ?",
+      "reponse": "Shiva",
+      "variantes": [
+        "Śiva",
+        "Siva",
+        "Civa"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Indra",
+          "Krishna",
+          "Ganesh",
+          "Rama",
+          "Agni"
+        ]
+      },
+      "explication": "Dans la Trimurti, Shiva incarne la destruction, indispensable au renouvellement du monde. Il est souvent figuré avec un troisième œil au milieu du front, un serpent autour du cou et un trident à la main. Sous la forme de Nataraja, le « roi de la danse », il danse dans un cercle de flammes pour détruire puis recréer l'univers. Ses fidèles, les shivaïtes, forment l'un des grands courants de l'hindouisme.",
+      "source": "Wikipédia (fr) — « Shiva »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-04-12",
+      "categorie": "religions",
+      "niveau": 4,
+      "question": "Quel prophète, honoré par le judaïsme, le christianisme et l'islam, passe trois jours dans le ventre d'un grand poisson ?",
+      "reponse": "Jonas",
+      "variantes": [
+        "Yunus",
+        "Younès",
+        "Yona"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Job",
+          "Noé",
+          "Élie",
+          "Daniel",
+          "Jérémie"
+        ]
+      },
+      "explication": "Selon le livre biblique qui porte son nom, Jonas refuse d'aller prêcher à Ninive, la capitale assyrienne, et s'enfuit par la mer. Pendant une tempête, les marins le jettent par-dessus bord ; avalé par un grand poisson, il est rejeté sur le rivage au bout de trois jours et trois nuits. Il se rend alors à Ninive, dont les habitants se repentent. Le Coran lui consacre la sourate 10, Yunus.",
+      "anecdote": "Le texte hébreu parle seulement d'un « grand poisson » : la baleine est venue plus tard, avec certaines traductions et la tradition populaire.",
+      "source": "Wikipédia (fr) — « Livre de Jonas »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-05-9",
+      "categorie": "religions",
+      "niveau": 5,
+      "question": "Dans quel pays actuel se trouve Lumbini, lieu de naissance du Bouddha selon la tradition ?",
+      "reponse": "Népal",
+      "variantes": [
+        "Nepal"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Inde",
+          "Tibet",
+          "Bhoutan",
+          "Sri Lanka",
+          "Chine"
+        ]
+      },
+      "explication": "Selon la tradition, la reine Maya donna naissance au prince Siddhartha Gautama dans un jardin de Lumbini, au pied de l'Himalaya, alors qu'elle se rendait chez ses parents. Vers 249 av. J.-C., l'empereur Ashoka y fit ériger un pilier dont l'inscription commémore cette naissance, ce qui a permis d'identifier le site à la fin du XIXe siècle. Lumbini est inscrit au patrimoine mondial de l'UNESCO depuis 1997.",
+      "source": "Wikipédia (fr) — « Lumbini »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-05-10",
+      "categorie": "religions",
+      "niveau": 5,
+      "question": "Dans la mythologie grecque, quel passeur fait traverser aux âmes des morts le fleuve des Enfers, contre une obole ?",
+      "reponse": "Charon",
+      "variantes": [
+        "Kharon",
+        "Caron"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hadès",
+          "Hermès",
+          "Cerbère",
+          "Thanatos",
+          "Minos"
+        ]
+      },
+      "explication": "Vieillard bourru, Charon fait passer les âmes sur sa barque à travers l'Achéron ou le Styx, selon les auteurs. Les Grecs plaçaient donc une petite pièce, l'obole, dans la bouche du défunt pour payer la traversée. Selon Virgile, les morts privés de sépulture devaient errer cent ans sur la rive avant d'être admis. Hermès, guide des âmes, les conduisait jusqu'au passeur.",
+      "anecdote": "Le plus grand satellite de la planète naine Pluton, découvert en 1978, porte son nom.",
+      "source": "Wikipédia (fr) — « Charon (mythologie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-05-11",
+      "categorie": "religions",
+      "niveau": 5,
+      "question": "Quel apôtre, considéré comme le premier évêque de Rome, aurait été crucifié la tête en bas ?",
+      "reponse": "Pierre",
+      "variantes": [
+        "Saint Pierre",
+        "Simon-Pierre"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Paul",
+          "André",
+          "Jacques",
+          "Jean",
+          "Thomas"
+        ]
+      },
+      "explication": "Pêcheur de Galilée nommé Simon, il reçoit de Jésus le surnom de Képhas, « rocher » en araméen, traduit en grec par Petros. Selon la tradition, il meurt martyr à Rome sous Néron, dans les années 60, et demande à être crucifié la tête en bas, s'estimant indigne de mourir comme le Christ. La basilique Saint-Pierre du Vatican aurait été bâtie au-dessus de son tombeau.",
+      "anecdote": "On le représente souvent tenant les clés du royaume des cieux, que Jésus lui promet dans l'Évangile de Matthieu.",
+      "source": "Wikipédia (fr) — « Pierre (apôtre) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-05-12",
+      "categorie": "religions",
+      "niveau": 5,
+      "question": "Comment s'appelle le chandelier à sept branches du Temple de Jérusalem, devenu l'emblème de l'État d'Israël ?",
+      "reponse": "Menorah",
+      "variantes": [
+        "Ménorah",
+        "Menora",
+        "Ménora"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hanoukia",
+          "Étoile de David",
+          "Mezouza",
+          "Shofar",
+          "Kippa"
+        ]
+      },
+      "explication": "Le livre de l'Exode décrit la menorah comme un chandelier d'or pur, martelé d'une seule pièce, dont les coupes imitent des fleurs d'amandier. Elle éclairait le sanctuaire du Temple. Après la prise de Jérusalem en 70, les Romains l'emportèrent à Rome : on la voit portée en triomphe sur un bas-relief de l'arc de Titus. Depuis 1949, elle figure sur l'emblème officiel d'Israël, entre deux rameaux d'olivier.",
+      "source": "Wikipédia (fr) — « Menorah (Temple) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-06-9",
+      "categorie": "religions",
+      "niveau": 6,
+      "question": "Quelle déesse nordique de l'amour et de la fertilité se déplace dans un char tiré par deux chats ?",
+      "reponse": "Freyja",
+      "variantes": [
+        "Freya",
+        "Freyia",
+        "Frøya"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Frigg",
+          "Hel",
+          "Idunn",
+          "Sif",
+          "Skadi"
+        ]
+      },
+      "explication": "Freyja appartient aux Vanes, une famille de dieux liés à la fertilité, comme son frère Freyr et leur père Njörd. Selon l'Edda de Snorri, elle possède un célèbre collier, le Brísingamen, et un manteau de plumes de faucon qui permet de voler. Quand elle pleure son époux Ód, parti au loin, ses larmes se changent en or rouge.",
+      "source": "Wikipédia (fr) — « Freyja »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-06-10",
+      "categorie": "religions",
+      "niveau": 6,
+      "question": "Comment s'appelle le Nouvel An juif, marqué par la sonnerie du shofar ?",
+      "reponse": "Roch Hachana",
+      "variantes": [
+        "Rosh Hashana",
+        "Rosh Hashanah",
+        "Roch ha-Chana",
+        "Roch Hachanah"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Yom Kippour",
+          "Pessah",
+          "Souccot",
+          "Pourim",
+          "Chavouot"
+        ]
+      },
+      "explication": "Célébré au début du mois de tichri, en septembre ou en octobre, Roch Hachana, « tête de l'année », ouvre une période de dix jours de pénitence qui s'achève avec Yom Kippour, le jour du Grand Pardon. On y sonne du shofar, une corne de bélier, et l'on trempe des morceaux de pomme dans le miel pour souhaiter une année douce.",
+      "source": "Wikipédia (fr) — « Roch Hachana »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-06-11",
+      "categorie": "religions",
+      "niveau": 6,
+      "question": "Quelle école du bouddhisme, appelée chan en Chine et développée au Japon, privilégie la méditation assise et les énigmes appelées kōans ?",
+      "reponse": "Zen",
+      "variantes": [
+        "Bouddhisme zen"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Theravada",
+          "Shinto",
+          "Taoïsme",
+          "Vajrayana",
+          "Terre pure"
+        ],
+        "exact": true
+      },
+      "explication": "Le mot zen dérive, par le chinois chan, du sanskrit dhyana, « méditation ». La tradition attribue l'origine de cette école au moine indien Bodhidharma, venu en Chine vers le Ve ou le VIe siècle. Elle gagne le Japon à la fin du XIIe et au XIIIe siècle avec les moines Eisai puis Dōgen, fondateurs des branches Rinzai et Sōtō. Elle a marqué l'art des jardins secs et la cérémonie du thé.",
+      "source": "Wikipédia (fr) — « Zen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-06-12",
+      "categorie": "religions",
+      "niveau": 6,
+      "question": "Quel roi de la mythologie grecque est condamné aux Enfers à une faim et une soif éternelles, l'eau et les fruits se dérobant sans cesse devant lui ?",
+      "reponse": "Tantale",
+      "variantes": [
+        "Tantalos"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sisyphe",
+          "Ixion",
+          "Prométhée",
+          "Midas",
+          "Danaïdes"
+        ]
+      },
+      "explication": "Fils de Zeus, Tantale était admis à la table des dieux. Selon la version la plus connue, il leur servit la chair de son fils Pélops pour éprouver leur clairvoyance. En punition, il est plongé dans l'eau jusqu'au cou, sous des arbres chargés de fruits : l'eau baisse quand il veut boire, les branches s'écartent quand il tend la main. D'où l'expression « supplice de Tantale ».",
+      "anecdote": "En 1802, le chimiste suédois Anders Ekeberg baptisa le tantale en souvenir de ce supplice : plongé dans l'acide, ce métal ne pouvait pas l'absorber.",
+      "source": "Wikipédia (fr) — « Tantale (mythologie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-07-9",
+      "categorie": "religions",
+      "niveau": 7,
+      "question": "Quel compagnon et beau-père du prophète Mahomet devient en 632 le premier calife ?",
+      "reponse": "Abou Bakr",
+      "variantes": [
+        "Abu Bakr",
+        "Abou Bakr as-Siddiq",
+        "Abu Bakr al-Siddiq"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Omar",
+          "Othman",
+          "Ali",
+          "Hussein",
+          "Khalid ibn al-Walid"
+        ]
+      },
+      "explication": "Père d'Aïcha, l'une des épouses du Prophète, Abou Bakr l'accompagna lors de l'Hégire et reçut le surnom d'as-Siddiq, « le véridique ». Élu à la mort de Mahomet, il ne gouverne que deux ans, jusqu'en 634, mais soumet les tribus arabes qui avaient fait sécession et lance les premières conquêtes hors d'Arabie. Selon la tradition, il fit rassembler les fragments du Coran en un premier recueil.",
+      "source": "Wikipédia (fr) — « Abou Bakr »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-07-10",
+      "categorie": "religions",
+      "niveau": 7,
+      "question": "Quel dieu égyptien, dont le nom signifie « le caché », était vénéré dans l'immense temple de Karnak, à Thèbes ?",
+      "reponse": "Amon",
+      "variantes": [
+        "Amun",
+        "Amon-Rê",
+        "Amon-Râ"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Aton",
+          "Ptah",
+          "Osiris",
+          "Horus",
+          "Khonsou"
+        ]
+      },
+      "explication": "Dieu de Thèbes, Amon devient sous le Nouvel Empire le roi des dieux, associé au dieu solaire sous le nom d'Amon-Rê. Son animal sacré est le bélier, d'où les allées de sphinx à tête de bélier de Karnak. Le nom de Toutânkhamon signifie « image vivante d'Amon » : le jeune roi l'adopta lors du retour aux anciens cultes, après l'abandon du culte d'Aton imposé par Akhenaton.",
+      "source": "Wikipédia (fr) — « Amon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-07-11",
+      "categorie": "religions",
+      "niveau": 7,
+      "question": "Quel demi-dieu polynésien aurait tiré des îles du fond de l'océan avec un hameçon magique ?",
+      "reponse": "Maui",
+      "variantes": [
+        "Māui"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tangaroa",
+          "Pele",
+          "Tiki",
+          "Rangi",
+          "Kane"
+        ]
+      },
+      "explication": "Héros rusé présent dans toute la Polynésie, d'Hawaï à la Nouvelle-Zélande, Maui aurait aussi ralenti la course du Soleil en le capturant au lasso pour allonger les journées, et dérobé le secret du feu. Chez les Maoris, l'île du Nord de la Nouvelle-Zélande s'appelle Te Ika-a-Māui, « le poisson de Maui », car il l'aurait pêchée avec un hameçon taillé dans la mâchoire de sa grand-mère.",
+      "anecdote": "Le personnage a inspiré le Maui du film d'animation Vaiana, sorti chez Disney en 2016.",
+      "source": "Wikipédia (fr) — « Māui (mythologie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-07-12",
+      "categorie": "religions",
+      "niveau": 7,
+      "question": "Quel oiseau mythique, mi-homme mi-aigle, sert de monture au dieu hindou Vishnou ?",
+      "reponse": "Garuda",
+      "variantes": [
+        "Garouda"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hanuman",
+          "Nandi",
+          "Phénix",
+          "Simurgh",
+          "Jatayu"
+        ]
+      },
+      "explication": "Ennemi juré des serpents, les nagas, Garuda est le roi des oiseaux dans les mythes hindous et bouddhistes. Selon le Mahabharata, il dérobe aux dieux l'amrita, le nectar d'immortalité, pour libérer sa mère, réduite en esclavage par la mère des serpents. Son image a largement dépassé l'Inde : il figure sur les armoiries de l'Indonésie et sur celles de la Thaïlande.",
+      "source": "Wikipédia (fr) — « Garuda »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-08-9",
+      "categorie": "religions",
+      "niveau": 8,
+      "question": "Quel concile, ouvert en 1962 par le pape Jean XXIII, a notamment permis de célébrer la messe dans la langue des fidèles ?",
+      "reponse": "Vatican II",
+      "variantes": [
+        "Concile Vatican II",
+        "Deuxième concile du Vatican",
+        "Second concile du Vatican",
+        "Vatican deux"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vatican I",
+          "Trente",
+          "Nicée",
+          "Latran",
+          "Constance"
+        ]
+      },
+      "explication": "Réunissant plus de deux mille évêques venus du monde entier, le concile se tint en quatre sessions et fut clôturé en 1965 par Paul VI, après la mort de Jean XXIII. Il voulait un « aggiornamento », une mise à jour de l'Église. La messe, jusque-là célébrée en latin, put être dite dans les langues locales, et le prêtre se tourna peu à peu vers l'assemblée.",
+      "source": "Wikipédia (fr) — « Concile Vatican II »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-08-10",
+      "categorie": "religions",
+      "niveau": 8,
+      "question": "Dans le vaudou haïtien, comment appelle-t-on les esprits qui servent d'intermédiaires entre les hommes et le dieu suprême ?",
+      "reponse": "Loa",
+      "variantes": [
+        "Lwa",
+        "Loas",
+        "Lwas"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Orisha",
+          "Zombie",
+          "Houngan",
+          "Mambo",
+          "Vodun"
+        ],
+        "exact": true
+      },
+      "explication": "Dans le vaudou haïtien, né de la rencontre de traditions d'Afrique de l'Ouest et du catholicisme, le dieu suprême, Bondye, reste lointain. Les fidèles s'adressent donc aux loas, qui se manifestent lors des cérémonies en « chevauchant » des fidèles en transe. Papa Legba, gardien des carrefours, ouvre la voie aux autres esprits ; beaucoup de loas sont associés à des saints catholiques.",
+      "source": "Wikipédia (fr) — « Vaudou haïtien »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-08-11",
+      "categorie": "religions",
+      "niveau": 8,
+      "question": "Comment appelle-t-on, chez les Aborigènes d'Australie, l'époque mythique où les êtres ancestraux ont façonné le monde ?",
+      "reponse": "Temps du rêve",
+      "variantes": [
+        "Rêve",
+        "Le Rêve",
+        "Dreamtime",
+        "Dreaming",
+        "Tjukurpa",
+        "Alcheringa"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Âge d'or",
+          "Genèse",
+          "Pistes chantées",
+          "Uluru"
+        ]
+      },
+      "explication": "Selon les traditions aborigènes, des êtres ancestraux, souvent mi-humains mi-animaux, ont parcouru une terre encore informe, créant reliefs, points d'eau, plantes et règles de vie. Leurs itinéraires, transmis par des chants, des danses et des peintures, relient les lieux sacrés. Le Rêve n'est pas seulement un passé révolu : il reste présent et fonde le lien de chaque groupe avec son territoire.",
+      "anecdote": "Uluru, le grand monolithe rouge du centre de l'Australie, est un site sacré pour le peuple anangu ; son ascension est interdite depuis 2019.",
+      "source": "Wikipédia (fr) — « Temps du rêve »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-08-12",
+      "categorie": "religions",
+      "niveau": 8,
+      "question": "Quel prophète né en Mésopotamie au IIIe siècle a fondé une religion dualiste opposant la Lumière aux Ténèbres ?",
+      "reponse": "Mani",
+      "variantes": [
+        "Manès",
+        "Manichée"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Zarathoustra",
+          "Mazdak",
+          "Marcion",
+          "Arius"
+        ],
+        "exact": true
+      },
+      "explication": "Né vers 216 près de Ctésiphon, Mani se présentait comme le dernier d'une lignée de prophètes comprenant Zarathoustra, le Bouddha et Jésus. Sa religion, le manichéisme, s'est répandue de l'Empire romain jusqu'à la Chine. Protégé un temps par le roi sassanide Shapur Ier, il meurt en prison vers 277, sous Bahram Ier. Avant sa conversion au christianisme, saint Augustin fut manichéen pendant près de dix ans.",
+      "anecdote": "En français, l'adjectif « manichéen » désigne une vision du monde qui oppose sans nuance le bien et le mal.",
+      "source": "Wikipédia (fr) — « Mani (prophète) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-09-9",
+      "categorie": "religions",
+      "niveau": 9,
+      "question": "Quel dieu aztèque du Soleil et de la guerre, protecteur de Tenochtitlan, partageait le sommet du Templo Mayor avec Tlaloc ?",
+      "reponse": "Huitzilopochtli",
+      "variantes": [
+        "Uitzilopochtli"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Quetzalcoatl",
+          "Tezcatlipoca",
+          "Xipe Totec",
+          "Tonatiuh",
+          "Mictlantecuhtli"
+        ]
+      },
+      "explication": "Son nom signifie « colibri du Sud » ou « colibri de gauche » en nahuatl. Selon le mythe, il naît tout armé de la déesse Coatlicue et massacre aussitôt sa sœur Coyolxauhqui et ses quatre cents frères. C'est lui qui aurait guidé les Mexicas jusqu'au lac Texcoco, où un aigle posé sur un cactus leur indiqua l'emplacement de leur future capitale.",
+      "anecdote": "En 1978, la découverte fortuite d'un grand disque de pierre figurant Coyolxauhqui démembrée lança la fouille du Templo Mayor, à Mexico.",
+      "source": "Wikipédia (fr) — « Huitzilopochtli »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-09-10",
+      "categorie": "religions",
+      "niveau": 9,
+      "question": "Quel livre fondateur de la Kabbale, écrit en araméen, apparaît en Castille à la fin du XIIIe siècle ?",
+      "reponse": "Zohar",
+      "variantes": [
+        "Sefer ha-Zohar",
+        "Livre de la Splendeur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Talmud",
+          "Mishna",
+          "Sefer Yetsira",
+          "Torah",
+          "Bahir"
+        ]
+      },
+      "explication": "Son titre signifie « splendeur ». Présenté comme l'enseignement de Siméon bar Yohaï, un sage du IIe siècle, le Zohar est attribué par la plupart des historiens au kabbaliste castillan Moïse de León, qui le diffusa. Ce vaste commentaire mystique de la Torah décrit notamment les dix sefirot, les émanations par lesquelles se manifeste l'infini divin, l'Ein Sof.",
+      "source": "Wikipédia (fr) — « Zohar »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-09-11",
+      "categorie": "religions",
+      "niveau": 9,
+      "question": "Quel est le plus ancien des quatre Veda, recueil de plus de mille hymnes en sanskrit védique ?",
+      "reponse": "Rig-Veda",
+      "variantes": [
+        "Rigveda",
+        "Rig Veda"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sama-Veda",
+          "Atharva-Veda",
+          "Yajur-Veda",
+          "Upanishad",
+          "Mahabharata"
+        ]
+      },
+      "explication": "Le Rig-Veda rassemble 1 028 hymnes répartis en dix livres, les mandalas. Ils s'adressent surtout à Indra, roi des dieux et maître de la foudre, à Agni, le feu du sacrifice, et à Soma, une boisson rituelle divinisée. Composés vers la fin du IIe millénaire av. J.-C. selon la plupart des estimations, ces textes ont été transmis oralement pendant des siècles, avec une remarquable fidélité, avant d'être écrits.",
+      "anecdote": "En 2007, l'UNESCO a inscrit des manuscrits du Rig-Veda conservés à Pune, en Inde, au registre de la Mémoire du monde.",
+      "source": "Wikipédia (fr) — « Rig-Veda »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-09-12",
+      "categorie": "religions",
+      "niveau": 9,
+      "question": "Quel dieu irlandais aux multiples talents, chef des Tuatha Dé Danann, tue le géant Balor d'une pierre de fronde ?",
+      "reponse": "Lug",
+      "variantes": [
+        "Lugh",
+        "Lugus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dagda",
+          "Nuada",
+          "Ogme",
+          "Cúchulainn",
+          "Brigit"
+        ],
+        "exact": true
+      },
+      "explication": "Dans le récit de la seconde bataille de Mag Tuired, Lug est admis à Tara parce qu'il maîtrise à lui seul tous les arts. Il prend la tête des Tuatha Dé Danann contre les Fomoires et tue son grand-père Balor, dont l'œil foudroyait ses ennemis. La fête de Lughnasadh, au 1er août, porte son nom, et celui de Lyon, Lugdunum, est souvent rapproché du dieu gaulois Lugus.",
+      "source": "Wikipédia (fr) — « Lug »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-10-9",
+      "categorie": "religions",
+      "niveau": 10,
+      "question": "Quel dieu slave du tonnerre vit sa statue jetée dans le Dniepr après la conversion de Vladimir de Kiev au christianisme ?",
+      "reponse": "Péroun",
+      "variantes": [
+        "Perun",
+        "Peroun"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Veles",
+          "Svarog",
+          "Dajbog",
+          "Stribog",
+          "Thor"
+        ]
+      },
+      "explication": "Selon la Chronique des temps passés, le prince Vladimir fit dresser vers 980 à Kiev les idoles de plusieurs dieux, dont un Péroun de bois à la tête d'argent et à la moustache d'or. Après son baptême, vers 988, il ordonna de jeter la statue dans le fleuve. Dieu de la foudre et protecteur des guerriers, Péroun s'opposait dans les mythes à Veles, lié aux eaux et au monde souterrain.",
+      "source": "Wikipédia (fr) — « Péroun »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-10-10",
+      "categorie": "religions",
+      "niveau": 10,
+      "question": "Quel dieu sumérien des eaux douces et de la sagesse, appelé Ea par les Akkadiens, était vénéré à Eridu ?",
+      "reponse": "Enki",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Enlil",
+          "Anu",
+          "Marduk",
+          "Nabu",
+          "Nanna"
+        ],
+        "exact": true
+      },
+      "explication": "Enki régnait sur l'Abzu, l'océan d'eau douce que les Mésopotamiens imaginaient sous la terre. Dieu rusé et bienveillant envers les hommes, il détient les « me », les principes de la civilisation. Dans les récits du Déluge, comme le mythe d'Atrahasis, il avertit secrètement un homme de la catastrophe décidée par les dieux et lui fait construire un bateau. Babylone fit de lui le père de Marduk.",
+      "source": "Wikipédia (fr) — « Enki »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-10-11",
+      "categorie": "religions",
+      "niveau": 10,
+      "question": "Comment s'appelle le canon des écritures du bouddhisme theravada, rédigé en pali et dont le nom signifie « trois corbeilles » ?",
+      "reponse": "Tipitaka",
+      "variantes": [
+        "Tipiṭaka",
+        "Tripitaka",
+        "Canon pali"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sutra du Lotus",
+          "Dhammapada",
+          "Abhidhamma",
+          "Kangyur",
+          "Vinaya"
+        ]
+      },
+      "explication": "Le Tipitaka réunit trois ensembles : le Vinaya, la discipline monastique, les Sutta, les discours attribués au Bouddha, et l'Abhidhamma, une analyse philosophique de la doctrine. Longtemps transmis oralement par les moines, il aurait été mis par écrit sur des feuilles de palmier au Ier siècle av. J.-C., au Sri Lanka. Les « corbeilles » évoqueraient les paniers où l'on rangeait les manuscrits.",
+      "anecdote": "Au XIXe siècle, le roi birman Mindon fit graver l'ensemble du canon sur 729 stèles de marbre, réunies autour de la pagode Kuthodaw de Mandalay.",
+      "source": "Wikipédia (fr) — « Tipitaka »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "rel-10-12",
+      "categorie": "religions",
+      "niveau": 10,
+      "question": "Chez les chiites duodécimains, quel titre porte le douzième imam, entré en occultation au IXe siècle et dont ils attendent le retour ?",
+      "reponse": "Mahdi",
+      "variantes": [
+        "al-Mahdi",
+        "Muhammad al-Mahdi",
+        "Imam caché"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ayatollah",
+          "Calife",
+          "Hussein",
+          "Messie",
+          "Ali"
+        ]
+      },
+      "explication": "Selon les chiites duodécimains, Muhammad, fils du onzième imam, s'est soustrait aux regards en 874, encore enfant, pour échapper aux persécutions. Il aurait d'abord communiqué par l'intermédiaire de quatre représentants successifs, puis, à partir de 941, s'est ouverte la « grande occultation », qui dure toujours selon cette croyance. Le Mahdi, « le bien-guidé », doit revenir à la fin des temps pour instaurer la justice.",
+      "source": "Wikipédia (fr) — « Muhammad al-Mahdi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

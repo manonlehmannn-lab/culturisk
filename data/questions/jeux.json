@@ -1963,6 +1963,1003 @@
         "statut": "relue",
         "note": "Énoncé : « cartes topographiques » pour éviter la confusion avec un jeu de cartes."
       }
+    },
+    {
+      "id": "jeu-01-9",
+      "categorie": "jeux",
+      "niveau": 1,
+      "question": "Quel frère de Mario, plus grand que lui, porte une casquette et une salopette vertes ?",
+      "reponse": "Luigi",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Wario",
+          "Waluigi",
+          "Toad",
+          "Yoshi"
+        ]
+      },
+      "explication": "Luigi apparaît pour la première fois en 1983 dans le jeu d'arcade Mario Bros., où il permet à un second joueur de participer : il n'est alors qu'une copie de Mario avec d'autres couleurs. Il gagne ensuite sa propre silhouette, plus grande et plus mince, et une personnalité plus craintive, jusqu'à devenir le héros de la série Luigi's Mansion, où il chasse les fantômes avec un aspirateur.",
+      "anecdote": "En 2013, Nintendo a célébré « l'année de Luigi » pour les trente ans du personnage.",
+      "source": "Wikipédia (fr) — « Luigi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-01-10",
+      "categorie": "jeux",
+      "niveau": 1,
+      "question": "Quel jeu de cour de récréation consiste à sauter à cloche-pied dans des cases tracées à la craie, de la « terre » jusqu'au « ciel » ?",
+      "reponse": "Marelle",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Élastique",
+          "Chat perché",
+          "Corde à sauter",
+          "Billes"
+        ]
+      },
+      "explication": "On lance d'abord un palet ou un caillou dans une case, puis on parcourt le tracé à cloche-pied en évitant la case occupée et les lignes. Ce jeu très ancien existe sous des formes voisines dans de nombreux pays : les anglophones l'appellent « hopscotch ». Son tracé, avec une « terre » au départ et un « ciel » à l'arrivée, a souvent été interprété comme un voyage symbolique.",
+      "source": "Wikipédia (fr) — « Marelle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-01-11",
+      "categorie": "jeux",
+      "niveau": 1,
+      "question": "Dans quel jeu de plateau fait-on avancer ses pions colorés en forme de cheval, à coups de dé, jusqu'au centre ?",
+      "reponse": "Petits chevaux",
+      "variantes": [
+        "Jeu des petits chevaux"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Jeu de l'oie",
+          "Ludo",
+          "Dames",
+          "Échecs"
+        ]
+      },
+      "explication": "En France, il faut traditionnellement obtenir un six pour sortir un cheval de son écurie. Chaque joueur fait le tour du plateau, peut renvoyer à l'écurie un adversaire en tombant sur sa case, puis gravit son escalier coloré jusqu'au centre. Ce jeu descend du pachisi, jeu de parcours indien très ancien, qui a aussi donné le « ludo » britannique et le « Mensch ärgere dich nicht » allemand.",
+      "source": "Wikipédia (fr) — « Jeu des petits chevaux »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-01-12",
+      "categorie": "jeux",
+      "niveau": 1,
+      "question": "Dans quel jeu de cartes réclame-t-on « le père », « la mère » ou « le fils » pour réunir les membres d'une même famille ?",
+      "reponse": "Jeu des sept familles",
+      "variantes": [
+        "Sept familles",
+        "7 familles",
+        "Jeu des 7 familles"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bataille",
+          "Mistigri",
+          "Pouilleux",
+          "Memory"
+        ]
+      },
+      "explication": "Chaque famille compte six cartes : le grand-père, la grand-mère, le père, la mère, le fils et la fille. À son tour, un joueur demande à un adversaire la carte qui lui manque ; s'il l'obtient, il rejoue, sinon il pioche. Le jeu, qui date du XIXe siècle, a connu d'innombrables versions illustrées, souvent éducatives : métiers, régions, animaux ou personnages historiques.",
+      "anecdote": "La formule rituelle « Dans la famille…, je demande… » est devenue une expression courante.",
+      "source": "Wikipédia (fr) — « Jeu des sept familles »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-02-9",
+      "categorie": "jeux",
+      "niveau": 2,
+      "question": "Quelle console de salon Microsoft a-t-il lancée en 2001 pour concurrencer la PlayStation 2 ?",
+      "reponse": "Xbox",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Xbox 360",
+          "Xbox One",
+          "GameCube",
+          "Dreamcast"
+        ]
+      },
+      "explication": "Avec la Xbox, Microsoft, jusque-là surtout connu pour ses logiciels, entre sur le marché des consoles face à Sony et Nintendo. Bâtie autour de composants proches de ceux d'un PC et d'un disque dur intégré, elle sort en Amérique du Nord en novembre 2001 avec Halo, son jeu phare. Elle a été suivie par la Xbox 360, la Xbox One puis les Xbox Series.",
+      "source": "Wikipédia (fr) — « Xbox (console) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-02-10",
+      "categorie": "jeux",
+      "niveau": 2,
+      "question": "Dans quel jeu de société faut-il faire deviner un mot à son équipe en le dessinant, sans parler ni écrire ?",
+      "reponse": "Pictionary",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Time's Up",
+          "Taboo",
+          "Dixit",
+          "Cranium"
+        ]
+      },
+      "explication": "Pictionary a été créé par l'Américain Rob Angel, qui l'a lancé en 1985 à Seattle après avoir longtemps joué à faire deviner des mots par des dessins avec ses amis. Les équipes avancent sur un plateau en trouvant les mots tirés au sort, dans un temps limité par un sablier. Son nom mêle « picture », l'image, et « dictionary », le dictionnaire.",
+      "source": "Wikipédia (fr) — « Pictionary »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-02-11",
+      "categorie": "jeux",
+      "niveau": 2,
+      "question": "Quel roi des Koopa, une énorme tortue cracheuse de feu, est l'ennemi juré de Mario ?",
+      "reponse": "Bowser",
+      "variantes": [
+        "Roi Koopa",
+        "King Koopa"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Wario",
+          "Donkey Kong",
+          "Koopa Troopa",
+          "Bowser Jr."
+        ]
+      },
+      "explication": "Bowser apparaît pour la première fois en 1985 dans Super Mario Bros., où il retient la princesse Peach prisonnière au bout de chaque monde. Shigeru Miyamoto l'avait d'abord imaginé comme un bœuf, avant d'en faire une tortue à carapace hérissée de pointes. Malgré ses défaites répétées, il est devenu l'un des méchants les plus célèbres du jeu vidéo et un personnage jouable de nombreux jeux de sport et de course.",
+      "source": "Wikipédia (fr) — « Bowser »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-02-12",
+      "categorie": "jeux",
+      "niveau": 2,
+      "question": "Au blackjack, quel total de points ne faut-il surtout pas dépasser ?",
+      "reponse": "21",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 21
+      },
+      "explication": "Au blackjack, chaque joueur affronte la banque et non les autres joueurs : il demande des cartes pour s'approcher de 21 sans le dépasser, les figures valant dix et l'as un ou onze au choix. Un as accompagné d'une carte valant dix, servi d'emblée, forme le « blackjack », la meilleure main. Ce jeu descend du « vingt-et-un », un jeu de cartes européen bien plus ancien.",
+      "source": "Wikipédia (fr) — « Blackjack (jeu) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-03-9",
+      "categorie": "jeux",
+      "niveau": 3,
+      "question": "Sous quel nom la série de jeux de football d'Electronic Arts était-elle vendue jusqu'en 2023, avant de devenir EA Sports FC ?",
+      "reponse": "FIFA",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "PES",
+          "Pro Evolution Soccer",
+          "UEFA",
+          "Football Manager"
+        ]
+      },
+      "explication": "La série d'Electronic Arts portait depuis 1993 le nom de la Fédération internationale de football, qui lui accordait sa licence. Après l'échec des négociations entre l'éditeur et l'instance, FIFA 23 a été le dernier épisode sous ce nom : à partir de 2023, la série s'appelle EA Sports FC, tout en gardant les vrais clubs et joueurs grâce à d'autres licences. Sa grande rivale fut longtemps Pro Evolution Soccer, de Konami.",
+      "source": "Wikipédia (fr) — « EA Sports FC »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-03-10",
+      "categorie": "jeux",
+      "niveau": 3,
+      "question": "Quel jeu de dés consiste à lancer cinq dés, jusqu'à trois fois par tour, pour réaliser brelan, full, carré ou suite ?",
+      "reponse": "Yam's",
+      "variantes": [
+        "Yams",
+        "Yahtzee",
+        "Yam",
+        "Yatzy"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "421",
+          "Poker d'as",
+          "Zanzibar",
+          "Farkle"
+        ]
+      },
+      "explication": "À chaque tour, le joueur garde les dés qui l'intéressent et relance les autres, puis inscrit son résultat dans l'une des cases de sa feuille de score, qu'il doit toutes remplir une fois. Cinq dés identiques forment la combinaison la plus précieuse. Le jeu a été popularisé aux États-Unis dans les années 1950 sous le nom de Yahtzee ; en France, on parle de Yam's ou de Yahtzee.",
+      "source": "Wikipédia (fr) — « Yahtzee »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-03-11",
+      "categorie": "jeux",
+      "niveau": 3,
+      "question": "Dans quel jeu de parcours à 63 cases en spirale trouve-t-on le pont, le puits, la prison et la mort ?",
+      "reponse": "Jeu de l'oie",
+      "variantes": [
+        "L'oie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Petits chevaux",
+          "Serpents et échelles",
+          "Jeu des petits chevaux",
+          "Monopoly"
+        ]
+      },
+      "explication": "Les cases ornées d'une oie permettent de rejouer la valeur de son lancer, tandis que d'autres sont des pièges : le puits ou la prison immobilisent le joueur, et la mort, case 58, le renvoie au départ. Il faut atteindre exactement la case 63, sinon on recule. Connu en Italie à la Renaissance, ce jeu a été décliné en d'innombrables versions éducatives ou de propagande.",
+      "source": "Wikipédia (fr) — « Jeu de l'oie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-03-12",
+      "categorie": "jeux",
+      "niveau": 3,
+      "question": "Dans quelle série de Nintendo s'installe-t-on dans un village peuplé d'animaux, en remboursant ses dettes à Tom Nook ?",
+      "reponse": "Animal Crossing",
+      "variantes": [
+        "Animal Crossing: New Horizons",
+        "New Horizons"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Les Sims",
+          "Stardew Valley",
+          "Harvest Moon",
+          "Animal Farm"
+        ]
+      },
+      "explication": "La série est née au Japon en 2001 sur Nintendo 64. Elle se déroule en temps réel, au rythme de l'horloge de la console : les saisons, les fêtes et les heures d'ouverture des boutiques suivent le calendrier véritable. L'épisode New Horizons, sorti sur Switch en mars 2020, au début des confinements liés au Covid-19, s'est vendu à plusieurs dizaines de millions d'exemplaires.",
+      "anecdote": "Tom Nook, souvent pris pour un raton laveur, est un tanuki, ou chien viverrin, animal du folklore japonais.",
+      "source": "Wikipédia (fr) — « Animal Crossing »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-04-9",
+      "categorie": "jeux",
+      "niveau": 4,
+      "question": "Quel jeu de rôle en ligne massivement multijoueur de Blizzard, sorti en 2004, se déroule dans le monde d'Azeroth ?",
+      "reponse": "World of Warcraft",
+      "variantes": [
+        "WoW"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Warcraft",
+          "Diablo",
+          "StarCraft",
+          "EverQuest",
+          "Hearthstone"
+        ]
+      },
+      "explication": "World of Warcraft prolonge l'univers des jeux de stratégie Warcraft, lancés par Blizzard en 1994. Les joueurs y choisissent leur camp, l'Alliance ou la Horde, et explorent un immense monde persistant, seuls ou en groupe. Il est devenu le jeu en ligne à abonnement le plus populaire de son temps, avec une douzaine de millions d'abonnés à son apogée, vers 2010, et de nombreuses extensions.",
+      "source": "Wikipédia (fr) — « World of Warcraft »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-04-10",
+      "categorie": "jeux",
+      "niveau": 4,
+      "question": "Aux échecs, quel coup spécial permet de déplacer en même temps le roi et une tour ?",
+      "reponse": "Roque",
+      "variantes": [
+        "Roquer",
+        "Petit roque",
+        "Grand roque"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Prise en passant",
+          "Promotion",
+          "Pat",
+          "Échec"
+        ]
+      },
+      "explication": "Le roi se déplace de deux cases vers une tour, qui saute par-dessus lui pour se placer à côté. On distingue le petit roque, côté roi, et le grand roque, côté dame. Il n'est permis que si ni le roi ni la tour concernée n'ont encore bougé, si aucune pièce ne les sépare et si le roi n'est pas en échec ni ne traverse une case attaquée.",
+      "source": "Wikipédia (fr) — « Roque »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-04-11",
+      "categorie": "jeux",
+      "niveau": 4,
+      "question": "Quelle série de jeux de combat de Capcom oppose notamment Ryu, Ken et Chun-Li ?",
+      "reponse": "Street Fighter",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mortal Kombat",
+          "Tekken",
+          "King of Fighters",
+          "Final Fight"
+        ]
+      },
+      "explication": "Le premier Street Fighter sort en 1987, mais c'est Street Fighter II, en 1991, qui triomphe dans les salles d'arcade : il permet de choisir parmi huit combattants aux styles différents et popularise les coups spéciaux déclenchés par des combinaisons de manette. Chun-Li y devient l'un des premiers personnages féminins jouables du genre. La série a lancé la vague des jeux de combat en un contre un.",
+      "anecdote": "Le célèbre « Hadoken » de Ryu et Ken est une boule d'énergie lancée à deux mains.",
+      "source": "Wikipédia (fr) — « Street Fighter »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-04-12",
+      "categorie": "jeux",
+      "niveau": 4,
+      "question": "Quel jeu de société français de 2001, à rôles cachés, oppose chaque nuit villageois et créatures dévoreuses ?",
+      "reponse": "Les Loups-garous de Thiercelieux",
+      "variantes": [
+        "Loups-garous de Thiercelieux",
+        "Loups-garous",
+        "Loup-garou",
+        "Les Loups-garous"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mafia",
+          "Werewolf",
+          "Saboteur",
+          "Cluedo"
+        ]
+      },
+      "explication": "Créé par Philippe des Pallières et Hervé Marly, ce jeu adapte le jeu russe Mafia, imaginé en 1986. Un meneur orchestre l'alternance des nuits, où les loups-garous désignent une victime, et des jours, où le village débat puis vote pour éliminer un suspect. La voyante, la sorcière ou le chasseur disposent de pouvoirs particuliers. Il est devenu un classique des soirées et des colonies de vacances.",
+      "source": "Wikipédia (fr) — « Les Loups-garous de Thiercelieux »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-05-9",
+      "categorie": "jeux",
+      "niveau": 5,
+      "question": "À la belote, quelle carte est la plus forte de la couleur d'atout, avec 20 points ?",
+      "reponse": "Valet",
+      "variantes": [
+        "Valet d'atout"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "As",
+          "Neuf",
+          "Roi",
+          "Dame",
+          "Dix"
+        ]
+      },
+      "explication": "À la couleur d'atout, l'ordre des cartes est bouleversé : le valet passe en tête et vaut 20 points, suivi du neuf, qui en vaut 14, puis de l'as et du dix. Dans les autres couleurs, l'as domine et le valet ne rapporte que deux points. Détenir le roi et la dame d'atout permet en outre d'annoncer « belote » puis « rebelote », qui valent 20 points.",
+      "source": "Wikipédia (fr) — « Belote »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-05-10",
+      "categorie": "jeux",
+      "niveau": 5,
+      "question": "Quel jeu de conquête du monde, d'abord publié en 1957 sous le nom « La Conquête du monde », a été inventé par le cinéaste Albert Lamorisse ?",
+      "reponse": "Risk",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Stratego",
+          "Diplomacy",
+          "Axis & Allies",
+          "Catan"
+        ]
+      },
+      "explication": "Albert Lamorisse, réalisateur du court métrage Le Ballon rouge, conçoit ce jeu où l'on répartit des armées sur une carte du monde découpée en 42 territoires, les combats se réglant aux dés. Édité en France par Miro en 1957, il est repris en 1959 par l'américain Parker Brothers sous le nom de Risk. Les cartes « mission » de la version française donnent à chaque joueur un objectif secret.",
+      "source": "Wikipédia (fr) — « Risk (jeu) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-05-11",
+      "categorie": "jeux",
+      "niveau": 5,
+      "question": "Quelle saga japonaise de jeux de rôle, lancée par Square en 1987, met en scène les Chocobos et le héros Cloud ?",
+      "reponse": "Final Fantasy",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dragon Quest",
+          "Kingdom Hearts",
+          "Chrono Trigger",
+          "Fire Emblem"
+        ]
+      },
+      "explication": "Imaginée par Hironobu Sakaguchi, la saga se distingue par un univers et des personnages entièrement renouvelés à chaque épisode principal, malgré des éléments récurrents comme les Chocobos ou un personnage nommé Cid. Final Fantasy VII, sorti en 1997 sur PlayStation avec ses scènes en images de synthèse, a fait découvrir le jeu de rôle japonais à un très large public occidental.",
+      "source": "Wikipédia (fr) — « Final Fantasy »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-05-12",
+      "categorie": "jeux",
+      "niveau": 5,
+      "question": "Quelle série de Capcom, nommée Biohazard au Japon, oppose ses héros aux zombies créés par la société Umbrella ?",
+      "reponse": "Resident Evil",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Silent Hill",
+          "Dead Rising",
+          "The Last of Us",
+          "Dead Space"
+        ]
+      },
+      "explication": "Le premier épisode, conçu par Shinji Mikami et sorti en 1996 sur PlayStation, enferme ses personnages dans un manoir isolé, avec des munitions rares et des sauvegardes limitées. Il popularise l'expression « survival horror ». La série a ensuite connu de nombreuses suites, dont Resident Evil 4 en 2005, qui a influencé les jeux d'action, et une série de films avec Milla Jovovich.",
+      "source": "Wikipédia (fr) — « Resident Evil »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-06-9",
+      "categorie": "jeux",
+      "niveau": 6,
+      "question": "Quel jeu d'ambiance français de 2008, illustré par Marie Cardouat, fait deviner des cartes oniriques à partir de l'indice d'un conteur ?",
+      "reponse": "Dixit",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mysterium",
+          "Codenames",
+          "Concept",
+          "Pictionary"
+        ]
+      },
+      "explication": "Imaginé par Jean-Louis Roubira et publié par l'éditeur poitevin Libellud, Dixit repose sur un équilibre subtil : le conteur marque des points si une partie seulement des joueurs retrouve sa carte, jamais si tous ou personne ne la trouvent. Il faut donc donner un indice ni trop évident ni trop obscur. Le jeu a reçu en 2010 le Spiel des Jahres, la plus prestigieuse récompense du jeu de société.",
+      "source": "Wikipédia (fr) — « Dixit (jeu) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-06-10",
+      "categorie": "jeux",
+      "niveau": 6,
+      "question": "Quel jeu de cartes à collectionner, créé par le mathématicien Richard Garfield en 1993, utilise des cartes de terrain pour produire du mana ?",
+      "reponse": "Magic : l'Assemblée",
+      "variantes": [
+        "Magic",
+        "Magic: The Gathering",
+        "Magic l'Assemblée",
+        "MTG"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pokémon",
+          "Yu-Gi-Oh!",
+          "Hearthstone",
+          "Gwent"
+        ]
+      },
+      "explication": "Édité par Wizards of the Coast, Magic a inventé le genre des jeux de cartes à collectionner : chaque joueur construit son propre paquet à partir de cartes achetées en boosters, puis affronte un adversaire à coups de créatures et de sortilèges, chacun incarnant un puissant sorcier. Certaines cartes des premières éditions, très rares, se revendent aujourd'hui à prix d'or entre collectionneurs.",
+      "anecdote": "Le « Black Lotus », carte de la toute première édition, est l'une des cartes les plus recherchées.",
+      "source": "Wikipédia (fr) — « Magic : l'Assemblée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-06-11",
+      "categorie": "jeux",
+      "niveau": 6,
+      "question": "Aux échecs, comment appelle-t-on la prise spéciale d'un pion adverse qui vient d'avancer de deux cases pour passer à côté d'un pion ?",
+      "reponse": "Prise en passant",
+      "variantes": [
+        "En passant"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Roque",
+          "Promotion",
+          "Gambit",
+          "Fourchette"
+        ]
+      },
+      "explication": "Cette règle est apparue quand les pions ont obtenu le droit d'avancer de deux cases à leur premier coup, à la fin du Moyen Âge : elle empêche d'esquiver ainsi un pion adverse. Celui-ci peut alors capturer comme si le pion n'avait avancé que d'une case, mais uniquement au coup immédiatement suivant. C'est le seul cas où la pièce prise ne se trouve pas sur la case d'arrivée.",
+      "source": "Wikipédia (fr) — « Prise en passant »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-06-12",
+      "categorie": "jeux",
+      "niveau": 6,
+      "question": "Dans quel jeu d'arcade de Nintendo, sorti en 1981, Mario fait-il sa toute première apparition, sous le nom de Jumpman ?",
+      "reponse": "Donkey Kong",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mario Bros.",
+          "Super Mario Bros.",
+          "Popeye",
+          "Donkey Kong Country"
+        ]
+      },
+      "explication": "Conçu par Shigeru Miyamoto, le jeu met en scène un charpentier qui escalade des poutres en évitant des tonneaux pour délivrer une jeune femme, Pauline, enlevée par un gorille. Ce succès a sauvé la filiale américaine de Nintendo, qui avait sur les bras des bornes invendues d'un autre jeu. Le héros, rebaptisé Mario, devient plombier deux ans plus tard dans Mario Bros.",
+      "source": "Wikipédia (fr) — « Donkey Kong (jeu vidéo, 1981) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-07-9",
+      "categorie": "jeux",
+      "niveau": 7,
+      "question": "Quel joueur cubain a été champion du monde d'échecs de 1921 à 1927 ?",
+      "reponse": "José Raúl Capablanca",
+      "variantes": [
+        "José Raul Capablanca",
+        "Raúl Capablanca"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Alexandre Alekhine",
+          "Emanuel Lasker",
+          "Mikhaïl Tal",
+          "Wilhelm Steinitz"
+        ]
+      },
+      "explication": "Enfant prodige qui aurait appris les règles à quatre ans en regardant son père jouer, Capablanca ravit le titre à l'Allemand Emanuel Lasker en 1921, à La Havane, sans perdre une seule partie. Réputé pour la limpidité de son jeu et sa maîtrise des finales, il passait pour presque invincible. Il perd pourtant sa couronne en 1927 à Buenos Aires face à Alexandre Alekhine, qui lui refusa toujours une revanche.",
+      "source": "Wikipédia (fr) — « José Raúl Capablanca »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-07-10",
+      "categorie": "jeux",
+      "niveau": 7,
+      "question": "Comment s'appellent les échecs japonais, où l'on peut remettre en jeu, pour son propre camp, les pièces capturées ?",
+      "reponse": "Shogi",
+      "variantes": [
+        "Shōgi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Go",
+          "Xiangqi",
+          "Janggi",
+          "Makruk"
+        ]
+      },
+      "explication": "Le shogi se joue sur un plateau de 9 cases sur 9, avec des pièces plates en forme de pentagone, toutes de la même couleur : c'est leur orientation qui indique à quel camp elles appartiennent. Cela permet le « parachutage » d'une pièce prise, qui change ainsi de camp. Ce rebondissement constant rend les nulles très rares et a longtemps compliqué la tâche des programmes informatiques.",
+      "source": "Wikipédia (fr) — « Shōgi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-07-11",
+      "categorie": "jeux",
+      "niveau": 7,
+      "question": "Quel ingénieur soviétique a programmé Tetris en 1984, à l'Académie des sciences de Moscou ?",
+      "reponse": "Alexeï Pajitnov",
+      "variantes": [
+        "Alexey Pajitnov",
+        "Alexey Pazhitnov",
+        "Alexei Pajitnov",
+        "Pajitnov",
+        "Alekseï Pajitnov"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Vadim Gerasimov",
+          "Henk Rogers",
+          "Gunpei Yokoi"
+        ]
+      },
+      "explication": "Pajitnov conçoit Tetris sur un ordinateur Elektronika 60 qui n'affichait que du texte, en s'inspirant des pentaminos, un casse-tête de pièces géométriques. Le jeu circule rapidement d'un ordinateur à l'autre en URSS, puis à l'étranger. Comme il travaillait pour l'État soviétique, Pajitnov n'a touché aucune redevance pendant des années ; il ne récupère des droits qu'en 1996, en fondant The Tetris Company avec Henk Rogers.",
+      "source": "Wikipédia (fr) — « Alekseï Pajitnov »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-07-12",
+      "categorie": "jeux",
+      "niveau": 7,
+      "question": "Quel physicien muni d'un pied-de-biche est le héros muet de Half-Life, sorti en 1998 ?",
+      "reponse": "Gordon Freeman",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Alyx Vance",
+          "Barney Calhoun",
+          "Master Chief",
+          "Doomguy"
+        ]
+      },
+      "explication": "Premier jeu du studio américain Valve, Half-Life suit Gordon Freeman, scientifique du centre de recherche de Black Mesa, au moment où une expérience ratée ouvre un passage vers un monde extraterrestre. Le récit se déroule sans aucune cinématique interrompant l'action, ce qui a marqué le jeu de tir à la première personne. Une modification réalisée par des joueurs a ensuite donné naissance à Counter-Strike.",
+      "source": "Wikipédia (fr) — « Half-Life »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-08-9",
+      "categorie": "jeux",
+      "niveau": 8,
+      "question": "Quel concepteur américain a créé en 1991, chez MicroProse, la série de jeux de stratégie Civilization ?",
+      "reponse": "Sid Meier",
+      "variantes": [
+        "Sidney Meier"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Will Wright",
+          "Peter Molyneux",
+          "Richard Garriott",
+          "Brian Reynolds"
+        ]
+      },
+      "explication": "Dans Civilization, le joueur guide un peuple depuis l'âge de pierre jusqu'à la conquête spatiale, en développant villes, sciences et diplomatie. Ce jeu au tour par tour, réputé pour le « encore un tour » qui retient le joueur jusqu'au bout de la nuit, a fondé un genre entier. Le nom de Sid Meier est si associé à ses créations qu'il figure dans le titre de nombreux jeux.",
+      "source": "Wikipédia (fr) — « Sid Meier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-08-10",
+      "categorie": "jeux",
+      "niveau": 8,
+      "question": "Quel jeu indépendant de Toby Fox, sorti en 2015, permet de terminer l'aventure sans tuer un seul monstre ?",
+      "reponse": "Undertale",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Deltarune",
+          "EarthBound",
+          "Hollow Knight",
+          "Celeste"
+        ]
+      },
+      "explication": "Financé par une campagne participative et développé presque seul par l'Américain Toby Fox, qui en a aussi composé la musique, Undertale suit un enfant tombé dans un monde souterrain peuplé de monstres. Lors des combats, on peut discuter, flatter ou épargner ses adversaires plutôt que les frapper, et le jeu se souvient des choix du joueur, même d'une partie à l'autre.",
+      "source": "Wikipédia (fr) — « Undertale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-08-11",
+      "categorie": "jeux",
+      "niveau": 8,
+      "question": "Quel casse-tête, publié en 1883 par le mathématicien Édouard Lucas, consiste à déplacer une pile de disques d'un piquet à un autre ?",
+      "reponse": "Tours de Hanoï",
+      "variantes": [
+        "Tour de Hanoï",
+        "Tours de Hanoi",
+        "Tour de Hanoi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rubik's Cube",
+          "Taquin",
+          "Tangram",
+          "Solitaire"
+        ]
+      },
+      "explication": "Il faut transférer la pile en ne déplaçant qu'un disque à la fois et sans jamais poser un disque sur un plus petit, à l'aide d'un piquet intermédiaire. Lucas l'avait publié sous un pseudonyme, avec une légende de moines déplaçant 64 disques d'or. Avec n disques, il faut au minimum 2 puissance n moins 1 coups, ce qui en fait un exemple classique des cours de programmation récursive.",
+      "source": "Wikipédia (fr) — « Tours de Hanoï »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-08-12",
+      "categorie": "jeux",
+      "niveau": 8,
+      "question": "Quel automate joueur d'échecs, présenté en 1770 par Wolfgang von Kempelen, dissimulait en réalité un joueur humain ?",
+      "reponse": "Le Turc mécanique",
+      "variantes": [
+        "Turc mécanique",
+        "Le Turc",
+        "Turc",
+        "Automate turc"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Deep Blue",
+          "El Ajedrecista",
+          "Le Joueur de flûte"
+        ]
+      },
+      "explication": "Conçu pour l'impératrice Marie-Thérèse, l'automate représentait un homme en costume ottoman assis derrière un meuble aux mécanismes apparents. Un joueur d'échecs caché à l'intérieur actionnait en fait son bras. Exhibé pendant des décennies en Europe puis en Amérique, il a notamment affronté Napoléon. Il a été détruit par un incendie à Philadelphie en 1854.",
+      "anecdote": "Amazon a baptisé « Mechanical Turk » sa plateforme de micro-tâches confiées à des humains.",
+      "source": "Wikipédia (fr) — « Turc mécanique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-09-9",
+      "categorie": "jeux",
+      "niveau": 9,
+      "question": "Quel jeu de combat spatial, programmé en 1962 au MIT sur un ordinateur PDP-1, est l'un des tout premiers jeux vidéo ?",
+      "reponse": "Spacewar!",
+      "variantes": [
+        "Spacewar",
+        "Space War"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Space Invaders",
+          "Computer Space",
+          "Asteroids",
+          "Tennis for Two"
+        ]
+      },
+      "explication": "Développé par Steve Russell et un groupe d'étudiants passionnés, Spacewar! oppose deux vaisseaux qui s'affrontent autour d'une étoile dont la gravité les attire. Il n'a jamais été commercialisé, mais son code a circulé d'université en université, sur les rares ordinateurs capables de le faire tourner. Il a directement inspiré Computer Space, la première borne d'arcade vendue en série.",
+      "source": "Wikipédia (fr) — « Spacewar! »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-09-10",
+      "categorie": "jeux",
+      "niveau": 9,
+      "question": "Quel jeu d'exploration de donjons de 1980, affiché en caractères de texte, a donné son nom à un genre aux niveaux générés aléatoirement ?",
+      "reponse": "Rogue",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "NetHack",
+          "Hack",
+          "Zork",
+          "Diablo",
+          "Moria"
+        ]
+      },
+      "explication": "Créé à l'université de Californie par Michael Toy et Glenn Wichman, rejoints ensuite par Ken Arnold, Rogue représentait le héros par une arobase et les monstres par des lettres. Chaque partie générait un nouveau donjon, et la mort du personnage était définitive. Ces principes définissent le « roguelike », genre resté très vivant chez les studios indépendants, avec des jeux comme Hades.",
+      "source": "Wikipédia (fr) — « Rogue (jeu vidéo) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-09-11",
+      "categorie": "jeux",
+      "niveau": 9,
+      "question": "Quelle console de NEC, sortie au Japon en 1987, fut vendue en Amérique du Nord sous le nom de TurboGrafx-16 ?",
+      "reponse": "PC Engine",
+      "variantes": [
+        "PC-Engine"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Neo-Geo",
+          "Mega Drive",
+          "Super Famicom",
+          "Master System"
+        ]
+      },
+      "explication": "Conçue avec l'éditeur Hudson Soft, la PC Engine était remarquablement compacte et ses jeux tenaient sur de fines cartes au format d'une carte de crédit, les HuCard. Elle a été la première console à proposer une extension à CD-ROM, dès 1988. Rivale sérieuse de Nintendo au Japon, elle a connu en Occident un succès bien plus modeste.",
+      "source": "Wikipédia (fr) — « PC-Engine »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-09-12",
+      "categorie": "jeux",
+      "niveau": 9,
+      "question": "Quel auteur français a créé Kingdomino, jeu de tuiles récompensé par le Spiel des Jahres en 2017 ?",
+      "reponse": "Bruno Cathala",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Bruno Faidutti",
+          "Antoine Bauza",
+          "Ludovic Maublanc"
+        ]
+      },
+      "explication": "Dans Kingdomino, chaque joueur agrandit un petit royaume de cinq cases sur cinq en posant des dominos de paysages, comme au jeu de dominos, et compte ses points en multipliant la taille de ses domaines par le nombre de couronnes qu'ils contiennent. Bruno Cathala, auteur très prolifique, a aussi signé Five Tribes ou 7 Wonders Duel, ce dernier avec Antoine Bauza.",
+      "source": "Wikipédia (fr) — « Bruno Cathala »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-10-9",
+      "categorie": "jeux",
+      "niveau": 10,
+      "question": "Quelle première console de salon de Sega est sortie au Japon le 15 juillet 1983, le même jour que la Famicom ?",
+      "reponse": "SG-1000",
+      "variantes": [
+        "SG 1000",
+        "Sega SG-1000"
+      ],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Master System",
+          "Mark III",
+          "SC-3000",
+          "Mega Drive"
+        ]
+      },
+      "explication": "Sega, jusque-là surtout fabricant de bornes d'arcade, entre sur le marché des consoles avec la SG-1000, dont le nom signifie « Sega Game 1000 ». Sortie le même jour que la Famicom de Nintendo, elle est rapidement éclipsée par celle-ci. Ses successeures, la Mark III puis la Master System, préparent la grande rivalité avec Nintendo des années 1990, menée par la Mega Drive.",
+      "source": "Wikipédia (fr) — « SG-1000 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-10-10",
+      "categorie": "jeux",
+      "niveau": 10,
+      "question": "Quel concepteur japonais a créé Ico en 2001, puis Shadow of the Colossus en 2005 ?",
+      "reponse": "Fumito Ueda",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Hideo Kojima",
+          "Hidetaka Miyazaki",
+          "Yoko Taro",
+          "Shinji Mikami"
+        ]
+      },
+      "explication": "Formé aux beaux-arts, Fumito Ueda a dirigé au sein de Sony des jeux à l'esthétique épurée, aux dialogues rares et aux interfaces presque invisibles. Dans Shadow of the Colossus, le héros affronte seize colosses qu'il faut escalader pour trouver leur point faible. Ses œuvres, dont The Last Guardian en 2016, sont souvent citées dans les débats sur le jeu vidéo considéré comme un art.",
+      "source": "Wikipédia (fr) — « Fumito Ueda »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-10-11",
+      "categorie": "jeux",
+      "niveau": 10,
+      "question": "Quel jeu d'aventure textuel, écrit vers 1976 par le programmeur et spéléologue Will Crowther, s'inspire d'un réseau de grottes du Kentucky ?",
+      "reponse": "Colossal Cave Adventure",
+      "variantes": [
+        "Adventure",
+        "Colossal Cave",
+        "Advent"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Zork",
+          "Mystery House",
+          "Rogue",
+          "Spacewar!"
+        ]
+      },
+      "explication": "Will Crowther s'inspire de la Mammoth Cave, qu'il explorait, pour créer ce jeu où l'on tape des commandes de deux mots comme « go north » ou « get lamp ». En 1977, l'étudiant Don Woods l'enrichit de trésors et d'éléments de fantasy. Diffusé sur les ordinateurs reliés à ARPANET, il a donné son nom au genre du jeu d'aventure et inspiré Zork.",
+      "anecdote": "Le mot magique « XYZZY » du jeu est devenu un clin d'œil caché dans de nombreux logiciels.",
+      "source": "Wikipédia (fr) — « Colossal Cave Adventure »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "jeu-10-12",
+      "categorie": "jeux",
+      "niveau": 10,
+      "question": "Quel auteur allemand de jeux de société a créé Agricola, paru en 2007, et le jeu de cartes Bohnanza ?",
+      "reponse": "Uwe Rosenberg",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Klaus Teuber",
+          "Reiner Knizia",
+          "Wolfgang Kramer",
+          "Klaus-Jürgen Wrede"
+        ]
+      },
+      "explication": "Uwe Rosenberg se fait connaître en 1997 avec Bohnanza, jeu de négoce de haricots où l'on ne peut jamais réorganiser les cartes de sa main. Avec Agricola, il devient une figure des jeux de gestion : chaque joueur y développe une ferme du XVIIe siècle, en nourrissant sa famille à chaque récolte. Il a poursuivi dans cette veine avec Le Havre, Caverna ou Patchwork.",
+      "source": "Wikipédia (fr) — « Uwe Rosenberg »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

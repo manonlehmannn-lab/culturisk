@@ -13,6 +13,7 @@ export const app = {
   bank: null,
   bankError: null,
   game: null,
+  past: [], // états précédents de la partie (retour en arrière)
   settings: store.loadSettings(),
   route: 'loading',
   ui: {}, // état local à l'étape en cours (thème sélectionné, votes d'arbitrage…)
@@ -93,8 +94,13 @@ export function closeOverlay() {
 
 // ------------------------------------------------------------------ partie
 
+const UNDO_DEPTH = 30;
+
 export function startGame(config) {
+  store.noteNewGame();
   app.game = createGame(config, app.bank, { seen: store.loadSeen() });
+  app.past = [];
+  store.saveUndo(app.past);
   store.saveGame(app.game);
   store.saveLastSetup(config);
   resetUi();
@@ -111,6 +117,7 @@ export function resumeGame() {
     return;
   }
   app.game = g;
+  app.past = store.loadUndo().filter((p) => !p.step.qid || app.bank.byId.has(p.step.qid));
   resetUi();
   go('game');
 }
@@ -119,6 +126,7 @@ export function quitGame({ erase = false } = {}) {
   if (erase) {
     store.clearGame();
     app.game = null;
+    app.past = [];
   }
   go('home');
 }
@@ -148,13 +156,55 @@ export function play(action) {
     toast(e.message || String(e));
     return false;
   }
+  app.past = [...app.past, before].slice(-UNDO_DEPTH);
+  store.saveUndo(app.past);
   app.game = next;
   store.saveGame(next);
-  if (next.step.kind === 'reveal') store.markSeen(next.step.qid);
+  if (next.step.kind === 'reveal' && before.step.kind !== 'reveal') store.markSeen(next.step.qid);
   app.fx = describe(before, next);
   app.overlay = null;
   render();
   return true;
+}
+
+// Revient à l'état précédent de la partie (erreur de manipulation, mauvais bouton…).
+export function undo() {
+  if (!app.past.length || !app.game) return false;
+  const current = app.game;
+  app.game = app.past[app.past.length - 1];
+  app.past = app.past.slice(0, -1);
+  store.saveUndo(app.past);
+  store.saveGame(app.game);
+  resetUi();
+  app.overlay = null;
+  app.fx = { event: 'undo', prevScores: current.teams.map((t) => t.score) };
+  render();
+  toast('Action annulée.');
+  return true;
+}
+
+// Ce que le retour en arrière va annuler, en clair.
+export function undoLabel() {
+  const prev = app.past[app.past.length - 1];
+  if (!prev || !app.game) return '';
+  const now = app.game.step;
+  const st = prev.step;
+  const cat = st.cat ? categoryById(st.cat).nom : '';
+  if (now.kind === 'reveal' && now.contested) return 'la contestation';
+  switch (st.kind) {
+    case 'choose':
+      return now.kind === 'turnEnd' ? 'le passage de main' : 'le choix du thème';
+    case 'ask':
+      return `${st.steal ? "la réponse de l'interception" : 'la réponse'} (${cat}, niveau ${st.level})`;
+    case 'arbitrage':
+      return "la décision d'arbitrage";
+    case 'reveal':
+      return 'le passage à la suite';
+    case 'turnEnd':
+      return 'le changement de tour';
+    default:
+      return 'la dernière action';
+  }
 }
 
 // Traduit une transition en événement de mise en scène.
@@ -162,6 +212,7 @@ function describe(before, next) {
   const b = before.step;
   const n = next.step;
   const base = { prevScores: before.teams.map((t) => t.score), cat: n.cat || b.cat, level: n.level || b.level };
+  if (n.kind === 'reveal' && n.contested && !b.contested) return { ...base, event: n.outcome === 'vol' ? 'steal' : 'correct', team: n.winner, points: n.points };
   if (n.kind === 'reveal') {
     if (n.outcome === 'correct') return { ...base, event: 'correct', team: n.winner, points: n.points };
     if (n.outcome === 'vol') return { ...base, event: 'steal', team: n.winner, points: n.points };
@@ -212,6 +263,10 @@ function stage(fx) {
       break;
     case 'precise':
     case 'arbitrage':
+      sfx('turn');
+      haptic('medium');
+      break;
+    case 'undo':
       sfx('turn');
       haptic('medium');
       break;

@@ -91,6 +91,14 @@ const SOUNDS = {
     [N.G5, N.B5, N.E6].forEach((f) => tone(ac, f, 0.28, 0.4, 'triangle', 0.22));
     [N.A5, N.C6 * 1.122, N.E6 * 1.122].forEach((f) => tone(ac, f, 0.52, 0.5, 'triangle', 0.22));
   },
+  tick(ac) {
+    tone(ac, 1760, 0, 0.035, 'square', 0.05);
+  },
+  timeout(ac) {
+    tone(ac, N.A4, 0, 0.16, 'square', 0.1);
+    tone(ac, N.A4, 0.2, 0.16, 'square', 0.1);
+    tone(ac, N.E4, 0.4, 0.4, 'square', 0.1);
+  },
   reveal(ac) {
     bell(ac, N.A5, 0, 1.1, 0.22);
     bell(ac, N.E6, 0.12, 0.9, 0.12);

@@ -1,0 +1,2450 @@
+{
+  "categorie": "politique",
+  "questions": [
+    {
+      "id": "pol-01-1",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "Quel palais parisien est la résidence officielle du président de la République française ?",
+      "reponse": "Palais de l'Élysée",
+      "variantes": [
+        "Élysée"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Matignon",
+          "Hôtel de Matignon",
+          "Palais du Luxembourg",
+          "Palais Bourbon",
+          "Louvre",
+          "Versailles"
+        ]
+      },
+      "explication": "Construit au début du XVIIIe siècle pour le comte d'Évreux, l'hôtel a appartenu à Madame de Pompadour avant de devenir la résidence du chef de l'État sous la IIe République, en 1848. Le Conseil des ministres s'y réunit chaque semaine dans le salon Murat. Le palais ouvre ses portes au public lors des Journées européennes du patrimoine.",
+      "anecdote": "Le palais donne sur la rue du Faubourg-Saint-Honoré ; son parc, à l'arrière, s'étend jusqu'à l'avenue Gabriel.",
+      "source": "Wikipédia (fr) — « Palais de l'Élysée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-01-2",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "Quel est le nom de l'hymne national français ?",
+      "reponse": "La Marseillaise",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Le Chant du départ",
+          "L'Internationale",
+          "La Carmagnole",
+          "Ça ira"
+        ]
+      },
+      "explication": "Le chant a été composé à Strasbourg en avril 1792 par l'officier Claude Joseph Rouget de Lisle, sous le titre « Chant de guerre pour l'armée du Rhin ». Il doit son nom aux fédérés venus de Marseille, qui l'entonnèrent en entrant dans Paris à l'été 1792. L'article 2 de la Constitution de 1958 en fait l'hymne national.",
+      "anecdote": "Le septième couplet, dit « couplet des enfants », a été ajouté après coup : il n'est pas de Rouget de Lisle.",
+      "source": "Wikipédia (fr) — « La Marseillaise »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-01-3",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "Depuis l'élection de 2002, pour combien d'années le président de la République française est-il élu ?",
+      "reponse": "5 ans",
+      "variantes": [
+        "Cinq ans",
+        "5"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 5
+      },
+      "explication": "Le mandat présidentiel a duré sept ans de 1873 à 2002 : c'était le septennat. Le passage au quinquennat a rapproché la durée du mandat de celle des députés, élus eux aussi pour cinq ans. Depuis 2002, l'élection présidentielle précède de quelques semaines les élections législatives, ce qui favorise une majorité favorable au nouveau président.",
+      "source": "Wikipédia (fr) — « Quinquennat présidentiel en France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-01-4",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "À partir de quel âge peut-on voter aux élections en France ?",
+      "reponse": "18 ans",
+      "variantes": [
+        "Dix-huit ans",
+        "18"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 18
+      },
+      "explication": "La majorité civile et électorale a été abaissée de 21 à 18 ans par la loi du 5 juillet 1974, l'une des premières réformes du président Valéry Giscard d'Estaing. Pour voter, il faut aussi être de nationalité française et inscrit sur les listes électorales ; depuis 1997, les jeunes recensés y sont inscrits automatiquement à leur majorité.",
+      "source": "Wikipédia (fr) — « Droit de vote »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-01-5",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "À quelle date est célébrée la fête nationale française ?",
+      "reponse": "14 juillet",
+      "variantes": [
+        "Le 14 juillet",
+        "Quatorze juillet"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "11 novembre",
+          "8 mai",
+          "1er mai",
+          "4 août",
+          "15 août"
+        ]
+      },
+      "explication": "Le 14 juillet est devenu fête nationale par une loi du 6 juillet 1880. Le choix de la date rappelle à la fois la prise de la Bastille en 1789 et la fête de la Fédération du 14 juillet 1790, célébration de l'unité nationale moins sanglante. La journée est marquée par le défilé militaire sur les Champs-Élysées.",
+      "anecdote": "Le texte de la loi de 1880 tient en une seule phrase et ne précise pas lequel des deux 14 Juillet il commémore.",
+      "source": "Wikipédia (fr) — « Fête nationale française »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-01-6",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "Quelle est la devise de la République française ?",
+      "reponse": "Liberté, Égalité, Fraternité",
+      "variantes": [
+        "Liberté Égalité Fraternité"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Travail, Famille, Patrie",
+          "Liberté, Égalité",
+          "Paix et Liberté",
+          "Unité, Travail, Progrès"
+        ]
+      },
+      "explication": "Née pendant la Révolution, la formule a été officiellement adoptée par la Constitution de 1848, sous la IIe République. Elle s'est imposée sur les frontons des mairies lors des célébrations du 14 juillet 1880. Pendant l'Occupation, le régime de Vichy l'avait remplacée par « Travail, Famille, Patrie ». La Constitution de 1958 la reprend dans son article 2.",
+      "source": "Wikipédia (fr) — « Liberté, Égalité, Fraternité »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-01-7",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "Avec l'Assemblée nationale, quelle assemblée forme le Parlement français ?",
+      "reponse": "Sénat",
+      "variantes": [
+        "Le Sénat"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Conseil d'État",
+          "Conseil constitutionnel",
+          "Congrès",
+          "Conseil économique, social et environnemental"
+        ]
+      },
+      "explication": "Le Sénat siège au palais du Luxembourg, à Paris, construit au XVIIe siècle pour la reine Marie de Médicis. Ses membres sont élus au suffrage universel indirect, par des grands électeurs, pour la plupart des délégués des conseils municipaux. Il représente les collectivités territoriales et partage le vote des lois avec l'Assemblée nationale, qui a toutefois le dernier mot en cas de désaccord.",
+      "anecdote": "Le jardin du Luxembourg, très fréquenté des Parisiens, appartient au Sénat, qui en assure l'entretien.",
+      "source": "Wikipédia (fr) — « Sénat (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-01-8",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "Quel élu dirige le conseil municipal et l'administration d'une commune ?",
+      "reponse": "Maire",
+      "variantes": [
+        "Le maire"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Préfet",
+          "Adjoint",
+          "Conseiller municipal",
+          "Sous-préfet",
+          "Député"
+        ]
+      },
+      "explication": "Les habitants n'élisent pas directement le maire : ils élisent le conseil municipal, qui désigne ensuite le maire parmi ses membres, pour six ans. Le maire est aussi agent de l'État : il célèbre les mariages, tient l'état civil et exerce des pouvoirs de police. La France compte près de 35 000 communes, un nombre exceptionnellement élevé en Europe.",
+      "source": "Wikipédia (fr) — « Maire en France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-01-9",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "Qui est devenu en 2017, à 39 ans, le plus jeune président de l'histoire de la République française ?",
+      "reponse": "Emmanuel Macron",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "François Hollande",
+          "Nicolas Sarkozy",
+          "Édouard Philippe",
+          "Gabriel Attal"
+        ]
+      },
+      "explication": "Élu le 7 mai 2017 face à Marine Le Pen, Emmanuel Macron a battu le record de Louis-Napoléon Bonaparte, élu en 1848 à 40 ans. Ancien ministre de l'Économie de François Hollande, il avait fondé l'année précédente son propre mouvement, En marche. Il a été réélu en 2022, de nouveau face à Marine Le Pen au second tour.",
+      "source": "Wikipédia (fr) — « Emmanuel Macron »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-01-10",
+      "categorie": "politique",
+      "niveau": 1,
+      "question": "Comment appelle-t-on le vote par lequel les citoyens répondent par oui ou par non à une question qui leur est soumise ?",
+      "reponse": "Référendum",
+      "variantes": [
+        "Referendum"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Plébiscite",
+          "Sondage",
+          "Pétition",
+          "Primaire"
+        ]
+      },
+      "explication": "La Constitution de 1958 prévoit le référendum pour adopter certains projets de loi (article 11) ou réviser la Constitution (article 89). En mai 2005, le référendum national portant sur le traité établissant une Constitution pour l'Europe a vu le « non » l'emporter avec près de 55 % des voix. La Suisse, elle, y recourt plusieurs fois par an.",
+      "source": "Wikipédia (fr) — « Référendum en France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-1",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "Dans quel palais parisien siège l'Assemblée nationale ?",
+      "reponse": "Palais Bourbon",
+      "variantes": [
+        "Bourbon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Palais du Luxembourg",
+          "Palais de l'Élysée",
+          "Palais-Royal",
+          "Hôtel de Matignon",
+          "Palais de Chaillot"
+        ]
+      },
+      "explication": "Le palais a été construit à partir de 1722 pour la duchesse de Bourbon, fille légitimée de Louis XIV. Confisqué sous la Révolution, il accueille des assemblées depuis la fin du XVIIIe siècle. Sa façade à colonnes, face à la place de la Concorde, a été ajoutée sous Napoléon pour répondre à celle de l'église de la Madeleine, de l'autre côté de la Seine.",
+      "anecdote": "Dans l'hémicycle, les députés siègent sur des bancs recouverts de velours rouge.",
+      "source": "Wikipédia (fr) — « Palais Bourbon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-2",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "Quel hôtel particulier de la rue de Varenne, à Paris, est la résidence du Premier ministre ?",
+      "reponse": "Hôtel de Matignon",
+      "variantes": [
+        "Matignon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Palais de l'Élysée",
+          "Élysée",
+          "Palais Bourbon",
+          "Hôtel de Brienne",
+          "Hôtel de Lassay"
+        ]
+      },
+      "explication": "Construit dans les années 1720, l'hôtel doit son nom à Jacques de Matignon, qui l'acheta peu après sa construction. Il est le siège du chef du gouvernement depuis 1935, sous la IIIe République, quand cette fonction s'appelait « président du Conseil ». Son parc d'environ trois hectares est le plus grand jardin privé de Paris ; chaque Premier ministre y plante un arbre.",
+      "source": "Wikipédia (fr) — « Hôtel de Matignon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-3",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "Qui a été le premier président de la Ve République ?",
+      "reponse": "Charles de Gaulle",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nom": "de Gaulle",
+        "pieges": [
+          "René Coty",
+          "Georges Pompidou",
+          "Michel Debré",
+          "Vincent Auriol"
+        ]
+      },
+      "explication": "Rappelé au pouvoir en pleine crise algérienne, en juin 1958, le général de Gaulle fait adopter une nouvelle Constitution. Il est élu président le 21 décembre 1958 par un collège d'environ 80 000 grands électeurs, puis réélu au suffrage universel direct en 1965. Il démissionne en avril 1969, au lendemain d'un référendum perdu sur la régionalisation et la réforme du Sénat.",
+      "source": "Wikipédia (fr) — « Charles de Gaulle »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-4",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "En quelle année la Constitution de la Ve République a-t-elle été adoptée ?",
+      "reponse": "1958",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1958
+      },
+      "explication": "Approuvée par référendum le 28 septembre 1958, avec près de 83 % de « oui », la Constitution est promulguée le 4 octobre suivant. Elle renforce le pouvoir exécutif après l'instabilité ministérielle de la IVe République. Révisée à de nombreuses reprises, elle a désormais dépassé en longévité les lois constitutionnelles de 1875, restées en vigueur jusqu'en 1940.",
+      "source": "Wikipédia (fr) — « Constitution française du 4 octobre 1958 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-5",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "Quel candidat socialiste a été élu président de la République le 10 mai 1981 ?",
+      "reponse": "François Mitterrand",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "François Hollande",
+          "Michel Rocard",
+          "Lionel Jospin",
+          "Pierre Mauroy",
+          "Valéry Giscard d'Estaing"
+        ]
+      },
+      "explication": "Battu en 1965 et en 1974, François Mitterrand l'emporte en 1981 face au président sortant Valéry Giscard d'Estaing : c'est la première alternance de gauche de la Ve République. Réélu en 1988, il reste quatorze ans à l'Élysée, le plus long mandat présidentiel de la Ve République. Il a connu deux cohabitations avec des gouvernements de droite.",
+      "anecdote": "Le soir de sa victoire, ses partisans ont fêté le résultat sous la pluie, place de la Bastille, à Paris.",
+      "source": "Wikipédia (fr) — « Élection présidentielle française de 1981 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-6",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "Quel palais de Londres, au bord de la Tamise, abrite le Parlement britannique ?",
+      "reponse": "Palais de Westminster",
+      "variantes": [
+        "Westminster"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Palais de Buckingham",
+          "Buckingham",
+          "Tour de Londres",
+          "Palais de Kensington",
+          "Palais de St James"
+        ]
+      },
+      "explication": "L'ancien palais royal médiéval a été en grande partie détruit par un incendie en 1834. L'édifice actuel, de style néogothique, a été dessiné par Charles Barry et Augustus Pugin. Il réunit la Chambre des communes et la Chambre des lords. Sa célèbre horloge est logée dans la tour Elizabeth, ainsi rebaptisée en 2012 ; Big Ben est en réalité le nom de sa grosse cloche.",
+      "source": "Wikipédia (fr) — « Palais de Westminster »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-7",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "À quelle adresse de Londres se trouve la résidence officielle du Premier ministre britannique ?",
+      "reponse": "10 Downing Street",
+      "variantes": [
+        "Downing Street",
+        "Number 10"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "11 Downing Street",
+          "Buckingham Palace",
+          "Baker Street",
+          "Whitehall"
+        ]
+      },
+      "explication": "Le roi George II offrit la maison en 1732 au premier lord du Trésor, qui ne l'accepta qu'à condition qu'elle reste attachée à sa fonction et non à sa personne. Derrière sa modeste façade se cache un vaste ensemble de bureaux. Le numéro 11 voisin est traditionnellement la résidence du chancelier de l'Échiquier, le ministre des Finances.",
+      "anecdote": "La célèbre porte noire n'a pas de serrure à l'extérieur : elle est toujours ouverte de l'intérieur par un employé.",
+      "source": "Wikipédia (fr) — « 10 Downing Street »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-8",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "Quelle ville est le siège officiel du Parlement européen, où se tiennent ses sessions plénières ?",
+      "reponse": "Strasbourg",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bruxelles",
+          "Luxembourg",
+          "Francfort",
+          "La Haye",
+          "Genève"
+        ]
+      },
+      "explication": "Les traités imposent au Parlement européen de tenir douze sessions plénières par an à Strasbourg, dans le bâtiment Louise-Weiss inauguré en 1999. Mais les commissions et les sessions additionnelles se tiennent à Bruxelles, et une partie de son secrétariat est installée à Luxembourg. Ces allers-retours mensuels des eurodéputés suscitent régulièrement des débats sur leur coût.",
+      "source": "Wikipédia (fr) — « Parlement européen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-9",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "Comment appelle-t-on le fait, pour un électeur inscrit, de ne pas participer à un scrutin ?",
+      "reponse": "Abstention",
+      "variantes": [
+        "L'abstention"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Vote blanc",
+          "Vote nul",
+          "Boycott",
+          "Procuration"
+        ]
+      },
+      "explication": "L'abstention se distingue du vote blanc, qui consiste à se déplacer pour déposer un bulletin vide. Depuis une loi de 2014, les votes blancs sont décomptés à part des votes nuls, mais ils ne comptent toujours pas parmi les suffrages exprimés. En France, voter n'est pas obligatoire, contrairement à l'Australie où le vote est imposé depuis 1924 sous peine d'amende.",
+      "source": "Wikipédia (fr) — « Abstention électorale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-02-10",
+      "categorie": "politique",
+      "niveau": 2,
+      "question": "Dans quel pays siège le Bundestag, l'assemblée élue au suffrage universel direct ?",
+      "reponse": "Allemagne",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Autriche",
+          "Suisse",
+          "Pays-Bas",
+          "Danemark",
+          "Luxembourg"
+        ]
+      },
+      "explication": "Le Bundestag siège depuis 1999 à Berlin, dans le bâtiment du Reichstag, coiffé d'une coupole de verre conçue par l'architecte Norman Foster et ouverte aux visiteurs. Ses membres sont élus selon un système mixte, mêlant scrutin dans des circonscriptions et listes proportionnelles. C'est lui qui élit le chancelier fédéral, véritable chef du gouvernement.",
+      "anecdote": "Avant la réunification, le Bundestag siégeait à Bonn, capitale provisoire de l'Allemagne de l'Ouest.",
+      "source": "Wikipédia (fr) — « Bundestag »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-1",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Combien de députés siègent à l'Assemblée nationale ?",
+      "reponse": "577",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 577
+      },
+      "explication": "Depuis la révision constitutionnelle de 2008, la Constitution plafonne leur nombre à 577. Chaque député est élu pour cinq ans au scrutin uninominal majoritaire à deux tours, dans une circonscription. Depuis 2012, onze d'entre eux représentent les Français établis hors de France, dans des circonscriptions couvrant parfois plusieurs continents. La majorité absolue est donc de 289 sièges.",
+      "source": "Wikipédia (fr) — « Assemblée nationale (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-2",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Quelle institution vérifie en France que les lois sont conformes à la Constitution ?",
+      "reponse": "Conseil constitutionnel",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Conseil d'État",
+          "Cour de cassation",
+          "Cour constitutionnelle",
+          "Cour des comptes",
+          "Cour suprême"
+        ]
+      },
+      "explication": "Créé en 1958, le Conseil constitutionnel siège au Palais-Royal, à Paris. Outre le contrôle des lois, il veille à la régularité de l'élection présidentielle et des référendums, dont il proclame les résultats, et tranche les contestations des élections législatives et sénatoriales. Ses décisions s'imposent à toutes les autorités et ne peuvent faire l'objet d'aucun recours.",
+      "source": "Wikipédia (fr) — « Conseil constitutionnel (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-3",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Comment appelle-t-on le vote par lequel les députés peuvent renverser le gouvernement ?",
+      "reponse": "Motion de censure",
+      "variantes": [
+        "Censure"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Question de confiance",
+          "Dissolution",
+          "Destitution",
+          "Motion de défiance",
+          "Impeachment"
+        ]
+      },
+      "explication": "Prévue par l'article 49 de la Constitution, la motion doit être signée par au moins un dixième des députés. Pour être adoptée, elle doit recueillir la majorité absolue des membres de l'Assemblée : seuls les votes favorables sont comptés. Sous la Ve République, des dizaines de motions ont été déposées, mais seules deux ont abouti, en 1962 et en 2024.",
+      "source": "Wikipédia (fr) — « Motion de censure »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-4",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Comment appelle-t-on la décision du président de la République qui met fin, avant son terme, au mandat de tous les députés ?",
+      "reponse": "Dissolution",
+      "variantes": [
+        "Dissolution de l'Assemblée nationale"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Motion de censure",
+          "Destitution",
+          "Révocation",
+          "Remaniement"
+        ]
+      },
+      "explication": "L'article 12 de la Constitution permet au président de dissoudre l'Assemblée nationale après avoir consulté le Premier ministre et les présidents des deux assemblées. De nouvelles élections ont lieu dans un délai de 20 à 40 jours. Ce pouvoir a été utilisé six fois sous la Ve République : en 1962, 1968, 1981, 1988, 1997 et 2024.",
+      "anecdote": "Une nouvelle dissolution est interdite dans l'année qui suit les élections provoquées par la précédente.",
+      "source": "Wikipédia (fr) — « Dissolution de l'Assemblée nationale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-5",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Sous quel président de la République le quinquennat a-t-il été adopté par référendum, en septembre 2000 ?",
+      "reponse": "Jacques Chirac",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Lionel Jospin",
+          "François Mitterrand",
+          "Valéry Giscard d'Estaing",
+          "Nicolas Sarkozy"
+        ]
+      },
+      "explication": "Le référendum du 24 septembre 2000 a vu le « oui » l'emporter avec environ 73 % des voix, mais avec une abstention record proche de 70 %. Georges Pompidou avait déjà tenté de réduire le mandat présidentiel en 1973, sans aller au bout de la procédure. Jacques Chirac, élu pour sept ans en 1995, a été le premier à bénéficier du quinquennat, réélu en 2002.",
+      "source": "Wikipédia (fr) — « Référendum constitutionnel français de 2000 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-6",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Comment s'appelle la chambre basse, élue, du Parlement britannique ?",
+      "reponse": "Chambre des communes",
+      "variantes": [
+        "House of Commons",
+        "Communes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chambre des lords",
+          "House of Lords",
+          "Chambre des représentants",
+          "Lords"
+        ]
+      },
+      "explication": "Ses 650 députés sont élus au scrutin uninominal majoritaire à un seul tour : dans chaque circonscription, le candidat arrivé en tête l'emporte. Le chef du parti majoritaire devient Premier ministre. Les bancs de la Chambre des communes sont verts, ceux de la Chambre des lords, non élue, sont rouges. Majorité et opposition se font face, séparées par deux lignes au sol.",
+      "anecdote": "Selon la tradition, l'écart entre ces deux lignes équivaut à la longueur de deux épées tendues.",
+      "source": "Wikipédia (fr) — « Chambre des communes (Royaume-Uni) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-7",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Quel titre traditionnel porte le ministre de la Justice en France ?",
+      "reponse": "Garde des Sceaux",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chancelier",
+          "Grand chancelier",
+          "Procureur général",
+          "Premier président"
+        ]
+      },
+      "explication": "Le titre remonte à l'Ancien Régime, où le garde des Sceaux conservait le sceau royal qui authentifiait les actes du souverain. Le grand sceau de la République, créé en 1848, est conservé au ministère, place Vendôme. Il sert encore à sceller les textes les plus solennels, comme la Constitution et ses révisions : celle de mars 2024 a ainsi été scellée publiquement.",
+      "source": "Wikipédia (fr) — « Garde des Sceaux (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-8",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Quel haut fonctionnaire représente l'État dans chaque département ?",
+      "reponse": "Préfet",
+      "variantes": [
+        "Le préfet"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sous-préfet",
+          "Maire",
+          "Président du conseil départemental",
+          "Intendant",
+          "Gouverneur"
+        ]
+      },
+      "explication": "La fonction a été créée par Bonaparte en février 1800, par la loi du 28 pluviôse an VIII, pour reprendre en main l'administration du territoire. Nommé par décret du président de la République en Conseil des ministres, le préfet veille à l'ordre public, contrôle la légalité des actes des collectivités et coordonne les services de l'État. Il peut être muté du jour au lendemain.",
+      "source": "Wikipédia (fr) — « Préfet (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-9",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Quelle décoration, la plus haute distinction française, a été créée par Bonaparte en 1802 ?",
+      "reponse": "Légion d'honneur",
+      "variantes": [
+        "Ordre de la Légion d'honneur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ordre national du Mérite",
+          "Croix de guerre",
+          "Médaille militaire",
+          "Ordre de la Libération",
+          "Palmes académiques"
+        ]
+      },
+      "explication": "Instituée le 19 mai 1802, alors que Bonaparte était Premier consul, elle récompense les mérites militaires comme civils, ce qui était une nouveauté. Le président de la République en est le grand maître. L'ordre comprend trois grades, chevalier, officier et commandeur, et deux dignités, grand officier et grand-croix. Sa grande chancellerie occupe l'hôtel de Salm, à Paris.",
+      "anecdote": "Les premières remises solennelles ont eu lieu en 1804, aux Invalides puis au camp de Boulogne.",
+      "source": "Wikipédia (fr) — « Ordre national de la Légion d'honneur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-03-10",
+      "categorie": "politique",
+      "niveau": 3,
+      "question": "Quel pays, avec près d'un milliard d'électeurs inscrits en 2024, est souvent présenté comme la plus grande démocratie du monde ?",
+      "reponse": "Inde",
+      "variantes": [
+        "L'Inde"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chine",
+          "Indonésie",
+          "États-Unis",
+          "Brésil",
+          "Pakistan"
+        ]
+      },
+      "explication": "Les élections générales indiennes de 2024 se sont étalées sur environ six semaines, en sept phases, pour élire les 543 membres de la Lok Sabha, la chambre basse. Le vote se fait sur des machines électroniques ; les règles de la commission électorale veulent qu'aucun électeur ne doit avoir à parcourir plus de deux kilomètres environ pour voter, d'où des bureaux installés jusque dans des zones très isolées.",
+      "source": "Wikipédia (fr) — « Élections législatives indiennes de 2024 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-1",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Quel article de la Constitution permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure le renverse ?",
+      "reponse": "49.3",
+      "variantes": [
+        "49-3",
+        "Article 49.3",
+        "Article 49-3",
+        "49 alinéa 3"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "49.2",
+          "49.1",
+          "Article 16",
+          "Article 11",
+          "Article 89"
+        ]
+      },
+      "explication": "Le Premier ministre engage la responsabilité de son gouvernement sur un texte : celui-ci est considéré comme adopté, sauf si une motion de censure est votée dans les 48 heures. Michel Rocard, privé de majorité absolue, y a recouru 28 fois entre 1988 et 1991. Depuis 2008, son usage est limité aux textes budgétaires et à un seul autre texte par session.",
+      "source": "Wikipédia (fr) — « Article 49 de la Constitution de la Cinquième République française »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-2",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Comment appelle-t-on la réunion de tous les députés et sénateurs au château de Versailles, notamment pour réviser la Constitution ?",
+      "reponse": "Congrès",
+      "variantes": [
+        "Congrès du Parlement",
+        "Parlement réuni en Congrès"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Assemblée plénière",
+          "États généraux",
+          "Conseil des ministres",
+          "Haute Cour"
+        ]
+      },
+      "explication": "Une révision constitutionnelle adoptée par les deux assemblées peut être approuvée par référendum ou, plus souvent, par le Parlement réuni à Versailles, où elle doit obtenir les trois cinquièmes des suffrages exprimés. Depuis 2008, le président de la République peut aussi y prononcer un discours : Nicolas Sarkozy a été le premier à le faire, en juin 2009.",
+      "anecdote": "L'aile du Midi du château abrite une salle des séances construite en 1875 pour la Chambre des députés, qui a siégé à Versailles jusqu'en 1879.",
+      "source": "Wikipédia (fr) — « Congrès du Parlement français »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-3",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Quel président de la République est mort en fonctions le 2 avril 1974 ?",
+      "reponse": "Georges Pompidou",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Charles de Gaulle",
+          "René Coty",
+          "Valéry Giscard d'Estaing",
+          "Félix Faure",
+          "Paul Doumer"
+        ]
+      },
+      "explication": "Atteint de la maladie de Waldenström, Georges Pompidou avait gardé le silence sur son état de santé. Il est le seul président de la Ve République mort pendant son mandat. Ancien Premier ministre du général de Gaulle, élu à l'Élysée en 1969, il a lancé le projet du centre d'art contemporain parisien qui porte son nom, inauguré en 1977.",
+      "source": "Wikipédia (fr) — « Georges Pompidou »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-4",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Quelle garde des Sceaux a défendu la loi ouvrant le mariage aux couples de même sexe, promulguée en mai 2013 ?",
+      "reponse": "Christiane Taubira",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Rachida Dati",
+          "Élisabeth Guigou",
+          "Najat Vallaud-Belkacem",
+          "Marylise Lebranchu"
+        ]
+      },
+      "explication": "La loi du 17 mai 2013, dite du « mariage pour tous », a ouvert le mariage et l'adoption aux couples homosexuels, au terme de longs débats parlementaires et de grandes manifestations d'opposants. Députée de Guyane, Christiane Taubira avait déjà donné son nom à la loi de 2001 reconnaissant la traite et l'esclavage comme crimes contre l'humanité.",
+      "source": "Wikipédia (fr) — « Loi ouvrant le mariage aux couples de personnes de même sexe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-5",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Quelle liberté a été inscrite dans la Constitution française en mars 2024 ?",
+      "reponse": "IVG",
+      "variantes": [
+        "Interruption volontaire de grossesse",
+        "Avortement",
+        "Droit à l'avortement",
+        "Liberté de recourir à l'IVG",
+        "Liberté d'avorter"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "PMA",
+          "Contraception",
+          "Euthanasie",
+          "Mariage pour tous",
+          "Liberté d'expression"
+        ]
+      },
+      "explication": "Réuni en Congrès à Versailles le 4 mars 2024, le Parlement a adopté la révision par 780 voix contre 72. L'article 34 garantit désormais « la liberté garantie à la femme d'avoir recours à une interruption volontaire de grossesse ». Le texte a été scellé le 8 mars, Journée internationale des droits des femmes, près de cinquante ans après la loi Veil de 1975.",
+      "source": "Wikipédia (fr) — « Loi constitutionnelle du 8 mars 2024 relative à la liberté de recourir à l'interruption volontaire de grossesse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-6",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Combien de régions compte la France métropolitaine depuis la réforme entrée en vigueur le 1er janvier 2016 ?",
+      "reponse": "13",
+      "variantes": [
+        "Treize"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 13
+      },
+      "explication": "La loi du 16 janvier 2015 a réduit le nombre de régions métropolitaines de 22 à 13 en fusionnant plusieurs d'entre elles, comme l'Alsace, la Lorraine et la Champagne-Ardenne, réunies dans le Grand Est. Avec les cinq régions d'outre-mer, la France compte 18 régions. Plusieurs régions fusionnées ont reçu un nouveau nom, comme l'Occitanie, les Hauts-de-France ou la Nouvelle-Aquitaine.",
+      "source": "Wikipédia (fr) — « Réforme territoriale de 2015 en France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-7",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Combien de sénateurs siègent au Sénat des États-Unis ?",
+      "reponse": "100",
+      "variantes": [
+        "Cent"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 100
+      },
+      "explication": "Chaque État, quelle que soit sa population, élit deux sénateurs : la Californie pèse autant que le Wyoming. Leur mandat dure six ans et un tiers du Sénat est renouvelé tous les deux ans. Depuis le 17e amendement, ratifié en 1913, ils sont élus au suffrage universel direct, et non plus par les assemblées des États.",
+      "anecdote": "En cas d'égalité des voix, c'est le vice-président des États-Unis qui départage les sénateurs.",
+      "source": "Wikipédia (fr) — « Sénat des États-Unis »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-8",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Quel parti politique américain a pour symbole un âne ?",
+      "reponse": "Parti démocrate",
+      "variantes": [
+        "Démocrate",
+        "Démocrates",
+        "Democratic Party"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Parti républicain",
+          "Républicain",
+          "Républicains",
+          "Parti libertarien",
+          "Parti vert"
+        ]
+      },
+      "explication": "L'âne remonte à la campagne de 1828, quand les adversaires d'Andrew Jackson le traitaient de « jackass », mot désignant l'âne, et qu'il reprit l'image à son compte. Le dessinateur Thomas Nast a popularisé l'animal dans la presse des années 1870, et c'est aussi lui qui a imposé l'éléphant comme emblème du Parti républicain.",
+      "source": "Wikipédia (fr) — « Parti démocrate (États-Unis) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-9",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Quelle juridiction française juge les crimes avec la participation de jurés tirés au sort ?",
+      "reponse": "Cour d'assises",
+      "variantes": [
+        "Assises"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tribunal correctionnel",
+          "Cour criminelle",
+          "Cour criminelle départementale",
+          "Tribunal de police",
+          "Cour d'appel"
+        ]
+      },
+      "explication": "En premier ressort, la cour d'assises réunit trois magistrats professionnels et six jurés, citoyens tirés au sort sur les listes électorales ; en appel, les jurés sont neuf. Depuis 2023, les crimes punis de quinze ou vingt ans de réclusion commis par des majeurs non récidivistes relèvent toutefois des cours criminelles départementales, composées uniquement de magistrats.",
+      "source": "Wikipédia (fr) — « Cour d'assises en France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-04-10",
+      "categorie": "politique",
+      "niveau": 4,
+      "question": "Qui est devenue en 1991 la première femme nommée Premier ministre en France ?",
+      "reponse": "Édith Cresson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Élisabeth Borne",
+          "Simone Veil",
+          "Ségolène Royal",
+          "Martine Aubry",
+          "Élisabeth Guigou"
+        ]
+      },
+      "explication": "Nommée par François Mitterrand en mai 1991, Édith Cresson n'est restée à Matignon que jusqu'en avril 1992, l'un des passages les plus courts de la Ve République. Il a fallu attendre mai 2022 pour qu'une deuxième femme, Élisabeth Borne, occupe la fonction. Édith Cresson a ensuite été commissaire européenne chargée de la recherche et de l'éducation.",
+      "source": "Wikipédia (fr) — « Édith Cresson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-1",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "Combien de sénateurs compte le Sénat français depuis 2011 ?",
+      "reponse": "348",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 348
+      },
+      "explication": "Les sénateurs sont élus pour six ans au suffrage universel indirect par environ 160 000 grands électeurs, en grande majorité des délégués des conseils municipaux. Le Sénat est renouvelé par moitié tous les trois ans, ce qui lui donne une grande stabilité. Douze sénateurs représentent les Français établis hors de France.",
+      "source": "Wikipédia (fr) — « Sénat (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-2",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "Quelle juridiction, au sommet de l'ordre judiciaire français, juge le respect du droit et non les faits ?",
+      "reponse": "Cour de cassation",
+      "variantes": [
+        "Cassation"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Conseil d'État",
+          "Cour d'appel",
+          "Conseil constitutionnel",
+          "Cour des comptes",
+          "Cour suprême"
+        ]
+      },
+      "explication": "Créée en 1790 sous le nom de Tribunal de cassation, elle a pris son nom actuel en 1804. Elle ne rejuge pas les affaires : elle vérifie que les juges du fond ont correctement appliqué la loi. Si elle « casse » une décision, elle renvoie généralement l'affaire devant une autre juridiction. Elle siège dans le palais de justice de l'île de la Cité, à Paris.",
+      "source": "Wikipédia (fr) — « Cour de cassation (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-3",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "Combien de parrainages d'élus faut-il réunir pour être candidat à l'élection présidentielle française ?",
+      "reponse": "500",
+      "variantes": [
+        "Cinq cents"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 500
+      },
+      "explication": "Le seuil a été porté de 100 à 500 signatures en 1976. Maires, parlementaires, conseillers départementaux et régionaux peuvent parrainer un candidat, mais les signatures doivent venir d'au moins 30 départements ou collectivités d'outre-mer différents, sans dépasser un dixième dans un même département. Depuis 2016, la liste complète des parrains est publiée par le Conseil constitutionnel.",
+      "source": "Wikipédia (fr) — « Parrainage des candidats à l'élection présidentielle française »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-4",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "En quelle année un référendum a-t-il instauré l'élection du président de la République au suffrage universel direct ?",
+      "reponse": "1962",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1962
+      },
+      "explication": "Après l'attentat du Petit-Clamart, en août 1962, le général de Gaulle propose de faire élire son successeur directement par les Français. Le référendum du 28 octobre 1962 approuve la réforme avec environ 62 % de « oui ». La première élection de ce type a lieu en décembre 1965 : de Gaulle, mis en ballottage, l'emporte au second tour face à François Mitterrand.",
+      "source": "Wikipédia (fr) — « Référendum français de 1962 sur l'élection au suffrage universel du président de la République »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-5",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "Quel est le seul président des États-Unis à avoir été élu à quatre reprises ?",
+      "reponse": "Franklin D. Roosevelt",
+      "variantes": [
+        "Franklin Delano Roosevelt",
+        "Franklin Roosevelt",
+        "FDR"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": false,
+        "pieges": [
+          "Theodore Roosevelt",
+          "Teddy Roosevelt",
+          "Harry Truman",
+          "Woodrow Wilson"
+        ]
+      },
+      "explication": "Élu en 1932, puis en 1936, 1940 et 1944, Franklin D. Roosevelt a conduit le New Deal face à la Grande Dépression, puis l'engagement américain dans la Seconde Guerre mondiale. Il meurt en avril 1945, au début de son quatrième mandat. En réaction, le 22e amendement, ratifié en 1951, limite à deux le nombre de mandats présidentiels.",
+      "anecdote": "Atteint de paralysie depuis 1921, il évitait d'être photographié en fauteuil roulant.",
+      "source": "Wikipédia (fr) — « Franklin Delano Roosevelt »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-6",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "Quel Premier ministre a été renversé par une motion de censure le 4 décembre 2024 ?",
+      "reponse": "Michel Barnier",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "François Bayrou",
+          "Gabriel Attal",
+          "Élisabeth Borne",
+          "Sébastien Lecornu"
+        ]
+      },
+      "explication": "Nommé en septembre 2024 après des élections législatives sans majorité, Michel Barnier engage la responsabilité de son gouvernement sur le budget de la Sécurité sociale. La motion de censure est adoptée par 331 députés. C'est la première fois depuis Georges Pompidou, en 1962, qu'un gouvernement est ainsi renversé. Il avait auparavant négocié le Brexit pour l'Union européenne.",
+      "source": "Wikipédia (fr) — « Gouvernement Michel Barnier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-7",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "Quel adjectif manque dans l'article 1er de la Constitution : « La France est une République indivisible, …, démocratique et sociale » ?",
+      "reponse": "Laïque",
+      "variantes": [
+        "Laïc"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Libre",
+          "Souveraine",
+          "Fraternelle",
+          "Une",
+          "Républicaine"
+        ]
+      },
+      "explication": "La formule figurait déjà dans la Constitution de 1946. La laïcité découle de la loi du 9 décembre 1905 sur la séparation des Églises et de l'État, selon laquelle la République ne reconnaît, ne salarie ni ne subventionne aucun culte. L'article 1er ajoute que la France assure l'égalité devant la loi de tous les citoyens sans distinction d'origine, de race ou de religion.",
+      "anecdote": "En Alsace et en Moselle, allemandes en 1905, le régime concordataire est resté en vigueur : certains cultes y sont toujours financés par l'État.",
+      "source": "Wikipédia (fr) — « Laïcité en France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-8",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "Comment appelle-t-on un texte de loi déposé par un député ou un sénateur, et non par le gouvernement ?",
+      "reponse": "Proposition de loi",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Projet de loi",
+          "Amendement",
+          "Décret",
+          "Ordonnance",
+          "Résolution"
+        ]
+      },
+      "explication": "Le texte d'origine gouvernementale s'appelle « projet de loi » : il est soumis pour avis au Conseil d'État puis délibéré en Conseil des ministres. Les lois adoptées sont majoritairement d'origine gouvernementale. Depuis la révision de 2008, une journée de séance par mois est réservée aux groupes d'opposition et minoritaires, ce qu'on appelle la « niche parlementaire ».",
+      "source": "Wikipédia (fr) — « Proposition de loi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-9",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "Quel Français a présidé la Commission européenne de 1985 à 1995 ?",
+      "reponse": "Jacques Delors",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean Monnet",
+          "Robert Schuman",
+          "Michel Barnier",
+          "Valéry Giscard d'Estaing",
+          "Pascal Lamy"
+        ]
+      },
+      "explication": "Ancien ministre de l'Économie de François Mitterrand, Jacques Delors a relancé la construction européenne avec l'Acte unique de 1986, qui prépare le marché unique, puis le rapport de 1989 qui trace la voie de la monnaie unique. Sa présidence, la plus longue de l'histoire de la Commission, a couvert la négociation du traité de Maastricht. Il était le père de Martine Aubry.",
+      "source": "Wikipédia (fr) — « Jacques Delors »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-05-10",
+      "categorie": "politique",
+      "niveau": 5,
+      "question": "Comment appelle-t-on le mode de scrutin qui attribue à chaque liste un nombre de sièges selon sa part des voix ?",
+      "reponse": "Proportionnelle",
+      "variantes": [
+        "Scrutin proportionnel",
+        "Représentation proportionnelle",
+        "Proportionnel",
+        "Scrutin de liste proportionnel"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Scrutin majoritaire",
+          "Majoritaire",
+          "Scrutin uninominal",
+          "Scrutin mixte"
+        ]
+      },
+      "explication": "En France, les élections européennes se déroulent à la proportionnelle, dans une circonscription nationale unique depuis 2019, avec un seuil de 5 % des suffrages exprimés pour obtenir des sièges. Sous la Ve République, les députés n'ont été élus ainsi qu'une seule fois, en 1986. Ce mode de scrutin représente fidèlement les courants d'opinion, mais rend les majorités plus difficiles à former.",
+      "source": "Wikipédia (fr) — « Scrutin proportionnel plurinominal »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-1",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Quelle institution, créée en 1799, conseille le gouvernement et juge en dernier ressort les litiges avec l'administration ?",
+      "reponse": "Conseil d'État",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cour de cassation",
+          "Conseil constitutionnel",
+          "Cour des comptes",
+          "Tribunal des conflits",
+          "Tribunal administratif"
+        ]
+      },
+      "explication": "Institué par la Constitution de l'an VIII, sous le Consulat de Bonaparte, le Conseil d'État siège au Palais-Royal. Il examine les projets de loi et de décret avant leur adoption, puis peut, comme juge, annuler les actes de ces mêmes autorités. Ce double rôle de conseiller et de juge suprême de l'ordre administratif fait sa singularité.",
+      "anecdote": "Les tribunaux administratifs n'ont été créés qu'en 1953 ; auparavant, le Conseil d'État jugeait directement une grande partie des litiges.",
+      "source": "Wikipédia (fr) — « Conseil d'État (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-2",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Combien de membres nommés siègent au Conseil constitutionnel français ?",
+      "reponse": "9",
+      "variantes": [
+        "Neuf"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 9
+      },
+      "explication": "Trois membres sont nommés par le président de la République, trois par le président de l'Assemblée nationale et trois par le président du Sénat. Leur mandat de neuf ans n'est pas renouvelable, et le Conseil est renouvelé par tiers tous les trois ans. Les anciens présidents de la République en sont membres de droit, mais certains ont choisi de ne pas y siéger.",
+      "source": "Wikipédia (fr) — « Conseil constitutionnel (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-3",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Quel garde des Sceaux a dirigé la rédaction de la Constitution de 1958, avant de devenir le premier Premier ministre de la Ve République ?",
+      "reponse": "Michel Debré",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Georges Pompidou",
+          "René Cassin",
+          "Jacques Chaban-Delmas",
+          "Maurice Couve de Murville"
+        ]
+      },
+      "explication": "Fidèle du général de Gaulle, Michel Debré présente le projet de Constitution devant le Conseil d'État le 27 août 1958, en défendant un « parlementarisme rationalisé ». Premier ministre de janvier 1959 à avril 1962, il quitte Matignon après la fin de la guerre d'Algérie. En 1945, il avait aussi fondé l'École nationale d'administration.",
+      "source": "Wikipédia (fr) — « Michel Debré »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-4",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Quel Premier ministre a dirigé le gouvernement de la deuxième cohabitation, de 1993 à 1995 ?",
+      "reponse": "Édouard Balladur",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jacques Chirac",
+          "Alain Juppé",
+          "Lionel Jospin",
+          "Pierre Bérégovoy"
+        ]
+      },
+      "explication": "Après la large victoire de la droite aux législatives de 1993, François Mitterrand nomme Édouard Balladur à Matignon. Candidat à l'élection présidentielle de 1995 face à Jacques Chirac, issu du même camp, il est éliminé dès le premier tour. La première cohabitation avait opposé Mitterrand à Chirac de 1986 à 1988 ; la troisième, Chirac à Lionel Jospin de 1997 à 2002.",
+      "source": "Wikipédia (fr) — « Édouard Balladur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-5",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Qui a été le premier président de la IIIe République, à partir d'août 1871 ?",
+      "reponse": "Adolphe Thiers",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Patrice de Mac Mahon",
+          "Léon Gambetta",
+          "Jules Grévy",
+          "Jules Ferry",
+          "Sadi Carnot"
+        ]
+      },
+      "explication": "Ancien ministre de Louis-Philippe, Adolphe Thiers devient chef du pouvoir exécutif en février 1871, après la défaite face à la Prusse, puis président de la République en août. Il fait écraser la Commune de Paris en mai 1871 et obtient la libération anticipée du territoire occupé. La majorité monarchiste de l'Assemblée le pousse à la démission en mai 1873.",
+      "source": "Wikipédia (fr) — « Adolphe Thiers »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-6",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Combien de voix de grands électeurs faut-il au minimum pour être élu président des États-Unis ?",
+      "reponse": "270",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 270
+      },
+      "explication": "Le collège électoral compte 538 membres : autant que de représentants et de sénateurs, plus trois pour le district de Columbia. Dans presque tous les États, le candidat arrivé en tête remporte la totalité des grands électeurs ; seuls le Maine et le Nebraska les répartissent. Un candidat peut ainsi gagner avec moins de voix populaires que son adversaire, comme en 2000 et en 2016.",
+      "source": "Wikipédia (fr) — « Collège électoral des États-Unis »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-7",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Comment s'appelle le parlement monocaméral de l'État d'Israël ?",
+      "reponse": "Knesset",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Douma",
+          "Majlis",
+          "Sejm",
+          "Bundestag",
+          "Diète"
+        ]
+      },
+      "explication": "La Knesset compte 120 députés élus à la proportionnelle intégrale dans une circonscription nationale unique, avec un seuil de 3,25 % des voix depuis 2014. Ce système produit des assemblées très fragmentées et des coalitions souvent fragiles. Son nom et son effectif renvoient à la Grande Assemblée qui, selon la tradition juive, réunissait 120 sages après le retour d'exil à Babylone.",
+      "source": "Wikipédia (fr) — « Knesset »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-8",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Comment s'appelle la cabine, obligatoire dans les bureaux de vote français depuis 1913, où l'électeur met son bulletin sous enveloppe ?",
+      "reponse": "Isoloir",
+      "variantes": [
+        "L'isoloir"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Urne",
+          "Enveloppe",
+          "Bureau de vote",
+          "Parloir"
+        ]
+      },
+      "explication": "La loi du 29 juillet 1913 a imposé l'isoloir et l'enveloppe pour garantir le secret du vote, jusque-là souvent compromis par la surveillance des notables ou des employeurs. Le passage par l'isoloir est obligatoire. Depuis 1988, les urnes doivent en outre être transparentes, pour que chacun puisse constater qu'elles sont vides à l'ouverture du scrutin.",
+      "source": "Wikipédia (fr) — « Isoloir »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-9",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Quel parti est né de la scission de la SFIO au congrès de Tours, en décembre 1920 ?",
+      "reponse": "Parti communiste",
+      "variantes": [
+        "Parti communiste français",
+        "PCF",
+        "SFIC"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Parti socialiste",
+          "Parti radical",
+          "Parti ouvrier",
+          "Front populaire"
+        ]
+      },
+      "explication": "À Tours, la majorité des délégués socialistes vote l'adhésion à l'Internationale communiste fondée par Lénine et crée la Section française de l'Internationale communiste, futur Parti communiste français. La minorité, menée par Léon Blum, refuse et choisit de « garder la vieille maison » SFIO. Le journal « L'Humanité », fondé par Jean Jaurès, passe alors aux communistes.",
+      "source": "Wikipédia (fr) — « Congrès de Tours »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-06-10",
+      "categorie": "politique",
+      "niveau": 6,
+      "question": "Quelle actrice a été la première vedette à prêter ses traits à un buste de Marianne, sculpté par Aslan ?",
+      "reponse": "Brigitte Bardot",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Catherine Deneuve",
+          "Laetitia Casta",
+          "Mireille Mathieu",
+          "Inès de la Fressange",
+          "Sophie Marceau"
+        ]
+      },
+      "explication": "À la fin des années 1960, le buste de Marianne aux traits de Brigitte Bardot a lancé la mode des modèles célèbres. Lui ont succédé notamment Mireille Mathieu, Catherine Deneuve, Inès de la Fressange et Laetitia Casta. Aucun texte n'impose aux mairies d'exposer un buste de Marianne, ni n'en fixe le modèle officiel : la tradition reste libre.",
+      "source": "Wikipédia (fr) — « Marianne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-1",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Quelle autorité, inscrite dans la Constitution en 2008, a remplacé en 2011 le Médiateur de la République ?",
+      "reponse": "Défenseur des droits",
+      "variantes": [
+        "Défenseure des droits"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Défenseur des enfants",
+          "Contrôleur général des lieux de privation de liberté",
+          "HALDE",
+          "CNIL",
+          "Conseil d'État"
+        ]
+      },
+      "explication": "Le Défenseur des droits a repris les missions de quatre institutions : le Médiateur de la République, le Défenseur des enfants, la Haute Autorité de lutte contre les discriminations et la Commission nationale de déontologie de la sécurité. Nommé par le président de la République pour six ans non renouvelables, il peut être saisi gratuitement par toute personne s'estimant lésée par un service public.",
+      "anecdote": "Le premier titulaire de la fonction, en 2011, était Dominique Baudis, ancien maire de Toulouse et ancien présentateur du journal télévisé.",
+      "source": "Wikipédia (fr) — « Défenseur des droits »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-2",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Quel ministre de l'Intérieur, maire de Marseille, a porté la grande loi de décentralisation du 2 mars 1982 ?",
+      "reponse": "Gaston Defferre",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pierre Mauroy",
+          "Jean-Pierre Raffarin",
+          "Michel Rocard",
+          "Jean-Claude Gaudin",
+          "Charles Pasqua"
+        ]
+      },
+      "explication": "La loi Defferre supprime la tutelle a priori des préfets sur les actes des collectivités, remplacée par un contrôle de légalité exercé après coup. Elle transfère l'exécutif départemental du préfet au président du conseil général et fait des régions de véritables collectivités, dont les conseils seront élus pour la première fois en 1986. Gaston Defferre a été maire de Marseille de 1953 à 1986.",
+      "source": "Wikipédia (fr) — « Lois Defferre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-3",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Quelle procédure, en vigueur depuis 2010, permet à un justiciable de contester devant le juge la constitutionnalité d'une loi déjà appliquée ?",
+      "reponse": "Question prioritaire de constitutionnalité",
+      "variantes": [
+        "QPC"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Recours pour excès de pouvoir",
+          "Exception d'illégalité",
+          "Pourvoi en cassation",
+          "Question préjudicielle"
+        ]
+      },
+      "explication": "Créée par la révision constitutionnelle de 2008, la QPC est entrée en vigueur le 1er mars 2010. Avant, une loi promulguée ne pouvait plus être contestée devant le Conseil constitutionnel. Le Conseil d'État ou la Cour de cassation filtrent les questions, puis le Conseil constitutionnel dispose de trois mois pour statuer. Une disposition jugée contraire à la Constitution est abrogée.",
+      "source": "Wikipédia (fr) — « Question prioritaire de constitutionnalité »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-4",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Le préambule de la Constitution de 1958 renvoie à la Déclaration de 1789, à la Charte de l'environnement et au préambule de la Constitution de quelle année ?",
+      "reponse": "1946",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1946
+      },
+      "explication": "Rédigé au lendemain de la Libération, le préambule de 1946 proclame des « principes particulièrement nécessaires à notre temps » : égalité des droits entre les femmes et les hommes, droit de grève, liberté syndicale, droit à la santé et à l'instruction, droit d'asile. Toujours en vigueur, il fait partie du bloc de constitutionnalité sur lequel s'appuie le Conseil constitutionnel.",
+      "anecdote": "La Charte de l'environnement, troisième texte cité, n'a été ajoutée au préambule qu'en 2005.",
+      "source": "Wikipédia (fr) — « Préambule de la Constitution du 27 octobre 1946 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-5",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Qui a été le premier chancelier de la République fédérale d'Allemagne, de 1949 à 1963 ?",
+      "reponse": "Konrad Adenauer",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Willy Brandt",
+          "Ludwig Erhard",
+          "Helmut Kohl",
+          "Helmut Schmidt",
+          "Theodor Heuss"
+        ]
+      },
+      "explication": "Ancien maire de Cologne révoqué par les nazis, Konrad Adenauer prend la tête du premier gouvernement ouest-allemand à 73 ans. Chef de la CDU, il ancre la RFA à l'Ouest, dans l'OTAN et la Communauté européenne. En janvier 1963, il signe avec le général de Gaulle le traité de l'Élysée, qui scelle la réconciliation franco-allemande.",
+      "anecdote": "Il a quitté la chancellerie à 87 ans, ce qui fait de lui le plus âgé des chanceliers allemands en exercice.",
+      "source": "Wikipédia (fr) — « Konrad Adenauer »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-6",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Quel texte anglais de 1689 a consacré la suprématie du Parlement sur la Couronne après la Glorieuse Révolution ?",
+      "reponse": "Bill of Rights",
+      "variantes": [
+        "Déclaration des droits",
+        "Bill of Rights de 1689"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Magna Carta",
+          "Grande Charte",
+          "Habeas Corpus",
+          "Acte d'Union",
+          "Act of Settlement"
+        ]
+      },
+      "explication": "Imposé à Guillaume III et Marie II en échange de la couronne, après la fuite de Jacques II, ce texte interdit au souverain de lever des impôts ou d'entretenir une armée en temps de paix sans l'accord du Parlement. Il garantit aussi des élections libres et la liberté de parole des parlementaires. Il reste l'un des fondements de la constitution britannique, non codifiée.",
+      "source": "Wikipédia (fr) — « Bill of Rights 1689 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-7",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Comment s'appelle le gouvernement collégial de la Confédération suisse, composé de sept membres ?",
+      "reponse": "Conseil fédéral",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Conseil national",
+          "Conseil des États",
+          "Assemblée fédérale",
+          "Conseil d'État",
+          "Diète fédérale"
+        ]
+      },
+      "explication": "Ses sept membres sont élus pour quatre ans par l'Assemblée fédérale, qui réunit les deux chambres du Parlement. Chacun dirige un département, l'équivalent d'un ministère, et les décisions sont prises collégialement. La présidence de la Confédération change chaque année : son titulaire n'est qu'un « premier parmi ses pairs », sans pouvoirs supplémentaires.",
+      "anecdote": "De 1959 à 2003, la répartition des sièges entre les quatre grands partis est restée figée, selon une règle surnommée la « formule magique ».",
+      "source": "Wikipédia (fr) — « Conseil fédéral (Suisse) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-8",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Quel mot anglais désigne le découpage des circonscriptions électorales destiné à avantager un parti ?",
+      "reponse": "Gerrymandering",
+      "variantes": [
+        "Gerrymander",
+        "Charcutage électoral"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Filibuster",
+          "Lobbying",
+          "Spoils system",
+          "Swing state"
+        ]
+      },
+      "explication": "Le terme vient d'Elbridge Gerry, gouverneur du Massachusetts, qui approuva en 1812 un découpage si tortueux qu'une circonscription fut comparée à une salamandre, « salamander » en anglais. La technique consiste à concentrer les électeurs adverses dans quelques circonscriptions ou à les disperser dans beaucoup d'autres. En français, on parle de « charcutage électoral ».",
+      "source": "Wikipédia (fr) — « Gerrymandering »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-9",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Quel ministère désigne-t-on, dans le langage politique français, par l'expression « place Beauvau » ?",
+      "reponse": "Ministère de l'Intérieur",
+      "variantes": [
+        "Intérieur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ministère de la Justice",
+          "Justice",
+          "Ministère des Affaires étrangères",
+          "Affaires étrangères",
+          "Ministère des Armées",
+          "Ministère de l'Économie"
+        ]
+      },
+      "explication": "Le ministère occupe depuis 1861 l'hôtel de Beauvau, construit au XVIIIe siècle pour un prince de la famille de Beauvau-Craon, face à l'Élysée. Ces métonymies sont courantes : « Quai d'Orsay » pour les Affaires étrangères, « place Vendôme » pour la Justice, « Bercy » pour l'Économie, « rue de Grenelle » pour l'Éducation nationale, « hôtel de Brienne » pour les Armées.",
+      "source": "Wikipédia (fr) — « Hôtel de Beauvau »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-07-10",
+      "categorie": "politique",
+      "niveau": 7,
+      "question": "Comment s'appelait à Athènes le vote qui exilait un citoyen pour dix ans, son nom étant gravé sur un tesson de poterie ?",
+      "reponse": "Ostracisme",
+      "variantes": [
+        "Ostrakismos"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Exil",
+          "Bannissement",
+          "Proscription",
+          "Atimie",
+          "Relégation"
+        ]
+      },
+      "explication": "Instaurée au début de la démocratie athénienne, attribuée à Clisthène, la procédure visait à écarter tout citoyen jugé trop puissant, avant qu'il ne devienne tyran. Le tesson s'appelait « ostrakon ». L'exilé ne perdait ni ses biens ni sa citoyenneté. Des dirigeants de premier plan en furent victimes, comme Aristide, surnommé « le Juste », ou Thémistocle, le vainqueur de Salamine.",
+      "source": "Wikipédia (fr) — « Ostracisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-1",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "Comment s'appelle l'instance de sept députés et sept sénateurs chargée de trouver un compromis sur un texte de loi ?",
+      "reponse": "Commission mixte paritaire",
+      "variantes": [
+        "CMP"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Conférence des présidents",
+          "Commission des lois",
+          "Congrès",
+          "Commission des finances",
+          "Navette parlementaire"
+        ]
+      },
+      "explication": "Lorsque l'Assemblée nationale et le Sénat ne parviennent pas à adopter un texte dans les mêmes termes, la commission mixte paritaire peut être convoquée après deux lectures, ou une seule en procédure accélérée. Si elle échoue, ou si son texte n'est pas adopté, le gouvernement peut demander à l'Assemblée nationale de statuer définitivement : c'est le « dernier mot », prévu par l'article 45.",
+      "source": "Wikipédia (fr) — « Commission mixte paritaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-2",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "Combien de députés européens ont été élus en France lors des élections européennes de juin 2024 ?",
+      "reponse": "81",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 81
+      },
+      "explication": "Le Parlement européen élu en 2024 compte 720 membres, répartis entre les États selon une « proportionnalité dégressive » : les petits pays sont proportionnellement mieux représentés. L'Allemagne dispose du maximum fixé par les traités, 96 sièges, tandis que Malte, Chypre et le Luxembourg en ont le minimum, six. Les premières élections européennes au suffrage universel direct ont eu lieu en 1979.",
+      "source": "Wikipédia (fr) — « Élections européennes de 2024 en France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-3",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "Quel emblème hérité de Rome, un fagot de verges liées autour d'une hache, figure dans l'emblème officieux de la République française ?",
+      "reponse": "Faisceau de licteur",
+      "variantes": [
+        "Faisceaux de licteur",
+        "Faisceau",
+        "Faisceaux",
+        "Faisceau du licteur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fleur de lys",
+          "Bonnet phrygien",
+          "Coq gaulois",
+          "Aigle",
+          "Caducée"
+        ]
+      },
+      "explication": "Dans la Rome antique, les licteurs portaient ces faisceaux devant les magistrats, en signe de leur autorité. La Révolution en a fait un symbole d'unité, les verges liées représentant la force de l'union. Dans l'emblème associé à la République, le faisceau est entouré de branches d'olivier et de chêne, symboles de paix et de justice, et des lettres « RF ».",
+      "anecdote": "Le mot « fascisme » vient de l'italien « fascio », faisceau : Mussolini avait repris cet emblème romain pour son mouvement.",
+      "source": "Wikipédia (fr) — « Emblème de la France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-4",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "En quelle année La Marseillaise a-t-elle été déclarée chant national pour la première fois, par la Convention ?",
+      "reponse": "1795",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 1795
+      },
+      "explication": "Le décret du 26 messidor an III, soit le 14 juillet 1795, fait de La Marseillaise un chant national. Délaissée sous l'Empire puis interdite sous la Restauration, elle redevient l'hymne national en 1879, au début de la IIIe République. Les constitutions de 1946 et de 1958 l'ont ensuite inscrite dans leur texte, avec le drapeau tricolore et la devise.",
+      "source": "Wikipédia (fr) — « La Marseillaise »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-5",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "Dans quelle ville le congrès de juin 1971 a-t-il porté François Mitterrand à la tête du nouveau Parti socialiste ?",
+      "reponse": "Épinay-sur-Seine",
+      "variantes": [
+        "Épinay"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tours",
+          "Issy-les-Moulineaux",
+          "Alfortville",
+          "Metz",
+          "Rennes"
+        ]
+      },
+      "explication": "Au congrès d'Épinay, la Convention des institutions républicaines de François Mitterrand fusionne avec le Parti socialiste, refondé en 1969 sur les ruines de la SFIO. Grâce à une alliance de courants, Mitterrand, qui venait à peine d'adhérer, en devient le premier secrétaire. Il engage le parti dans l'union de la gauche, qui débouche en 1972 sur le programme commun avec les communistes.",
+      "source": "Wikipédia (fr) — « Congrès d'Épinay »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-6",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "Quel nom porte le texte constitutionnel de l'Allemagne, adopté en mai 1949 ?",
+      "reponse": "Loi fondamentale",
+      "variantes": [
+        "Grundgesetz"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Constitution de Weimar",
+          "Charte fondamentale",
+          "Bill of Rights",
+          "Constitution fédérale"
+        ]
+      },
+      "explication": "Les rédacteurs ouest-allemands l'ont appelée « Loi fondamentale » plutôt que « Constitution » pour souligner son caractère provisoire, en attendant la réunification. Celle-ci s'est finalement faite en 1990 par l'adhésion des Länder de l'Est à la RFA, si bien que le texte de 1949 est resté en vigueur. Son article 1er proclame que la dignité de l'être humain est intangible.",
+      "source": "Wikipédia (fr) — « Loi fondamentale de la République fédérale d'Allemagne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-7",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "Aux élections législatives françaises, quel pourcentage des électeurs inscrits faut-il obtenir au premier tour pour pouvoir se maintenir au second ?",
+      "reponse": "12,5 %",
+      "variantes": [
+        "12,5",
+        "12.5"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 12.5
+      },
+      "explication": "Le seuil est calculé sur les inscrits et non sur les votants : quand l'abstention est forte, il faut donc une part bien plus élevée des suffrages exprimés. Si un seul candidat ou aucun ne l'atteint, les deux premiers peuvent se maintenir. Pour être élu dès le premier tour, il faut la majorité absolue des suffrages exprimés et au moins un quart des inscrits.",
+      "source": "Wikipédia (fr) — « Élections législatives en France »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-8",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "Quel nom porte au Sénat américain la technique d'obstruction consistant à prolonger indéfiniment les débats ?",
+      "reponse": "Filibuster",
+      "variantes": [
+        "Flibuste"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Gerrymandering",
+          "Impeachment",
+          "Lobbying",
+          "Veto",
+          "Shutdown"
+        ]
+      },
+      "explication": "Pour mettre fin à un filibuster et passer au vote, il faut réunir 60 voix sur 100, ce qui oblige souvent à un large accord. Le mot vient du néerlandais « vrijbuiter », qui a aussi donné « flibustier ». Le record de durée d'un discours appartient à Strom Thurmond, qui parla plus de 24 heures en 1957 contre une loi sur les droits civiques.",
+      "source": "Wikipédia (fr) — « Obstruction parlementaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-9",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "Qui a été le premier président de la IVe République, élu en janvier 1947 ?",
+      "reponse": "Vincent Auriol",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "René Coty",
+          "Félix Gouin",
+          "Georges Bidault",
+          "Léon Blum",
+          "Albert Lebrun"
+        ]
+      },
+      "explication": "Élu par le Parlement réuni à Versailles, le socialiste Vincent Auriol avait été ministre des Finances du Front populaire en 1936. Sous la IVe République, le président a un rôle surtout représentatif, mais il désigne le président du Conseil, ce qui compte beaucoup dans un régime marqué par l'instabilité ministérielle. René Coty lui succède en 1954.",
+      "source": "Wikipédia (fr) — « Vincent Auriol »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-08-10",
+      "categorie": "politique",
+      "niveau": 8,
+      "question": "Quel droit la Constitution de 1791 accordait-elle au roi pour retarder l'application des décrets votés par l'Assemblée ?",
+      "reponse": "Veto suspensif",
+      "variantes": [
+        "Veto",
+        "Droit de veto"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Veto absolu",
+          "Droit de grâce",
+          "Dissolution",
+          "Sanction royale",
+          "Lit de justice"
+        ]
+      },
+      "explication": "Première constitution écrite de la France, celle de 1791 établit une monarchie constitutionnelle. Le roi peut refuser sa sanction à un décret, mais ce refus tombe si les deux législatures suivantes présentent le même texte. En novembre et décembre 1791, Louis XVI l'oppose aux décrets visant les émigrés et les prêtres réfractaires, ce qui accroît la défiance envers lui jusqu'à la chute de la monarchie, le 10 août 1792.",
+      "anecdote": "Ce blocage lui valut le surnom de « Monsieur Veto », repris dans la chanson révolutionnaire « La Carmagnole ».",
+      "source": "Wikipédia (fr) — « Constitution française du 3 septembre 1791 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-1",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Quel président de la République a dissous la Chambre des députés lors de la crise du 16 mai 1877 ?",
+      "reponse": "Patrice de Mac Mahon",
+      "variantes": [
+        "Mac-Mahon",
+        "MacMahon"
+      ],
+      "validation": {
+        "type": "personne",
+        "nom": "Mac Mahon",
+        "pieges": [
+          "Adolphe Thiers",
+          "Jules Grévy",
+          "Léon Gambetta",
+          "Sadi Carnot"
+        ]
+      },
+      "explication": "Monarchiste, le maréchal de Mac Mahon renvoie le chef du gouvernement républicain Jules Simon, puis dissout la Chambre. Gambetta lui lance qu'il devra « se soumettre ou se démettre ». Les républicains gagnent les élections d'octobre 1877 ; Mac Mahon se soumet, puis démissionne en 1879. Aucun président de la IIIe République n'osera plus dissoudre la Chambre.",
+      "source": "Wikipédia (fr) — « Crise du 16 mai 1877 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-2",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Combien de parlementaires ont voté contre les pleins pouvoirs au maréchal Pétain, le 10 juillet 1940 à Vichy ?",
+      "reponse": "80",
+      "variantes": [
+        "Quatre-vingts"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 80
+      },
+      "explication": "Réunis au Grand Casino de Vichy, députés et sénateurs votent les pleins pouvoirs constituants par 569 voix contre 80, avec une vingtaine d'abstentions. Ce vote met fin, de fait, à la IIIe République. Ceux qui s'y sont opposés, dont Léon Blum et Vincent Auriol, sont restés dans l'histoire comme « les Quatre-Vingts ». Plusieurs ont ensuite rejoint la Résistance.",
+      "source": "Wikipédia (fr) — « Vote des pleins pouvoirs constituants à Philippe Pétain »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-3",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Quelle constitution française, approuvée par référendum en 1793, n'a jamais été appliquée ?",
+      "reponse": "Constitution de l'an I",
+      "variantes": [
+        "An I",
+        "Constitution de 1793",
+        "Constitution montagnarde"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Constitution de l'an III",
+          "Constitution de l'an VIII",
+          "Constitution de 1791",
+          "Constitution girondine"
+        ]
+      },
+      "explication": "Adoptée par la Convention montagnarde en juin 1793, elle instaurait le suffrage universel masculin et proclamait même un droit à l'insurrection. Ratifiée par référendum, elle est aussitôt suspendue : en octobre 1793, la Convention déclare le gouvernement « révolutionnaire jusqu'à la paix ». Elle est remplacée en 1795 par la Constitution de l'an III, qui instaure le Directoire.",
+      "anecdote": "Le texte original fut déposé dans une arche de cèdre placée dans la salle des séances de la Convention.",
+      "source": "Wikipédia (fr) — « Constitution du 24 juin 1793 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-4",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Quelle loi de juin 1791 a interdit les coalitions ouvrières et patronales ainsi que le rétablissement des corporations ?",
+      "reponse": "Loi Le Chapelier",
+      "variantes": [
+        "Le Chapelier"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Décret d'Allarde",
+          "Allarde",
+          "Loi Waldeck-Rousseau",
+          "Loi Ollivier",
+          "Loi Falloux"
+        ]
+      },
+      "explication": "Portée par Isaac Le Chapelier, député de Rennes, la loi du 14 juin 1791 complète le décret d'Allarde, qui avait supprimé les corporations quelques mois plus tôt. Au nom de la liberté du travail, elle prohibe toute association de métier et toute grève. Il faudra attendre 1864 pour que le délit de coalition soit supprimé, et 1884 pour que les syndicats soient légalisés.",
+      "source": "Wikipédia (fr) — « Loi Le Chapelier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-5",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Quel ministre de l'Intérieur a fait légaliser les syndicats professionnels par la loi du 21 mars 1884 ?",
+      "reponse": "Pierre Waldeck-Rousseau",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nom": "Waldeck-Rousseau",
+        "pieges": [
+          "Jules Ferry",
+          "Émile Ollivier",
+          "Isaac Le Chapelier",
+          "Léon Gambetta",
+          "Émile Combes"
+        ]
+      },
+      "explication": "Ministre dans le gouvernement de Jules Ferry, Pierre Waldeck-Rousseau fait adopter la loi qui autorise les syndicats professionnels sans autorisation préalable. Devenu président du Conseil, il dirige de 1899 à 1902 un gouvernement de « défense républicaine » en pleine affaire Dreyfus. Il donne aussi son nom à la loi du 1er juillet 1901 sur la liberté d'association, toujours en vigueur.",
+      "source": "Wikipédia (fr) — « Pierre Waldeck-Rousseau »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-6",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Quel président américain a été le premier à exercer deux mandats non consécutifs, de 1885 à 1889 puis de 1893 à 1897 ?",
+      "reponse": "Grover Cleveland",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Benjamin Harrison",
+          "Donald Trump",
+          "Chester Arthur",
+          "William McKinley",
+          "Rutherford Hayes"
+        ]
+      },
+      "explication": "Démocrate, ancien gouverneur de l'État de New York, Grover Cleveland est battu en 1888 par Benjamin Harrison malgré davantage de voix populaires, puis prend sa revanche en 1892. Il est ainsi compté à la fois comme le 22e et le 24e président des États-Unis. Plus d'un siècle plus tard, Donald Trump est devenu le deuxième président dans ce cas, en 2025.",
+      "anecdote": "Il est le seul président à s'être marié à la Maison-Blanche, en 1886, avec Frances Folsom.",
+      "source": "Wikipédia (fr) — « Grover Cleveland »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-7",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Comment s'appelle l'assemblée en plein air où les citoyens de certains cantons suisses votent à main levée ?",
+      "reponse": "Landsgemeinde",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Votation",
+          "Conseil fédéral",
+          "Diète",
+          "Conseil des États",
+          "Gemeinderat"
+        ]
+      },
+      "explication": "Héritée du Moyen Âge, cette forme de démocratie directe subsiste dans les cantons de Glaris et d'Appenzell Rhodes-Intérieures, où les citoyens se réunissent sur une place une fois par an pour voter les lois et élire leurs magistrats. Appenzell Rhodes-Intérieures a été le dernier canton à accorder le droit de vote aux femmes, contraint par le Tribunal fédéral en 1990.",
+      "source": "Wikipédia (fr) — « Landsgemeinde »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-8",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Quel parlement, fondé en 930 à Thingvellir, passe pour l'un des plus anciens du monde encore en activité ?",
+      "reponse": "Althing",
+      "variantes": [
+        "Alþingi",
+        "Althingi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Storting",
+          "Riksdag",
+          "Folketing",
+          "Tynwald",
+          "Eduskunta"
+        ]
+      },
+      "explication": "Les chefs islandais se réunissaient chaque été en plein air à Thingvellir, dans une vallée creusée par l'écartement des plaques nord-américaine et eurasienne. C'est là que l'Islande adopta le christianisme vers l'an 1000. Supprimé en 1800, l'Althing a été rétabli au XIXe siècle et siège désormais à Reykjavik. Le site de Thingvellir est inscrit au patrimoine mondial de l'UNESCO.",
+      "source": "Wikipédia (fr) — « Althing »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-9",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Quel homme politique, au pouvoir de 1721 à 1742, est considéré comme le premier Premier ministre de Grande-Bretagne ?",
+      "reponse": "Robert Walpole",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "William Pitt",
+          "Horace Walpole",
+          "Benjamin Disraeli",
+          "Lord North",
+          "Duc de Newcastle"
+        ]
+      },
+      "explication": "Chef des whigs, Robert Walpole exerçait officiellement la fonction de premier lord du Trésor ; « Premier ministre » était alors un surnom plutôt péjoratif. S'appuyant sur la confiance des rois George Ier puis George II et sur une majorité à la Chambre des communes, il dirige le gouvernement pendant plus de vingt ans, un record jamais égalé au Royaume-Uni.",
+      "source": "Wikipédia (fr) — « Robert Walpole »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-09-10",
+      "categorie": "politique",
+      "niveau": 9,
+      "question": "Quelle juridiction tranche en France les conflits de compétence entre l'ordre judiciaire et l'ordre administratif ?",
+      "reponse": "Tribunal des conflits",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Conseil d'État",
+          "Cour de cassation",
+          "Conseil constitutionnel",
+          "Cour des comptes"
+        ]
+      },
+      "explication": "Créé en 1848 puis rétabli par une loi du 24 mai 1872, le Tribunal des conflits réunit à parts égales des membres du Conseil d'État et de la Cour de cassation. En cas de partage des voix, le garde des Sceaux venait autrefois départager les juges ; la réforme de 2015 a supprimé ce rôle. Il évite qu'un litige reste sans juge ou soit tranché deux fois.",
+      "source": "Wikipédia (fr) — « Tribunal des conflits (France) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-1",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Quel député a fait adopter le 30 janvier 1875, à une voix de majorité, l'amendement qui a fondé la IIIe République ?",
+      "reponse": "Henri Wallon",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Adolphe Thiers",
+          "Léon Gambetta",
+          "Jules Grévy",
+          "Jules Ferry",
+          "Albert de Broglie"
+        ]
+      },
+      "explication": "Historien et député modéré, Henri Wallon fait voter par 353 voix contre 352 un amendement précisant que le président de la République est élu pour sept ans par le Sénat et la Chambre des députés réunis. Le mot « République » entre ainsi dans les lois constitutionnelles, au sein d'une assemblée à majorité monarchiste. On le surnomme depuis le « père de la République ».",
+      "source": "Wikipédia (fr) — « Amendement Wallon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-2",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Quel président du Sénat a qualifié de « forfaiture » le recours au référendum de 1962 sur l'élection du président de la République ?",
+      "reponse": "Gaston Monnerville",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Alain Poher",
+          "Jacques Chaban-Delmas",
+          "Paul Reynaud",
+          "Guy Mollet",
+          "René Coty"
+        ]
+      },
+      "explication": "Né à Cayenne, Gaston Monnerville a présidé la deuxième chambre de 1947 à 1968, d'abord appelée Conseil de la République puis Sénat. Il jugeait contraire à la Constitution le recours à l'article 11 pour la réviser. Saisi par lui, le Conseil constitutionnel s'est déclaré incompétent pour contrôler une loi adoptée par référendum. Le général de Gaulle a ensuite boudé le Sénat.",
+      "source": "Wikipédia (fr) — « Gaston Monnerville »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-3",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Quelle liberté le Conseil constitutionnel a-t-il protégée dans sa décision fondatrice du 16 juillet 1971 ?",
+      "reponse": "Liberté d'association",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Liberté d'expression",
+          "Liberté de réunion",
+          "Liberté de la presse",
+          "Liberté syndicale",
+          "Liberté de conscience"
+        ]
+      },
+      "explication": "Le gouvernement voulait soumettre la création des associations à un contrôle préalable du juge, à la demande du préfet. Saisi par le président du Sénat, le Conseil censure la loi en s'appuyant, pour la première fois, sur le préambule de la Constitution et les « principes fondamentaux reconnus par les lois de la République ». Il devient ainsi un protecteur des libertés.",
+      "source": "Wikipédia (fr) — « Décision Liberté d'association »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-4",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Quel arrêt du Tribunal des conflits, rendu en 1873 au sujet d'une fillette renversée par un wagonnet, fonde le droit administratif ?",
+      "reponse": "Arrêt Blanco",
+      "variantes": [
+        "Blanco"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Arrêt Cadot",
+          "Arrêt Nicolo",
+          "Arrêt Benjamin",
+          "Arrêt Pelletier",
+          "Arrêt Terrier"
+        ]
+      },
+      "explication": "À Bordeaux, la petite Agnès Blanco avait été blessée par un wagonnet d'une manufacture de tabacs de l'État. Le 8 février 1873, le Tribunal des conflits juge que la responsabilité de l'État pour les dommages causés par ses services publics ne relève pas du Code civil, mais de règles spéciales et du juge administratif. Cette décision est étudiée par tous les étudiants en droit.",
+      "source": "Wikipédia (fr) — « Arrêt Blanco »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-5",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Quel article de la Constitution de 1958, appliqué une seule fois en 1961, confère au président des pouvoirs exceptionnels ?",
+      "reponse": "Article 16",
+      "variantes": [
+        "16"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 16
+      },
+      "explication": "Le général de Gaulle y a recouru d'avril à septembre 1961, après le putsch des généraux à Alger. L'article permet au président de prendre toutes les mesures exigées par les circonstances quand les institutions ou l'intégrité du territoire sont menacées de manière grave et immédiate. Depuis 2008, le Conseil constitutionnel peut être saisi au bout de trente jours pour vérifier si ces conditions sont toujours réunies.",
+      "source": "Wikipédia (fr) — « Article 16 de la Constitution de la Cinquième République française »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-6",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Par quel arrêt de 1989 le Conseil d'État a-t-il accepté de faire primer un traité sur une loi postérieure ?",
+      "reponse": "Arrêt Nicolo",
+      "variantes": [
+        "Nicolo"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Arrêt Jacques Vabre",
+          "Jacques Vabre",
+          "Arrêt Blanco",
+          "Arrêt Sarran",
+          "Arrêt Semoules"
+        ]
+      },
+      "explication": "Saisi par un électeur contestant les élections européennes de 1989, le Conseil d'État reconnaît le 20 octobre 1989 la supériorité des traités sur les lois, même votées après eux. Il mettait ainsi fin à sa jurisprudence des Semoules de 1968. La Cour de cassation avait franchi ce pas dès 1975, avec l'arrêt Jacques Vabre, laissant les deux ordres de juridiction longtemps en désaccord.",
+      "source": "Wikipédia (fr) — « Arrêt Nicolo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-7",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Depuis la révision constitutionnelle de 1974, combien de députés ou de sénateurs peuvent ensemble saisir le Conseil constitutionnel ?",
+      "reponse": "60",
+      "variantes": [
+        "Soixante"
+      ],
+      "validation": {
+        "type": "nombre",
+        "valeur": 60
+      },
+      "explication": "Voulue par Valéry Giscard d'Estaing, la révision du 29 octobre 1974 a ouvert la saisine du Conseil constitutionnel à 60 députés ou 60 sénateurs. Jusque-là, seuls le président de la République, le Premier ministre et les présidents des deux assemblées pouvaient le saisir. L'opposition s'en est rapidement emparée, et la plupart des grandes lois sont depuis examinées avant leur promulgation.",
+      "source": "Wikipédia (fr) — « Révision constitutionnelle française du 29 octobre 1974 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-8",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Quel titre gaélique porte le chef du gouvernement de la République d'Irlande ?",
+      "reponse": "Taoiseach",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tánaiste",
+          "Uachtarán",
+          "Dáil",
+          "Oireachtas",
+          "Seanad"
+        ]
+      },
+      "explication": "Le mot signifie « chef » en irlandais. Le titre a été créé par la Constitution de 1937, voulue par Éamon de Valera, qui fut le premier à le porter. Le Taoiseach est désigné par le Dáil Éireann, la chambre basse du Parlement, puis nommé par le président de la République. Son adjoint porte le titre de Tánaiste.",
+      "source": "Wikipédia (fr) — « Taoiseach »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-9",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Sous le Consulat, quelle assemblée discutait les projets de loi sans les voter, le Corps législatif les votant sans débat ?",
+      "reponse": "Tribunat",
+      "variantes": [
+        "Le Tribunat"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sénat conservateur",
+          "Conseil d'État",
+          "Conseil des Cinq-Cents",
+          "Conseil des Anciens",
+          "Tribunal"
+        ]
+      },
+      "explication": "La Constitution de l'an VIII, rédigée en 1799 après le coup d'État de Brumaire, divise volontairement le pouvoir législatif pour l'affaiblir. Composé de cent membres, le Tribunat devint un foyer d'opposition libérale à Bonaparte, qui l'épura dès 1802, puis le supprima en 1807. Benjamin Constant compta parmi les tribuns écartés.",
+      "source": "Wikipédia (fr) — « Tribunat »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "pol-10-10",
+      "categorie": "politique",
+      "niveau": 10,
+      "question": "Quel arrêt de la Cour suprême des États-Unis a fondé en 1803 le contrôle de constitutionnalité des lois ?",
+      "reponse": "Marbury v. Madison",
+      "variantes": [
+        "Marbury contre Madison",
+        "Marbury vs Madison",
+        "Marbury"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Roe v. Wade",
+          "Brown v. Board of Education",
+          "McCulloch v. Maryland",
+          "Dred Scott v. Sandford"
+        ]
+      },
+      "explication": "William Marbury, nommé juge de paix par le président John Adams dans les derniers jours de son mandat, n'avait jamais reçu sa commission, que le nouveau secrétaire d'État James Madison refusait de lui remettre. Sous la présidence du juge John Marshall, la Cour déclare inconstitutionnelle la loi sur laquelle Marbury fondait sa demande, s'attribuant ainsi le pouvoir d'écarter une loi.",
+      "source": "Wikipédia (fr) — « Marbury v. Madison »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    }
+  ]
+}

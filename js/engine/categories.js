@@ -1,4 +1,4 @@
-// Les 10 thèmes de Culturisk, leur couleur stable pendant toute la partie et leur pictogramme.
+// Les thèmes de Culturisk, leur couleur stable pendant toute la partie et leur pictogramme.
 
 export const CATEGORIES = [
   { id: 'sport', nom: 'Sport', court: 'Sport', couleur: '#ff4d4f', encre: '#2a0608', icone: 'sport' },
@@ -19,6 +19,14 @@ export const CATEGORIES = [
   { id: 'inventions', nom: 'Inventions et techniques', court: 'Inventions', couleur: '#9fb3c8', encre: '#121c26', icone: 'inventions' },
   { id: 'television', nom: 'Télévision et médias', court: 'Télé', couleur: '#e879f9', encre: '#2a0730', icone: 'television' },
   { id: 'marques', nom: 'Marques et économie', court: 'Marques', couleur: '#4fd1c5', encre: '#04221f', icone: 'marques' },
+  { id: 'philosophie', nom: 'Philosophie', court: 'Philo', couleur: '#c4b5fd', encre: '#1c1238', icone: 'philosophie' },
+  { id: 'geopolitique', nom: 'Géopolitique', court: 'Géopo', couleur: '#86efac', encre: '#052e16', icone: 'geopolitique' },
+  { id: 'politique', nom: 'Politique et institutions', court: 'Politique', couleur: '#fef08a', encre: '#2a2503', icone: 'politique' },
+  { id: 'espace', nom: 'Astronomie et espace', court: 'Espace', couleur: '#7dd3fc', encre: '#062132', icone: 'espace' },
+  { id: 'medecine', nom: 'Corps humain et médecine', court: 'Médecine', couleur: '#fca5a5', encre: '#3a0a0a', icone: 'medecine' },
+  { id: 'mathematiques', nom: 'Mathématiques et logique', court: 'Maths', couleur: '#fdba74', encre: '#2e1503', icone: 'mathematiques' },
+  { id: 'architecture', nom: 'Architecture et patrimoine', court: 'Archi', couleur: '#d6d3d1', encre: '#1f1c1a', icone: 'architecture' },
+  { id: 'mode', nom: 'Mode et design', court: 'Mode', couleur: '#f9a8d4', encre: '#3b0a24', icone: 'mode' },
 ];
 
 export const CATEGORY_IDS = CATEGORIES.map((c) => c.id);

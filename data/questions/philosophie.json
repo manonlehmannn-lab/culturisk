@@ -1,0 +1,2604 @@
+{
+  "categorie": "philosophie",
+  "questions": [
+    {
+      "id": "phi-01-1",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "Quel philosophe athénien, condamné à mort en 399 av. J.-C., dut boire la ciguë ?",
+      "reponse": "Socrate",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Platon",
+          "Aristote",
+          "Sénèque",
+          "Diogène"
+        ]
+      },
+      "explication": "Accusé d'impiété et de corrompre la jeunesse, Socrate fut condamné par un tribunal populaire d'Athènes. Il refusa de s'enfuir, comme le lui proposait son ami Criton, par respect pour les lois de la cité. Il n'a laissé aucun écrit : nous le connaissons surtout par les dialogues de son disciple Platon et par les textes de l'historien Xénophon.",
+      "anecdote": "Sa mort est le sujet d'un célèbre tableau de Jacques-Louis David, « La Mort de Socrate », peint en 1787 et conservé au Metropolitan Museum de New York.",
+      "source": "Wikipédia (fr) — « Socrate »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-01-2",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "Quel philosophe français a écrit « Je pense, donc je suis » ?",
+      "reponse": "René Descartes",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Blaise Pascal",
+          "Montaigne",
+          "Voltaire",
+          "Rousseau"
+        ]
+      },
+      "explication": "La formule paraît en français en 1637, puis en latin, « ego cogito, ergo sum », dans les « Principes de la philosophie » en 1644. Après avoir mis en doute tout ce qu'il croyait savoir, Descartes découvre une certitude qui résiste à ce doute : celle de sa propre pensée. Né en Touraine en 1596, il a passé une grande partie de sa vie aux Provinces-Unies.",
+      "anecdote": "Invité par la reine Christine de Suède, il mourut à Stockholm en 1650, peut-être affaibli par les leçons qu'elle exigeait à cinq heures du matin.",
+      "source": "Wikipédia (fr) — « René Descartes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-01-3",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "Quel philosophe grec a imaginé l'allégorie de la caverne, où des prisonniers ne voient que des ombres ?",
+      "reponse": "Platon",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Socrate",
+          "Aristote",
+          "Plotin",
+          "Pluton"
+        ]
+      },
+      "explication": "Dans cette allégorie, des hommes enchaînés depuis l'enfance prennent pour la réalité les ombres projetées sur une paroi. L'un d'eux, libéré, découvre peu à peu le monde extérieur puis le soleil, image du Bien. Platon illustre ainsi l'éducation philosophique : se détourner des apparences sensibles pour s'élever vers les Idées, seules réalités véritables.",
+      "anecdote": "« Platon » serait un surnom lié à la largeur de ses épaules ou de son front ; son vrai nom aurait été Aristoclès.",
+      "source": "Wikipédia (fr) — « Allégorie de la caverne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-01-4",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "Quel philosophe grec fut le précepteur du jeune Alexandre le Grand ?",
+      "reponse": "Aristote",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Platon",
+          "Socrate",
+          "Diogène",
+          "Xénophon"
+        ]
+      },
+      "explication": "Vers 343 av. J.-C., le roi Philippe II de Macédoine fit venir Aristote pour instruire son fils, alors âgé d'environ 13 ans. Élève de Platon pendant une vingtaine d'années, Aristote a écrit sur presque tous les domaines du savoir : logique, physique, biologie, morale, politique, poétique. Son influence a dominé la pensée occidentale et arabe jusqu'à la fin du Moyen Âge.",
+      "anecdote": "Né à Stagire, en Macédoine, il est souvent surnommé « le Stagirite ».",
+      "source": "Wikipédia (fr) — « Aristote »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-01-5",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "Quel sage chinois, mort en 479 av. J.-C., voit ses enseignements rassemblés dans les « Entretiens » ?",
+      "reponse": "Confucius",
+      "variantes": [
+        "Kongzi",
+        "Kong Fuzi",
+        "Kong Qiu"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Laozi",
+          "Lao-tseu",
+          "Mencius",
+          "Bouddha",
+          "Zhuangzi"
+        ]
+      },
+      "explication": "Les « Entretiens » ont été compilés par ses disciples après sa mort. Confucius y place au cœur de la vie sociale la vertu d'humanité, le respect des rites, la piété filiale et l'exemplarité des dirigeants. Devenue doctrine officielle sous la dynastie Han, sa pensée a façonné l'éducation et l'administration chinoises pendant plus de deux millénaires.",
+      "anecdote": "« Confucius » est une latinisation, due aux jésuites, de « Kong Fuzi », c'est-à-dire « maître Kong ».",
+      "source": "Wikipédia (fr) — « Confucius »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-01-6",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "Quel mot d'origine grecque signifie littéralement « amour de la sagesse » ?",
+      "reponse": "Philosophie",
+      "variantes": [
+        "Philosophia"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Philologie",
+          "Théologie",
+          "Philanthropie",
+          "Sophisme",
+          "Théosophie"
+        ]
+      },
+      "explication": "Le mot associe « philein », aimer, et « sophia », la sagesse. Selon une tradition rapportée par Cicéron et Diogène Laërce, Pythagore aurait été le premier à se dire « philosophe » : non pas sage, mais ami de la sagesse, celui qui la cherche sans la posséder. Le Socrate de Platon reprend cette idée : le philosophe est d'abord celui qui sait qu'il ne sait pas.",
+      "anecdote": "Le grec « sophia » se retrouve dans le prénom Sophie.",
+      "source": "Wikipédia (fr) — « Philosophie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-01-7",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "Quel philosophe grec, qui vivait dans une jarre, aurait lancé à Alexandre le Grand « Ôte-toi de mon soleil » ?",
+      "reponse": "Diogène",
+      "variantes": [
+        "Diogène de Sinope",
+        "Diogène le Cynique"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Socrate",
+          "Épicure",
+          "Diogène Laërce",
+          "Aristote"
+        ]
+      },
+      "explication": "Diogène de Sinope, figure de l'école cynique au IVe siècle av. J.-C., méprisait les conventions sociales et le confort. Selon les récits antiques, Alexandre lui proposa de lui accorder ce qu'il voudrait ; Diogène lui demanda seulement de s'écarter de son soleil. On le dit aussi parcourant Athènes en plein jour avec une lanterne, « cherchant un homme ».",
+      "anecdote": "« Cynique » vient du grec « kuôn », le chien : Diogène revendiquait ce surnom, lui qui vivait sans pudeur, comme un chien.",
+      "source": "Wikipédia (fr) — « Diogène de Sinope »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-01-8",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "Quel penseur allemand a rédigé avec Friedrich Engels le « Manifeste du parti communiste », publié en 1848 ?",
+      "reponse": "Karl Marx",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Friedrich Engels",
+          "Engels",
+          "Lénine",
+          "Hegel",
+          "Proudhon"
+        ]
+      },
+      "explication": "Publié à Londres en février 1848, le Manifeste s'ouvre sur « Un spectre hante l'Europe : le spectre du communisme » et se termine par « Prolétaires de tous les pays, unissez-vous ! ». Marx y présente l'histoire comme celle de la lutte des classes. Il développera ensuite sa critique du capitalisme dans « Le Capital », dont le premier livre paraît en 1867.",
+      "anecdote": "Exilé à Londres à partir de 1849, Marx y vécut jusqu'à sa mort en 1883 ; il est enterré au cimetière de Highgate.",
+      "source": "Wikipédia (fr) — « Manifeste du parti communiste »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-01-9",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "De quel philosophe grec dérive le mot qui désigne, dans le langage courant, un amateur de bonne chère et de plaisirs ?",
+      "reponse": "Épicure",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Épictète",
+          "Aristippe",
+          "Diogène",
+          "Dionysos",
+          "Socrate"
+        ]
+      },
+      "explication": "Le sens courant d'« épicurien » trahit la pensée d'Épicure (341-270 av. J.-C.). Pour lui, le plaisir est bien le but de la vie, mais il consiste surtout dans l'absence de douleur du corps et de trouble de l'âme. Il recommandait une vie simple, entouré d'amis, en ne satisfaisant que les désirs naturels et nécessaires.",
+      "anecdote": "Dans une lettre citée par Diogène Laërce, il demande un petit pot de fromage pour pouvoir « faire bombance » quand il le voudra.",
+      "source": "Wikipédia (fr) — « Épicure »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-01-10",
+      "categorie": "philosophie",
+      "niveau": 1,
+      "question": "Quel penseur florentin a donné son nom à un adjectif désignant une ruse sans scrupule ?",
+      "reponse": "Machiavel",
+      "variantes": [
+        "Nicolas Machiavel",
+        "Niccolò Machiavelli",
+        "Machiavelli"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Médicis",
+          "Borgia",
+          "Dante",
+          "Savonarole"
+        ]
+      },
+      "explication": "Niccolò Machiavelli (1469-1527) fut secrétaire de la chancellerie de la république de Florence avant d'être écarté au retour des Médicis. Il analyse la politique telle qu'elle se pratique et non telle qu'elle devrait être, ce qui lui valut une réputation de cynisme. L'adjectif « machiavélique » simplifie une pensée plus nuancée, attachée aussi aux institutions républicaines.",
+      "anecdote": "Arrêté et torturé en 1513, soupçonné de complot, il fut libéré peu après et se retira dans sa propriété proche de San Casciano.",
+      "source": "Wikipédia (fr) — « Nicolas Machiavel »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-1",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quel philosophe allemand a proclamé « Dieu est mort » dans « Le Gai Savoir » ?",
+      "reponse": "Friedrich Nietzsche",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Schopenhauer",
+          "Hegel",
+          "Kant",
+          "Heidegger",
+          "Marx"
+        ]
+      },
+      "explication": "La formule apparaît dans « Le Gai Savoir » (1882), notamment dans la bouche d'un « insensé » qui court sur la place du marché avec une lanterne. Nietzsche ne célèbre pas un triomphe : il constate l'effondrement des valeurs chrétiennes en Europe et redoute le nihilisme qui risque d'en découler. Il invite à créer de nouvelles valeurs.",
+      "anecdote": "Effondré psychiquement à Turin en janvier 1889, il passa ses onze dernières années dans un état de démence, soigné par sa mère puis par sa sœur.",
+      "source": "Wikipédia (fr) — « Le Gai Savoir »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-2",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quel philosophe genevois a publié en 1762 « Du contrat social » ?",
+      "reponse": "Jean-Jacques Rousseau",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Voltaire",
+          "Montesquieu",
+          "Diderot",
+          "Calvin"
+        ]
+      },
+      "explication": "« L'homme est né libre, et partout il est dans les fers » : ainsi s'ouvre le premier chapitre. Rousseau y cherche une forme d'association où chacun, en s'unissant à tous, n'obéisse pourtant qu'à lui-même. La souveraineté appartient au peuple et s'exprime par la volonté générale. Interdit en France et brûlé à Genève dès sa parution, le livre inspira plus tard les révolutionnaires.",
+      "anecdote": "Ses cendres ont été transférées au Panthéon en 1794 ; il y repose non loin de Voltaire, son grand adversaire.",
+      "source": "Wikipédia (fr) — « Du contrat social »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-3",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quelle école philosophique antique a donné un adjectif qualifiant celui qui supporte la douleur sans se plaindre ?",
+      "reponse": "Stoïcisme",
+      "variantes": [
+        "Stoïciens",
+        "École stoïcienne",
+        "Stoa",
+        "Portique",
+        "Stoïques"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Épicurisme",
+          "Cynisme",
+          "Scepticisme",
+          "Platonisme"
+        ]
+      },
+      "explication": "Le stoïcisme tient son nom du Portique peint d'Athènes, la « Stoa poikilè », où Zénon de Kition enseignait vers 300 av. J.-C. Ses disciples distinguent ce qui dépend de nous, nos jugements et nos actes, de ce qui n'en dépend pas, comme la maladie ou la mort. Le sage accepte l'ordre du monde et garde ainsi sa sérénité.",
+      "anecdote": "Ce portique devait son nom aux grandes peintures qui le décoraient, dont une représentation de la bataille de Marathon.",
+      "source": "Wikipédia (fr) — « Stoïcisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-4",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quelle philosophe a écrit « On ne naît pas femme : on le devient » dans « Le Deuxième Sexe » ?",
+      "reponse": "Simone de Beauvoir",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Simone Weil",
+          "Simone Veil",
+          "Hannah Arendt",
+          "Élisabeth Badinter"
+        ]
+      },
+      "explication": "Publié en 1949 en deux tomes, « Le Deuxième Sexe » analyse la manière dont la société fait de la femme « l'Autre » de l'homme. Beauvoir y montre que la féminité n'est pas un destin biologique mais une construction historique et culturelle. Le livre fit scandale à sa parution, avant de devenir une référence majeure du féminisme dans le monde entier.",
+      "anecdote": "Reçue à l'agrégation de philosophie en 1929, à 21 ans, elle fut classée deuxième, juste derrière Jean-Paul Sartre.",
+      "source": "Wikipédia (fr) — « Le Deuxième Sexe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-5",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quel penseur du XVIIe siècle a décrit l'homme comme « un roseau pensant » ?",
+      "reponse": "Blaise Pascal",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Descartes",
+          "René Descartes",
+          "Montaigne",
+          "La Rochefoucauld",
+          "Bossuet"
+        ]
+      },
+      "explication": "« L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant. » Ce fragment des « Pensées » exprime la grandeur et la misère humaines : l'univers peut écraser l'homme, mais l'homme sait qu'il meurt, ce que l'univers ignore. Les « Pensées » sont les notes d'une apologie du christianisme que Pascal, mort en 1662 à 39 ans, n'a pu achever.",
+      "anecdote": "Ces fragments, retrouvés à sa mort, ont été publiés pour la première fois en 1670 par ses proches de Port-Royal.",
+      "source": "Wikipédia (fr) — « Pensées (Pascal) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-6",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quel penseur des Lumières a théorisé la séparation des pouvoirs dans « De l'esprit des lois » ?",
+      "reponse": "Montesquieu",
+      "variantes": [
+        "Charles de Montesquieu",
+        "Charles-Louis de Secondat"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Voltaire",
+          "Rousseau",
+          "Tocqueville",
+          "Diderot",
+          "Locke"
+        ]
+      },
+      "explication": "Paru à Genève en 1748, « De l'esprit des lois » distingue la puissance législative, la puissance exécutrice et celle de juger. Pour éviter le despotisme, Montesquieu veut que « le pouvoir arrête le pouvoir ». Inspiré par son observation de la monarchie anglaise, ce principe a profondément marqué la Constitution des États-Unis de 1787 et la Déclaration des droits de l'homme de 1789.",
+      "anecdote": "De son vrai nom Charles-Louis de Secondat, baron de La Brède et de Montesquieu, il était aussi viticulteur dans le Bordelais.",
+      "source": "Wikipédia (fr) — « De l'esprit des lois »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-7",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quel mouvement intellectuel du XVIIIe siècle, porté par Voltaire, Diderot et Kant, prônait la raison contre les préjugés ?",
+      "reponse": "Lumières",
+      "variantes": [
+        "Siècle des Lumières",
+        "Aufklärung",
+        "Enlightenment"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Humanisme",
+          "Renaissance",
+          "Romantisme",
+          "Encyclopédisme",
+          "Rationalisme"
+        ]
+      },
+      "explication": "Les philosophes des Lumières veulent éclairer les esprits par la connaissance et combattent l'intolérance, l'arbitraire et la superstition. Leur grand chantier collectif est l'« Encyclopédie » de Diderot et d'Alembert, publiée de 1751 à 1772. En 1784, Kant résume l'esprit du mouvement par la devise « Sapere aude » : aie le courage de te servir de ton propre entendement.",
+      "source": "Wikipédia (fr) — « Siècle des Lumières »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-8",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quel écrivain a conclu son essai de 1942 par « Il faut imaginer Sisyphe heureux » ?",
+      "reponse": "Albert Camus",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean-Paul Sartre",
+          "Sartre",
+          "André Malraux",
+          "Simone de Beauvoir"
+        ]
+      },
+      "explication": "Dans « Le Mythe de Sisyphe », Camus décrit l'absurde : la confrontation entre l'appel humain au sens et le silence du monde. Condamné par les dieux à rouler éternellement un rocher, Sisyphe devient le héros absurde : lucide sur sa condition, il la fait sienne par sa révolte. L'essai forme un cycle avec le roman « L'Étranger » et la pièce « Caligula ».",
+      "anecdote": "Prix Nobel de littérature en 1957, Camus mourut moins de trois ans plus tard dans un accident de voiture, près de Villeblevin, dans l'Yonne.",
+      "source": "Wikipédia (fr) — « Le Mythe de Sisyphe »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-9",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quel mot, forgé par Thomas More en 1516 pour le titre de son livre, désigne une société idéale imaginaire ?",
+      "reponse": "Utopie",
+      "variantes": [
+        "Utopia"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dystopie",
+          "Uchronie",
+          "Atlantide",
+          "Eldorado"
+        ]
+      },
+      "explication": "More a formé ce mot à partir du grec : « ou-topos », le lieu qui n'existe nulle part, avec un jeu de mots sur « eu-topos », le lieu heureux. Son île d'Utopie, sans propriété privée, sert de miroir critique à l'Angleterre de son temps. Chancelier d'Henri VIII, More fut exécuté en 1535 pour avoir refusé de reconnaître le roi comme chef de l'Église.",
+      "anecdote": "Le livre fut d'abord publié en latin, à Louvain, avec l'aide de son ami Érasme.",
+      "source": "Wikipédia (fr) — « Utopia »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-02-10",
+      "categorie": "philosophie",
+      "niveau": 2,
+      "question": "Quelle branche de la philosophie s'interroge sur le bien et le mal, et sur la manière dont il faut agir ?",
+      "reponse": "Morale",
+      "variantes": [
+        "Éthique",
+        "Philosophie morale"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Esthétique",
+          "Logique",
+          "Métaphysique",
+          "Politique",
+          "Épistémologie"
+        ]
+      },
+      "explication": "Les deux mots sont souvent employés comme synonymes : « éthique » vient du grec « êthos », « morale » du latin « mores », et tous deux renvoient aux mœurs. Certains philosophes les distinguent pourtant : la morale énoncerait des devoirs universels, l'éthique chercherait plutôt les conditions d'une vie bonne. On parle aussi d'éthique appliquée, par exemple en médecine avec la bioéthique.",
+      "anecdote": "C'est Cicéron qui a forgé l'adjectif latin « moralis » pour traduire le grec « êthikos ».",
+      "source": "Wikipédia (fr) — « Morale »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-1",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Quel philosophe de Königsberg a publié la « Critique de la raison pure » en 1781 ?",
+      "reponse": "Emmanuel Kant",
+      "variantes": [
+        "Immanuel Kant"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Hegel",
+          "Fichte",
+          "Schopenhauer",
+          "Leibniz"
+        ]
+      },
+      "explication": "Kant s'y demande ce que la raison peut connaître par elle-même. Il montre que nous ne connaissons les choses que telles qu'elles nous apparaissent, à travers les formes de notre sensibilité, l'espace et le temps, et les concepts de notre entendement. Il compara lui-même ce renversement à celui de Copernic : c'est l'objet qui se règle sur notre connaissance, non l'inverse.",
+      "anecdote": "Il ne s'éloigna presque jamais de sa ville natale, et sa promenade quotidienne était, dit-on, si régulière que ses voisins réglaient leur montre sur son passage.",
+      "source": "Wikipédia (fr) — « Critique de la raison pure »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-2",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Quel philosophe fait dire à un personnage de « Huis clos » : « L'enfer, c'est les autres » ?",
+      "reponse": "Jean-Paul Sartre",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Albert Camus",
+          "Camus",
+          "Simone de Beauvoir",
+          "Jean Anouilh",
+          "Eugène Ionesco"
+        ]
+      },
+      "explication": "Créée à Paris en 1944, la pièce enferme trois morts dans un salon Second Empire, sans miroir et sans sommeil possible. Chacun dépend du regard des deux autres, qui le fige dans ce qu'il a fait. Sartre précisa plus tard qu'il ne voulait pas dire que nos rapports aux autres sont toujours infernaux, mais que le jugement d'autrui pèse sur la connaissance que nous avons de nous-mêmes.",
+      "anecdote": "La réplique revient à Garcin, un journaliste fusillé pour désertion.",
+      "source": "Wikipédia (fr) — « Huis clos »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-3",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Quel courant philosophique repose sur l'idée que « l'existence précède l'essence » ?",
+      "reponse": "Existentialisme",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Essentialisme",
+          "Structuralisme",
+          "Absurdisme",
+          "Phénoménologie",
+          "Personnalisme"
+        ]
+      },
+      "explication": "Selon cette formule, l'homme n'a pas de nature fixée d'avance : il surgit d'abord dans le monde, puis se définit par ses choix et ses actes. Il est donc entièrement responsable de ce qu'il devient. Sartre défendit cette idée en 1945 lors d'une conférence restée célèbre, publiée l'année suivante sous le titre « L'existentialisme est un humanisme ».",
+      "anecdote": "Après la Libération, l'existentialisme devint une mode associée aux caves de jazz et aux cafés de Saint-Germain-des-Prés, comme le Café de Flore.",
+      "source": "Wikipédia (fr) — « L'existentialisme est un humanisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-4",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Dans quel dialogue de Platon se trouve l'allégorie de la caverne ?",
+      "reponse": "La République",
+      "variantes": [
+        "République",
+        "Politeia"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Le Banquet",
+          "Phédon",
+          "Timée",
+          "Les Lois",
+          "Phèdre"
+        ]
+      },
+      "explication": "L'allégorie ouvre le livre VII de « La République », grand dialogue où Socrate cherche ce qu'est la justice. Platon y imagine une cité idéale organisée en trois classes et gouvernée par des philosophes, car seuls ceux qui ont contemplé le Bien sauraient diriger avec justice. Le titre grec, « Politeia », désigne plutôt la constitution ou l'organisation de la cité.",
+      "anecdote": "Platon reprend la question de la cité dans « Les Lois », son dernier et plus long dialogue, de manière plus concrète.",
+      "source": "Wikipédia (fr) — « La République (Platon) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-5",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Quel ouvrage de Descartes, paru en 1637, servait de préface à trois essais scientifiques, dont « La Géométrie » ?",
+      "reponse": "Discours de la méthode",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Méditations métaphysiques",
+          "Principes de la philosophie",
+          "Traité des passions",
+          "Règles pour la direction de l'esprit"
+        ]
+      },
+      "explication": "Publié sans nom d'auteur à Leyde, le « Discours » précédait « La Dioptrique », « Les Météores » et « La Géométrie ». Descartes y raconte son itinéraire intellectuel et énonce quatre règles : ne rien recevoir pour vrai sans évidence, diviser les difficultés, conduire ses pensées par ordre, tout dénombrer. Écrit en français et non en latin, il s'adressait à tous ceux qui usent de leur bon sens.",
+      "anecdote": "Sa première phrase est restée célèbre : « Le bon sens est la chose du monde la mieux partagée. »",
+      "source": "Wikipédia (fr) — « Discours de la méthode »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-6",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Quel empereur romain stoïcien a rédigé en grec les « Pensées pour moi-même » ?",
+      "reponse": "Marc Aurèle",
+      "variantes": [
+        "Marcus Aurelius",
+        "Marc-Aurèle"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sénèque",
+          "Épictète",
+          "Hadrien",
+          "Julien",
+          "Néron"
+        ]
+      },
+      "explication": "Empereur de 161 à 180, Marc Aurèle écrivit ces notes personnelles en partie pendant ses campagnes contre les peuples germaniques, au bord du Danube. Il s'y exhorte à accepter ce qui arrive, à faire son devoir et à se souvenir que la vie est brève. Destinées à lui seul, elles sont devenues l'un des textes les plus lus de la sagesse antique.",
+      "anecdote": "Sa statue équestre en bronze, au Capitole, aurait échappé à la fonte au Moyen Âge parce qu'on la croyait représenter Constantin, empereur chrétien.",
+      "source": "Wikipédia (fr) — « Pensées pour moi-même »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-7",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Quel traité de Machiavel, écrit en 1513, est dédié à Laurent de Médicis ?",
+      "reponse": "Le Prince",
+      "variantes": [
+        "Il Principe",
+        "De principatibus"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "L'Art de la guerre",
+          "Léviathan",
+          "Utopia",
+          "Le Courtisan"
+        ]
+      },
+      "explication": "Machiavel y explique comment conquérir et conserver un État. Le prince doit savoir être « renard » pour déjouer les pièges et « lion » pour effrayer les loups, et mieux vaut être craint qu'aimé si l'on ne peut être les deux. Rédigé après la disgrâce de son auteur, le texte circula en manuscrit et ne fut imprimé qu'en 1532, cinq ans après sa mort.",
+      "source": "Wikipédia (fr) — « Le Prince »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-8",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Quel auteur des « Essais » avait pour devise « Que sais-je ? » ?",
+      "reponse": "Michel de Montaigne",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Étienne de La Boétie",
+          "La Boétie",
+          "Blaise Pascal",
+          "Rabelais",
+          "Érasme"
+        ]
+      },
+      "explication": "Retiré dans la tour de son château du Périgord à partir de 1571, Montaigne commença les « Essais », qu'il enrichit jusqu'à sa mort en 1592. « Je suis moi-même la matière de mon livre », prévient-il. Sa devise, accompagnée d'une balance en équilibre, exprime un scepticisme assumé : suspendre son jugement plutôt qu'affirmer avec certitude.",
+      "anecdote": "Il fit peindre des sentences grecques et latines sur les poutres de sa bibliothèque, où on peut encore les lire.",
+      "source": "Wikipédia (fr) — « Essais (Montaigne) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-9",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Quel philosophe a publié en 1763 le « Traité sur la tolérance », à la suite de l'affaire Calas ?",
+      "reponse": "Voltaire",
+      "variantes": [
+        "François-Marie Arouet",
+        "Arouet"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Diderot",
+          "Rousseau",
+          "Montesquieu",
+          "Condorcet"
+        ]
+      },
+      "explication": "En 1762, le protestant toulousain Jean Calas fut supplicié, accusé à tort d'avoir tué son fils pour l'empêcher de se convertir au catholicisme. Depuis Ferney, Voltaire mena une longue campagne pour sa mémoire, et Calas fut réhabilité en 1765. L'affaire fit de Voltaire le symbole du combat contre le fanatisme et pour la liberté de conscience.",
+      "anecdote": "Il résumait ce combat par la formule « Écrasez l'infâme », dont il signait en abrégé certaines de ses lettres.",
+      "source": "Wikipédia (fr) — « Traité sur la tolérance »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-03-10",
+      "categorie": "philosophie",
+      "niveau": 3,
+      "question": "Quelle branche de la philosophie s'intéresse au beau et à l'art ?",
+      "reponse": "Esthétique",
+      "variantes": [
+        "Philosophie de l'art"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Éthique",
+          "Morale",
+          "Épistémologie",
+          "Poétique",
+          "Métaphysique"
+        ]
+      },
+      "explication": "Le mot vient du grec « aisthêsis », la sensation. Il a pris ce sens chez le philosophe allemand Alexander Baumgarten, auteur d'une « Aesthetica » parue à partir de 1750. Kant, dans la « Critique de la faculté de juger » (1790), y examine le jugement de goût : est beau, selon lui, ce qui plaît universellement sans concept.",
+      "source": "Wikipédia (fr) — « Esthétique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-1",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Quel philosophe d'Amsterdam, exclu de sa communauté juive en 1656, est l'auteur de « L'Éthique » ?",
+      "reponse": "Spinoza",
+      "variantes": [
+        "Baruch Spinoza",
+        "Baruch de Spinoza",
+        "Benedictus de Spinoza"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Leibniz",
+          "Descartes",
+          "Maïmonide",
+          "Malebranche"
+        ]
+      },
+      "explication": "Pour Spinoza, Dieu et la Nature ne font qu'un (« Deus sive Natura ») : il n'existe qu'une seule substance infinie, dont toutes choses sont des manifestations. « L'Éthique », démontrée selon l'ordre géométrique, avec définitions et propositions, conduit vers la joie et la liberté, que l'on atteint en comprenant les causes qui nous déterminent. Elle ne parut qu'après sa mort, en 1677.",
+      "anecdote": "Il gagnait une partie de sa vie en polissant des lentilles optiques ; il mourut à 44 ans, probablement d'une maladie pulmonaire.",
+      "source": "Wikipédia (fr) — « Baruch Spinoza »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-2",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Quel philosophe présocratique est associé à l'idée qu'on ne se baigne jamais deux fois dans le même fleuve ?",
+      "reponse": "Héraclite",
+      "variantes": [
+        "Héraclite d'Éphèse"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Parménide",
+          "Thalès",
+          "Empédocle",
+          "Démocrite",
+          "Anaximandre"
+        ]
+      },
+      "explication": "Héraclite d'Éphèse, vers 500 av. J.-C., voyait dans le monde un flux perpétuel où tout change et où les contraires s'engendrent : le jour et la nuit, la guerre et la paix. Ses écrits ne subsistent qu'en fragments cités par d'autres auteurs ; la formule sur le fleuve nous est notamment parvenue par Platon. Son style énigmatique lui valut le surnom d'« Obscur ».",
+      "anecdote": "Il voyait dans le feu le principe de toutes choses : le monde, écrit-il, a toujours été et sera un « feu toujours vivant ».",
+      "source": "Wikipédia (fr) — « Héraclite »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-3",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Quel philosophe grec a soutenu, avec son maître Leucippe, que la matière est faite d'atomes indivisibles ?",
+      "reponse": "Démocrite",
+      "variantes": [
+        "Démocrite d'Abdère"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Leucippe",
+          "Épicure",
+          "Empédocle",
+          "Héraclite",
+          "Anaxagore"
+        ]
+      },
+      "explication": "Démocrite (vers 460-370 av. J.-C.) pensait que tout est composé de particules invisibles, insécables — c'est le sens du grec « atomos » — qui se déplacent dans le vide. Leurs formes et leurs combinaisons expliquent la diversité des choses. Cette conception, reprise par Épicure puis par le poète latin Lucrèce, est restée purement spéculative jusqu'à la chimie moderne.",
+      "anecdote": "La tradition l'a surnommé « le philosophe qui rit », par opposition à Héraclite, « le philosophe qui pleure ».",
+      "source": "Wikipédia (fr) — « Démocrite »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-4",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Quel philosophe stoïcien, précepteur de Néron, a écrit les « Lettres à Lucilius » ?",
+      "reponse": "Sénèque",
+      "variantes": [
+        "Seneca",
+        "Lucius Annaeus Seneca"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cicéron",
+          "Marc Aurèle",
+          "Épictète",
+          "Lucrèce"
+        ]
+      },
+      "explication": "Né à Cordoue vers le début de notre ère, Sénèque fut l'un des hommes les plus puissants et les plus riches de Rome au début du règne de Néron, dont il avait été le précepteur. Dans ses lettres, il enseigne à bien employer le temps, à se préparer à la mort et à se libérer des passions. Accusé d'avoir pris part à la conjuration de Pison, il reçut l'ordre de se donner la mort en 65.",
+      "anecdote": "Il a aussi écrit des tragédies, dont une « Médée » et une « Phèdre », qui ont inspiré le théâtre classique français.",
+      "source": "Wikipédia (fr) — « Sénèque »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-5",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Quel philosophe anglais a popularisé, en 1642, la formule « l'homme est un loup pour l'homme », empruntée à Plaute ?",
+      "reponse": "Thomas Hobbes",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "John Locke",
+          "Francis Bacon",
+          "Machiavel",
+          "David Hume"
+        ]
+      },
+      "explication": "La formule figure dans la dédicace du « De Cive », où Hobbes l'oppose d'ailleurs à une autre : « l'homme est un dieu pour l'homme ». Dans « Léviathan » (1651), il décrit l'état de nature comme une guerre de chacun contre chacun, où la vie est « solitaire, misérable, dangereuse, animale et brève ». Pour en sortir, les hommes confient leur pouvoir à un souverain absolu.",
+      "anecdote": "Né prématurément en 1588, alors que l'Invincible Armada menaçait l'Angleterre, il disait que sa mère avait mis au monde des jumeaux : lui et la peur.",
+      "source": "Wikipédia (fr) — « Thomas Hobbes »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-6",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Quel courant philosophique, représenté par Locke et Hume, soutient que toute connaissance vient de l'expérience ?",
+      "reponse": "Empirisme",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rationalisme",
+          "Idéalisme",
+          "Positivisme",
+          "Pragmatisme",
+          "Matérialisme"
+        ]
+      },
+      "explication": "Pour les empiristes, l'esprit ne contient aucune idée innée : il reçoit tout des sens. Locke compare l'esprit à la naissance à une feuille blanche, et Hume montre que l'idée de cause n'est qu'une habitude née de la répétition des expériences. Ils s'opposent aux rationalistes comme Descartes ou Leibniz, pour qui la raison possède des principes indépendants de l'expérience.",
+      "anecdote": "Le mot vient du grec « empeiria », l'expérience ; dans l'Antiquité, les « empiriques » formaient une école de médecins.",
+      "source": "Wikipédia (fr) — « Empirisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-7",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Comment appelle-t-on l'art d'« accoucher les esprits » par le questionnement, pratiqué par Socrate ?",
+      "reponse": "Maïeutique",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dialectique",
+          "Ironie",
+          "Rhétorique",
+          "Herméneutique",
+          "Sophistique"
+        ]
+      },
+      "explication": "Dans le « Théétète » de Platon, Socrate se compare à sa mère Phénarète, sage-femme : il n'enseigne rien, mais aide les autres à mettre au jour les idées qu'ils portent en eux, puis vérifie si elles sont viables. Le mot vient du grec « maieutikê », l'art de l'accouchement. La méthode commence souvent par l'« ironie », qui fait reconnaître à l'interlocuteur son ignorance.",
+      "source": "Wikipédia (fr) — « Maïeutique (philosophie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-8",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Quel nom portait l'école fondée par Platon à Athènes vers 387 av. J.-C. ?",
+      "reponse": "Académie",
+      "variantes": [
+        "Académie de Platon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lycée",
+          "Portique",
+          "Jardin",
+          "Stoa",
+          "Gymnase"
+        ]
+      },
+      "explication": "L'école tirait son nom d'un bois sacré consacré au héros Akadémos, aux portes d'Athènes. On y étudiait la philosophie, mais aussi les mathématiques, l'astronomie et la politique ; Aristote y fut élève pendant une vingtaine d'années. Le mot a ensuite désigné de nombreuses sociétés savantes, comme l'Académie française, fondée en 1635.",
+      "anecdote": "Selon une tradition tardive, l'entrée portait l'inscription « Que nul n'entre ici s'il n'est géomètre ».",
+      "source": "Wikipédia (fr) — « Académie de Platon »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-9",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Quel terme, né du classement des œuvres d'Aristote, désigne l'étude de l'être en tant qu'être et des premiers principes ?",
+      "reponse": "Métaphysique",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Physique",
+          "Ontologie",
+          "Théologie",
+          "Épistémologie",
+          "Logique"
+        ]
+      },
+      "explication": "Au Ier siècle av. J.-C., l'éditeur Andronicos de Rhodes aurait rangé certains traités d'Aristote « après la physique », en grec « meta ta phusika ». Le titre, d'abord simple indication de place, a fini par désigner la science de ce qui dépasse le monde physique : l'être, l'âme, Dieu, la liberté. Aristote appelait lui-même cette discipline la « philosophie première ».",
+      "source": "Wikipédia (fr) — « Métaphysique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-04-10",
+      "categorie": "philosophie",
+      "niveau": 4,
+      "question": "Quelle doctrine morale fait du plaisir le souverain bien ?",
+      "reponse": "Hédonisme",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Stoïcisme",
+          "Eudémonisme",
+          "Ascétisme",
+          "Utilitarisme",
+          "Cynisme"
+        ]
+      },
+      "explication": "Le mot vient du grec « hêdonê », le plaisir. Dans l'Antiquité, Aristippe de Cyrène, disciple de Socrate, prônait la recherche du plaisir présent, y compris corporel. Épicure en défendit une version plus sobre, fondée sur le calme de l'âme. Au XVIIIe siècle, le médecin et philosophe La Mettrie en fit l'éloge dans « L'Art de jouir ».",
+      "source": "Wikipédia (fr) — « Hédonisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-1",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Quel philosophe allemand achevait sa « Phénoménologie de l'esprit » lorsque Napoléon entra à Iéna, en 1806 ?",
+      "reponse": "Hegel",
+      "variantes": [
+        "Georg Wilhelm Friedrich Hegel",
+        "Friedrich Hegel",
+        "G. W. F. Hegel"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fichte",
+          "Schelling",
+          "Kant",
+          "Schopenhauer",
+          "Marx"
+        ]
+      },
+      "explication": "Le 13 octobre 1806, veille de la bataille d'Iéna, Hegel écrit avoir vu l'Empereur, « cette âme du monde », traverser la ville à cheval. Sa « Phénoménologie », parue en 1807, retrace le chemin de la conscience jusqu'au savoir absolu, avec notamment la célèbre dialectique du maître et de l'esclave. Sa philosophie de l'histoire a profondément influencé Marx.",
+      "anecdote": "Au séminaire protestant de Tübingen, Hegel partagea une chambre avec Schelling et le poète Hölderlin.",
+      "source": "Wikipédia (fr) — « Phénoménologie de l'esprit »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-2",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Quel philosophe soutenait que nous vivons dans « le meilleur des mondes possibles », idée raillée par Voltaire ?",
+      "reponse": "Leibniz",
+      "variantes": [
+        "Gottfried Wilhelm Leibniz",
+        "Gottfried Leibniz"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Spinoza",
+          "Malebranche",
+          "Pangloss",
+          "Newton",
+          "Descartes"
+        ]
+      },
+      "explication": "Dans ses « Essais de théodicée » (1710), Leibniz soutient que Dieu, infiniment bon et sage, a choisi de créer le meilleur des mondes possibles, même si le mal y existe. Voltaire, bouleversé par le tremblement de terre de Lisbonne en 1755, s'en moque dans « Candide » à travers le précepteur Pangloss. Leibniz inventa aussi, indépendamment de Newton, le calcul infinitésimal.",
+      "source": "Wikipédia (fr) — « Essais de théodicée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-3",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Quel philosophe français, auteur de « L'Évolution créatrice », a reçu le prix Nobel de littérature 1927 ?",
+      "reponse": "Henri Bergson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Jean-Paul Sartre",
+          "Albert Camus",
+          "Romain Rolland",
+          "Alain"
+        ]
+      },
+      "explication": "Publiée en 1907, « L'Évolution créatrice » décrit la vie comme un « élan vital » qui invente sans cesse des formes nouvelles. Bergson oppose au temps mesuré des horloges la durée vécue par la conscience. Ses cours au Collège de France attiraient une foule si nombreuse qu'ils devinrent un événement mondain du Paris de la Belle Époque.",
+      "anecdote": "Il est aussi l'auteur d'un essai sur le comique, « Le Rire », paru en 1900.",
+      "source": "Wikipédia (fr) — « Henri Bergson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-4",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Quelle philosophe a forgé l'expression « banalité du mal » en suivant le procès d'Adolf Eichmann ?",
+      "reponse": "Hannah Arendt",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Simone Weil",
+          "Simone de Beauvoir",
+          "Rosa Luxemburg",
+          "Martin Heidegger"
+        ]
+      },
+      "explication": "Envoyée à Jérusalem en 1961 par le magazine « The New Yorker », Arendt découvre en Eichmann non un monstre, mais un fonctionnaire médiocre, incapable de penser par lui-même, qui organisait les déportations par obéissance et par carriérisme. Son livre « Eichmann à Jérusalem » (1963) suscita de vives polémiques. Elle avait publié « Les Origines du totalitarisme » en 1951.",
+      "anecdote": "Née en Allemagne en 1906, elle fut l'élève de Martin Heidegger à Marbourg, avant de fuir le nazisme en 1933.",
+      "source": "Wikipédia (fr) — « Eichmann à Jérusalem »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-5",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Quel philosophe stoïcien, ancien esclave, distinguait « ce qui dépend de nous » de « ce qui n'en dépend pas » ?",
+      "reponse": "Épictète",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Épicure",
+          "Sénèque",
+          "Marc Aurèle",
+          "Diogène",
+          "Zénon"
+        ]
+      },
+      "explication": "Né vers 50 en Phrygie, Épictète fut esclave à Rome avant d'être affranchi. Chassé de la ville par l'empereur Domitien avec les autres philosophes, il ouvrit une école à Nicopolis, en Grèce. Il n'écrivit rien : son disciple Arrien a consigné son enseignement dans les « Entretiens » et dans le « Manuel », bref résumé de sa doctrine.",
+      "anecdote": "La tradition rapporte qu'il boitait, peut-être à la suite de mauvais traitements subis lorsqu'il était esclave.",
+      "source": "Wikipédia (fr) — « Épictète »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-6",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Comment Kant nomme-t-il le commandement moral qui s'impose sans condition, quel que soit le but poursuivi ?",
+      "reponse": "Impératif catégorique",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Impératif hypothétique",
+          "Loi naturelle",
+          "Règle d'or",
+          "Volonté générale"
+        ]
+      },
+      "explication": "Kant l'oppose à l'impératif hypothétique, qui ne commande qu'en vue d'une fin : « si tu veux être en bonne santé, fais du sport ». Dans les « Fondements de la métaphysique des mœurs » (1785), il en donne plusieurs formules, dont celle-ci : traiter l'humanité, en soi et en autrui, toujours comme une fin, jamais simplement comme un moyen. Le mensonge est ainsi interdit, même pour une bonne cause.",
+      "source": "Wikipédia (fr) — « Impératif catégorique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-7",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Quelle doctrine morale, défendue par Bentham et Mill, vise « le plus grand bonheur du plus grand nombre » ?",
+      "reponse": "Utilitarisme",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hédonisme",
+          "Libéralisme",
+          "Pragmatisme",
+          "Eudémonisme",
+          "Altruisme"
+        ]
+      },
+      "explication": "Pour Jeremy Bentham, une action est bonne si elle augmente la somme totale de plaisir et diminue celle de la douleur ; il proposait même de calculer ces quantités. Son héritier John Stuart Mill distingua des plaisirs de qualités différentes : mieux vaut être « un Socrate insatisfait qu'un imbécile satisfait ». Cette morale juge les actes à leurs conséquences, non aux intentions.",
+      "anecdote": "Selon ses volontés, le squelette de Bentham, habillé et surmonté d'une tête de cire, est exposé à l'University College de Londres.",
+      "source": "Wikipédia (fr) — « Utilitarisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-8",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Quel terme grec désigne l'absence de trouble de l'âme, recherchée par les épicuriens et les sceptiques ?",
+      "reponse": "Ataraxie",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Apathie",
+          "Aponie",
+          "Ascèse",
+          "Ataxie",
+          "Catharsis",
+          "Euthymie"
+        ]
+      },
+      "explication": "Pour Épicure, le bonheur repose sur deux absences : celle de douleur dans le corps, l'aponie, et celle de trouble dans l'âme, l'ataraxie. Il faut pour cela se libérer de la crainte des dieux et de la mort : « la mort n'est rien pour nous », puisque là où elle est, nous ne sommes plus. Les sceptiques pensaient l'atteindre en suspendant leur jugement.",
+      "source": "Wikipédia (fr) — « Ataraxie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-9",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Quel dialogue de Platon, consacré à l'amour, se déroule lors d'un repas chez le poète Agathon ?",
+      "reponse": "Le Banquet",
+      "variantes": [
+        "Banquet",
+        "Symposium"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Phèdre",
+          "Phédon",
+          "La République",
+          "Lysis",
+          "Gorgias"
+        ]
+      },
+      "explication": "Pour fêter la victoire d'Agathon à un concours de tragédie, les convives prononcent tour à tour un éloge d'Éros. Socrate rapporte l'enseignement de Diotime, une prêtresse de Mantinée : l'amour conduit, degré par degré, de la beauté d'un corps à celle des âmes, puis à la contemplation du Beau en soi. Le dialogue se clôt sur l'arrivée d'Alcibiade, ivre.",
+      "anecdote": "L'expression « amour platonique », pour un amour chaste, vient d'une lecture de ce dialogue par les humanistes de la Renaissance.",
+      "source": "Wikipédia (fr) — « Le Banquet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-05-10",
+      "categorie": "philosophie",
+      "niveau": 5,
+      "question": "Quel navire, dont on remplace une à une toutes les planches, donne son nom à un célèbre paradoxe sur l'identité ?",
+      "reponse": "Bateau de Thésée",
+      "variantes": [
+        "Navire de Thésée",
+        "Paradoxe du bateau de Thésée"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Argo",
+          "Bateau d'Ulysse",
+          "Arche de Noé",
+          "Navire Argo",
+          "Radeau de la Méduse"
+        ]
+      },
+      "explication": "Selon Plutarque, les Athéniens conservèrent le navire sur lequel Thésée était revenu de Crète, en remplaçant les planches pourries à mesure. Les philosophes se demandaient s'il s'agissait encore du même bateau. Au XVIIe siècle, Thomas Hobbes compliqua l'énigme : si l'on reconstruisait un second navire avec les vieilles planches, lequel serait le véritable ?",
+      "source": "Wikipédia (fr) — « Bateau de Thésée »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-1",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Quel penseur français a publié « De la démocratie en Amérique » après un voyage aux États-Unis en 1831 ?",
+      "reponse": "Alexis de Tocqueville",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Montesquieu",
+          "Benjamin Constant",
+          "Chateaubriand",
+          "Raymond Aron"
+        ]
+      },
+      "explication": "Officiellement chargé d'étudier le système pénitentiaire américain avec son ami Gustave de Beaumont, Tocqueville y observa surtout une société démocratique. Dans son livre, paru en deux parties en 1835 et 1840, il loue l'égalité des conditions et la vitalité des associations, mais met en garde contre la « tyrannie de la majorité » et un despotisme doux qui rendrait les citoyens dépendants de l'État.",
+      "source": "Wikipédia (fr) — « De la démocratie en Amérique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-2",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Quel personnage, inspiré d'un prophète perse, est le héros d'un livre de Nietzsche publié de 1883 à 1885 ?",
+      "reponse": "Zarathoustra",
+      "variantes": [
+        "Zarathushtra",
+        "Zoroastre",
+        "Ainsi parlait Zarathoustra"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ahura Mazda",
+          "Dionysos",
+          "Mani",
+          "Ahriman"
+        ]
+      },
+      "explication": "« Ainsi parlait Zarathoustra » met en scène un sage qui descend de sa montagne pour enseigner aux hommes le surhomme, l'éternel retour et la volonté de puissance. Nietzsche choisit le fondateur du zoroastrisme, qu'il tenait pour l'inventeur de la morale du bien et du mal, afin de lui faire annoncer son dépassement. Le livre inspira en 1896 un poème symphonique à Richard Strauss.",
+      "anecdote": "L'introduction de cette œuvre de Strauss est devenue célèbre grâce au film « 2001, l'Odyssée de l'espace » de Stanley Kubrick (1968).",
+      "source": "Wikipédia (fr) — « Ainsi parlait Zarathoustra »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-3",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Dans quel établissement, ouvert près d'un sanctuaire d'Apollon, Aristote enseignait-il à Athènes ?",
+      "reponse": "Lycée",
+      "variantes": [
+        "Lykeion"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Académie",
+          "Portique",
+          "Jardin",
+          "Gymnase",
+          "Stoa"
+        ]
+      },
+      "explication": "Aristote fonda son école vers 335 av. J.-C. dans un gymnase proche d'un sanctuaire d'Apollon Lykeios, d'où son nom. Ses disciples furent appelés péripatéticiens, du grec « peripatein », se promener, peut-être parce qu'il enseignait en marchant sous des allées couvertes. Le mot a été repris en France en 1802, sous le Consulat, pour désigner les nouveaux établissements d'enseignement secondaire.",
+      "source": "Wikipédia (fr) — « Péripatétisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-4",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Par quelle expression désigne-t-on la vertu selon Aristote, située entre deux vices, l'un par excès, l'autre par défaut ?",
+      "reponse": "Juste milieu",
+      "variantes": [
+        "Juste mesure",
+        "Mesotês",
+        "Médiété"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tempérance",
+          "Prudence",
+          "Équilibre",
+          "Modération"
+        ]
+      },
+      "explication": "Dans l'« Éthique à Nicomaque », le courage se situe ainsi entre la lâcheté et la témérité, la générosité entre l'avarice et la prodigalité. Ce milieu n'est pas une moyenne arithmétique : il dépend de chacun et des circonstances, et c'est l'homme prudent qui sait le déterminer. La vertu est une disposition acquise par l'habitude : on devient juste en accomplissant des actes justes.",
+      "anecdote": "L'ouvrage tient peut-être son titre de Nicomaque, fils d'Aristote, qui aurait édité les notes de son père.",
+      "source": "Wikipédia (fr) — « Éthique à Nicomaque »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-5",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Quel traité d'éducation de Rousseau, publié en 1762, porte le prénom de l'élève qu'il imagine ?",
+      "reponse": "Émile",
+      "variantes": [
+        "Émile ou De l'éducation"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sophie",
+          "Julie",
+          "Candide",
+          "Télémaque"
+        ]
+      },
+      "explication": "Rousseau y suit un enfant fictif de sa naissance à son mariage avec Sophie. Il défend d'abord une éducation « négative », qui protège l'enfant des vices plutôt que de lui imposer des leçons, et le laisse apprendre par l'expérience. Le livre fut condamné par le Parlement de Paris et brûlé, notamment à cause de la « Profession de foi du vicaire savoyard » qu'il contient.",
+      "anecdote": "Rousseau avait lui-même abandonné ses cinq enfants aux Enfants-Trouvés, ce que Voltaire révéla publiquement en 1764.",
+      "source": "Wikipédia (fr) — « Émile ou De l'éducation »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-6",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Quel philosophe franciscain du XIVe siècle a laissé son nom à un « rasoir », principe d'économie des hypothèses ?",
+      "reponse": "Guillaume d'Ockham",
+      "variantes": [
+        "Ockham",
+        "William of Ockham",
+        "Occam",
+        "Guillaume d'Occam"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Thomas d'Aquin",
+          "Duns Scot",
+          "Roger Bacon",
+          "Jean Buridan"
+        ]
+      },
+      "explication": "Le « rasoir d'Ockham » invite à ne pas multiplier les entités sans nécessité et à préférer, entre deux explications, celle qui fait le moins d'hypothèses. La formule latine célèbre n'apparaît pas telle quelle dans ses œuvres, mais le principe y est omniprésent. Né vers 1285 dans le village anglais d'Ockham, Guillaume est aussi un grand défenseur du nominalisme.",
+      "anecdote": "Convoqué à Avignon par le pape, il s'enfuit en 1328 et se réfugia auprès de l'empereur Louis de Bavière.",
+      "source": "Wikipédia (fr) — « Rasoir d'Ockham »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-7",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Quelle hypothèse Descartes forge-t-il dans les « Méditations métaphysiques » : un être tout-puissant et rusé qui le tromperait sans cesse ?",
+      "reponse": "Malin génie",
+      "variantes": [
+        "Le Malin génie",
+        "Génie malin",
+        "Dieu trompeur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Démon de Laplace",
+          "Démon de Maxwell",
+          "Diable",
+          "Cerveau dans une cuve"
+        ]
+      },
+      "explication": "Dans la première méditation (1641), Descartes pousse le doute à l'extrême : un « malin génie » pourrait lui faire croire au ciel, aux corps et même aux vérités les plus simples. Ce doute méthodique lui permet de trouver une vérité inébranlable : même trompé, il faut qu'il existe pour être trompé. L'hypothèse annonce les scénarios modernes de réalité simulée.",
+      "anecdote": "Le film « Matrix » (1999) est souvent présenté comme une transposition moderne de ce scénario.",
+      "source": "Wikipédia (fr) — « Méditations métaphysiques »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-8",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Quel philosophe danois, souvent présenté comme le père de l'existentialisme, a publié « Ou bien… ou bien » en 1843 ?",
+      "reponse": "Søren Kierkegaard",
+      "variantes": [
+        "Soren Kierkegaard"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Hans Christian Andersen",
+          "Nietzsche",
+          "Schopenhauer",
+          "Heidegger"
+        ]
+      },
+      "explication": "Kierkegaard publiait souvent sous des pseudonymes, comme Victor Eremita pour « Ou bien… ou bien ». Il y oppose la vie esthétique, vouée au plaisir et à l'instant, à la vie éthique, faite d'engagement. Contre les grands systèmes comme celui de Hegel, il défend l'existence singulière, l'angoisse et la liberté du choix, thèmes repris au XXe siècle par les existentialistes.",
+      "anecdote": "Son nom signifie en danois « cimetière », littéralement « cour d'église ».",
+      "source": "Wikipédia (fr) — « Søren Kierkegaard »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-9",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Quel penseur socialiste français a répondu « C'est le vol ! » à la question « Qu'est-ce que la propriété ? » en 1840 ?",
+      "reponse": "Pierre-Joseph Proudhon",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Karl Marx",
+          "Bakounine",
+          "Charles Fourier",
+          "Saint-Simon",
+          "Louis Blanc"
+        ]
+      },
+      "explication": "Dans ce mémoire de 1840, Proudhon dénonce le revenu que le propriétaire tire du travail d'autrui. Il est aussi le premier à se revendiquer « anarchiste », au sens d'une société sans gouvernement, organisée par des contrats libres et la fédération des producteurs. D'abord en dialogue avec Marx, il fut ensuite durement critiqué par lui dans « Misère de la philosophie » (1847).",
+      "anecdote": "Issu d'une famille modeste de Besançon, il fut d'abord ouvrier typographe avant de se consacrer à l'écriture.",
+      "source": "Wikipédia (fr) — « Qu'est-ce que la propriété ? »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-06-10",
+      "categorie": "philosophie",
+      "niveau": 6,
+      "question": "Quel philosophe français a publié en 1961 « Histoire de la folie à l'âge classique » ?",
+      "reponse": "Michel Foucault",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Gilles Deleuze",
+          "Jacques Derrida",
+          "Pierre Bourdieu",
+          "Jacques Lacan"
+        ]
+      },
+      "explication": "Issu de sa thèse de doctorat, le livre montre comment l'âge classique a séparé la folie de la raison, notamment avec la création de l'Hôpital général de Paris en 1656, où l'on enferma mendiants, vagabonds et insensés. Foucault y voit naître une figure moderne du fou, devenu objet de la médecine. Il fut ensuite élu au Collège de France, en 1970.",
+      "anecdote": "Il mourut en 1984 du sida, l'une des premières personnalités françaises emportées par cette maladie.",
+      "source": "Wikipédia (fr) — « Histoire de la folie à l'âge classique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-1",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Quel mot, forgé par Auguste Comte au XIXe siècle, désigne le souci désintéressé du bien d'autrui ?",
+      "reponse": "Altruisme",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Philanthropie",
+          "Égoïsme",
+          "Charité",
+          "Bienveillance",
+          "Positivisme"
+        ]
+      },
+      "explication": "Comte l'a formé à partir du latin « alter », l'autre, peut-être par l'intermédiaire de l'italien « altrui », pour l'opposer à l'égoïsme. Fondateur du positivisme, il voulait refonder la société sur la science et imagina même une « religion de l'Humanité », avec son calendrier et ses grands hommes. Sa devise résume cette morale : « Vivre pour autrui ».",
+      "source": "Wikipédia (fr) — « Auguste Comte »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-2",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Quel philosophe allemand a publié « Être et Temps » en 1927 ?",
+      "reponse": "Martin Heidegger",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Edmund Husserl",
+          "Karl Jaspers",
+          "Hannah Arendt",
+          "Ernst Jünger",
+          "Wittgenstein"
+        ]
+      },
+      "explication": "Dédié à son maître Edmund Husserl, « Être et Temps » relance la question du sens de l'être, oubliée selon Heidegger depuis les Grecs. Il y analyse le Dasein, l'« être-là » humain, jeté dans le monde et voué à la mort, qui peut exister de manière authentique ou se perdre dans l'anonymat du « on ». Son adhésion au parti nazi en 1933 pèse durablement sur sa réception.",
+      "anecdote": "Il écrivit une grande partie de son œuvre dans un chalet de la Forêt-Noire, à Todtnauberg.",
+      "source": "Wikipédia (fr) — « Être et Temps »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-3",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Quel philosophe autrichien conclut son « Tractatus logico-philosophicus » par « Ce dont on ne peut parler, il faut le taire » ?",
+      "reponse": "Ludwig Wittgenstein",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Bertrand Russell",
+          "Karl Popper",
+          "Rudolf Carnap",
+          "Gottlob Frege"
+        ]
+      },
+      "explication": "Paru en 1921, le « Tractatus » est un texte bref, fait de propositions numérotées. Wittgenstein y délimite ce que le langage peut dire du monde : l'éthique ou le sens de la vie relèvent de l'indicible. Croyant avoir résolu les problèmes de la philosophie, il se fit instituteur dans des villages autrichiens, avant de revenir à Cambridge et de remettre en cause ses propres thèses.",
+      "anecdote": "Issu de l'une des familles les plus riches de Vienne, il renonça à son héritage au profit de ses frères et sœurs.",
+      "source": "Wikipédia (fr) — « Tractatus logico-philosophicus »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-4",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Sous quel nom latinisé connaît-on Ibn Rushd, philosophe de Cordoue célèbre pour ses commentaires d'Aristote ?",
+      "reponse": "Averroès",
+      "variantes": [
+        "Averroes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Avicenne",
+          "Maïmonide",
+          "Al-Farabi",
+          "Al-Ghazali",
+          "Ibn Khaldoun"
+        ]
+      },
+      "explication": "Né à Cordoue en 1126, Ibn Rushd fut juge et médecin. Ses commentaires sur l'œuvre d'Aristote, traduits en latin et en hébreu, eurent un retentissement immense dans l'Europe chrétienne, où les scolastiques l'appelaient simplement « le Commentateur ». Il défendait l'accord entre la philosophie et la révélation. Disgracié à la fin de sa vie, il mourut à Marrakech en 1198.",
+      "anecdote": "Raphaël l'aurait représenté, coiffé d'un turban, dans sa fresque « L'École d'Athènes » au Vatican.",
+      "source": "Wikipédia (fr) — « Averroès »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-5",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Quel ami de Montaigne est l'auteur du « Discours de la servitude volontaire » ?",
+      "reponse": "Étienne de La Boétie",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nom": "La Boétie",
+        "pieges": [
+          "Pierre Charron",
+          "Agrippa d'Aubigné",
+          "Jean Bodin",
+          "Pierre de Ronsard"
+        ]
+      },
+      "explication": "Le jeune juriste s'étonne que tant d'hommes supportent un tyran qui n'a d'autre puissance que celle qu'ils lui donnent : « Soyez résolus de ne servir plus, et vous voilà libres. » Le texte, diffusé en copies manuscrites, fut repris par des pamphlétaires protestants après la Saint-Barthélemy. De leur amitié, Montaigne écrira : « Parce que c'était lui, parce que c'était moi. »",
+      "anecdote": "La Boétie mourut en 1563, à 32 ans ; Montaigne, présent à son chevet, hérita de sa bibliothèque.",
+      "source": "Wikipédia (fr) — « Discours de la servitude volontaire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-6",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Dans « La République » de Platon, quel berger découvre un anneau qui le rend invisible ?",
+      "reponse": "Gygès",
+      "variantes": [
+        "Gyges",
+        "Anneau de Gygès"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Midas",
+          "Crésus",
+          "Candaule",
+          "Persée",
+          "Frodon"
+        ]
+      },
+      "explication": "Glaucon raconte que Gygès, berger au service du roi de Lydie, trouve un anneau d'or qui le rend invisible quand il en tourne le chaton vers l'intérieur. Il en profite pour séduire la reine, tuer le roi et s'emparer du trône. La question posée est redoutable : un homme assuré de l'impunité resterait-il juste ? Toute la suite du dialogue tente d'y répondre.",
+      "anecdote": "Hérodote raconte une autre version, sans anneau magique, où Gygès tue le roi Candaule à l'instigation de la reine.",
+      "source": "Wikipédia (fr) — « Anneau de Gygès »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-7",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Quel philosophe grec, qui aurait accompagné Alexandre jusqu'en Inde, a donné son nom à un scepticisme radical ?",
+      "reponse": "Pyrrhon",
+      "variantes": [
+        "Pyrrhon d'Élis"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pyrrhus",
+          "Sextus Empiricus",
+          "Carnéade",
+          "Diogène",
+          "Zénon"
+        ]
+      },
+      "explication": "Pyrrhon d'Élis (vers 360-270 av. J.-C.) ne laissa aucun écrit. Selon lui, nous ne pouvons rien savoir de la nature réelle des choses ; il faut donc suspendre son jugement, ce que les Grecs appellent « épochè », pour parvenir à la tranquillité de l'âme. Son nom a donné « pyrrhonisme », que Montaigne et Pascal emploient pour désigner le doute radical.",
+      "anecdote": "Des anecdotes, sans doute caricaturales, disent que ses amis devaient l'écarter des précipices et des charrettes, tant il refusait de se fier à ses sens.",
+      "source": "Wikipédia (fr) — « Pyrrhon d'Élis »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-8",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Quel penseur taoïste rêve qu'il est un papillon, puis se demande s'il n'est pas un papillon rêvant qu'il est un homme ?",
+      "reponse": "Zhuangzi",
+      "variantes": [
+        "Tchouang-tseu",
+        "Zhuang Zhou",
+        "Tchouang-tsö",
+        "Zhuang Zi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Laozi",
+          "Lao-tseu",
+          "Confucius",
+          "Mencius",
+          "Liezi"
+        ]
+      },
+      "explication": "Cet apologue clôt le deuxième chapitre du livre qui porte son nom, composé à partir du IVe siècle av. J.-C. Zhuangzi y interroge la frontière entre rêve et réalité et la fixité de l'identité : les êtres se transforment sans cesse les uns dans les autres. Son œuvre, pleine d'humour et de paradoxes, forme avec le « Daodejing » l'un des deux textes fondateurs du taoïsme philosophique.",
+      "anecdote": "Il aurait refusé un poste de ministre, préférant être une tortue vivante traînant sa queue dans la boue qu'une carapace vénérée dans un temple.",
+      "source": "Wikipédia (fr) — « Zhuangzi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-9",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Quel philosophe américain a publié en 1971 « Théorie de la justice », fondée sur l'idée d'un « voile d'ignorance » ?",
+      "reponse": "John Rawls",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Robert Nozick",
+          "Ronald Dworkin",
+          "Michael Sandel",
+          "Amartya Sen"
+        ]
+      },
+      "explication": "Rawls imagine des individus qui choisiraient les principes de leur société sans savoir quelle place ils y occuperaient : riches ou pauvres, doués ou non. Derrière ce voile, chacun accepterait selon lui des libertés égales pour tous, et des inégalités admises seulement si elles profitent aux plus défavorisés. Ce « principe de différence » a renouvelé la philosophie politique libérale.",
+      "source": "Wikipédia (fr) — « Théorie de la justice »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-07-10",
+      "categorie": "philosophie",
+      "niveau": 7,
+      "question": "Comment s'appelle le projet de prison circulaire conçu par Jeremy Bentham, où un surveillant peut tout voir sans être vu ?",
+      "reponse": "Panoptique",
+      "variantes": [
+        "Panopticon"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pénitencier",
+          "Mirador",
+          "Rotonde",
+          "Bagne",
+          "Oubliette"
+        ]
+      },
+      "explication": "Dans le projet publié en 1791, les cellules, disposées en anneau, entourent une tour centrale d'où le gardien observe les détenus, qui ne savent jamais s'ils sont regardés : ils finissent donc par se surveiller eux-mêmes. Michel Foucault en a fait, dans « Surveiller et punir » (1975), le symbole d'une société disciplinaire, où le pouvoir s'exerce par la visibilité.",
+      "anecdote": "L'idée venait en partie de son frère Samuel, ingénieur, qui avait conçu un atelier de ce type en Russie.",
+      "source": "Wikipédia (fr) — « Panoptique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-1",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Quel philosophe présocratique d'Élée a écrit un poème affirmant que « l'être est, et le non-être n'est pas » ?",
+      "reponse": "Parménide",
+      "variantes": [
+        "Parménide d'Élée"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Héraclite",
+          "Zénon",
+          "Zénon d'Élée",
+          "Xénophane",
+          "Mélissos",
+          "Empédocle"
+        ]
+      },
+      "explication": "Dans son poème « De la nature », dont il reste des fragments, une déesse révèle à Parménide la voie de la vérité : l'être est un, immobile et éternel, et le changement n'est qu'une illusion des sens. Cette thèse s'oppose à celle d'Héraclite. Son disciple Zénon inventa de célèbres paradoxes, comme celui d'Achille et la tortue, pour la défendre.",
+      "anecdote": "Platon lui a consacré un dialogue, le « Parménide », où le vieux philosophe discute avec un Socrate encore très jeune.",
+      "source": "Wikipédia (fr) — « Parménide »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-2",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Quel penseur maghrébin du XIVe siècle a exposé dans la « Muqaddima » une théorie du cycle des dynasties ?",
+      "reponse": "Ibn Khaldoun",
+      "variantes": [
+        "Ibn Khaldûn",
+        "Ibn Khaldun"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ibn Battuta",
+          "Averroès",
+          "Avicenne",
+          "Al-Idrissi",
+          "Ibn Rushd"
+        ]
+      },
+      "explication": "Né à Tunis en 1332, Ibn Khaldoun servit plusieurs souverains du Maghreb et d'al-Andalus. Dans la « Muqaddima », introduction à son histoire universelle, il explique l'essor et le déclin des dynasties par l'« asabiyya », la cohésion d'un groupe : forte chez les conquérants nomades, elle s'affaiblit en quelques générations dans le luxe des villes. On le tient souvent pour un précurseur de la sociologie.",
+      "anecdote": "En 1401, pendant le siège de Damas, il rencontra le conquérant Tamerlan, entrevue qu'il a lui-même racontée.",
+      "source": "Wikipédia (fr) — « Ibn Khaldoun »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-3",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Quelle philosophe française, agrégée, a travaillé en usine en 1934-1935 pour partager la condition ouvrière ?",
+      "reponse": "Simone Weil",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Simone Veil",
+          "Veil",
+          "Simone de Beauvoir",
+          "Hannah Arendt",
+          "Simone Signoret"
+        ]
+      },
+      "explication": "Agrégée de philosophie en 1931, Simone Weil quitta temporairement l'enseignement pour travailler à la chaîne, notamment chez Alsthom et chez Renault. Elle tira de cette épreuve les textes réunis dans « La Condition ouvrière ». Engagée auprès des républicains pendant la guerre d'Espagne, elle rejoignit la France libre à Londres, où elle écrivit « L'Enracinement ». Elle mourut en Angleterre en 1943, à 34 ans.",
+      "anecdote": "Son frère aîné, André Weil, fut l'un des plus grands mathématiciens du XXe siècle.",
+      "source": "Wikipédia (fr) — « Simone Weil »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-4",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Quel concept philosophique d'Afrique australe, défendu par Desmond Tutu, se traduit souvent par « je suis parce que nous sommes » ?",
+      "reponse": "Ubuntu",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Négritude",
+          "Uhuru",
+          "Harambee",
+          "Hakuna matata"
+        ]
+      },
+      "explication": "Issu des langues bantoues, comme le zoulou et le xhosa, le terme exprime l'idée que l'humanité d'une personne se réalise à travers ses liens avec les autres. Dans l'Afrique du Sud de l'après-apartheid, Desmond Tutu et Nelson Mandela en ont fait un principe de réconciliation, notamment lors des travaux de la Commission vérité et réconciliation, créée en 1995.",
+      "anecdote": "Le mot a aussi donné son nom à une distribution du système d'exploitation libre Linux, lancée en 2004.",
+      "source": "Wikipédia (fr) — « Ubuntu (philosophie) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-5",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Quel philosophe français d'origine lituanienne a fait du « visage » d'autrui le fondement de l'éthique ?",
+      "reponse": "Emmanuel Levinas",
+      "variantes": [
+        "Emmanuel Lévinas"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Paul Ricœur",
+          "Martin Buber",
+          "Jacques Derrida",
+          "Vladimir Jankélévitch",
+          "Maurice Merleau-Ponty"
+        ]
+      },
+      "explication": "Né à Kaunas en 1906, Levinas fit connaître en France la phénoménologie de Husserl et de Heidegger. Dans « Totalité et Infini » (1961), il décrit le visage d'autrui comme ce qui m'oblige avant toute connaissance : il me dit « Tu ne tueras point ». L'éthique devient ainsi la « philosophie première ». Prisonnier de guerre, il perdit une grande partie de sa famille dans la Shoah.",
+      "source": "Wikipédia (fr) — « Emmanuel Levinas »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-6",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Quel philosophe, auteur de « La Formation de l'esprit scientifique », a forgé la notion d'« obstacle épistémologique » ?",
+      "reponse": "Gaston Bachelard",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Georges Canguilhem",
+          "Henri Poincaré",
+          "Auguste Comte",
+          "Karl Popper",
+          "Thomas Kuhn"
+        ]
+      },
+      "explication": "Ancien employé des Postes devenu professeur à la Sorbonne, Bachelard montre en 1938 que la science progresse en rompant avec l'opinion et avec les images trompeuses de l'expérience immédiate : « L'opinion pense mal ; elle ne pense pas. » Il consacra aussi plusieurs ouvrages à l'imagination poétique, comme « La Psychanalyse du feu » ou « L'Eau et les Rêves ».",
+      "source": "Wikipédia (fr) — « La Formation de l'esprit scientifique »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-7",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Sous quel pseudonyme le philosophe Émile-Auguste Chartier a-t-il publié des milliers de « Propos » ?",
+      "reponse": "Alain",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Aragon",
+          "Valéry",
+          "Vercors",
+          "Alain-Fournier",
+          "Émile"
+        ]
+      },
+      "explication": "Professeur de khâgne au lycée Henri-IV, Alain a formé des générations d'élèves, parmi lesquels Simone Weil, Raymond Aron et Georges Canguilhem. À partir de 1906, il écrivit de courts textes pour « La Dépêche de Rouen », sur des sujets très variés. Ses « Propos sur le bonheur » défendent un optimisme de la volonté : « Le pessimisme est d'humeur ; l'optimisme est de volonté. »",
+      "anecdote": "Pacifiste, il s'engagea pourtant volontairement en 1914, à 46 ans, et servit comme artilleur.",
+      "source": "Wikipédia (fr) — « Alain (philosophe) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-8",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Quel penseur marxiste italien a rédigé ses « Cahiers de prison » sous le régime fasciste de Mussolini ?",
+      "reponse": "Antonio Gramsci",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Benedetto Croce",
+          "Palmiro Togliatti",
+          "Antonio Negri",
+          "Enrico Berlinguer"
+        ]
+      },
+      "explication": "Cofondateur du Parti communiste d'Italie en 1921, Gramsci fut arrêté en 1926 et condamné à plus de vingt ans de prison. Il y remplit une trentaine de cahiers, où il développe la notion d'« hégémonie » : une classe domine non seulement par la force, mais aussi par l'adhésion culturelle qu'elle obtient. Gravement malade, il mourut en 1937, peu après la fin de sa peine.",
+      "source": "Wikipédia (fr) — « Antonio Gramsci »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-9",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Dans « Le Banquet » de Platon, quel convive raconte le mythe des êtres doubles que Zeus coupa en deux ?",
+      "reponse": "Aristophane",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Agathon",
+          "Alcibiade",
+          "Socrate",
+          "Diotime",
+          "Phèdre",
+          "Éryximaque"
+        ]
+      },
+      "explication": "Selon ce récit, les premiers humains étaient ronds, avec quatre bras, quatre jambes et deux visages ; certains étaient mâles, d'autres femelles, d'autres androgynes. Pour punir leur orgueil, Zeus les coupa en deux, et chacun cherche depuis sa moitié perdue : c'est l'amour. Platon prête ce mythe comique à Aristophane, l'auteur des « Nuées », où Socrate était tourné en ridicule.",
+      "source": "Wikipédia (fr) — « Le Banquet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-08-10",
+      "categorie": "philosophie",
+      "niveau": 8,
+      "question": "Quel philosophe et évêque irlandais a résumé son immatérialisme par la formule « être, c'est être perçu » ?",
+      "reponse": "George Berkeley",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "David Hume",
+          "John Locke",
+          "Jonathan Swift",
+          "Thomas Reid"
+        ]
+      },
+      "explication": "Pour Berkeley (1685-1753), la matière n'existe pas indépendamment de l'esprit : les objets ne sont que des collections d'idées perçues, en latin « esse est percipi ». Ce qu'aucun homme ne perçoit reste perçu par Dieu, ce qui garantit la permanence du monde. Il exposa cette thèse dès 1710 dans son « Traité sur les principes de la connaissance humaine ».",
+      "anecdote": "La ville universitaire de Berkeley, en Californie, a été baptisée en son honneur.",
+      "source": "Wikipédia (fr) — « George Berkeley »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-1",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quel philosophe bouddhiste indien, vers le IIe siècle, a fondé l'école Madhyamaka, ou « voie du milieu » ?",
+      "reponse": "Nagarjuna",
+      "variantes": [
+        "Nāgārjuna"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Asanga",
+          "Vasubandhu",
+          "Bodhidharma",
+          "Shankara",
+          "Ashoka"
+        ]
+      },
+      "explication": "Dans ses « Stances du milieu par excellence », Nagarjuna défend la vacuité : aucune chose n'existe par elle-même, toutes dépendent d'autres choses pour être ce qu'elles sont. Il soumet à une critique serrée les notions de cause, de mouvement ou de temps, en rejetant à la fois l'éternalisme et le nihilisme. Son influence est immense dans les bouddhismes tibétain, chinois et japonais.",
+      "source": "Wikipédia (fr) — « Nagarjuna »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-2",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quel penseur chinois du Ve siècle av. J.-C., rival des confucéens, prônait l'« amour universel » et condamnait la guerre offensive ?",
+      "reponse": "Mozi",
+      "variantes": [
+        "Mo Zi",
+        "Mo-tseu",
+        "Mo Di"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mencius",
+          "Xunzi",
+          "Laozi",
+          "Han Fei",
+          "Confucius"
+        ]
+      },
+      "explication": "Contre l'affection graduée des confucéens, qui privilégient leur famille, Mozi demande d'aimer tous les hommes également, car l'amour partial engendre les conflits. Ses disciples, organisés en communauté disciplinée, étaient réputés experts en fortifications et venaient au secours des cités assiégées. Très influente pendant les Royaumes combattants, l'école moïste déclina après l'unification de la Chine.",
+      "source": "Wikipédia (fr) — « Mozi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-3",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quel penseur confucéen du IIIe siècle av. J.-C. soutenait, contre Mencius, que la nature humaine est mauvaise ?",
+      "reponse": "Xunzi",
+      "variantes": [
+        "Xun Zi",
+        "Siun-tseu",
+        "Xun Kuang"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mozi",
+          "Han Fei",
+          "Laozi",
+          "Confucius",
+          "Zhuangzi"
+        ]
+      },
+      "explication": "Pour Xunzi, les hommes naissent avec des désirs qui les poussent à la rivalité ; leur bonté est acquise, fruit de l'effort, de l'éducation et des rites. Il s'oppose ainsi à Mencius, pour qui chaque être humain porte en lui des germes de bonté. Sa comparaison est restée célèbre : le bois tordu doit être redressé par l'outil, comme l'homme par les rites.",
+      "source": "Wikipédia (fr) — « Xunzi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-4",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quel philosophe persan imagina un « homme volant », suspendu dans le vide et privé de sensations, qui saurait pourtant qu'il existe ?",
+      "reponse": "Avicenne",
+      "variantes": [
+        "Ibn Sina",
+        "Ibn Sīnā"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Averroès",
+          "Al-Farabi",
+          "Al-Ghazali",
+          "Omar Khayyam",
+          "Al-Kindi"
+        ]
+      },
+      "explication": "Avicenne (980-1037) imagine un homme créé d'un coup, en plein air, les yeux voilés, les membres écartés pour qu'ils ne se touchent pas. Privé de toute perception, il affirmerait néanmoins sa propre existence : l'âme se connaît donc sans passer par le corps. On a souvent rapproché cette expérience de pensée du cogito de Descartes, formulé six siècles plus tard.",
+      "anecdote": "Il fut aussi un immense médecin : son « Canon de la médecine » servit de manuel dans les universités européennes jusqu'au XVIIe siècle.",
+      "source": "Wikipédia (fr) — « Avicenne »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-5",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quel philosophe américain a imaginé en 1980 la « chambre chinoise » pour contester qu'un ordinateur puisse comprendre ?",
+      "reponse": "John Searle",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Alan Turing",
+          "Daniel Dennett",
+          "Hilary Putnam",
+          "Noam Chomsky",
+          "Thomas Nagel"
+        ]
+      },
+      "explication": "Un homme qui ignore le chinois est enfermé dans une pièce avec un manuel de règles. En manipulant des symboles selon ces règles, il produit des réponses parfaites aux questions qu'on lui glisse sous la porte, sans rien y comprendre. Pour Searle, un programme fait de même : manipuler des symboles, la syntaxe, ne suffit pas à produire du sens, la sémantique.",
+      "source": "Wikipédia (fr) — « Chambre chinoise »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-6",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quelle philosophe britannique a formulé en 1967 le célèbre « dilemme du tramway » ?",
+      "reponse": "Philippa Foot",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Judith Jarvis Thomson",
+          "Elizabeth Anscombe",
+          "Iris Murdoch",
+          "Mary Midgley",
+          "Martha Nussbaum"
+        ]
+      },
+      "explication": "Dans un article consacré à la doctrine du double effet, Philippa Foot imagine le conducteur d'un tramway emballé, qui peut le détourner pour tuer une personne au lieu de cinq. L'Américaine Judith Jarvis Thomson a ensuite multiplié les variantes, comme celle où il faudrait pousser un homme corpulent du haut d'une passerelle. Le dilemme est désormais discuté pour programmer les véhicules autonomes.",
+      "anecdote": "Par sa mère, elle était la petite-fille du président américain Grover Cleveland.",
+      "source": "Wikipédia (fr) — « Dilemme du tramway »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-7",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quel penseur d'origine néerlandaise a soutenu, dans « La Fable des abeilles », que les vices privés font la prospérité publique ?",
+      "reponse": "Bernard Mandeville",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Adam Smith",
+          "David Hume",
+          "Jonathan Swift",
+          "Daniel Defoe"
+        ]
+      },
+      "explication": "Médecin installé à Londres, Mandeville publie en 1705 un poème sur une ruche prospère tant que ses abeilles sont avides et vaniteuses ; devenues vertueuses, elles sombrent dans la pauvreté. Augmenté de commentaires en 1714, le texte fit scandale. Il anticipe pourtant l'idée, reprise par les économistes libéraux, que la poursuite de l'intérêt personnel peut servir l'intérêt général.",
+      "source": "Wikipédia (fr) — « La Fable des abeilles »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-8",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quel philosophe français a imaginé, dans son « Traité des sensations » (1754), une statue qui recevrait les sens un à un ?",
+      "reponse": "Condillac",
+      "variantes": [
+        "Étienne Bonnot de Condillac",
+        "Étienne de Condillac"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Diderot",
+          "Helvétius",
+          "La Mettrie",
+          "d'Holbach",
+          "Locke"
+        ]
+      },
+      "explication": "Condillac anime par la pensée une statue organisée comme un homme mais privée de sensations, et lui accorde d'abord l'odorat. Respirant une rose, elle « est » cette odeur. Il montre ensuite comment l'attention, la mémoire et le jugement naissent de la seule sensation, le toucher lui révélant enfin le monde extérieur. Il radicalise ainsi l'empirisme de Locke.",
+      "anecdote": "Abbé, il fut le précepteur de l'infant Ferdinand de Parme, pour qui il rédigea un vaste « Cours d'études ».",
+      "source": "Wikipédia (fr) — « Traité des sensations »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-9",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quel terme Kant oppose-t-il au phénomène pour désigner la chose telle qu'elle est en soi, hors de toute expérience ?",
+      "reponse": "Noumène",
+      "variantes": [
+        "Chose en soi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Phénomène",
+          "Monade",
+          "Idée",
+          "Essence",
+          "Substance"
+        ]
+      },
+      "explication": "Du grec « nooumenon », ce qui est pensé, le noumène est ce que l'entendement peut penser mais jamais connaître, faute d'intuition sensible qui lui corresponde. Pour Kant, nous ne connaissons que des phénomènes, organisés par l'espace, le temps et nos catégories. Des successeurs comme Fichte et Hegel ont contesté cette limite, tandis que Schopenhauer identifia la chose en soi à la volonté.",
+      "source": "Wikipédia (fr) — « Noumène »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-09-10",
+      "categorie": "philosophie",
+      "niveau": 9,
+      "question": "Quel philosophe de Milet, disciple de Thalès, plaçait à l'origine de toutes choses l'« apeiron », l'illimité ?",
+      "reponse": "Anaximandre",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Anaximène",
+          "Anaxagore",
+          "Héraclite",
+          "Parménide",
+          "Pythagore"
+        ]
+      },
+      "explication": "Pour Anaximandre (vers 610-546 av. J.-C.), le principe premier ne peut être aucun des éléments connus, comme l'eau de Thalès, mais une réalité infinie et indéterminée d'où naissent les contraires. On lui attribue aussi l'une des premières cartes du monde habité et l'idée que la Terre se tient au centre de l'univers sans être soutenue par rien.",
+      "anecdote": "Selon des témoignages antiques, il pensait que les premiers humains s'étaient formés à l'intérieur de poissons.",
+      "source": "Wikipédia (fr) — « Anaximandre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-1",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "Quelle école de pensée chinoise, représentée par Han Fei, prônait un État gouverné par des lois strictes et des châtiments sévères ?",
+      "reponse": "Légisme",
+      "variantes": [
+        "École légiste",
+        "Fajia",
+        "Légalisme",
+        "École des lois"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Confucianisme",
+          "Moïsme",
+          "Taoïsme",
+          "Mohisme"
+        ]
+      },
+      "explication": "Pour Han Fei, mort en 233 av. J.-C., l'ordre repose sur des lois publiques connues de tous, des récompenses et des punitions, non sur la vertu des dirigeants comme le voulaient les confucéens. Le royaume de Qin appliqua ces principes et unifia la Chine en 221 av. J.-C. La dureté de la dynastie Qin discrédita ensuite durablement l'école.",
+      "source": "Wikipédia (fr) — « Légisme »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-2",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "Quelle école de l'Inde ancienne, aussi appelée Lokayata, défendait un matérialisme niant toute vie après la mort ?",
+      "reponse": "Charvaka",
+      "variantes": [
+        "Cārvāka",
+        "Carvaka",
+        "Tchârvâka"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Samkhya",
+          "Nyaya",
+          "Vedanta",
+          "Jaïnisme",
+          "Vaisheshika",
+          "Yoga"
+        ]
+      },
+      "explication": "Pour les Charvaka, seule la perception est une source sûre de connaissance : ni l'âme, ni les dieux, ni la réincarnation ne peuvent être prouvés. La conscience naîtrait de la combinaison des éléments matériels, comme le pouvoir enivrant d'une boisson naît de ses ingrédients. Leurs propres textes ayant disparu, on les connaît surtout par les réfutations de leurs adversaires.",
+      "source": "Wikipédia (fr) — « Cārvāka »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-3",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "À quel conseiller de l'empereur Chandragupta Maurya attribue-t-on l'« Arthashastra », traité indien de politique ?",
+      "reponse": "Kautilya",
+      "variantes": [
+        "Chanakya",
+        "Vishnugupta"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ashoka",
+          "Manu",
+          "Panini",
+          "Bindusara",
+          "Kalidasa"
+        ]
+      },
+      "explication": "Ce traité, dont la rédaction s'est probablement étalée sur plusieurs siècles, aborde l'administration, l'économie, la diplomatie, l'espionnage et la guerre avec un pragmatisme qui a valu à son auteur d'être comparé à Machiavel. Le roi doit y assurer la prospérité et la sécurité de ses sujets par tous les moyens. Longtemps perdu, le texte fut redécouvert en 1905.",
+      "source": "Wikipédia (fr) — « Arthashastra »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-4",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "Quel philosophe japonais, auteur d'un « Essai sur le bien » (1911), est considéré comme le fondateur de l'école de Kyoto ?",
+      "reponse": "Nishida Kitarō",
+      "variantes": [
+        "Kitarō Nishida",
+        "Nishida Kitaro",
+        "Kitaro Nishida"
+      ],
+      "validation": {
+        "type": "personne",
+        "nom": "Nishida",
+        "prenom": "Kitarō",
+        "pieges": [
+          "Watsuji Tetsurō",
+          "Tanabe Hajime",
+          "Nishitani Keiji",
+          "Daisetz Suzuki"
+        ]
+      },
+      "explication": "Professeur à l'université impériale de Kyoto, Nishida cherche à penser avec les outils de la philosophie occidentale une expérience nourrie par le bouddhisme zen. Il part de l'« expérience pure », antérieure à la séparation du sujet et de l'objet, puis élabore une « logique du lieu » fondée sur le néant absolu. Ses élèves, comme Tanabe Hajime et Nishitani Keiji, ont prolongé ce dialogue.",
+      "anecdote": "À Kyoto, le « chemin de la philosophie », allée bordée de cerisiers le long d'un canal, doit son nom à ses promenades méditatives.",
+      "source": "Wikipédia (fr) — « Kitarō Nishida »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-5",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "Quel philosophe né sur la Côte-de-l'Or, dans l'actuel Ghana, a soutenu une thèse de philosophie à Wittenberg en 1734 ?",
+      "reponse": "Anton Wilhelm Amo",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Olaudah Equiano",
+          "Juan Latino",
+          "Abraham Hannibal",
+          "Phillis Wheatley"
+        ]
+      },
+      "explication": "Emmené enfant à Amsterdam puis confié au duc de Brunswick-Wolfenbüttel, Amo étudia à Halle et à Wittenberg. Sa thèse de 1734, « De l'impassibilité de l'esprit humain », discute la relation entre l'âme et le corps en partant de Descartes. Il enseigna ensuite dans plusieurs universités allemandes, avant de regagner l'Afrique de l'Ouest vers 1747, face à un climat devenu hostile.",
+      "source": "Wikipédia (fr) — « Anton Wilhelm Amo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-6",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "Quel médecin et philosophe grec a exposé la doctrine sceptique dans les « Esquisses pyrrhoniennes » ?",
+      "reponse": "Sextus Empiricus",
+      "variantes": [
+        "Sextus",
+        "Sexte Empirique"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Galien",
+          "Carnéade",
+          "Énésidème",
+          "Diogène Laërce",
+          "Hippocrate"
+        ]
+      },
+      "explication": "Écrites vers le IIe siècle, les « Esquisses pyrrhoniennes », ou « Hypotyposes », sont notre principale source sur le scepticisme antique. Sextus y recense les « modes » qui permettent d'opposer à tout argument un argument de force égale, pour suspendre son jugement. Traduit en latin par Henri Estienne en 1562, il a nourri le doute de Montaigne et le débat philosophique moderne.",
+      "anecdote": "Son surnom rappelle son appartenance à l'école des médecins dits « empiriques ».",
+      "source": "Wikipédia (fr) — « Sextus Empiricus »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-7",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "Quel philosophe américain a ébranlé en 1963, dans un article de trois pages, la définition de la connaissance comme « croyance vraie justifiée » ?",
+      "reponse": "Edmund Gettier",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Willard Quine",
+          "Alvin Goldman",
+          "Roderick Chisholm",
+          "Saul Kripke"
+        ]
+      },
+      "explication": "Gettier imagine des cas où quelqu'un a une croyance vraie et bien justifiée, mais vraie par chance : il ne semble pas pour autant savoir. Cette définition, souvent rapportée au « Théétète » de Platon, était jusque-là largement admise. Ses contre-exemples ont suscité des décennies de travaux en théorie de la connaissance, sans qu'une solution fasse l'unanimité.",
+      "source": "Wikipédia (fr) — « Problème de Gettier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-8",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "Quel philosophe australien a exposé, dans un article de 1995, le « problème difficile » de la conscience ?",
+      "reponse": "David Chalmers",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Daniel Dennett",
+          "Thomas Nagel",
+          "Peter Singer",
+          "Frank Jackson",
+          "John Searle"
+        ]
+      },
+      "explication": "Chalmers distingue les « problèmes faciles », expliquer comment le cerveau traite l'information ou contrôle le comportement, du « problème difficile » : comprendre pourquoi ces processus s'accompagnent d'une expérience vécue, d'un ressenti subjectif. Pour l'illustrer, il imagine des « zombies philosophiques », identiques à nous physiquement mais dépourvus de toute vie intérieure.",
+      "source": "Wikipédia (fr) — « Problème difficile de la conscience »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-9",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "Quel philosophe américain a imaginé une « machine à expérience » procurant des plaisirs illusoires, dans « Anarchie, État et utopie » ?",
+      "reponse": "Robert Nozick",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Hilary Putnam",
+          "Ayn Rand",
+          "Milton Friedman",
+          "Peter Singer",
+          "Daniel Dennett"
+        ]
+      },
+      "explication": "Nozick demande si nous accepterions d'être branchés à vie sur une machine qui nous ferait vivre toutes les expériences souhaitées. La plupart refuseraient, ce qui suggère que nous tenons à faire réellement les choses et à être quelqu'un, pas seulement au plaisir ressenti. Le livre, paru en 1974 en réponse libertarienne à Rawls, défend un « État minimal ».",
+      "source": "Wikipédia (fr) — « Robert Nozick »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "phi-10-10",
+      "categorie": "philosophie",
+      "niveau": 10,
+      "question": "Quel terme grec désigne la faiblesse de la volonté, le fait d'agir contre son meilleur jugement, étudiée par Aristote ?",
+      "reponse": "Akrasia",
+      "variantes": [
+        "Acrasie",
+        "Akrasie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ataraxie",
+          "Aporie",
+          "Apathie",
+          "Hybris",
+          "Enkrateia",
+          "Aboulie"
+        ]
+      },
+      "explication": "Le Socrate de Platon jugeait l'akrasia impossible : nul ne fait le mal volontairement, on se trompe seulement sur ce qui est bon. Aristote, au livre VII de l'« Éthique à Nicomaque », lui fait une place : l'incontinent sait ce qu'il faut faire, mais la passion l'empêche de mettre ce savoir en œuvre au moment d'agir. Le mot signifie littéralement « absence de maîtrise ».",
+      "source": "Wikipédia (fr) — « Éthique à Nicomaque »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    }
+  ]
+}

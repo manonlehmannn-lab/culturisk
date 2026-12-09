@@ -1931,6 +1931,7 @@
       ],
       "validation": {
         "type": "personne",
+        "nomSeul": true,
         "pieges": [
           "Jules Rimet",
           "Henri Delaunay",
@@ -2014,6 +2015,1038 @@
       "source": "Wikipédia (fr) — « Tournoi des Six Nations »",
       "verification": {
         "statut": "relue",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-01-9",
+      "categorie": "sport",
+      "niveau": 1,
+      "question": "Combien de joueurs de chaque équipe sont en jeu en même temps sur un terrain de basket-ball ?",
+      "reponse": "5",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 5,
+        "tolerance": 0
+      },
+      "explication": "Chaque équipe aligne cinq joueurs, traditionnellement répartis entre meneur, arrière, ailier, ailier fort et pivot, et peut effectuer autant de remplacements qu'elle le souhaite. Un match se joue en quatre quart-temps de dix minutes selon les règles internationales, de douze minutes en NBA. Une variante plus courte, le basket 3x3, oppose trois joueurs sur un demi-terrain : elle est olympique depuis les Jeux de Tokyo, en 2021.",
+      "anecdote": "Les premières parties organisées par l'inventeur du jeu, en 1891, opposaient deux équipes de neuf joueurs.",
+      "source": "Wikipédia (fr) — « Basket-ball »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-01-10",
+      "categorie": "sport",
+      "niveau": 1,
+      "question": "Dans quel sport cherche-t-on à envoyer une petite balle dans une série de trous avec le moins de coups possible ?",
+      "reponse": "Golf",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "minigolf",
+          "croquet",
+          "polo",
+          "cricket",
+          "hockey sur gazon"
+        ]
+      },
+      "explication": "Le golf moderne s'est développé en Écosse, où l'Old Course de St Andrews est surnommé « la maison du golf ». Un parcours classique compte dix-huit trous, et le joueur peut emporter au maximum quatorze clubs dans son sac : des bois pour les longues distances, des fers, et un putter pour faire rouler la balle sur le green. Absent des Jeux olympiques après 1904, il y est revenu à Rio, en 2016.",
+      "anecdote": "En 1457, le Parlement écossais l'a interdit, comme le football, parce qu'il détournait les hommes de l'entraînement au tir à l'arc.",
+      "source": "Wikipédia (fr) — « Golf »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-01-11",
+      "categorie": "sport",
+      "niveau": 1,
+      "question": "Quel sport de combat oppose sur un ring deux adversaires qui ne frappent qu'avec leurs poings gantés ?",
+      "reponse": "Boxe",
+      "variantes": [
+        "boxe anglaise"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "kick-boxing",
+          "boxe française",
+          "savate",
+          "lutte",
+          "karaté",
+          "muay-thaï"
+        ]
+      },
+      "explication": "Les règles de la boxe moderne s'inspirent de celles publiées en 1867 sous le patronage du marquis de Queensberry : gants obligatoires, reprises de trois minutes, compte de dix secondes après une chute. Les boxeurs sont répartis en catégories de poids, des mouches aux lourds. Apparue aux Jeux olympiques en 1904, la boxe n'y a accueilli les femmes qu'à partir des Jeux de Londres, en 2012.",
+      "anecdote": "Le mot « ring » signifie « cercle » en anglais : les premiers combats se déroulaient dans un cercle tracé au sol ou formé par les spectateurs.",
+      "source": "Wikipédia (fr) — « Boxe anglaise »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-01-12",
+      "categorie": "sport",
+      "niveau": 1,
+      "question": "Combien de minutes dure le temps réglementaire d'un match de football ?",
+      "reponse": "90",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 90,
+        "tolerance": 0
+      },
+      "explication": "Un match se compose de deux mi-temps de 45 minutes, séparées par une pause de quinze minutes au maximum. L'arbitre ajoute ensuite du temps additionnel pour compenser les arrêts de jeu. Dans les matchs à élimination directe, l'égalité peut mener à une prolongation de deux fois quinze minutes, puis aux tirs au but. La demi-finale France-RFA de 1982, à Séville, fut le premier match de Coupe du monde ainsi départagé.",
+      "anecdote": "",
+      "source": "Wikipédia (fr) — « Lois du jeu (football) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-02-9",
+      "categorie": "sport",
+      "niveau": 2,
+      "question": "En 2023, quel footballeur argentin a reçu son huitième Ballon d'or, un record ?",
+      "reponse": "Lionel Messi",
+      "variantes": [
+        "Leo Messi"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Cristiano Ronaldo",
+          "Diego Maradona",
+          "Kylian Mbappé",
+          "Erling Haaland"
+        ]
+      },
+      "explication": "Lionel Messi avait déjà été récompensé en 2009, 2010, 2011, 2012, 2015, 2019 et 2021. Arrivé à 13 ans au FC Barcelone, il y a passé l'essentiel de sa carrière avant de rejoindre le Paris Saint-Germain en 2021, puis l'Inter Miami en 2023. Ce huitième trophée a salué sa victoire en Coupe du monde 2022, au Qatar, où l'Argentine a battu la France aux tirs au but en finale.",
+      "anecdote": "Enfant, il souffrait d'un déficit en hormone de croissance ; le FC Barcelone a accepté de financer son traitement en le recrutant.",
+      "source": "Wikipédia (fr) — « Lionel Messi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-02-10",
+      "categorie": "sport",
+      "niveau": 2,
+      "question": "Comment s'appelle la danse guerrière maorie que les All Blacks exécutent avant leurs matchs ?",
+      "reponse": "Haka",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Siva Tau",
+          "Sipi Tau",
+          "Cibi",
+          "hula",
+          "tamure"
+        ]
+      },
+      "explication": "Le haka le plus célèbre, « Ka Mate », est attribué au chef maori Te Rauparaha, au début du XIXe siècle. Des équipes néo-zélandaises le pratiquent dès la fin du XIXe siècle, et les All Blacks l'ont rendu mondialement connu. Depuis 2005, ils alternent avec un haka composé pour eux, « Kapa o Pango ». D'autres nations du Pacifique ont aussi leur danse d'avant-match, comme les Samoa ou les Tonga.",
+      "anecdote": "En Nouvelle-Zélande, le haka n'est pas réservé au sport : il est aussi exécuté lors de funérailles, de mariages ou de cérémonies officielles.",
+      "source": "Wikipédia (fr) — « Haka »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-02-11",
+      "categorie": "sport",
+      "niveau": 2,
+      "question": "Quel sport, roi aux États-Unis et au Japon, oppose lanceurs et frappeurs sur un terrain en forme de losange ?",
+      "reponse": "Baseball",
+      "variantes": [
+        "base-ball"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "cricket",
+          "softball",
+          "football américain",
+          "thèque"
+        ]
+      },
+      "explication": "Chaque équipe compte neuf joueurs et un match se joue en neuf manches, chaque équipe passant alternativement à la batte et en défense. Le coup rêvé est le coup de circuit, qui envoie la balle hors du terrain. La Série mondiale, qui oppose depuis 1903 les champions des deux ligues majeures américaines, n'a été annulée qu'en 1904 et en 1994. Le baseball doit faire son retour aux Jeux de Los Angeles, en 2028.",
+      "anecdote": "Malgré son nom, la Série mondiale ne réunit que des clubs de la Major League Baseball, dont un seul est canadien : les Blue Jays de Toronto.",
+      "source": "Wikipédia (fr) — « Baseball »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-02-12",
+      "categorie": "sport",
+      "niveau": 2,
+      "question": "Quel joueur a marqué deux buts de la tête en finale de la Coupe du monde 1998, au Stade de France ?",
+      "reponse": "Zinédine Zidane",
+      "variantes": [
+        "Zizou",
+        "Zinedine Zidane"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Emmanuel Petit",
+          "Lilian Thuram",
+          "Youri Djorkaeff",
+          "Thierry Henry",
+          "Ronaldo"
+        ]
+      },
+      "explication": "Le 12 juillet 1998, la France a battu le Brésil 3 à 0 : Zidane a marqué deux fois de la tête sur corner en première mi-temps, puis Emmanuel Petit a scellé le score. Sacré Ballon d'or la même année, il a fini sa carrière de joueur sur un carton rouge, en finale de la Coupe du monde 2006. Entraîneur du Real Madrid, il a remporté trois Ligues des champions consécutives, de 2016 à 2018.",
+      "anecdote": "Ses deux buts de la tête sont venus de corners, le premier tiré par Emmanuel Petit, le second par Youri Djorkaeff.",
+      "source": "Wikipédia (fr) — « Zinédine Zidane »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-03-9",
+      "categorie": "sport",
+      "niveau": 3,
+      "question": "Quel joueur suisse a remporté huit fois le tournoi de Wimbledon, un record chez les hommes ?",
+      "reponse": "Roger Federer",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Stan Wawrinka",
+          "Novak Djokovic",
+          "Pete Sampras",
+          "Björn Borg",
+          "Rafael Nadal"
+        ]
+      },
+      "explication": "Roger Federer s'est imposé sur le gazon londonien cinq fois de suite de 2003 à 2007, puis en 2009, 2012 et 2017. Au total, il a gagné 20 titres du Grand Chelem en simple et a été le premier homme à atteindre ce chiffre. Il a pris sa retraite en septembre 2022, à Londres, lors de la Laver Cup, par un match de double disputé aux côtés de son grand rival Rafael Nadal.",
+      "anecdote": "Adolescent, il était réputé pour ses colères sur le court, au point de jeter régulièrement sa raquette ; il est ensuite devenu un modèle de calme.",
+      "source": "Wikipédia (fr) — « Roger Federer »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-03-10",
+      "categorie": "sport",
+      "niveau": 3,
+      "question": "En 2025, quel pays détenait le record de victoires en Coupe du monde de football masculine, avec cinq titres ?",
+      "reponse": "Brésil",
+      "variantes": [
+        "Brazil",
+        "Brasil"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Allemagne",
+          "Italie",
+          "Argentine",
+          "France",
+          "Uruguay"
+        ]
+      },
+      "explication": "La Seleção a été sacrée en 1958, 1962, 1970, 1994 et 2002. C'est aussi la seule nation à avoir participé à toutes les phases finales depuis 1930. Sa troisième victoire, au Mexique en 1970, lui a permis de conserver définitivement le trophée Jules-Rimet. L'Allemagne et l'Italie suivent avec quatre titres chacune. Le Brésil n'a organisé la compétition que deux fois, en 1950 et en 2014, sans jamais la gagner chez lui.",
+      "anecdote": "Le trophée Jules-Rimet a été volé en 1983 au siège de la fédération brésilienne, à Rio de Janeiro ; il n'a jamais été retrouvé.",
+      "source": "Wikipédia (fr) — « Équipe du Brésil de football »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-03-11",
+      "categorie": "sport",
+      "niveau": 3,
+      "question": "Quel basketteur américain a remporté six titres NBA avec les Chicago Bulls dans les années 1990 ?",
+      "reponse": "Michael Jordan",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Scottie Pippen",
+          "Magic Johnson",
+          "LeBron James",
+          "Kobe Bryant",
+          "Dennis Rodman"
+        ]
+      },
+      "explication": "Michael Jordan a remporté deux séries de trois titres, de 1991 à 1993 puis de 1996 à 1998, en étant chaque fois élu meilleur joueur des finales. Entre les deux, il avait brièvement quitté le basket pour tenter sa chance au baseball, dans une ligue mineure. Membre de la « Dream Team » championne olympique à Barcelone en 1992, il a rendu célèbre le numéro 23 et sa gamme de chaussures.",
+      "anecdote": "Au lycée, il n'avait pas été retenu dans l'équipe première de son établissement lors d'une sélection, une déception qu'il a souvent citée comme moteur.",
+      "source": "Wikipédia (fr) — « Michael Jordan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-03-12",
+      "categorie": "sport",
+      "niveau": 3,
+      "question": "Dans quelle principauté se dispute un Grand Prix de Formule 1 tracé dans les rues, entre le port et le casino ?",
+      "reponse": "Monaco",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Liechtenstein",
+          "Andorre",
+          "Luxembourg",
+          "Saint-Marin"
+        ]
+      },
+      "explication": "Créé en 1929 par l'Automobile Club de Monaco, le Grand Prix figurait déjà au programme de la première saison du championnat du monde, en 1950. Son tracé étroit, bordé de rails, rend les dépassements presque impossibles : la position de départ y compte plus qu'ailleurs. Le circuit enchaîne des passages célèbres comme le tunnel, la place du Casino ou l'épingle du Fairmont, le virage le plus lent du championnat.",
+      "anecdote": "Vainqueur cinq fois dans les années 1960, le Britannique Graham Hill y avait gagné le surnom de « Monsieur Monaco ».",
+      "source": "Wikipédia (fr) — « Grand Prix automobile de Monaco »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-04-9",
+      "categorie": "sport",
+      "niveau": 4,
+      "question": "Quel aviateur, premier à traverser la Méditerranée en avion en 1913, a donné son nom au stade du grand tournoi de tennis parisien ?",
+      "reponse": "Roland Garros",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Louis Blériot",
+          "Jean Mermoz",
+          "Georges Guynemer",
+          "Henri Cochet"
+        ]
+      },
+      "explication": "Le 23 septembre 1913, Roland Garros relie Fréjus à Bizerte, en Tunisie, en un peu moins de huit heures de vol. Pilote de chasse pendant la Première Guerre mondiale, il est abattu en octobre 1918, la veille de ses 30 ans. Le stade de la porte d'Auteuil, construit en 1928 pour défendre la Coupe Davis gagnée par les « Mousquetaires », a pris son nom à la demande d'un de ses amis.",
+      "anecdote": "Né à Saint-Denis de La Réunion, il a aussi donné son nom à l'aéroport de l'île.",
+      "source": "Wikipédia (fr) — « Roland Garros (aviateur) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-04-10",
+      "categorie": "sport",
+      "niveau": 4,
+      "question": "Quel pilote brésilien, triple champion du monde de Formule 1, s'est tué au Grand Prix de Saint-Marin, à Imola, en 1994 ?",
+      "reponse": "Ayrton Senna",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Nelson Piquet",
+          "Emerson Fittipaldi",
+          "Rubens Barrichello",
+          "Alain Prost",
+          "Roland Ratzenberger"
+        ]
+      },
+      "explication": "Sacré en 1988, 1990 et 1991 avec McLaren, Ayrton Senna courait pour Williams lorsqu'il est sorti de la piste dans la courbe de Tamburello, le 1er mai 1994. La veille, l'Autrichien Roland Ratzenberger s'était tué lors des qualifications. Ce week-end tragique a entraîné une profonde refonte de la sécurité en Formule 1. Au Brésil, trois jours de deuil national ont été décrétés et ses funérailles ont réuni des foules immenses à São Paulo.",
+      "anecdote": "Il reste le recordman des victoires au Grand Prix de Monaco, avec six succès, dont cinq consécutifs de 1989 à 1993.",
+      "source": "Wikipédia (fr) — « Ayrton Senna »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-04-11",
+      "categorie": "sport",
+      "niveau": 4,
+      "question": "En 2023, quel joueur serbe a remporté l'US Open, portant à 24 son total de titres du Grand Chelem en simple ?",
+      "reponse": "Novak Djokovic",
+      "variantes": [
+        "Djoko",
+        "Novak Đoković"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Carlos Alcaraz",
+          "Daniil Medvedev",
+          "Roger Federer",
+          "Rafael Nadal",
+          "Andy Murray"
+        ]
+      },
+      "explication": "Avec ce 24e titre majeur, Novak Djokovic a égalé le record absolu de l'Australienne Margaret Court. Il a notamment gagné dix fois l'Open d'Australie, un record, et passé plus de 400 semaines à la tête du classement mondial. Longtemps privé d'or olympique, il a comblé ce manque aux Jeux de Paris en 2024, en battant l'Espagnol Carlos Alcaraz en finale sur la terre battue de Roland-Garros.",
+      "anecdote": "Enfant, il a appris le tennis à Kopaonik, une station de montagne serbe où ses parents tenaient une pizzeria.",
+      "source": "Wikipédia (fr) — « Novak Djokovic »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-04-12",
+      "categorie": "sport",
+      "niveau": 4,
+      "question": "Quel golfeur américain a remporté le Masters d'Augusta en 1997, à 21 ans, avec douze coups d'avance ?",
+      "reponse": "Tiger Woods",
+      "variantes": [
+        "Eldrick Woods"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Jack Nicklaus",
+          "Phil Mickelson",
+          "Arnold Palmer",
+          "Rory McIlroy"
+        ]
+      },
+      "explication": "Plus jeune vainqueur de l'histoire du Masters, Tiger Woods, de son vrai prénom Eldrick, est devenu le visage du golf mondial. Il a gagné quinze tournois majeurs, seul l'Américain Jack Nicklaus en comptant davantage, avec dix-huit. Entre 2000 et 2001, il a même détenu simultanément les quatre titres majeurs. Après plusieurs opérations du dos, il a remporté un cinquième Masters en 2019, à 43 ans.",
+      "anecdote": "À deux ans, il a fait une démonstration de putting sur un plateau de télévision américain, face à l'acteur Bob Hope.",
+      "source": "Wikipédia (fr) — « Tiger Woods »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-05-9",
+      "categorie": "sport",
+      "niveau": 5,
+      "question": "Quelle couleur distingue le maillot du coureur en tête du Giro, le Tour d'Italie ?",
+      "reponse": "Rose",
+      "variantes": [
+        "maillot rose",
+        "maglia rosa"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "jaune",
+          "rouge",
+          "vert",
+          "blanc",
+          "bleu",
+          "orange"
+        ]
+      },
+      "explication": "Le Giro, créé en 1909, est organisé par le quotidien sportif La Gazzetta dello Sport, imprimé sur papier rose : le maillot reprend cette couleur depuis 1931, quand l'Italien Learco Guerra l'a porté le premier. Trois coureurs ont gagné l'épreuve cinq fois : les Italiens Alfredo Binda et Fausto Coppi, et le Belge Eddy Merckx. Le Tour d'Espagne a lui aussi sa couleur : le maillot rouge, depuis 2010.",
+      "anecdote": "",
+      "source": "Wikipédia (fr) — « Maillot rose »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-05-10",
+      "categorie": "sport",
+      "niveau": 5,
+      "question": "Quel sport de batte, très populaire en Inde, en Angleterre et en Australie, se joue autour d'une bande centrale appelée « pitch » ?",
+      "reponse": "Cricket",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "baseball",
+          "croquet",
+          "hockey sur gazon",
+          "softball",
+          "polo"
+        ]
+      },
+      "explication": "Deux équipes de onze joueurs s'affrontent : le lanceur tente d'atteindre le guichet, formé de trois piquets, que le batteur protège en frappant la balle pour marquer des points en courant. Un match test entre nations peut durer cinq jours. Depuis 1882-1883, l'Angleterre et l'Australie se disputent « les Cendres », une petite urne. Disputé aux Jeux de Paris en 1900, le cricket doit revenir aux Jeux de Los Angeles en 2028.",
+      "anecdote": "En 1900, la seule rencontre olympique de cricket opposa une équipe britannique à une sélection française composée surtout d'expatriés anglais.",
+      "source": "Wikipédia (fr) — « Cricket »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-05-11",
+      "categorie": "sport",
+      "niveau": 5,
+      "question": "Quel boxeur est devenu en 1986, à 20 ans, le plus jeune champion du monde des poids lourds de l'histoire ?",
+      "reponse": "Mike Tyson",
+      "variantes": [
+        "Michael Tyson"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Evander Holyfield",
+          "Mohamed Ali",
+          "Floyd Patterson",
+          "George Foreman",
+          "Lennox Lewis"
+        ]
+      },
+      "explication": "Le 22 novembre 1986, à Las Vegas, Mike Tyson bat Trevor Berbick par K.-O. au deuxième round, ravissant à Floyd Patterson le titre de plus jeune champion des lourds. Formé par l'entraîneur Cus D'Amato, il unifie les ceintures l'année suivante. Sa chute est spectaculaire : il perd son titre à Tokyo en 1990 face à Buster Douglas, outsider total, et sa carrière est ensuite marquée par une condamnation et des scandales.",
+      "anecdote": "En 1997, lors de leur revanche, il a mordu les deux oreilles d'Evander Holyfield, arrachant un morceau de l'une d'elles, ce qui lui a valu la disqualification.",
+      "source": "Wikipédia (fr) — « Mike Tyson »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-05-12",
+      "categorie": "sport",
+      "niveau": 5,
+      "question": "Avec quelle arme d'escrime toute la surface du corps, de la tête aux pieds, constitue-t-elle une cible valable ?",
+      "reponse": "Épée",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "fleuret",
+          "sabre",
+          "canne",
+          "rapière"
+        ]
+      },
+      "explication": "L'escrime olympique compte trois armes. Au fleuret, seul le tronc est valable ; au sabre, tout le haut du corps, et l'on touche aussi avec le tranchant de la lame. À l'épée, héritière du duel, tout le corps compte et aucune règle de priorité ne s'applique : deux touches simultanées sont accordées aux deux tireurs. C'est la première arme à avoir été arbitrée électriquement aux Jeux, à Berlin en 1936.",
+      "anecdote": "L'escrime fait partie des rares sports disputés à toutes les éditions des Jeux olympiques modernes depuis 1896.",
+      "source": "Wikipédia (fr) — « Escrime »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-06-9",
+      "categorie": "sport",
+      "niveau": 6,
+      "question": "Quel basketteur français a été choisi en premier lors de la draft NBA de 2023, par les San Antonio Spurs ?",
+      "reponse": "Victor Wembanyama",
+      "variantes": [
+        "Wemby"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Rudy Gobert",
+          "Tony Parker",
+          "Zaccharie Risacher",
+          "Nicolas Batum",
+          "Evan Fournier"
+        ]
+      },
+      "explication": "Né en 2004 au Chesnay, dans les Yvelines, Victor Wembanyama mesure plus de 2,20 mètres et allie une taille de pivot à l'adresse d'un arrière. Formé à Nanterre, passé par l'ASVEL puis les Metropolitans 92, il est devenu le premier Français choisi en tête d'une draft NBA. Élu à l'unanimité meilleur débutant de la saison 2023-2024, il a ensuite décroché l'argent olympique aux Jeux de Paris, battu en finale par les États-Unis.",
+      "anecdote": "Un an après lui, un autre Français, Zaccharie Risacher, a lui aussi été choisi en premier, par les Hawks d'Atlanta.",
+      "source": "Wikipédia (fr) — « Victor Wembanyama »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-06-10",
+      "categorie": "sport",
+      "niveau": 6,
+      "question": "Quel coureur kényan a été le premier à courir un marathon en moins de deux heures, à Vienne en 2019, lors d'une course non homologuée ?",
+      "reponse": "Eliud Kipchoge",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Kenenisa Bekele",
+          "Kelvin Kiptum",
+          "Haile Gebreselassie",
+          "Paul Tergat"
+        ]
+      },
+      "explication": "Le 12 octobre 2019, dans le parc du Prater, Eliud Kipchoge a bouclé les 42,195 km en 1 h 59 min 40 s. Relayé par des lièvres tournants et guidé par une voiture projetant un laser au sol, il courait dans des conditions qui excluaient toute homologation. Double champion olympique du marathon, en 2016 et en 2021, il a aussi établi à Berlin, en 2022, un record du monde officiel de 2 h 01 min 09 s.",
+      "anecdote": "Son record officiel a été battu dès 2023 à Chicago par son compatriote Kelvin Kiptum, mort quelques mois plus tard dans un accident de la route.",
+      "source": "Wikipédia (fr) — « Eliud Kipchoge »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-06-11",
+      "categorie": "sport",
+      "niveau": 6,
+      "question": "Quel boxeur français, champion du monde des poids moyens en 1948, a péri l'année suivante dans un accident d'avion aux Açores ?",
+      "reponse": "Marcel Cerdan",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Georges Carpentier",
+          "Jake LaMotta",
+          "Tony Zale",
+          "Marcel Thil",
+          "Jean-Claude Bouttier"
+        ]
+      },
+      "explication": "Né en Algérie et élevé à Casablanca, d'où son surnom de « bombardier marocain », Marcel Cerdan conquiert le titre mondial en septembre 1948 aux États-Unis, face à Tony Zale. Il le perd en juin 1949 contre Jake LaMotta, blessé à l'épaule. En route pour la revanche, il meurt le 28 octobre 1949 lorsque son avion d'Air France s'écrase sur l'île de São Miguel. Sa liaison avec Édith Piaf avait passionné la presse.",
+      "anecdote": "La violoniste Ginette Neveu, l'une des plus grandes interprètes de son temps, se trouvait à bord du même avion.",
+      "source": "Wikipédia (fr) — « Marcel Cerdan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-06-12",
+      "categorie": "sport",
+      "niveau": 6,
+      "question": "Quelle compétition de golf oppose tous les deux ans une équipe européenne à une équipe américaine ?",
+      "reponse": "Ryder Cup",
+      "variantes": [
+        "Coupe Ryder"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Solheim Cup",
+          "Presidents Cup",
+          "Walker Cup",
+          "Coupe Davis",
+          "Masters"
+        ]
+      },
+      "explication": "Le trophée a été offert par Samuel Ryder, un négociant anglais en graines, et la première édition officielle s'est jouée en 1927 aux États-Unis. Jusqu'en 1977, les Américains affrontaient la Grande-Bretagne, puis la Grande-Bretagne et l'Irlande ; les golfeurs d'Europe continentale ont été intégrés en 1979 pour rééquilibrer la compétition. La France l'a accueillie en 2018, au Golf national de Guyancourt, avec une victoire européenne.",
+      "anecdote": "Repoussée d'un an après les attentats du 11 septembre 2001, puis à cause de la pandémie en 2020, elle se dispute désormais les années impaires.",
+      "source": "Wikipédia (fr) — « Ryder Cup »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-07-9",
+      "categorie": "sport",
+      "niveau": 7,
+      "question": "Quelle sprinteuse américaine, atteinte de poliomyélite dans son enfance, a remporté trois titres aux Jeux de Rome, en 1960 ?",
+      "reponse": "Wilma Rudolph",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Fanny Blankers-Koen",
+          "Florence Griffith-Joyner",
+          "Betty Cuthbert",
+          "Wyomia Tyus",
+          "Babe Didrikson"
+        ]
+      },
+      "explication": "Née dans le Tennessee au sein d'une famille de vingt-deux enfants, Wilma Rudolph a porté un appareil orthopédique à la jambe pendant plusieurs années. À Rome, elle a remporté le 100 m, le 200 m et le relais 4 × 100 m, devenant la première Américaine à gagner trois titres d'athlétisme lors des mêmes Jeux. Surnommée « la Gazelle noire » par la presse, elle avait déjà obtenu le bronze du relais à Melbourne, à 16 ans.",
+      "anecdote": "À son retour, elle exigea que le défilé organisé en son honneur dans sa ville natale de Clarksville soit ouvert à tous, Noirs et Blancs réunis.",
+      "source": "Wikipédia (fr) — « Wilma Rudolph »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-07-10",
+      "categorie": "sport",
+      "niveau": 7,
+      "question": "Quel hockeyeur canadien, surnommé « The Great One », a vu son numéro 99 retiré par toutes les équipes de la LNH en 2000 ?",
+      "reponse": "Wayne Gretzky",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Mario Lemieux",
+          "Gordie Howe",
+          "Maurice Richard",
+          "Sidney Crosby",
+          "Alexander Ovechkin"
+        ]
+      },
+      "explication": "Wayne Gretzky a gagné quatre Coupes Stanley avec les Oilers d'Edmonton dans les années 1980, avant d'être échangé en 1988 aux Kings de Los Angeles, un transfert vécu comme un drame national au Canada. Retiré en 1999, il détient toujours en 2025 le record de points en carrière dans la LNH, avec 2 857 points. Son record de 894 buts n'a été dépassé qu'en avril 2025, par le Russe Alexander Ovechkin.",
+      "anecdote": "Il a choisi le numéro 99 parce que le 9 de son idole, Gordie Howe, était déjà pris dans l'une de ses premières équipes.",
+      "source": "Wikipédia (fr) — « Wayne Gretzky »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-07-11",
+      "categorie": "sport",
+      "niveau": 7,
+      "question": "Au tennis de table, combien de points faut-il marquer pour remporter une manche, avec au moins deux points d'écart ?",
+      "reponse": "11",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 11,
+        "tolerance": 0
+      },
+      "explication": "Les manches se jouaient en 21 points jusqu'en 2001, date à laquelle la fédération internationale les a raccourcies pour dynamiser le jeu. Le service change désormais de camp tous les deux points. Un an plus tôt, le diamètre de la balle était passé de 38 à 40 millimètres, afin de ralentir les échanges et de les rendre plus lisibles à la télévision. Le tennis de table est olympique depuis Séoul, en 1988.",
+      "anecdote": "Le nom « ping-pong », qui imite le bruit de la balle, a été déposé comme marque commerciale au tout début du XXe siècle.",
+      "source": "Wikipédia (fr) — « Tennis de table »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-07-12",
+      "categorie": "sport",
+      "niveau": 7,
+      "question": "Quelle joueuse française, surnommée « la Divine », a remporté six fois le tournoi de Wimbledon entre 1919 et 1925 ?",
+      "reponse": "Suzanne Lenglen",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Charlotte Cooper",
+          "Helen Wills",
+          "Amélie Mauresmo",
+          "Simonne Mathieu",
+          "Molla Mallory"
+        ]
+      },
+      "explication": "Suzanne Lenglen a dominé le tennis féminin au point de ne perdre qu'un seul match, sur abandon, entre 1919 et 1926. Championne olympique à Anvers en 1920, elle a aussi bousculé les usages vestimentaires en jouant bras nus, en jupe courte et coiffée d'un bandeau. Passée professionnelle en 1926, elle est morte en 1938, à 39 ans. La coupe remise à la gagnante de Roland-Garros porte son nom.",
+      "anecdote": "On raconte qu'elle avait l'habitude de boire, entre les jeux, quelques gorgées de cognac que lui tendait son père depuis les tribunes.",
+      "source": "Wikipédia (fr) — « Suzanne Lenglen »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-08-9",
+      "categorie": "sport",
+      "niveau": 8,
+      "question": "Quel pilote argentin a été cinq fois champion du monde de Formule 1 dans les années 1950, avec quatre constructeurs différents ?",
+      "reponse": "Juan Manuel Fangio",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "prenom": "Juan Manuel",
+        "pieges": [
+          "José Froilán González",
+          "Alberto Ascari",
+          "Stirling Moss",
+          "Giuseppe Farina",
+          "Carlos Reutemann"
+        ]
+      },
+      "explication": "Juan Manuel Fangio a été sacré en 1951 avec Alfa Romeo, en 1954 avec Maserati puis Mercedes, en 1955 avec Mercedes, en 1956 avec Ferrari et en 1957 avec Maserati. Son record de cinq titres n'a été battu qu'en 2003 par Michael Schumacher. Sa victoire au Grand Prix d'Allemagne 1957, sur le Nürburgring, où il remonta près d'une minute de retard, est restée légendaire.",
+      "anecdote": "En février 1958, à La Havane, il a été enlevé pendant une journée par des rebelles castristes, qui voulaient empêcher la tenue du Grand Prix de Cuba.",
+      "source": "Wikipédia (fr) — « Juan Manuel Fangio »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-08-10",
+      "categorie": "sport",
+      "niveau": 8,
+      "question": "Quel Britannique a été le premier à courir le mile en moins de quatre minutes, le 6 mai 1954 à Oxford ?",
+      "reponse": "Roger Bannister",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "John Landy",
+          "Chris Chataway",
+          "Chris Brasher",
+          "Sebastian Coe",
+          "Steve Ovett"
+        ]
+      },
+      "explication": "Sur la piste d'Iffley Road, Roger Bannister a couru le mile, soit environ 1 609 mètres, en 3 min 59 s 4, aidé par deux lièvres, Chris Brasher et Chris Chataway. Étudiant en médecine, il s'entraînait peu par rapport à ses rivaux et est ensuite devenu un neurologue réputé. Son record n'a tenu que 46 jours, battu par l'Australien John Landy, mais la barrière psychologique était tombée.",
+      "anecdote": "Le chronomètre de la course a été annoncé par le speaker, qui fit durer le suspense : la foule n'entendit que « trois… » avant que ses cris ne couvrent la suite.",
+      "source": "Wikipédia (fr) — « Roger Bannister »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-08-11",
+      "categorie": "sport",
+      "niveau": 8,
+      "question": "Quel nageur américain, cinq fois champion olympique en 1924 et 1928, a ensuite incarné Tarzan au cinéma ?",
+      "reponse": "Johnny Weissmuller",
+      "variantes": [
+        "Weismuller"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Buster Crabbe",
+          "Duke Kahanamoku",
+          "Mark Spitz",
+          "Lex Barker"
+        ]
+      },
+      "explication": "En 1922, Johnny Weissmuller est devenu le premier nageur à parcourir le 100 m nage libre en moins d'une minute. Aux Jeux de Paris, en 1924, il a remporté trois titres, ainsi qu'une médaille de bronze en water-polo, puis deux autres titres à Amsterdam, en 1928. À partir de 1932, il a incarné Tarzan dans une douzaine de films, popularisant le célèbre cri de l'homme-singe.",
+      "anecdote": "Il se disait né en Pennsylvanie, mais il avait vu le jour en 1904 près de Timișoara, dans l'actuelle Roumanie, avant d'émigrer enfant aux États-Unis.",
+      "source": "Wikipédia (fr) — « Johnny Weissmuller »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-08-12",
+      "categorie": "sport",
+      "niveau": 8,
+      "question": "Quel marathonien éthiopien a remporté le marathon des Jeux de Rome, en 1960, en courant pieds nus ?",
+      "reponse": "Abebe Bikila",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Mamo Wolde",
+          "Haile Gebreselassie",
+          "Kenenisa Bekele",
+          "Emil Zátopek",
+          "Alain Mimoun"
+        ]
+      },
+      "explication": "Soldat de la garde impériale d'Hailé Sélassié, Abebe Bikila a franchi la ligne de nuit, près de l'arc de Constantin, devenant le premier Africain noir sacré champion olympique. Quatre ans plus tard, à Tokyo, il a conservé son titre, chaussé cette fois, quelques semaines seulement après une opération de l'appendicite. Paralysé à la suite d'un accident de voiture en 1969, il est mort en 1973, à 41 ans.",
+      "anecdote": "Il courait pieds nus en partie parce que les chaussures fournies par l'équipementier, essayées à Rome, ne lui convenaient pas.",
+      "source": "Wikipédia (fr) — « Abebe Bikila »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-09-9",
+      "categorie": "sport",
+      "niveau": 9,
+      "question": "Quel joueur de cricket australien a achevé sa carrière internationale en 1948 avec une moyenne de 99,94 en test-matchs ?",
+      "reponse": "Don Bradman",
+      "variantes": [
+        "Donald Bradman",
+        "Sir Donald Bradman"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Sachin Tendulkar",
+          "Shane Warne",
+          "Jack Hobbs",
+          "Garfield Sobers"
+        ]
+      },
+      "explication": "Cette moyenne de courses par manche, loin devant celle de tous les autres grands batteurs de l'histoire, fait de Don Bradman une figure sans équivalent dans le sport. Pour le contrer lors de la tournée de 1932-1933, l'Angleterre avait imaginé la tactique dite « bodyline », qui consistait à viser le corps du batteur : elle déclencha une crise diplomatique entre les deux pays. Il a été anobli en 1949.",
+      "anecdote": "Lors de sa dernière manche, à l'Oval de Londres, il lui suffisait de quatre points pour finir avec une moyenne de 100 : il a été éliminé sur la deuxième balle, sans marquer.",
+      "source": "Wikipédia (fr) — « Donald Bradman »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-09-10",
+      "categorie": "sport",
+      "niveau": 9,
+      "question": "Quel boxeur est devenu en 1908 le premier Afro-Américain champion du monde des poids lourds ?",
+      "reponse": "Jack Johnson",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Joe Louis",
+          "Jack Dempsey",
+          "Sonny Liston",
+          "Joe Frazier",
+          "Tommy Burns"
+        ]
+      },
+      "explication": "Le 26 décembre 1908, à Sydney, Jack Johnson a battu le Canadien Tommy Burns. Sa victoire en 1910 contre l'ancien champion James Jeffries, présenté comme « le grand espoir blanc », a provoqué des émeutes racistes aux États-Unis. Condamné en 1913 en vertu d'une loi sur le transport de femmes entre États, il a fui à l'étranger avant de perdre son titre en 1915. Il a été gracié à titre posthume en 2018.",
+      "anecdote": "Pendant son exil, il a notamment vécu à Paris, où il a disputé plusieurs combats et des exhibitions.",
+      "source": "Wikipédia (fr) — « Jack Johnson (boxe) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-09-11",
+      "categorie": "sport",
+      "niveau": 9,
+      "question": "Quelle athlète américaine, double championne olympique en 1932, est ensuite devenue l'une des meilleures golfeuses de son temps ?",
+      "reponse": "Babe Didrikson",
+      "variantes": [
+        "Babe Zaharias",
+        "Babe Didrikson Zaharias",
+        "Mildred Didrikson"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Wilma Rudolph",
+          "Fanny Blankers-Koen",
+          "Annika Sörenstam",
+          "Helen Stephens"
+        ]
+      },
+      "explication": "Aux Jeux de Los Angeles, Babe Didrikson a remporté le 80 m haies et le javelot, et obtenu l'argent au saut en hauteur. Touche-à-tout, elle excellait aussi au basket et au baseball. Elle s'est ensuite consacrée au golf, gagnant une dizaine de tournois majeurs et participant en 1950 à la fondation du circuit professionnel féminin américain, la LPGA. Elle est morte d'un cancer en 1956, à 45 ans.",
+      "anecdote": "Mariée au catcheur George Zaharias, elle a ensuite concouru sous le nom de Babe Zaharias.",
+      "source": "Wikipédia (fr) — « Babe Zaharias »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-09-12",
+      "categorie": "sport",
+      "niveau": 9,
+      "question": "Quelle ville a accueilli les Jeux olympiques d'été de 1956, dont les épreuves équestres ont dû se tenir à Stockholm ?",
+      "reponse": "Melbourne",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Sydney",
+          "Stockholm",
+          "Helsinki",
+          "Adélaïde",
+          "Rome"
+        ]
+      },
+      "explication": "Premiers Jeux organisés dans l'hémisphère Sud, ils se sont déroulés en novembre et décembre 1956. Les règles australiennes de quarantaine interdisant l'entrée des chevaux étrangers, les épreuves d'équitation ont eu lieu en juin, en Suède. Ces Jeux ont été marqués par des boycotts liés à l'intervention soviétique en Hongrie et à la crise de Suez, et par un match de water-polo très violent entre Hongrois et Soviétiques.",
+      "anecdote": "C'est à Melbourne que les athlètes ont défilé pour la première fois mêlés, toutes nations confondues, lors de la cérémonie de clôture, sur la suggestion d'un adolescent.",
+      "source": "Wikipédia (fr) — « Jeux olympiques d'été de 1956 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-10-9",
+      "categorie": "sport",
+      "niveau": 10,
+      "question": "Quel pilote français a remporté les 500 miles d'Indianapolis en 1913, au volant d'une Peugeot ?",
+      "reponse": "Jules Goux",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "René Thomas",
+          "Georges Boillot",
+          "Louis Chevrolet",
+          "Ray Harroun",
+          "Dario Resta"
+        ]
+      },
+      "explication": "Disputée pour la première fois en 1911 sur un ovale pavé de briques, d'où son surnom de « Brickyard », la course d'Indianapolis n'en était qu'à sa troisième édition. Jules Goux est devenu le premier Européen à s'y imposer, avec une Peugeot dotée d'un moteur à double arbre à cames en tête, une technique alors novatrice. Un autre Français, René Thomas, a gagné l'édition suivante, en 1914, sur Delage.",
+      "anecdote": "Selon la légende, Goux aurait bu du champagne lors de ses arrêts au stand pendant la course.",
+      "source": "Wikipédia (fr) — « Jules Goux »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-10-10",
+      "categorie": "sport",
+      "niveau": 10,
+      "question": "Quel coureur belge est devenu en 1920 le premier à remporter trois fois le Tour de France ?",
+      "reponse": "Philippe Thys",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Odile Defraye",
+          "Firmin Lambot",
+          "Léon Scieur",
+          "Louison Bobet",
+          "Eddy Merckx"
+        ]
+      },
+      "explication": "Philippe Thys avait déjà gagné en 1913 et 1914, avant que la Première Guerre mondiale n'interrompe l'épreuve pendant quatre ans. Il appartient à la génération belge qui a remporté toutes les éditions disputées de 1912 à 1922, d'Odile Defraye à Firmin Lambot. Son record de trois victoires n'a été égalé qu'en 1955 par le Français Louison Bobet, puis dépassé par les quintuples vainqueurs.",
+      "anecdote": "",
+      "source": "Wikipédia (fr) — « Philippe Thys »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-10-11",
+      "categorie": "sport",
+      "niveau": 10,
+      "question": "Quelle ville-État a accueilli en 2010 les premiers Jeux olympiques de la jeunesse ?",
+      "reponse": "Singapour",
+      "variantes": [
+        "Singapore"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hong Kong",
+          "Monaco",
+          "Doha",
+          "Nankin",
+          "Innsbruck"
+        ]
+      },
+      "explication": "Voulus par le président du CIO Jacques Rogge, les Jeux olympiques de la jeunesse réunissent des athlètes de 14 à 18 ans et mêlent compétitions et programmes éducatifs. Après Singapour, Nankin et Buenos Aires ont accueilli les éditions d'été suivantes, tandis qu'Innsbruck a inauguré la version d'hiver en 2012. Dakar a été choisie pour l'édition d'été de 2026, premier événement olympique attribué à l'Afrique.",
+      "anecdote": "Ces Jeux servent aussi de laboratoire : des épreuves mixtes ou par équipes mêlant plusieurs pays y ont été testées avant d'entrer au programme olympique.",
+      "source": "Wikipédia (fr) — « Jeux olympiques de la jeunesse d'été de 2010 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "spo-10-12",
+      "categorie": "sport",
+      "niveau": 10,
+      "question": "Quelle sélection a remporté en 1954 la première Coupe du monde de rugby à XIII, disputée en France ?",
+      "reponse": "Grande-Bretagne",
+      "variantes": [
+        "Royaume-Uni",
+        "Great Britain"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "France",
+          "Australie",
+          "Angleterre",
+          "Nouvelle-Zélande"
+        ]
+      },
+      "explication": "Lancée à l'initiative de la fédération française de rugby à XIII, cette compétition est la toute première Coupe du monde de rugby, toutes formes confondues, trente-trois ans avant celle du rugby à XV. Elle réunissait quatre équipes : la France, la Grande-Bretagne, l'Australie et la Nouvelle-Zélande. En finale, au Parc des Princes, les Britanniques ont battu les Français 16 à 12.",
+      "anecdote": "Le rugby à XIII avait été interdit en France sous le régime de Vichy, en 1941 ; il connut ensuite un fort renouveau après la Libération.",
+      "source": "Wikipédia (fr) — « Coupe du monde de rugby à XIII 1954 »",
+      "verification": {
+        "statut": "a_verifier",
         "note": ""
       }
     }

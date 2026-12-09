@@ -12,6 +12,8 @@ const PREFIXES = {
   cinema: 'cin', musique: 'mus', internet: 'web', religions: 'rel', art: 'art',
   gastronomie: 'gas', langue: 'lan', animaux: 'ani', bd: 'bdm', jeux: 'jeu',
   inventions: 'inv', television: 'tel', marques: 'mar',
+  philosophie: 'phi', geopolitique: 'gpo', politique: 'pol', espace: 'esp', medecine: 'med',
+  mathematiques: 'mat', architecture: 'arc', mode: 'mod',
 };
 const MIN_PAR_NIVEAU = 4;
 const TEMPS = /\b(actuellement|aujourd'hui|aujourd’hui|en ce moment|récemment|recemment|le plus récent|la plus récente|de nos jours|à ce jour)\b/i;

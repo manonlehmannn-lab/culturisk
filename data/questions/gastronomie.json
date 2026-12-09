@@ -2058,6 +2058,1117 @@
         "statut": "relue",
         "note": ""
       }
+    },
+    {
+      "id": "gas-01-9",
+      "categorie": "gastronomie",
+      "niveau": 1,
+      "question": "Quel plat montagnard consiste à tremper des morceaux de pain, piqués sur une longue fourchette, dans du fromage fondu ?",
+      "reponse": "Fondue",
+      "variantes": [
+        "Fondue savoyarde",
+        "Fondue suisse",
+        "Fondue au fromage",
+        "Fondue moitié-moitié"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Raclette",
+          "Tartiflette",
+          "Aligot",
+          "Croziflette"
+        ]
+      },
+      "explication": "La fondue se prépare dans un caquelon, un poêlon posé sur un réchaud au milieu de la table, où l'on fait fondre plusieurs fromages avec du vin blanc et de l'ail. En Suisse, la version « moitié-moitié » associe gruyère et vacherin fribourgeois ; en Savoie, on emploie plutôt beaufort, comté et emmental. Dans les années 1930, l'interprofession fromagère suisse en a fait la promotion comme plat national.",
+      "anecdote": "Selon une tradition répandue, celui qui laisse tomber son pain dans le caquelon doit payer une tournée ou un gage.",
+      "source": "Wikipédia (fr) — « Fondue au fromage »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-01-10",
+      "categorie": "gastronomie",
+      "niveau": 1,
+      "question": "Le cidre est obtenu par la fermentation du jus de quel fruit ?",
+      "reponse": "Pomme",
+      "variantes": [
+        "Pommes"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Poire",
+          "Raisin",
+          "Coing",
+          "Prune"
+        ]
+      },
+      "explication": "Le cidre provient de pommes spécialement cultivées pour lui, classées en variétés douces, amères ou acidulées, que l'on assemble pour équilibrer la boisson. La Normandie et la Bretagne en sont les grandes régions productrices en France. Distillé puis vieilli en fût, le cidre donne le calvados ; le jus de poire fermenté, son cousin, s'appelle le poiré.",
+      "anecdote": "En Bretagne, le cidre se boit traditionnellement dans une bolée, une petite tasse en faïence, avec les crêpes et les galettes.",
+      "source": "Wikipédia (fr) — « Cidre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-01-11",
+      "categorie": "gastronomie",
+      "niveau": 1,
+      "question": "Quelle céréale éclate à la chaleur pour donner le pop-corn ?",
+      "reponse": "Maïs",
+      "variantes": [
+        "Mais",
+        "Maïs à éclater"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Blé",
+          "Riz",
+          "Orge",
+          "Sarrasin",
+          "Millet"
+        ]
+      },
+      "explication": "Le pop-corn s'obtient avec une variété particulière de maïs, à l'enveloppe très dure. En chauffant, l'eau contenue dans le grain se transforme en vapeur ; la pression monte jusqu'à faire céder l'enveloppe, et l'amidon gonfle brusquement en une mousse blanche qui se fige aussitôt. Le maïs a été domestiqué au Mexique il y a environ neuf mille ans, et les peuples d'Amérique le faisaient déjà éclater.",
+      "source": "Wikipédia (fr) — « Pop-corn »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-01-12",
+      "categorie": "gastronomie",
+      "niveau": 1,
+      "question": "Quels ustensiles, formés de deux fines tiges tenues d'une seule main, servent à manger en Chine, au Japon ou en Corée ?",
+      "reponse": "Baguettes",
+      "variantes": [
+        "Baguette",
+        "Baguettes chinoises"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fourchettes",
+          "Pinces",
+          "Brochettes",
+          "Pics"
+        ]
+      },
+      "explication": "Les baguettes sont nées en Chine il y a plus de trois mille ans, d'abord pour cuisiner avant de servir à table. Leur forme varie selon les pays : longues et à bout carré en Chine, plus courtes et pointues au Japon, souvent plates et en métal en Corée. Leur usage suppose une cuisine découpée en cuisine, en petits morceaux, car on ne coupe pas à table.",
+      "anecdote": "Planter ses baguettes verticalement dans un bol de riz est mal vu : le geste évoque les offrandes faites aux défunts.",
+      "source": "Wikipédia (fr) — « Baguettes (couverts) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-02-9",
+      "categorie": "gastronomie",
+      "niveau": 2,
+      "question": "Quel plat alsacien associe du chou fermenté à des saucisses et à diverses pièces de porc ?",
+      "reponse": "Choucroute",
+      "variantes": [
+        "Choucroute garnie",
+        "Choucroute alsacienne"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Potée",
+          "Baeckeoffe",
+          "Flammekueche",
+          "Tarte flambée",
+          "Potée lorraine"
+        ]
+      },
+      "explication": "Le chou blanc, finement émincé, est salé puis laissé fermenter plusieurs semaines : des bactéries lactiques transforment ses sucres et lui donnent son goût acidulé. Le mot vient de l'alsacien « sürkrüt », « herbe aigre », rapproché du mot « chou ». Riche en vitamine C et facile à conserver, la choucroute était embarquée par certains navigateurs, dont James Cook, pour lutter contre le scorbut.",
+      "source": "Wikipédia (fr) — « Choucroute »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-02-10",
+      "categorie": "gastronomie",
+      "niveau": 2,
+      "question": "Quel fromage grec, conservé en saumure, garnit traditionnellement la salade grecque ?",
+      "reponse": "Feta",
+      "variantes": [
+        "Féta"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Halloumi",
+          "Mozzarella",
+          "Ricotta",
+          "Kefalotyri",
+          "Manouri"
+        ]
+      },
+      "explication": "La feta est un fromage blanc à pâte friable, fait de lait de brebis auquel on peut ajouter une part de lait de chèvre. Son nom vient de l'italien « fetta », la tranche. Après un long différend avec d'autres pays européens qui fabriquaient des fromages similaires, elle est protégée depuis 2002 par une appellation d'origine réservée à la Grèce. Les imitations doivent changer de nom.",
+      "anecdote": "En Grèce, la salade dite « grecque » s'appelle « horiatiki », la salade villageoise.",
+      "source": "Wikipédia (fr) — « Feta »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-02-11",
+      "categorie": "gastronomie",
+      "niveau": 2,
+      "question": "Quelle soupe de poissons de roche, servie avec de la rouille et des croûtons, est la grande spécialité de Marseille ?",
+      "reponse": "Bouillabaisse",
+      "variantes": [
+        "Bouiabaisse"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bourride",
+          "Aïoli",
+          "Cotriade",
+          "Soupe de poissons",
+          "Brandade"
+        ]
+      },
+      "explication": "Plat de pêcheurs, la bouillabaisse permettait d'utiliser les poissons invendus, comme la rascasse, le grondin ou le congre. Son nom viendrait du provençal « bolhabaissa » : quand ça bout, on abaisse le feu. En 1980, des restaurateurs marseillais ont signé une charte pour en fixer la recette. On sert d'abord le bouillon sur des croûtons frottés d'ail, puis les poissons à part.",
+      "source": "Wikipédia (fr) — « Bouillabaisse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-02-12",
+      "categorie": "gastronomie",
+      "niveau": 2,
+      "question": "Quelle purée de pois chiches à la crème de sésame est une spécialité du Proche-Orient ?",
+      "reponse": "Houmous",
+      "variantes": [
+        "Hummus",
+        "Houmos",
+        "Humus",
+        "Hommos",
+        "Houmos bi tahini"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Falafel",
+          "Baba ganoush",
+          "Moutabal",
+          "Tahini",
+          "Taboulé"
+        ]
+      },
+      "explication": "En arabe, « hummus » désigne simplement le pois chiche. Le plat associe les pois chiches cuits et écrasés au tahini, une pâte de sésame, avec du jus de citron, de l'ail et un filet d'huile d'olive. Son origine précise est revendiquée par plusieurs pays de la région, Liban en tête. Il se mange à la main, avec du pain pita.",
+      "anecdote": "En 2010, le Liban a établi un record du monde avec un plat de houmous de plus de dix tonnes.",
+      "source": "Wikipédia (fr) — « Houmous »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-03-9",
+      "categorie": "gastronomie",
+      "niveau": 3,
+      "question": "Quel fromage italien à pâte dure, au lait de vache, doit son nom français à une ville d'Émilie-Romagne ?",
+      "reponse": "Parmesan",
+      "variantes": [
+        "Parmigiano Reggiano",
+        "Parmigiano",
+        "Parmigiano-Reggiano"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Grana Padano",
+          "Pecorino",
+          "Gorgonzola",
+          "Mozzarella",
+          "Provolone"
+        ]
+      },
+      "explication": "Le Parmigiano Reggiano est produit sous appellation d'origine dans les provinces de Parme, de Reggio d'Émilie et de Modène, ainsi que dans une partie de celles de Bologne et de Mantoue. Ses meules d'environ quarante kilos sont affinées au moins douze mois, souvent bien davantage. Dans l'Union européenne, la justice a jugé en 2008 que le nom « parmesan » lui était réservé.",
+      "anecdote": "Une banque italienne accepte des meules de parmesan en garantie de prêts aux producteurs, qu'elle stocke dans ses entrepôts le temps de l'affinage.",
+      "source": "Wikipédia (fr) — « Parmigiano reggiano »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-03-10",
+      "categorie": "gastronomie",
+      "niveau": 3,
+      "question": "Quel plat mijoté de haricots blancs, de confit et de saucisse est revendiqué par Castelnaudary, Toulouse et Carcassonne ?",
+      "reponse": "Cassoulet",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Garbure",
+          "Potée",
+          "Estouffade",
+          "Aligot",
+          "Haricot de mouton"
+        ]
+      },
+      "explication": "Le cassoulet doit son nom à la cassole, le plat creux en terre cuite où il gratine longuement au four, traditionnellement façonné à Issel, près de Castelnaudary. Le haricot, venu d'Amérique, n'est arrivé en Europe qu'au XVIe siècle : les ragoûts plus anciens se préparaient plutôt avec des fèves. Chaque ville défend sa version, avec ou sans perdrix, mouton ou chapelure.",
+      "anecdote": "Le chef Prosper Montagné comparait le cassoulet à une trinité : Castelnaudary le Père, Carcassonne le Fils et Toulouse le Saint-Esprit.",
+      "source": "Wikipédia (fr) — « Cassoulet »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-03-11",
+      "categorie": "gastronomie",
+      "niveau": 3,
+      "question": "Quelle boisson alcoolisée japonaise est obtenue par la fermentation de riz poli ?",
+      "reponse": "Saké",
+      "variantes": [
+        "Sake",
+        "Saki",
+        "Nihonshu",
+        "Nihonshu saké"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Shōchū",
+          "Shochu",
+          "Mirin",
+          "Umeshu",
+          "Soju"
+        ]
+      },
+      "explication": "Pour faire du saké, on polit d'abord le riz pour ne garder que le cœur du grain, riche en amidon. Un champignon, le koji, transforme cet amidon en sucres, pendant que des levures les changent en alcool : les deux étapes ont lieu en même temps dans la cuve. Le saké titre généralement autour de 15 degrés et se boit froid, tiède ou chaud selon sa qualité et la saison.",
+      "anecdote": "Au Japon, le mot « sake » désigne n'importe quelle boisson alcoolisée ; on précise « nihonshu », l'alcool japonais.",
+      "source": "Wikipédia (fr) — « Saké »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-03-12",
+      "categorie": "gastronomie",
+      "niveau": 3,
+      "question": "Quel alcool mexicain est distillé à partir du cœur de l'agave bleu ?",
+      "reponse": "Tequila",
+      "variantes": [
+        "Téquila"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Mezcal",
+          "Pulque",
+          "Pisco",
+          "Rhum",
+          "Cachaça"
+        ]
+      },
+      "explication": "La tequila tient son nom d'une ville de l'État de Jalisco, où elle est distillée depuis l'époque coloniale. Elle provient exclusivement de l'agave bleu : on en récolte le cœur, la « piña », qui est cuit pour transformer ses fibres en sucres avant fermentation et distillation. Le mezcal, son cousin, peut être fait d'autres espèces d'agave. Elle bénéficie d'une appellation d'origine depuis 1974.",
+      "anecdote": "Les champs d'agave et les anciennes distilleries de la région de Tequila sont inscrits au patrimoine mondial de l'UNESCO depuis 2006.",
+      "source": "Wikipédia (fr) — « Tequila »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-04-9",
+      "categorie": "gastronomie",
+      "niveau": 4,
+      "question": "Quel plat de bœuf relevé au paprika, mijoté en soupe ou en ragoût, est l'emblème de la cuisine hongroise ?",
+      "reponse": "Goulache",
+      "variantes": [
+        "Goulasch",
+        "Goulash",
+        "Gulyás",
+        "Gulyas",
+        "Goulache hongrois"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pörkölt",
+          "Paprikash",
+          "Bortsch",
+          "Stroganoff",
+          "Chili con carne"
+        ]
+      },
+      "explication": "Le mot hongrois « gulyás » désigne d'abord le bouvier, le gardien des troupeaux de bœufs de la grande plaine. Ces pâtres cuisaient leur viande dans un chaudron suspendu au-dessus du feu. En Hongrie, le gulyás est resté une soupe épaisse ; le ragoût que l'on connaît ailleurs sous ce nom s'y appelle plutôt pörkölt. Le paprika, venu d'Amérique, ne s'y est imposé qu'à partir du XVIIIe siècle.",
+      "source": "Wikipédia (fr) — « Goulasch »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-04-10",
+      "categorie": "gastronomie",
+      "niveau": 4,
+      "question": "Quelle sauce chaude émulsionnée, au beurre, aux jaunes d'œufs et au jus de citron, nappe les œufs Bénédicte ?",
+      "reponse": "Hollandaise",
+      "variantes": [
+        "Sauce hollandaise"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Béarnaise",
+          "Mousseline",
+          "Maltaise",
+          "Mayonnaise",
+          "Beurre blanc"
+        ]
+      },
+      "explication": "La hollandaise se monte en fouettant des jaunes d'œufs avec un peu d'eau, à feu très doux ou au bain-marie, puis en incorporant du beurre fondu ou clarifié. Trop chauffée, elle tourne et les jaunes coagulent. Elle accompagne aussi les asperges et les poissons pochés. Allégée de crème fouettée, elle devient une sauce mousseline ; parfumée au jus d'orange sanguine, une sauce maltaise.",
+      "source": "Wikipédia (fr) — « Sauce hollandaise »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-04-11",
+      "categorie": "gastronomie",
+      "niveau": 4,
+      "question": "Quelle soupe vietnamienne de nouilles de riz, au bouillon de bœuf parfumé à l'anis étoilé, est née dans le nord du pays ?",
+      "reponse": "Phở",
+      "variantes": [
+        "Pho",
+        "Phô",
+        "Fo",
+        "Pho bo",
+        "Phở bò"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bo bun",
+          "Ramen",
+          "Bánh mì",
+          "Laksa",
+          "Bun bo"
+        ]
+      },
+      "explication": "Le phở est apparu au début du XXe siècle dans la région de Hanoï. Son bouillon mijote longuement avec des os de bœuf, de l'oignon et du gingembre grillés, de l'anis étoilé et de la cannelle. Selon une hypothèse discutée, son nom viendrait du « feu » de pot-au-feu, à l'époque coloniale. Après 1954, des réfugiés du Nord l'ont popularisé dans le Sud, qui l'a garni d'herbes fraîches.",
+      "source": "Wikipédia (fr) — « Phở »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-04-12",
+      "categorie": "gastronomie",
+      "niveau": 4,
+      "question": "Comment s'appelle la poêle chinoise profonde, à fond arrondi, qui permet de sauter les aliments à feu très vif ?",
+      "reponse": "Wok",
+      "variantes": [
+        "Woks"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tajine",
+          "Sauteuse",
+          "Paellera",
+          "Poêle",
+          "Cocotte"
+        ]
+      },
+      "explication": "Le mot « wok » vient du cantonais. Son fond arrondi concentre la chaleur au centre, tandis que ses bords évasés permettent de repousser les aliments déjà saisis. La cuisson est très rapide et se fait en remuant sans cesse. En acier, le wok doit être « culotté » : chauffé avec de l'huile jusqu'à former une patine sombre et antiadhésive, qui s'améliore à l'usage.",
+      "anecdote": "Les Cantonais parlent de « wok hei », le « souffle du wok », pour le léger goût fumé que seule une flamme très puissante donne aux aliments.",
+      "source": "Wikipédia (fr) — « Wok »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-05-9",
+      "categorie": "gastronomie",
+      "niveau": 5,
+      "question": "Quel plat de poisson cru, « cuit » dans une marinade de citron vert, est le plat national du Pérou ?",
+      "reponse": "Ceviche",
+      "variantes": [
+        "Cebiche",
+        "Seviche",
+        "Sebiche",
+        "Ceviché"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Tiradito",
+          "Carpaccio",
+          "Poke",
+          "Tartare",
+          "Gravlax"
+        ]
+      },
+      "explication": "Dans le ceviche, l'acidité du citron vert modifie les protéines du poisson, qui blanchit et se raffermit comme s'il avait cuit. On y ajoute de l'oignon rouge, de la coriandre et du piment, et on le sert souvent avec de la patate douce et du maïs. Le jus de la marinade, appelé « leche de tigre », se boit parfois à part. Le ceviche a été inscrit en 2023 au patrimoine culturel immatériel de l'UNESCO.",
+      "source": "Wikipédia (fr) — « Ceviche »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-05-10",
+      "categorie": "gastronomie",
+      "niveau": 5,
+      "question": "Quel vin effervescent espagnol, élaboré selon la méthode traditionnelle, est surtout produit en Catalogne ?",
+      "reponse": "Cava",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Prosecco",
+          "Crémant",
+          "Asti",
+          "Lambrusco",
+          "Sekt",
+          "Cave"
+        ]
+      },
+      "explication": "Le cava se fabrique comme le champagne, avec une seconde fermentation en bouteille, mais à partir de cépages espagnols comme le macabeu, le xarel·lo et la parellada. Son nom signifie « cave » en catalan. La production se concentre autour de Sant Sadurní d'Anoia, dans le Penedès, où Josep Raventós, de la maison Codorníu, produisit les premières bouteilles en 1872.",
+      "source": "Wikipédia (fr) — « Cava (vin) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-05-11",
+      "categorie": "gastronomie",
+      "niveau": 5,
+      "question": "Comment appelle-t-on l'opération qui consiste à verser un liquide dans une poêle chaude pour dissoudre les sucs de cuisson attachés au fond ?",
+      "reponse": "Déglacer",
+      "variantes": [
+        "Déglaçage",
+        "Deglacer",
+        "Deglacage"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Glacer",
+          "Flamber",
+          "Mouiller",
+          "Réduire",
+          "Napper",
+          "Dégraisser"
+        ]
+      },
+      "explication": "En saisissant une viande, des sucs bruns se forment au fond du récipient, sous l'effet de la réaction de Maillard. Plutôt que de les perdre, on les décolle en versant du vin, du vinaigre, un fond ou simplement de l'eau, tout en grattant à la spatule. Le liquide, chargé de saveurs, est ensuite réduit, puis souvent lié avec du beurre ou de la crème pour former une sauce.",
+      "source": "Wikipédia (fr) — « Déglaçage »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-05-12",
+      "categorie": "gastronomie",
+      "niveau": 5,
+      "question": "Quel vin blanc liquoreux du Bordelais, dont le château d'Yquem est le plus célèbre domaine, naît de raisins touchés par la pourriture noble ?",
+      "reponse": "Sauternes",
+      "variantes": [
+        "Sauterne"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Barsac",
+          "Monbazillac",
+          "Loupiac",
+          "Jurançon",
+          "Tokaji",
+          "Graves"
+        ]
+      },
+      "explication": "Près de la confluence du Ciron et de la Garonne, les brumes matinales d'automne favorisent un champignon, Botrytis cinerea, qui dessèche les grains de raisin et concentre leurs sucres. Les vendanges se font à la main, en plusieurs passages appelés tries, pour ne cueillir que les grains à point. Le sémillon domine, accompagné de sauvignon et de muscadelle. Les rendements sont très faibles.",
+      "anecdote": "On dit souvent qu'à Yquem, chaque pied de vigne ne donne qu'un verre de vin.",
+      "source": "Wikipédia (fr) — « Sauternes (AOC) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-06-9",
+      "categorie": "gastronomie",
+      "niveau": 6,
+      "question": "Quel chef a décroché en 1990 trois étoiles Michelin au Louis XV, le restaurant de l'Hôtel de Paris à Monaco ?",
+      "reponse": "Alain Ducasse",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Joël Robuchon",
+          "Pierre Gagnaire",
+          "Guy Savoy",
+          "Alain Passard",
+          "Alain Senderens"
+        ]
+      },
+      "explication": "Né en 1956 et élevé dans une ferme des Landes, Alain Ducasse est formé notamment auprès de Michel Guérard et d'Alain Chapel. Au Louis XV, il obtient trois étoiles à 33 ans, une première pour un restaurant d'hôtel. Il bâtit ensuite un groupe présent dans le monde entier, de Paris à Tokyo, et devient l'un des chefs les plus étoilés de l'histoire. Il a pris la nationalité monégasque en 2008.",
+      "anecdote": "En 1984, il fut le seul survivant d'un accident d'avion dans les Alpes, dont il garda de longues séquelles.",
+      "source": "Wikipédia (fr) — « Alain Ducasse »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-06-10",
+      "categorie": "gastronomie",
+      "niveau": 6,
+      "question": "Quelle passoire conique à maille fine, utilisée pour filtrer sauces et coulis, porte le nom des habitants d'un pays d'Asie ?",
+      "reponse": "Chinois",
+      "variantes": [
+        "Chinois étamine",
+        "Passoire chinoise"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Japonais",
+          "Tamis",
+          "Étamine",
+          "Passoire",
+          "Mandoline",
+          "Écumoire"
+        ]
+      },
+      "explication": "Le chinois devrait son nom à sa forme, qui évoque les chapeaux coniques portés en Asie. Sa pointe concentre le liquide en un mince filet, ce qui permet de verser proprement une sauce dans un récipient étroit. On presse les aliments contre la paroi avec une louche ou un petit pilon pour en extraire tout le jus. Sa version à maille très serrée s'appelle le chinois étamine.",
+      "source": "Wikipédia (fr) — « Chinois (ustensile) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-06-11",
+      "categorie": "gastronomie",
+      "niveau": 6,
+      "question": "Quelle ville du Piémont accueille chaque automne une foire internationale consacrée à la truffe blanche ?",
+      "reponse": "Alba",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "exact": true,
+        "pieges": [
+          "Asti",
+          "Turin",
+          "Bra",
+          "Norcia",
+          "Barolo",
+          "Albi"
+        ]
+      },
+      "explication": "La truffe blanche d'Alba, Tuber magnatum, ne se cultive pas : on la trouve à l'automne au pied de certains arbres, grâce à des chiens dressés. Rare, très parfumée et impossible à conserver longtemps, elle se vend plusieurs milliers d'euros le kilo et se râpe crue sur les pâtes ou les œufs. La cueillette des truffes en Italie a été inscrite en 2021 au patrimoine culturel immatériel de l'UNESCO.",
+      "anecdote": "Alba est aussi le berceau du groupe Ferrero, fondé en 1946 par le pâtissier Pietro Ferrero.",
+      "source": "Wikipédia (fr) — « Truffe blanche d'Alba »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-06-12",
+      "categorie": "gastronomie",
+      "niveau": 6,
+      "question": "Quel cuisinier au service de Talleyrand s'est rendu célèbre, sous l'Empire, pour ses pièces montées inspirées de l'architecture ?",
+      "reponse": "Antonin Carême",
+      "variantes": [
+        "Marie-Antoine Carême",
+        "Carême",
+        "Marie Antoine Carême"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Auguste Escoffier",
+          "La Varenne",
+          "Vatel",
+          "Menon",
+          "Grimod de La Reynière"
+        ]
+      },
+      "explication": "Abandonné enfant pendant la Révolution, Marie-Antoine Carême (1784-1833) apprend la pâtisserie à Paris et copie à la bibliothèque des gravures de monuments, qu'il reproduit en sucre et en pâte d'amandes. Talleyrand en fait son chef. Il sert ensuite le tsar Alexandre Ier et le futur George IV. Ses ouvrages, comme « L'Art de la cuisine française au XIXe siècle », ont codifié la grande cuisine.",
+      "source": "Wikipédia (fr) — « Marie-Antoine Carême »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-07-9",
+      "categorie": "gastronomie",
+      "niveau": 7,
+      "question": "Quelle appellation désigne les bières brassées dans un monastère cistercien sous le contrôle des moines, comme Chimay ou Orval ?",
+      "reponse": "Trappiste",
+      "variantes": [
+        "Trappistes",
+        "Bière trappiste",
+        "Authentic Trappist Product"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bière d'abbaye",
+          "Abbaye",
+          "Lambic",
+          "Gueuze",
+          "Saison"
+        ]
+      },
+      "explication": "Le logo « Authentic Trappist Product » est attribué par l'Association internationale trappiste, créée en 1997, à des produits fabriqués dans l'enceinte d'une abbaye, sous la responsabilité des moines, et dont les bénéfices servent la communauté ou des œuvres. Il ne faut pas les confondre avec les « bières d'abbaye », souvent brassées par des entreprises sous licence. La Belgique en compte plusieurs, dont Rochefort, Westmalle et Westvleteren.",
+      "source": "Wikipédia (fr) — « Bière trappiste »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-07-10",
+      "categorie": "gastronomie",
+      "niveau": 7,
+      "question": "Quel fromage AOP de brebis, à pâte pressée, porte le nom d'une vallée béarnaise et d'une forêt basque ?",
+      "reponse": "Ossau-iraty",
+      "variantes": [
+        "Ossau iraty",
+        "Ossau-Iraty",
+        "Ossau"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Etorki",
+          "Roquefort",
+          "Abbaye de Belloc",
+          "Tomme des Pyrénées",
+          "Brebis des Pyrénées"
+        ]
+      },
+      "explication": "L'ossau-iraty bénéficie d'une appellation d'origine depuis 1980. Il est fabriqué avec le lait de brebis de races locales, la manech tête rousse, la manech tête noire et la basco-béarnaise, dans les Pyrénées-Atlantiques et une petite partie des Hautes-Pyrénées. La transhumance des troupeaux vers les estives en été donne aussi des fromages fabriqués en montagne, particulièrement recherchés.",
+      "anecdote": "Au Pays basque, on le déguste volontiers avec de la confiture de cerises noires d'Itxassou.",
+      "source": "Wikipédia (fr) — « Ossau-iraty »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-07-11",
+      "categorie": "gastronomie",
+      "niveau": 7,
+      "question": "Quel chef britannique, connu pour sa cuisine « multisensorielle », a fait du Fat Duck, à Bray, un restaurant triplement étoilé ?",
+      "reponse": "Heston Blumenthal",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Gordon Ramsay",
+          "Jamie Oliver",
+          "Marco Pierre White",
+          "Ferran Adrià",
+          "Fergus Henderson"
+        ]
+      },
+      "explication": "Autodidacte, Heston Blumenthal ouvre le Fat Duck en 1995 dans un village du Berkshire, près de Londres. Il collabore avec des chercheurs pour comprendre les mécanismes du goût et de la perception. Le restaurant obtient sa troisième étoile en 2004 et est élu meilleur restaurant du monde par le classement « World's 50 Best » l'année suivante. Sa glace aux œufs et au bacon est restée célèbre.",
+      "anecdote": "Pour son plat « Sound of the Sea », les convives écoutent au casque des bruits de vagues en mangeant des fruits de mer.",
+      "source": "Wikipédia (fr) — « Heston Blumenthal »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-07-12",
+      "categorie": "gastronomie",
+      "niveau": 7,
+      "question": "Quel fromage anglais à pâte persillée, protégé par une appellation, ne peut pas être fabriqué dans le village dont il porte le nom ?",
+      "reponse": "Stilton",
+      "variantes": [
+        "Blue Stilton"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cheddar",
+          "Shropshire Blue",
+          "Wensleydale",
+          "Roquefort",
+          "Gorgonzola"
+        ]
+      },
+      "explication": "Le village de Stilton, dans le Cambridgeshire, était une étape sur la grande route de Londres vers le nord : son auberge vendait ce fromage aux voyageurs, qui en répandirent la réputation au XVIIIe siècle. Mais il était surtout fabriqué dans les comtés voisins, notamment autour de Melton Mowbray. L'appellation n'autorise que trois comtés, le Derbyshire, le Leicestershire et le Nottinghamshire, qui excluent son village éponyme. On l'accompagne volontiers de porto.",
+      "source": "Wikipédia (fr) — « Stilton (fromage) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-08-9",
+      "categorie": "gastronomie",
+      "niveau": 8,
+      "question": "Quelle crème, une crème pâtissière allégée de meringue italienne, garnit traditionnellement le gâteau Saint-Honoré ?",
+      "reponse": "Crème chiboust",
+      "variantes": [
+        "Chiboust",
+        "Crème Chiboust"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Crème mousseline",
+          "Crème diplomate",
+          "Crème légère",
+          "Frangipane",
+          "Crème Chantilly",
+          "Crème au beurre"
+        ]
+      },
+      "explication": "Le gâteau et sa crème sont nés au milieu du XIXe siècle chez le pâtissier Chiboust, installé rue Saint-Honoré, à Paris. Le nom du dessert rend aussi hommage à saint Honoré, évêque d'Amiens et patron des boulangers et des pâtissiers. Sur un fond de pâte, une couronne de petits choux trempés dans le caramel entoure la crème, dressée à la poche avec une douille spéciale.",
+      "source": "Wikipédia (fr) — « Saint-honoré (gâteau) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-08-10",
+      "categorie": "gastronomie",
+      "niveau": 8,
+      "question": "Quelle épice provient de l'enveloppe rouge, ou arille, qui entoure la noix de muscade ?",
+      "reponse": "Macis",
+      "variantes": [
+        "Fleur de muscade"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Muscade",
+          "Cardamome",
+          "Badiane",
+          "Safran",
+          "Girofle",
+          "Poivre long"
+        ]
+      },
+      "explication": "Le muscadier donne deux épices : la noix de muscade, qui est la graine, et le macis, la fine résille rouge vif qui l'enveloppe. Séché, celui-ci prend une teinte orangée et un parfum plus délicat que la noix. L'arbre est originaire des îles Banda, en Indonésie, que les Hollandais contrôlèrent au XVIIe siècle pour s'assurer le monopole de ces épices précieuses.",
+      "anecdote": "Au traité de Breda, en 1667, les Anglais renoncèrent à l'île de Run, riche en muscadiers, et conservèrent La Nouvelle-Amsterdam, future New York.",
+      "source": "Wikipédia (fr) — « Macis »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-08-11",
+      "categorie": "gastronomie",
+      "niveau": 8,
+      "question": "Quel fromage frais corse, sous appellation d'origine, est fabriqué à partir du petit-lait de brebis ou de chèvre ?",
+      "reponse": "Brocciu",
+      "variantes": [
+        "Broccio",
+        "Brucciu"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ricotta",
+          "Brousse",
+          "Sérac",
+          "Niolo",
+          "Venachese",
+          "Calenzana"
+        ]
+      },
+      "explication": "Le brocciu naît du lactosérum, le liquide qui reste après la fabrication d'autres fromages, chauffé avec un peu de lait entier : des flocons montent à la surface, recueillis à l'écumoire et égouttés dans des faisselles. Il a été en 1983 le premier fromage corse reconnu par une appellation d'origine. Frais, il garnit le fiadone, gâteau au citron, et de nombreux plats salés.",
+      "source": "Wikipédia (fr) — « Brocciu »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-08-12",
+      "categorie": "gastronomie",
+      "niveau": 8,
+      "question": "Quelle famille de chefs de Roanne a rendu célèbre l'escalope de saumon à l'oseille, créée dans les années 1960 ?",
+      "reponse": "Troisgros",
+      "variantes": [
+        "Frères Troisgros",
+        "Maison Troisgros",
+        "Famille Troisgros"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bocuse",
+          "Haeberlin",
+          "Pic",
+          "Bras",
+          "Point",
+          "Marx"
+        ]
+      },
+      "explication": "Les frères Jean et Pierre Troisgros, formés notamment chez Fernand Point, reprennent l'hôtel familial face à la gare de Roanne et obtiennent trois étoiles en 1968. Leur saumon, à peine saisi et nappé d'une sauce à l'oseille, devient un symbole de la nouvelle cuisine. Michel, fils de Pierre, puis son propre fils César ont pris la suite ; la maison s'est installée en 2017 à Ouches, dans la campagne roannaise.",
+      "source": "Wikipédia (fr) — « Maison Troisgros »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-09-9",
+      "categorie": "gastronomie",
+      "niveau": 9,
+      "question": "Quel restaurant parisien du quai de la Tournelle numérote depuis la fin du XIXe siècle les canards au sang qu'il sert ?",
+      "reponse": "La Tour d'Argent",
+      "variantes": [
+        "Tour d'Argent"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lapérouse",
+          "Maxim's",
+          "Le Grand Véfour",
+          "Ledoyen",
+          "Le Procope",
+          "Taillevent"
+        ]
+      },
+      "explication": "Sous la direction de Frédéric Delair, à partir de 1890, la Tour d'Argent attribue un numéro à chaque canard servi, et remet au client une carte qui l'atteste. La recette repose sur une presse en argent qui extrait le sang et les sucs de la carcasse pour lier la sauce. La salle, au dernier étage, offre une vue célèbre sur la Seine et Notre-Dame de Paris.",
+      "source": "Wikipédia (fr) — « La Tour d'Argent »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-09-10",
+      "categorie": "gastronomie",
+      "niveau": 9,
+      "question": "Quel cépage blanc est le seul autorisé dans les vins d'appellation Condrieu et Château-Grillet, dans la vallée du Rhône ?",
+      "reponse": "Viognier",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Marsanne",
+          "Roussanne",
+          "Chardonnay",
+          "Clairette",
+          "Grenache blanc",
+          "Savagnin"
+        ]
+      },
+      "explication": "Le viognier donne des vins blancs amples, aux arômes d'abricot, de pêche et de fleurs blanches. Délicat, peu productif, il avait presque disparu dans les années 1960, réduit à quelques hectares autour de Condrieu, avant de connaître un spectaculaire renouveau jusqu'en Languedoc, en Californie et en Australie. À Côte-Rôtie, on peut l'assembler en petite proportion à la syrah, qu'il adoucit.",
+      "source": "Wikipédia (fr) — « Viognier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-09-11",
+      "categorie": "gastronomie",
+      "niveau": 9,
+      "question": "Quelle grande galette fermentée et spongieuse, à base de teff, sert à la fois d'assiette et de couvert en Éthiopie ?",
+      "reponse": "Injera",
+      "variantes": [
+        "Enjera",
+        "Ynjera",
+        "Injara",
+        "Indjera"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Chapati",
+          "Naan",
+          "Kisra",
+          "Lavash",
+          "Tortilla",
+          "Msemen"
+        ]
+      },
+      "explication": "Le teff est une céréale aux grains minuscules, cultivée depuis des millénaires sur les hauts plateaux d'Éthiopie et d'Érythrée. Sa pâte fermente plusieurs jours, ce qui donne à l'injera son goût acidulé et ses petits trous, avant d'être cuite d'un seul côté sur une grande plaque. On y dispose les ragoûts, comme le doro wat au poulet, puis on en déchire des morceaux pour les saisir de la main droite.",
+      "source": "Wikipédia (fr) — « Injera »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-09-12",
+      "categorie": "gastronomie",
+      "niveau": 9,
+      "question": "Au Moyen Âge, comment appelait-on l'épaisse tranche de pain rassis qui servait d'assiette aux convives ?",
+      "reponse": "Tranchoir",
+      "variantes": [
+        "Tranchoirs",
+        "Tranchoir de pain"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Écuelle",
+          "Hanap",
+          "Brouet",
+          "Tranche",
+          "Quignon"
+        ]
+      },
+      "explication": "Sur la table médiévale, chaque convive recevait une tranche de pain rassis, posée parfois sur un plateau de bois ou de métal, où l'on déposait viandes et sauces. Gorgé de jus à la fin du repas, ce pain était souvent donné aux pauvres ou aux chiens. Les assiettes individuelles ne l'ont remplacé que progressivement, à partir de la fin du Moyen Âge et de la Renaissance.",
+      "source": "Wikipédia (fr) — « Tranchoir »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-10-9",
+      "categorie": "gastronomie",
+      "niveau": 10,
+      "question": "Quel cépage blanc est le principal composant des célèbres vins liquoreux de Tokaj, en Hongrie ?",
+      "reponse": "Furmint",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hárslevelű",
+          "Harslevelu",
+          "Riesling",
+          "Sémillon",
+          "Muscat",
+          "Tokay pinot gris"
+        ]
+      },
+      "explication": "Le furmint donne des vins très acides, ce qui équilibre la richesse en sucre des tokajis liquoreux. Pour l'aszú, on ajoute à un vin de base des baies desséchées par la pourriture noble, dont la quantité s'exprimait traditionnellement en « puttonyos », du nom de la hotte des vendangeurs. Le paysage viticole de Tokaj est inscrit au patrimoine mondial de l'UNESCO depuis 2002.",
+      "anecdote": "On prête à Louis XIV le mot « Vinum regum, rex vinorum », « vin des rois, roi des vins », mais l'attribution est incertaine.",
+      "source": "Wikipédia (fr) — « Furmint »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-10-10",
+      "categorie": "gastronomie",
+      "niveau": 10,
+      "question": "Quel cuisinier marseillais publia en 1897 « La Cuisinière provençale », maintes fois rééditée depuis ?",
+      "reponse": "Jean-Baptiste Reboul",
+      "variantes": [
+        "Reboul",
+        "Jean Baptiste Reboul",
+        "J.-B. Reboul"
+      ],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Auguste Escoffier",
+          "Prosper Montagné",
+          "Charles Durand",
+          "Menon",
+          "Austin de Croze"
+        ]
+      },
+      "explication": "Chef de cuisine à Marseille, Jean-Baptiste Reboul réunit dans « La Cuisinière provençale » plus d'un millier de recettes de Provence, de la bouillabaisse à l'aïoli en passant par les petits farcis et la soupe au pistou, accompagnées de menus pour chaque jour. Le livre est devenu la référence de la cuisine provençale familiale et figurait dans de nombreuses cuisines de la région.",
+      "source": "Wikipédia (fr) — « Jean-Baptiste Reboul »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-10-11",
+      "categorie": "gastronomie",
+      "niveau": 10,
+      "question": "Quel pain plat arménien, cuit contre les parois d'un four enterré appelé tonir, a été inscrit en 2014 au patrimoine immatériel de l'UNESCO ?",
+      "reponse": "Lavash",
+      "variantes": [
+        "Lavache",
+        "Lavaş",
+        "Lavas",
+        "Lavach"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pita",
+          "Naan",
+          "Matnakash",
+          "Yufka",
+          "Khachapuri",
+          "Injera"
+        ]
+      },
+      "explication": "La pâte, faite de farine de blé et d'eau, est étalée très finement puis plaquée contre la paroi brûlante du tonir, où elle cuit en quelques dizaines de secondes. Séché, le lavash se conserve des mois et retrouve sa souplesse quand on l'humecte. Sa préparation, souvent collective, réunit les femmes d'une famille ou d'un village. En 2016, une autre inscription a réuni plusieurs pays voisins autour du pain plat.",
+      "anecdote": "Lors des mariages arméniens, on pose traditionnellement un lavash sur les épaules des jeunes mariés, en signe de prospérité.",
+      "source": "Wikipédia (fr) — « Lavash »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "gas-10-12",
+      "categorie": "gastronomie",
+      "niveau": 10,
+      "question": "Quel repas gastronomique japonais, issu de la cérémonie du thé, enchaîne de petits plats raffinés au rythme des saisons ?",
+      "reponse": "Kaiseki",
+      "variantes": [
+        "Kaiseki ryōri",
+        "Kaiseki ryori",
+        "Cha-kaiseki",
+        "Kaiseki-ryōri"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Bento",
+          "Omakase",
+          "Washoku",
+          "Teishoku",
+          "Izakaya",
+          "Sukiyaki"
+        ]
+      },
+      "explication": "Le kaiseki était à l'origine un repas frugal servi avant la cérémonie du thé. Il est devenu un art de la haute cuisine japonaise, où chaque plat, présenté dans une vaisselle choisie avec soin, met en valeur un produit de saison. Son nom désigne une pierre chaude que les moines zen auraient glissée dans les plis de leur vêtement pour tromper la faim.",
+      "anecdote": "La cuisine japonaise traditionnelle, le « washoku », a été inscrite au patrimoine culturel immatériel de l'UNESCO en 2013.",
+      "source": "Wikipédia (fr) — « Kaiseki »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }

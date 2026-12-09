@@ -1,7 +1,7 @@
 // Déroulement d'une partie : tours, interception, arbitrage, verrouillage des thèmes, fin de partie.
 
 import { test, eq, ok, throws } from './harness.js';
-import { createGame, dispatch, available, recap, boardDone, upgrade, SCHEMA } from '../js/engine/game.js';
+import { createGame, dispatch, available, recap, boardDone, upgrade, SCHEMA, contestable, themesLeft, drawWeight, normalizeSeen } from '../js/engine/game.js';
 import { indexBank } from '../js/engine/bank.js';
 import { CATEGORY_IDS, CLASSIQUES } from '../js/engine/categories.js';
 
@@ -183,12 +183,126 @@ test('Moins de 3 thèmes : partie refusée', () => {
   throws(() => createGame({ teams: ['A', 'B'], categories: ['sport', 'inconnu', 'art'] }, bank));
 });
 
-test('Une partie sauvegardée par la version précédente reprend avec les 10 classiques', () => {
+test('Une partie sauvegardée par une version précédente reprend (10 classiques, thèmes illimités)', () => {
   const old = { ...newGame(), schema: 1 };
   delete old.categories;
+  delete old.maxThemes;
   const g = upgrade(old);
   eq(g.schema, SCHEMA);
   eq(g.categories, CLASSIQUES);
   eq(available(g).length, 10);
+  eq(g.maxThemes, 0);
+  eq(g.timer, 0);
+  const v2 = { ...newGame(), schema: 2 };
+  delete v2.maxThemes;
+  delete v2.contestations;
+  eq(upgrade(v2).maxThemes, 0);
+  eq(upgrade(v2).contestations, []);
   eq(upgrade({ schema: 99, step: { kind: 'choose' } }), null);
+});
+
+// Joue une bonne réponse dans `cat` et revient au choix du thème.
+const win = (g, cat) => act(act(act(g, { type: 'pick', cat }), { type: 'answer', text: good(cat, g.board[cat].length + 1) }), { type: 'continue' });
+
+test('Thèmes par tour : 3 au maximum par défaut, puis seul le thème en cours reste jouable', () => {
+  let g = newGame();
+  eq(g.maxThemes, 3);
+  eq(themesLeft(g), 3);
+  g = win(g, 'sport');
+  g = win(g, 'musique');
+  eq(themesLeft(g), 1);
+  g = win(g, 'art');
+  eq(themesLeft(g), 0);
+  eq(available(g), ['art'], 'seul le thème en cours');
+  throws(() => act(g, { type: 'pick', cat: 'histoire' }));
+  g = win(g, 'art');
+  eq(g.board.art.length, 2, 'on peut toujours monter dans le thème en cours');
+  g = act(act(g, { type: 'endTurn' }), { type: 'continue' });
+  eq(g.active, 1);
+  eq(themesLeft(g), 3, 'compteur remis à zéro au tour suivant');
+  eq(available(g).length, 10);
+});
+
+test('Thèmes par tour : limite réglable, 0 = illimité', () => {
+  let g = createGame({ teams: ['A', 'B'], manches: 0, maxThemes: 1 }, bank, { rng: () => 0 });
+  g = win(g, 'sport');
+  eq(available(g), ['sport']);
+  let u = createGame({ teams: ['A', 'B'], manches: 0, maxThemes: 0 }, bank, { rng: () => 0 });
+  for (const cat of ['sport', 'musique', 'art', 'histoire', 'cinema']) u = win(u, cat);
+  eq(available(u).length, 6, 'seuls les thèmes quittés sont verrouillés');
+});
+
+test('Limite atteinte et thème en cours épuisé : le tour se termine', () => {
+  let g = createGame({ teams: ['A', 'B'], manches: 0, maxThemes: 1 }, bank, { rng: () => 0 });
+  for (let i = 0; i < 9; i++) g = win(g, 'sport');
+  g = act(act(g, { type: 'pick', cat: 'sport' }), { type: 'answer', text: good('sport', 10) });
+  g = act(g, { type: 'continue' });
+  eq(g.step.kind, 'turnEnd');
+  eq(g.step.reason, 'bloque');
+});
+
+test('Contestation après interception : les points sont rendus et l’équipe garde la main', () => {
+  let g = act(newGame(), { type: 'pick', cat: 'histoire' });
+  g = act(g, { type: 'answer', text: 'Réponze histoire numérot 1' });
+  ok(g.step.steal, 'réponse refusée');
+  g = act(g, { type: 'answer', text: good('histoire', 1) });
+  eq(g.step.outcome, 'vol');
+  eq(g.teams.map((t) => t.score), [0, 20]);
+  eq(contestable(g).map((c) => c.who), ['first']);
+  g = act(g, { type: 'contest', who: 'first' });
+  eq(g.step.outcome, 'correct');
+  ok(g.step.contested, 'marquée contestée');
+  eq(g.teams.map((t) => t.score), [10, 0]);
+  eq(g.board.histoire[0].winner, 0);
+  eq(g.turn.log[0], { cat: 'histoire', level: 1, qid: 'histoire-1', outcome: 'correct', team: 0, points: 10 });
+  eq(recap(g).contests, 1);
+  eq(recap(g).steals, [0, 0]);
+  throws(() => act(g, { type: 'contest', who: 'first' }), 'une seule contestation');
+  g = act(g, { type: 'continue' });
+  eq(g.step.kind, 'choose');
+  eq(g.active, 0);
+});
+
+test('Contestation quand personne ne marque : réponse de l’interception validée au double', () => {
+  let g = act(newGame(), { type: 'pick', cat: 'art' });
+  g = act(g, { type: 'pass' });
+  g = act(g, { type: 'answer', text: 'Raiponse art numero un' });
+  eq(g.step.outcome, 'perdu');
+  eq(contestable(g).map((c) => c.who), ['steal'], 'une question passée ne se conteste pas');
+  throws(() => act(g, { type: 'contest', who: 'first' }));
+  g = act(g, { type: 'contest', who: 'steal' });
+  eq(g.step.outcome, 'vol');
+  eq(g.teams.map((t) => t.score), [0, 20]);
+  g = act(g, { type: 'continue' });
+  eq(g.step.kind, 'turnEnd');
+});
+
+test('Rien à contester après une bonne réponse', () => {
+  const g = act(act(newGame(), { type: 'pick', cat: 'sport' }), { type: 'answer', text: good('sport', 1) });
+  eq(contestable(g), []);
+  throws(() => act(g, { type: 'contest', who: 'first' }));
+});
+
+test('Questions déjà vues : nettement moins de chances d’être tirées', () => {
+  eq(drawWeight(undefined, 5), 1);
+  ok(drawWeight({ n: 1, g: 5 }, 5) < drawWeight({ n: 1, g: 0 }, 5), 'récente < ancienne');
+  ok(drawWeight({ n: 3, g: 0 }, 20) < drawWeight({ n: 1, g: 0 }, 20), 'souvent posée < posée une fois');
+  ok(drawWeight({ n: 1, g: 0 }, 100) <= 0.15, 'toujours moins probable qu’une inédite');
+  eq(normalizeSeen(['a', 'b']).ids.a, { n: 1, g: 0 }, 'ancien format converti');
+  // Deux questions au niveau 1 de sport : la déjà vue ne sort que si le hasard tombe dans sa petite part.
+  const files = CATEGORY_IDS.map((cat) => ({
+    categorie: cat,
+    questions: Array.from({ length: 10 }, (_, i) => ({ id: `${cat}-${i + 1}`, categorie: cat, niveau: i + 1, question: '?', reponse: `R ${cat} ${i}`, variantes: [], validation: {}, explication: '' })).concat(
+      cat === 'sport' ? [{ id: 'sport-1b', categorie: 'sport', niveau: 1, question: '?', reponse: 'R sport bis', variantes: [], validation: {}, explication: '' }] : [],
+    ),
+  }));
+  const b2 = indexBank(files);
+  const seen = { games: 3, ids: { 'sport-1': { n: 1, g: 3 } } };
+  const pick = (r) => createGame({ teams: ['A', 'B'] }, b2, { seen, rng: () => r }).draw.sport[0];
+  eq(pick(0), 'sport-1');
+  eq(pick(0.05), 'sport-1b');
+  eq(pick(0.5), 'sport-1b');
+  let hits = 0;
+  for (let i = 0; i < 1000; i++) if (pick(i / 1000) === 'sport-1') hits++;
+  ok(hits < 30, `déjà vue tirée ${hits} fois sur 1000`);
 });

@@ -1,7 +1,7 @@
 # Culturisk
 
 **Le grand quiz de culture générale où chaque bonne réponse est un pari.**
-Deux équipes, un seul iPhone, jusqu'à 18 thèmes au choix, 10 niveaux par thème — et une carte « Le saviez-vous ? »
+Deux équipes, un seul iPhone, jusqu'à 26 thèmes au choix, 10 niveaux par thème — et une carte « Le saviez-vous ? »
 après chaque question pour repartir plus cultivé qu'on est arrivé.
 
 Application web installable (PWA), **100 % hors ligne** une fois ouverte : aucune API, aucun modèle d'IA
@@ -19,22 +19,29 @@ pendant la partie, aucune donnée envoyée.
 
 ## Règles
 
-0. Avant la partie, les joueurs **choisissent leurs thèmes** parmi 18 (3 au minimum) : les 10 classiques
-   par défaut, tous, ou 10 au hasard, et chaque thème s'active ou se désactive d'un geste.
+0. Avant la partie, les joueurs **choisissent leurs thèmes** parmi 26 (3 au minimum) : les 10 classiques
+   par défaut, tous, ou 10 au hasard, et chaque thème s'active ou se désactive d'un geste. Ils règlent aussi
+   le **nombre de thèmes par tour** (3 par défaut, de 1 à illimité) et un **chrono** facultatif (20 à 90 s).
 1. À son tour, une équipe choisit un thème et joue son **prochain niveau** : 10 points par niveau
    (niveau 4 = 40 points). Le tableau est commun aux deux équipes.
 2. **Bonne réponse** : les points sont acquis et l'équipe continue. Elle peut monter dans le même thème,
    changer de thème — l'ancien est alors **verrouillé jusqu'à la fin du tour** — ou **passer la main**
-   pour mettre ses points à l'abri.
+   pour mettre ses points à l'abri. Une équipe joue dans **3 thèmes différents au maximum** pendant son tour
+   (réglable) : la limite atteinte, elle ne peut plus que monter dans le thème en cours ou passer la main.
 3. **Mauvaise réponse** (ou « Je passe ») : l'équipe adverse a un **droit de réponse gratuit**, sans voir
    la solution. Réussi : elle marque **le double**. Raté : personne ne marque. La question est consommée,
    la réponse et son explication sont révélées, puis la main passe.
-4. La partie s'arrête après le nombre de manches choisi (3, 5, 8) ou quand toutes les cases sont jouées
+4. **Contestation** : sur l'écran de révélation, une réponse refusée pour une faute d'orthographe peut être
+   validée de force. Les points sont corrigés : interception annulée, et l'équipe qui avait répondu garde la main.
+5. **Chrono** (facultatif) : à zéro, la réponse saisie est envoyée telle quelle ; sans saisie, la question est passée.
+6. **Retour en arrière** : un bouton annule la dernière action (mauvais bouton, réponse validée trop vite…),
+   scores compris, jusqu'à 30 actions en arrière.
+7. La partie s'arrête après le nombre de manches choisi (3, 5, 8) ou quand toutes les cases sont jouées
    (10 par thème choisi).
 
 > Le cahier des charges fixe la validation, l'interception, la révélation et la progression par thème.
 > Le reste (10 points par niveau, enchaînement tant que l'équipe répond juste, droit de passer la main,
-> manches) est un choix de conception, regroupé dans `js/engine/game.js` et `js/engine/categories.js`
+> limite de thèmes par tour, manches) est un choix de conception, regroupé dans `js/engine/game.js` et `js/engine/categories.js`
 > pour être facilement ajusté.
 
 ## Validation intelligente des réponses
@@ -58,11 +65,15 @@ une orthographe parfaite :
 
 ## La banque de questions
 
-- **1 440 questions** : 18 thèmes × 10 niveaux × 8 questions (tirage aléatoire, en évitant les questions déjà vues).
+- **2 960 questions** : 26 thèmes × 10 niveaux, 12 questions par niveau pour les 18 premiers thèmes et 10 pour
+  les 8 plus récents. Tirage aléatoire **pondéré** : une question déjà posée lors d'une partie précédente a
+  nettement moins de chances de retomber (d'autant moins qu'elle est sortie souvent et récemment).
   - Thèmes classiques : Sport, Histoire, Géographie, Sciences et nature, Littérature, Cinéma et séries, Musique,
     Internet et culture web, Religions et mythologies, Art et culture générale.
-  - Nouveaux thèmes : Gastronomie, Langue française, Animaux, BD et mangas, Jeux vidéo et de société,
+  - Thèmes ajoutés : Gastronomie, Langue française, Animaux, BD et mangas, Jeux vidéo et de société,
     Inventions et techniques, Télévision et médias, Marques et économie.
+  - Thèmes plus spécifiques : Philosophie, Géopolitique, Politique et institutions, Astronomie et espace,
+    Corps humain et médecine, Mathématiques et logique, Architecture et patrimoine, Mode et design.
 - Chaque question : identifiant, thème, niveau, énoncé, réponse, variantes, règles de validation, pièges,
   explication de 40 à 80 mots, anecdote facultative, source, statut de vérification.
   Schéma et charte éditoriale : [`docs/BANQUE.md`](docs/BANQUE.md).
@@ -71,6 +82,9 @@ une orthographe parfaite :
   remplacé 335 d'entre elles.
   Elles sont marquées `relue`, **pas** `verifiee` : aucune n'a encore été vérifiée par une personne
   à partir de sa source. Chaque carte affiche sa source pour permettre ce contrôle.
+- Les **1 520 questions ajoutées ensuite** (8 nouveaux thèmes, et 4 questions de plus par niveau dans les
+  18 premiers) ont été rédigées par IA et passent le vérificateur sans erreur ni point d'attention, mais
+  n'ont pas encore eu de relecture indépendante : elles sont marquées `a_verifier`.
 
 ### Outil de vérification
 
@@ -89,9 +103,9 @@ d'une autre entité, doublons. Il échoue (code 1) en cas d'erreur.
 node tests/run.mjs           # ou ouvrir tests/index.html
 ```
 
-49 tests couvrent les fautes de frappe, synonymes, noms propres, faux positifs, nombres, et tout le
-déroulement d'une partie (sélection des thèmes, interception, arbitrage, verrouillage des thèmes,
-reprise d'une ancienne sauvegarde, fin de partie).
+56 tests couvrent les fautes de frappe, synonymes, noms propres, faux positifs, nombres, et tout le
+déroulement d'une partie (sélection des thèmes, interception, arbitrage, verrouillage et limite des thèmes
+par tour, contestation, tirage pondéré des questions déjà vues, reprise d'une ancienne sauvegarde, fin de partie).
 `tests/e2e.html` joue une partie complète dans le navigateur par de vrais clics.
 L'intégration continue GitHub lance les tests et la vérification de la banque à chaque envoi.
 

@@ -37,7 +37,7 @@ export function rulesContent() {
     <section class="rule-block">
       <h2>Le principe</h2>
       <p>Deux équipes s'affrontent autour d'un seul téléphone sur les <b>thèmes choisis</b> avant la partie
-      (les 10 classiques par défaut, jusqu'à 18), chacun gravi du niveau 1 au niveau 10.
+      (les 10 classiques par défaut, jusqu'à ${CATEGORIES.length}), chacun gravi du niveau 1 au niveau 10.
       Le tableau est commun : un niveau joué est consommé pour tout le monde.</p>
     </section>
     <section class="rule-block">
@@ -46,6 +46,7 @@ export function rulesContent() {
         <li>Choisissez un thème : vous jouez son <b>prochain niveau</b>, qui vaut <b>10 points par niveau</b> (niveau 4 = 40 pts).</li>
         <li>Bonne réponse : les points sont à vous et <b>vous continuez</b>. Montez dans le même thème, changez de thème ou <b>passez la main</b> pour mettre vos points à l'abri.</li>
         <li>Un thème que vous quittez est <b>verrouillé jusqu'à la fin de votre tour</b> (il redevient disponible ensuite).</li>
+        <li>Vous pouvez jouer dans <b>3 thèmes différents au maximum</b> par tour (réglable avant la partie, de 1 à illimité). La limite atteinte, il ne reste qu'à monter dans le thème en cours ou à passer la main.</li>
         <li>Mauvaise réponse (ou « Je passe ») : votre tour s'arrête.</li>
       </ol>
     </section>
@@ -66,6 +67,14 @@ export function rulesContent() {
         <li>Pour une personnalité, le nom de famille suffit, sauf s'il est ambigu : l'application demande alors de préciser.</li>
         <li>Une réponse proche d'une autre (« Autriche » pour « Australie ») n'est jamais acceptée par ressemblance.</li>
         <li>En cas de doute, <b>les deux équipes arbitrent</b> sans voir la solution : la réponse n'est acceptée que si elles sont d'accord.</li>
+        <li><b>Contestation</b> : une réponse refusée pour une faute d'orthographe peut être validée de force une fois la solution révélée. Les points sont alors corrigés (interception annulée, l'équipe garde la main).</li>
+      </ul>
+    </section>
+    <section class="rule-block">
+      <h2>Chrono et retour en arrière</h2>
+      <ul class="rule-list">
+        <li>Option : un <b>chrono</b> par question (de 20 à 90 secondes). À zéro, la réponse saisie est envoyée telle quelle ; sans réponse, la question est passée.</li>
+        <li>Un mauvais bouton ? Le bouton <b>Revenir en arrière</b> (en haut de l'écran ou dans le menu) annule la dernière action, scores compris.</li>
       </ul>
     </section>
     <section class="rule-block">
@@ -109,7 +118,7 @@ export function settings() {
     el.querySelector('[data-act="seen"]').onclick = async () => {
       const ok = await confirmBox({
         title: 'Réinitialiser ?',
-        text: 'Les prochaines parties pourront à nouveau tirer des questions déjà posées.',
+        text: 'Les questions déjà posées retrouveront les mêmes chances que les autres d’être tirées.',
         ok: 'Réinitialiser',
       });
       if (ok) {

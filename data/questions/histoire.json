@@ -1035,6 +1035,1113 @@
       "anecdote": "Le nouvel État reprit le nom de l'empire du Ghana médiéval, situé pourtant bien plus au nord, entre les actuels Mali et Mauritanie.",
       "source": "Wikipédia (fr) — « Kwame Nkrumah »",
       "verification": {"statut": "relue", "note": ""}
+    },
+    {
+      "id": "his-01-9",
+      "categorie": "histoire",
+      "niveau": 1,
+      "question": "Comment appelait-on les guerriers au service des seigneurs dans le Japon féodal ?",
+      "reponse": "Samouraïs",
+      "variantes": [
+        "Samouraï",
+        "Samurai",
+        "Samurais",
+        "Bushi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ninjas",
+          "Rōnins",
+          "Shoguns",
+          "Daimyos",
+          "Sumotoris"
+        ]
+      },
+      "explication": "Apparus vers le Xe siècle, les samouraïs forment une caste guerrière qui finit par dominer le Japon : les shoguns sont issus de leurs rangs. Leur code d'honneur, plus tard appelé bushidō, exalte la loyauté envers le seigneur et le mépris de la mort. Le sabre, ou katana, est leur arme emblématique. Après la restauration Meiji, ils perdent leurs privilèges, et le port du sabre leur est interdit en 1876.",
+      "anecdote": "Un samouraï sans maître était appelé rōnin. La vengeance des « 47 rōnin », au début du XVIIIe siècle, est l'un des récits les plus célèbres du Japon.",
+      "source": "Wikipédia (fr) — « Samouraï »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-01-10",
+      "categorie": "histoire",
+      "niveau": 1,
+      "question": "En quelle année des attentats ont-ils détruit les tours jumelles du World Trade Center, à New York ?",
+      "reponse": "2001",
+      "variantes": [],
+      "validation": {
+        "type": "nombre",
+        "valeur": 2001,
+        "tolerance": 0
+      },
+      "explication": "Le 11 septembre 2001, dix-neuf terroristes d'Al-Qaïda détournent quatre avions de ligne. Deux s'écrasent sur les tours jumelles de Manhattan, qui s'effondrent, et un troisième sur le Pentagone, près de Washington ; le quatrième tombe en Pennsylvanie après la révolte des passagers. Près de 3 000 personnes sont tuées. En réponse, les États-Unis lancent dès octobre 2001 une intervention militaire en Afghanistan.",
+      "anecdote": "La nouvelle tour principale bâtie sur le site, le One World Trade Center, culmine à 1 776 pieds, en référence à l'année de l'indépendance américaine.",
+      "source": "Wikipédia (fr) — « Attentats du 11 septembre 2001 »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-01-11",
+      "categorie": "histoire",
+      "niveau": 1,
+      "question": "Quel paquebot britannique, réputé insubmersible, a sombré en avril 1912 lors de son voyage inaugural ?",
+      "reponse": "Titanic",
+      "variantes": [
+        "RMS Titanic"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Lusitania",
+          "Britannic",
+          "Olympic",
+          "Queen Mary",
+          "Normandie"
+        ]
+      },
+      "explication": "Parti de Southampton pour New York, le Titanic heurte un iceberg dans la nuit du 14 au 15 avril 1912, au large de Terre-Neuve, et coule en moins de trois heures. Faute de canots de sauvetage en nombre suffisant, environ 1 500 des quelque 2 200 personnes à bord périssent. Le naufrage entraîne l'adoption, en 1914, d'une convention internationale sur la sauvegarde de la vie humaine en mer.",
+      "anecdote": "L'épave, brisée en deux par près de 3 800 mètres de fond, n'a été localisée qu'en 1985, par l'océanographe américain Robert Ballard.",
+      "source": "Wikipédia (fr) — « Titanic »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-01-12",
+      "categorie": "histoire",
+      "niveau": 1,
+      "question": "Comment appelle-t-on la longue période de l'histoire européenne qui va de la fin de l'Empire romain d'Occident, en 476, à la fin du XVe siècle ?",
+      "reponse": "Moyen Âge",
+      "variantes": [
+        "Moyen-Âge",
+        "Époque médiévale",
+        "Période médiévale"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Antiquité",
+          "Renaissance",
+          "Temps modernes",
+          "Époque moderne",
+          "Antiquité tardive"
+        ]
+      },
+      "explication": "Le terme a été forgé par les humanistes de la Renaissance, qui voyaient dans ces mille ans un « âge du milieu » entre l'Antiquité qu'ils admiraient et leur propre époque. Les historiens en placent souvent la fin en 1453, avec la chute de Constantinople, ou en 1492. On le divise en haut Moyen Âge, Moyen Âge central et bas Moyen Âge, une période qui vit naître les châteaux forts, les cathédrales et les universités.",
+      "anecdote": "L'idée que les gens du Moyen Âge croyaient la Terre plate est un mythe : les savants médiévaux la savaient sphérique.",
+      "source": "Wikipédia (fr) — « Moyen Âge »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-02-9",
+      "categorie": "histoire",
+      "niveau": 2,
+      "question": "Quel roi de Macédoine, élève d'Aristote, a conquis l'Empire perse au IVe siècle av. J.-C. ?",
+      "reponse": "Alexandre le Grand",
+      "variantes": [
+        "Alexandre III de Macédoine",
+        "Alexandre de Macédoine"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Philippe II",
+          "Darius III",
+          "Ptolémée",
+          "Xerxès",
+          "Jules César"
+        ]
+      },
+      "explication": "Devenu roi en 336 av. J.-C., à 20 ans, après l'assassinat de son père Philippe II, Alexandre bat à plusieurs reprises le roi perse Darius III et s'empare de son immense empire. Ses conquêtes le mènent de l'Égypte, où il fonde Alexandrie, jusqu'à la vallée de l'Indus. Il meurt à Babylone en 323 av. J.-C., à 32 ans, et ses généraux se partagent ses territoires.",
+      "anecdote": "Selon Plutarque, il gardait sous son oreiller, avec un poignard, un exemplaire de l'« Iliade » corrigé par Aristote.",
+      "source": "Wikipédia (fr) — « Alexandre le Grand »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-02-10",
+      "categorie": "histoire",
+      "niveau": 2,
+      "question": "Quel roi de France a été poignardé à Paris par François Ravaillac en 1610 ?",
+      "reponse": "Henri IV",
+      "variantes": [
+        "Henri de Navarre",
+        "Henri le Grand",
+        "Le Vert-Galant"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Henri III",
+          "Henri II",
+          "Louis XIII",
+          "François Ier",
+          "Louis XIV"
+        ]
+      },
+      "explication": "Le 14 mai 1610, rue de la Ferronnerie, le carrosse du roi est bloqué par un embarras de circulation ; Ravaillac, un catholique exalté, en profite pour le frapper de plusieurs coups de couteau. Premier roi de la dynastie des Bourbons, ancien chef du parti protestant, Henri IV avait mis fin aux guerres de Religion. Son fils Louis XIII, âgé de huit ans, lui succède sous la régence de Marie de Médicis.",
+      "anecdote": "Son prédécesseur, Henri III, avait lui aussi été assassiné, en 1589, par un moine dominicain, Jacques Clément.",
+      "source": "Wikipédia (fr) — « Assassinat d'Henri IV »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-02-11",
+      "categorie": "histoire",
+      "niveau": 2,
+      "question": "Quel Premier ministre britannique a promis en mai 1940 « du sang, de la peine, des larmes et de la sueur » ?",
+      "reponse": "Winston Churchill",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Neville Chamberlain",
+          "Clement Attlee",
+          "Anthony Eden",
+          "Franklin Roosevelt",
+          "Lord Halifax"
+        ]
+      },
+      "explication": "Nommé Premier ministre le 10 mai 1940, le jour où l'Allemagne attaque la France et le Benelux, Winston Churchill prononce cette phrase trois jours plus tard devant la Chambre des communes. Il refuse toute paix de compromis avec Hitler et incarne la résistance britannique pendant le Blitz. Battu aux élections de juillet 1945, il redevient Premier ministre de 1951 à 1955.",
+      "anecdote": "Il a reçu en 1953 le prix Nobel de littérature, notamment pour ses écrits historiques et ses talents d'orateur.",
+      "source": "Wikipédia (fr) — « Winston Churchill »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-02-12",
+      "categorie": "histoire",
+      "niveau": 2,
+      "question": "Quel pasteur afro-américain a prononcé le discours « I have a dream » à Washington, en 1963 ?",
+      "reponse": "Martin Luther King",
+      "variantes": [
+        "Martin Luther King Jr",
+        "MLK"
+      ],
+      "validation": {
+        "type": "personne",
+        "nom": "Luther King",
+        "pieges": [
+          "Malcolm X",
+          "Rosa Parks",
+          "Jesse Jackson",
+          "Barack Obama",
+          "Ralph Abernathy"
+        ]
+      },
+      "explication": "Le 28 août 1963, devant le Lincoln Memorial, Martin Luther King s'adresse à quelque 250 000 personnes réunies pour la marche sur Washington pour l'emploi et la liberté. Figure de la lutte non violente contre la ségrégation raciale, il reçoit le prix Nobel de la paix en 1964, à 35 ans. Il est assassiné le 4 avril 1968 à Memphis, dans le Tennessee, sur le balcon de son motel.",
+      "anecdote": "Depuis 1986, les États-Unis lui consacrent un jour férié fédéral, le troisième lundi de janvier.",
+      "source": "Wikipédia (fr) — « Martin Luther King »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-03-9",
+      "categorie": "histoire",
+      "niveau": 3,
+      "question": "Quel duc de Normandie a vaincu le roi Harold à Hastings en 1066, avant de se faire couronner roi d'Angleterre ?",
+      "reponse": "Guillaume le Conquérant",
+      "variantes": [
+        "Guillaume Ier",
+        "Guillaume le Bâtard",
+        "Guillaume de Normandie",
+        "William the Conqueror"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Rollon",
+          "Harold",
+          "Richard Cœur de Lion",
+          "Henri Plantagenêt",
+          "Robert le Magnifique"
+        ]
+      },
+      "explication": "Se disant l'héritier désigné du roi Édouard le Confesseur, Guillaume traverse la Manche avec plusieurs milliers d'hommes. Le 14 octobre 1066, près d'Hastings, Harold est tué et l'armée anglo-saxonne mise en déroute. Couronné à Westminster le jour de Noël, Guillaume installe une nouvelle aristocratie normande et fait recenser les terres et les richesses du royaume dans le « Domesday Book », en 1086.",
+      "anecdote": "Avant ses conquêtes, on le surnommait « le Bâtard » : il était le fils illégitime du duc Robert et d'Herlève, fille d'un tanneur de Falaise.",
+      "source": "Wikipédia (fr) — « Guillaume le Conquérant »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-03-10",
+      "categorie": "histoire",
+      "niveau": 3,
+      "question": "Quel révolutionnaire surnommé « l'Incorruptible » a été renversé le 9 Thermidor an II, puis guillotiné ?",
+      "reponse": "Robespierre",
+      "variantes": [
+        "Maximilien de Robespierre",
+        "Maximilien Robespierre"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Danton",
+          "Marat",
+          "Saint-Just",
+          "Camille Desmoulins",
+          "Couthon"
+        ]
+      },
+      "explication": "Avocat d'Arras élu aux états généraux de 1789, Maximilien de Robespierre devient l'une des figures dominantes du Comité de salut public, qui organise la Terreur en 1793-1794. Ses adversaires, inquiets pour leur propre sort, le font arrêter à la Convention le 27 juillet 1794. Il est guillotiné dès le lendemain avec plusieurs de ses partisans, dont Saint-Just.",
+      "anecdote": "Blessé à la mâchoire par un coup de pistolet lors de son arrestation, il est monté à l'échafaud le visage bandé.",
+      "source": "Wikipédia (fr) — « Maximilien de Robespierre »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-03-11",
+      "categorie": "histoire",
+      "niveau": 3,
+      "question": "Quelle bataille, lancée par l'armée allemande en février 1916 dans la Meuse, est devenue le symbole de la Grande Guerre en France ?",
+      "reponse": "Verdun",
+      "variantes": [
+        "Bataille de Verdun"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Somme",
+          "Marne",
+          "Chemin des Dames",
+          "Douaumont",
+          "Ypres"
+        ]
+      },
+      "explication": "Du 21 février au 18 décembre 1916, Français et Allemands s'affrontent autour de la ville fortifiée et des forts de Douaumont et de Vaux, sous des bombardements d'une intensité inédite. L'armée française est ravitaillée par une seule route, la « Voie sacrée », venue de Bar-le-Duc, et fait tourner ses divisions sur le front. La bataille fait environ 300 000 morts dans les deux camps, pour un front qui a finalement peu bougé.",
+      "anecdote": "En 1984, François Mitterrand et le chancelier Helmut Kohl se sont tenu la main devant l'ossuaire de Douaumont, en signe de réconciliation.",
+      "source": "Wikipédia (fr) — « Bataille de Verdun (1916) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-03-12",
+      "categorie": "histoire",
+      "niveau": 3,
+      "question": "Quelle pandémie, arrivée en Europe en 1347, a emporté en quelques années entre un tiers et la moitié de sa population ?",
+      "reponse": "Peste noire",
+      "variantes": [
+        "Peste",
+        "Grande Peste",
+        "Peste bubonique",
+        "Mort noire"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Choléra",
+          "Variole",
+          "Grippe espagnole",
+          "Lèpre",
+          "Typhus"
+        ]
+      },
+      "explication": "Venue d'Asie centrale, l'épidémie atteint les comptoirs de la mer Noire, puis la Sicile et Marseille, portée par les navires marchands. Elle est due à une bactérie transmise par les puces des rongeurs, puis d'homme à homme dans sa forme pulmonaire. Entre 1347 et 1352, elle tue des dizaines de millions de personnes. La maladie revient ensuite régulièrement pendant des siècles, comme lors de la peste de Marseille, en 1720.",
+      "anecdote": "Les médecins de l'époque l'attribuaient souvent à un air corrompu, voire à une conjonction défavorable des planètes.",
+      "source": "Wikipédia (fr) — « Peste noire »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-04-9",
+      "categorie": "histoire",
+      "niveau": 4,
+      "question": "Quel conquistador espagnol a capturé l'empereur inca Atahualpa à Cajamarca, en 1532 ?",
+      "reponse": "Francisco Pizarro",
+      "variantes": [
+        "Francisco Pizarre",
+        "Pizarre"
+      ],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Hernán Cortés",
+          "Diego de Almagro",
+          "Gonzalo Pizarro",
+          "Hernando Pizarro",
+          "Vasco Núñez de Balboa"
+        ]
+      },
+      "explication": "Avec moins de deux cents hommes, Francisco Pizarro profite d'un empire inca affaibli par une guerre civile entre Atahualpa et son demi-frère Huascar, ainsi que par les épidémies venues d'Europe. Il capture l'empereur par surprise le 16 novembre 1532. Malgré une immense rançon en or et en argent, Atahualpa est exécuté l'année suivante. Pizarro fonde Lima en 1535 et y est assassiné en 1541.",
+      "anecdote": "Pour obtenir sa liberté, Atahualpa aurait promis de remplir d'or une pièce entière jusqu'à la hauteur de son bras levé, et deux fois d'argent.",
+      "source": "Wikipédia (fr) — « Francisco Pizarro »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-04-10",
+      "categorie": "histoire",
+      "niveau": 4,
+      "question": "Quelle base navale américaine d'Hawaï a été attaquée par surprise par l'aviation japonaise le 7 décembre 1941 ?",
+      "reponse": "Pearl Harbor",
+      "variantes": [
+        "Pearl Harbour"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Midway",
+          "Honolulu",
+          "Guam",
+          "Okinawa",
+          "Iwo Jima"
+        ]
+      },
+      "explication": "Lancée depuis six porte-avions, l'attaque coule ou endommage une grande partie des cuirassés de la flotte américaine du Pacifique et tue environ 2 400 Américains. Les porte-avions américains, absents du port ce jour-là, sont toutefois épargnés. Le président Roosevelt parle d'une « date qui restera marquée d'infamie », et les États-Unis entrent dans la Seconde Guerre mondiale, contre le Japon puis contre l'Allemagne et l'Italie.",
+      "anecdote": "L'épave du cuirassé USS Arizona, où reposent encore plus de 900 marins, est surmontée d'un mémorial inauguré en 1962.",
+      "source": "Wikipédia (fr) — « Attaque de Pearl Harbor »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-04-11",
+      "categorie": "histoire",
+      "niveau": 4,
+      "question": "Quel gladiateur d'origine thrace a mené une grande révolte d'esclaves contre Rome à partir de 73 av. J.-C. ?",
+      "reponse": "Spartacus",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Crassus",
+          "Vercingétorix",
+          "Sparte",
+          "Commode",
+          "Pompée"
+        ]
+      },
+      "explication": "Échappé d'une école de gladiateurs de Capoue avec quelques dizaines de compagnons, Spartacus rassemble des dizaines de milliers d'esclaves fugitifs et bat plusieurs armées romaines. Il parcourt l'Italie du nord au sud, sans parvenir à quitter la péninsule. En 71 av. J.-C., Crassus écrase les révoltés ; Spartacus meurt au combat, et 6 000 prisonniers sont crucifiés le long de la voie Appienne.",
+      "anecdote": "Au début du XXe siècle, des révolutionnaires allemands, les spartakistes, ont pris son nom pour emblème.",
+      "source": "Wikipédia (fr) — « Spartacus »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-04-12",
+      "categorie": "histoire",
+      "niveau": 4,
+      "question": "Quelle victoire de François Ier, remportée en 1515, lui a ouvert les portes du duché de Milan ?",
+      "reponse": "Marignan",
+      "variantes": [
+        "Bataille de Marignan",
+        "Melegnano"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Pavie",
+          "Ravenne",
+          "Fornoue",
+          "Cérisoles",
+          "Novare"
+        ]
+      },
+      "explication": "Les 13 et 14 septembre 1515, près de Milan, le jeune roi, monté sur le trône quelques mois plus tôt, affronte les redoutables mercenaires suisses au service du duc de Milan. L'artillerie française et l'arrivée des alliés vénitiens décident de la victoire. Elle débouche en 1516 sur une « paix perpétuelle » avec les cantons suisses. Dix ans plus tard, en revanche, le roi est fait prisonnier à Pavie.",
+      "anecdote": "Selon la tradition, le roi se fit armer chevalier sur le champ de bataille par Bayard, le « chevalier sans peur et sans reproche ».",
+      "source": "Wikipédia (fr) — « Bataille de Marignan »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-05-9",
+      "categorie": "histoire",
+      "niveau": 5,
+      "question": "Quel ancien esclave, devenu général, a dirigé la révolution de Saint-Domingue avant de mourir prisonnier au fort de Joux en 1803 ?",
+      "reponse": "Toussaint Louverture",
+      "variantes": [
+        "Toussaint L'Ouverture",
+        "Toussaint Bréda"
+      ],
+      "validation": {
+        "type": "personne",
+        "prenomSeul": true,
+        "pieges": [
+          "Jean-Jacques Dessalines",
+          "Henri Christophe",
+          "Alexandre Pétion",
+          "Victor Schœlcher"
+        ]
+      },
+      "explication": "Affranchi avant le soulèvement de 1791, Toussaint Louverture s'impose comme le principal chef des insurgés de Saint-Domingue, riche colonie sucrière française. Rallié à la République après l'abolition de l'esclavage de 1794, il devient le maître de l'île et promulgue en 1801 une constitution qui le nomme gouverneur à vie. Arrêté en 1802 par l'expédition envoyée par Bonaparte, il meurt en captivité dans le Doubs en avril 1803.",
+      "anecdote": "Ses lieutenants ont poursuivi la lutte : Jean-Jacques Dessalines a proclamé l'indépendance d'Haïti le 1er janvier 1804.",
+      "source": "Wikipédia (fr) — « Toussaint Louverture »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-05-10",
+      "categorie": "histoire",
+      "niveau": 5,
+      "question": "Quel chef apache a résisté aux armées mexicaine et américaine jusqu'à sa reddition, en 1886 ?",
+      "reponse": "Geronimo",
+      "variantes": [
+        "Géronimo",
+        "Goyathlay"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Cochise",
+          "Sitting Bull",
+          "Crazy Horse",
+          "Victorio",
+          "Mangas Coloradas"
+        ]
+      },
+      "explication": "Né vers 1829, ce guerrier chiricahua prend les armes après le massacre de sa mère, de sa femme et de ses enfants par des soldats mexicains. Pendant des années, ses petits groupes échappent à des milliers de soldats dans les montagnes de l'Arizona et du nord du Mexique. Après sa reddition au général Nelson Miles, il est déporté avec les siens et meurt prisonnier de guerre en 1909, dans l'Oklahoma.",
+      "anecdote": "Devenu une célébrité, il a défilé à cheval en 1905 lors de la cérémonie d'investiture du président Theodore Roosevelt.",
+      "source": "Wikipédia (fr) — « Geronimo »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-05-11",
+      "categorie": "histoire",
+      "niveau": 5,
+      "question": "Quel roi de Sparte a trouvé la mort en 480 av. J.-C. en défendant le défilé des Thermopyles face aux Perses ?",
+      "reponse": "Léonidas",
+      "variantes": [
+        "Léonidas Ier"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Xerxès",
+          "Thémistocle",
+          "Lycurgue",
+          "Périclès",
+          "Agésilas"
+        ]
+      },
+      "explication": "Face à l'immense armée du roi perse Xerxès, Léonidas tient pendant plusieurs jours ce passage étroit entre la montagne et la mer, avec quelques milliers de Grecs. Un habitant de la région, Éphialtès, guide alors les Perses par un sentier de montagne, et les défenseurs sont pris à revers. Léonidas renvoie l'essentiel des troupes et meurt avec ses 300 Spartiates et quelques centaines d'alliés.",
+      "anecdote": "Selon Plutarque, sommé par Xerxès de rendre les armes, il aurait répondu : « Viens les prendre. »",
+      "source": "Wikipédia (fr) — « Léonidas Ier »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-05-12",
+      "categorie": "histoire",
+      "niveau": 5,
+      "question": "Quel ancien préfet, chargé par de Gaulle d'unifier la Résistance intérieure, a été arrêté à Caluire en juin 1943 ?",
+      "reponse": "Jean Moulin",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "nomSeul": true,
+        "pieges": [
+          "Pierre Brossolette",
+          "Henri Frenay",
+          "Klaus Barbie",
+          "Lucie Aubrac",
+          "Charles Delestraint"
+        ]
+      },
+      "explication": "Révoqué par Vichy en 1940 alors qu'il était préfet d'Eure-et-Loir, Jean Moulin rejoint Londres, puis est parachuté en France en janvier 1942. Il parvient à rassembler les principaux mouvements de résistance et préside, en mai 1943, la première réunion du Conseil national de la Résistance. Arrêté le 21 juin 1943 près de Lyon, torturé par Klaus Barbie, il meurt début juillet lors de son transfert vers l'Allemagne.",
+      "anecdote": "Ses cendres ont été transférées au Panthéon en 1964, lors d'une cérémonie marquée par le discours d'André Malraux : « Entre ici, Jean Moulin… »",
+      "source": "Wikipédia (fr) — « Jean Moulin »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-06-9",
+      "categorie": "histoire",
+      "niveau": 6,
+      "question": "Quel tsar a fondé en 1703, sur les bords de la Neva, la ville dont il fit sa nouvelle capitale ?",
+      "reponse": "Pierre le Grand",
+      "variantes": [
+        "Pierre Ier",
+        "Pierre Ier le Grand",
+        "Pierre Ier de Russie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Ivan le Terrible",
+          "Catherine II",
+          "Pierre III",
+          "Alexandre Ier",
+          "Nicolas Ier"
+        ]
+      },
+      "explication": "Décidé à moderniser la Russie sur le modèle occidental, Pierre Ier fait bâtir Saint-Pétersbourg sur des terres marécageuses conquises sur la Suède, au prix de la vie de milliers d'ouvriers. La ville remplace Moscou comme capitale de l'empire. Le tsar crée aussi une marine de guerre, réforme l'armée et l'administration, et impose aux nobles de se raser la barbe, sous peine de payer une taxe.",
+      "anecdote": "En 1697-1698, il a voyagé incognito en Europe occidentale et travaillé quelque temps comme charpentier dans des chantiers navals néerlandais.",
+      "source": "Wikipédia (fr) — « Pierre Ier le Grand »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-06-10",
+      "categorie": "histoire",
+      "niveau": 6,
+      "question": "Quel nom a-t-on donné à la reconquête de Paris par l'armée versaillaise, du 21 au 28 mai 1871, qui écrasa la Commune ?",
+      "reponse": "Semaine sanglante",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Terreur",
+          "Trois Glorieuses",
+          "Journées de Juin",
+          "Grande Peur",
+          "Saint-Barthélemy"
+        ]
+      },
+      "explication": "Après la défaite face à la Prusse, Paris se soulève le 18 mars 1871 contre le gouvernement d'Adolphe Thiers, replié à Versailles, et élit une assemblée, la Commune. Le 21 mai, les troupes versaillaises entrent dans la capitale. Une semaine de combats de rue et d'exécutions sommaires fait plusieurs milliers de morts parmi les insurgés, tandis que les communards incendient notamment les Tuileries et l'Hôtel de Ville.",
+      "anecdote": "Les derniers combattants furent fusillés au cimetière du Père-Lachaise, contre un mur devenu le « mur des Fédérés », lieu de mémoire du mouvement ouvrier.",
+      "source": "Wikipédia (fr) — « Semaine sanglante »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-06-11",
+      "categorie": "histoire",
+      "niveau": 6,
+      "question": "Quel dirigeant communiste a proclamé à Hanoï, le 2 septembre 1945, l'indépendance du Viêt Nam ?",
+      "reponse": "Hô Chi Minh",
+      "variantes": [
+        "Ho Chi Minh",
+        "Nguyen Ai Quoc",
+        "Oncle Hô"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Võ Nguyên Giáp",
+          "Bao Dai",
+          "Ngô Đình Diệm",
+          "Pol Pot",
+          "Mao Zedong"
+        ]
+      },
+      "explication": "Ce jour-là, sur la place Ba Dinh, Hô Chi Minh ouvre sa déclaration en citant celle des États-Unis de 1776. Né vers 1890, il avait longtemps vécu en France, où il participa en 1920, sous le nom de Nguyen Ai Quoc, au congrès de Tours qui donna naissance au Parti communiste français. Il dirige ensuite la République démocratique du Viêt Nam pendant la guerre contre la France, puis contre les États-Unis, jusqu'à sa mort en 1969.",
+      "anecdote": "En 1976, après la réunification du pays, l'ancienne Saïgon a été rebaptisée Hô Chi Minh-Ville.",
+      "source": "Wikipédia (fr) — « Hô Chi Minh »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-06-12",
+      "categorie": "histoire",
+      "niveau": 6,
+      "question": "Quel conflit européen, déclenché en 1618 par la défenestration de Prague, s'est achevé avec les traités de Westphalie ?",
+      "reponse": "Guerre de Trente Ans",
+      "variantes": [
+        "Trente Ans"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Guerre de Cent Ans",
+          "Guerre de Sept Ans",
+          "Guerre de Quatre-Vingts Ans",
+          "Guerre de Succession d'Espagne",
+          "Guerres de Religion"
+        ]
+      },
+      "explication": "À Prague, des nobles protestants de Bohême jettent par une fenêtre du château deux régents de l'empereur catholique et leur secrétaire, qui survivent à leur chute. La révolte dégénère en une guerre européenne mêlant enjeux religieux et rivalités entre puissances, où interviennent le Danemark, la Suède puis, à partir de 1635, la France. Armées et épidémies ravagent les terres allemandes, qui perdent une part considérable de leur population jusqu'à la paix de 1648.",
+      "anecdote": "Selon la version protestante, les défenestrés auraient survécu grâce à un tas de fumier ; les catholiques y virent plutôt une intervention divine.",
+      "source": "Wikipédia (fr) — « Guerre de Trente Ans »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-07-9",
+      "categorie": "histoire",
+      "niveau": 7,
+      "question": "Quelle canonnade du 20 septembre 1792, dans la Marne, a vu l'armée révolutionnaire arrêter l'invasion prussienne ?",
+      "reponse": "Valmy",
+      "variantes": [
+        "Bataille de Valmy"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Jemmapes",
+          "Fleurus",
+          "Verdun",
+          "Varennes",
+          "Rivoli"
+        ]
+      },
+      "explication": "Commandées par Dumouriez et Kellermann, les troupes françaises, qui mêlent soldats de l'ancienne armée royale et volontaires, tiennent bon sous le feu face aux Prussiens du duc de Brunswick. Kellermann aurait brandi son chapeau au bout de son sabre en criant « Vive la nation ! ». Les Prussiens renoncent à l'assaut, puis se retirent. Ce succès plus symbolique que militaire sauve la Révolution : le lendemain, la Convention abolit la monarchie.",
+      "anecdote": "Témoin de la bataille, Goethe aurait déclaré : « De ce lieu et de ce jour date une nouvelle époque de l'histoire du monde. »",
+      "source": "Wikipédia (fr) — « Bataille de Valmy »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-07-10",
+      "categorie": "histoire",
+      "niveau": 7,
+      "question": "Quel roi d'Angleterre, tué à Bosworth en 1485, a été retrouvé en 2012 sous un parking de Leicester ?",
+      "reponse": "Richard III",
+      "variantes": [],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Richard II",
+          "Henri VII",
+          "Édouard IV",
+          "Henri VI",
+          "Richard Cœur de Lion"
+        ]
+      },
+      "explication": "Monté sur le trône en 1483 après avoir écarté ses jeunes neveux, les « princes de la Tour », dont la disparition lui a été imputée, Richard III est le dernier roi d'Angleterre mort au combat. Sa défaite face à Henri Tudor, le futur Henri VII, marque la fin de la guerre des Deux-Roses et ouvre l'ère des Tudors. Shakespeare en a fait un tyran contrefait et machiavélique.",
+      "anecdote": "Identifiés grâce à l'ADN de descendants de sa sœur, ses restes ont été réinhumés en 2015 dans la cathédrale de Leicester. Son squelette révélait une forte scoliose.",
+      "source": "Wikipédia (fr) — « Richard III (roi d'Angleterre) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-07-11",
+      "categorie": "histoire",
+      "niveau": 7,
+      "question": "Quel nom donne-t-on aux trois journées d'insurrection parisienne de juillet 1830 qui renversèrent Charles X ?",
+      "reponse": "Trois Glorieuses",
+      "variantes": [
+        "Révolution de Juillet",
+        "Révolution de 1830",
+        "Glorieuses"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Journées de Juin",
+          "Révolution de Février",
+          "Semaine sanglante",
+          "Cent-Jours"
+        ]
+      },
+      "explication": "Les 27, 28 et 29 juillet 1830, ouvriers, artisans et étudiants parisiens se soulèvent contre les ordonnances de Saint-Cloud, par lesquelles Charles X suspend la liberté de la presse et dissout la Chambre. Après trois jours de barricades, le roi abdique et prend le chemin de l'exil. Son cousin Louis-Philippe, duc d'Orléans, devient « roi des Français », ouvrant la monarchie de Juillet.",
+      "anecdote": "La colonne de Juillet, place de la Bastille, honore les victimes de ces journées, dont les restes reposent dans une crypte à sa base.",
+      "source": "Wikipédia (fr) — « Trois Glorieuses »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-07-12",
+      "categorie": "histoire",
+      "niveau": 7,
+      "question": "Quel révolutionnaire mexicain, chef des paysans du Morelos, avait pour cri de ralliement « Terre et liberté » ?",
+      "reponse": "Emiliano Zapata",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Pancho Villa",
+          "Francisco Madero",
+          "Porfirio Díaz",
+          "Venustiano Carranza",
+          "Álvaro Obregón"
+        ]
+      },
+      "explication": "Issu d'une famille paysanne de l'État de Morelos, Emiliano Zapata prend les armes en 1910 contre le régime du dictateur Porfirio Díaz. Avec son plan d'Ayala, en 1911, il réclame la restitution aux villages des terres accaparées par les grands propriétaires. Allié un temps à Pancho Villa, il refuse tout compromis avec les gouvernements successifs et meurt dans une embuscade en 1919, à Chinameca.",
+      "anecdote": "En 1994, les insurgés indigènes du Chiapas ont pris le nom d'Armée zapatiste de libération nationale en hommage à lui.",
+      "source": "Wikipédia (fr) — « Emiliano Zapata »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-08-9",
+      "categorie": "histoire",
+      "niveau": 8,
+      "question": "Quel surnom les Occidentaux ont-ils donné aux insurgés chinois qui assiégèrent les légations étrangères de Pékin en 1900 ?",
+      "reponse": "Boxers",
+      "variantes": [
+        "Boxeurs",
+        "Yihetuan"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Taiping",
+          "Gardes rouges",
+          "Triades",
+          "Turbans jaunes"
+        ]
+      },
+      "explication": "Issus d'une société secrète pratiquant les arts martiaux, d'où leur surnom, les « Poings de la justice et de la concorde » s'en prennent aux missionnaires, aux chrétiens chinois et aux étrangers, accusés d'affaiblir la Chine. Soutenus par l'impératrice douairière Cixi, ils assiègent le quartier des légations pendant 55 jours. Une coalition de huit puissances délivre la ville en août, puis impose à la Chine une lourde indemnité.",
+      "anecdote": "Le siège a inspiré le film hollywoodien « Les 55 Jours de Pékin », sorti en 1963.",
+      "source": "Wikipédia (fr) — « Révolte des Boxers »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-08-10",
+      "categorie": "histoire",
+      "niveau": 8,
+      "question": "Quel roi a fait des Zoulous, au début du XIXe siècle, une puissance militaire redoutée en Afrique australe ?",
+      "reponse": "Chaka",
+      "variantes": [
+        "Shaka",
+        "Shaka Zulu",
+        "Chaka Zoulou",
+        "Tchaka"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Dingane",
+          "Cetshwayo",
+          "Moshoeshoe",
+          "Mzilikazi",
+          "Samory Touré"
+        ]
+      },
+      "explication": "Fils illégitime d'un chef zoulou, Chaka prend le pouvoir vers 1816 et transforme un petit clan en royaume conquérant. Il réorganise l'armée en régiments disciplinés, généralise une courte lance d'estoc et une tactique d'encerclement dite des « cornes du buffle ». Ses guerres provoquent de vastes déplacements de populations dans la région. Il est assassiné en 1828 par ses demi-frères, dont Dingane, qui lui succède.",
+      "anecdote": "Le poète Léopold Sédar Senghor lui a consacré un poème dramatique, « Chaka », publié en 1956 dans le recueil « Éthiopiques ».",
+      "source": "Wikipédia (fr) — « Chaka »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-08-11",
+      "categorie": "histoire",
+      "niveau": 8,
+      "question": "Quel roi de Germanie, couronné empereur à Rome en 962, est considéré comme le fondateur du Saint-Empire romain germanique ?",
+      "reponse": "Otton Ier",
+      "variantes": [
+        "Otton le Grand",
+        "Othon Ier",
+        "Otto Ier",
+        "Otton"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Otton II",
+          "Otton III",
+          "Otton IV",
+          "Henri l'Oiseleur",
+          "Frédéric Barberousse",
+          "Charlemagne"
+        ]
+      },
+      "explication": "Fils d'Henri l'Oiseleur, Otton affermit son autorité sur les ducs allemands et remporte en 955, au Lechfeld, près d'Augsbourg, une victoire décisive sur les cavaliers hongrois qui ravageaient l'Europe. Devenu maître du royaume d'Italie, il reçoit la couronne impériale des mains du pape Jean XII le 2 février 962. Le titre impérial restera ensuite attaché aux rois de Germanie jusqu'en 1806.",
+      "anecdote": "Il repose dans la cathédrale de Magdebourg, ville dont il avait fait le siège d'un archevêché chargé d'évangéliser les Slaves.",
+      "source": "Wikipédia (fr) — « Otton Ier (empereur du Saint-Empire) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-08-12",
+      "categorie": "histoire",
+      "niveau": 8,
+      "question": "Quel nom a-t-on donné au soulèvement paysan qui embrasa le Beauvaisis et les campagnes d'Île-de-France en 1358 ?",
+      "reponse": "Jacquerie",
+      "variantes": [
+        "Grande Jacquerie"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Fronde",
+          "Croquants",
+          "Maillotins",
+          "Grande Peur",
+          "Tuchins"
+        ]
+      },
+      "explication": "Au printemps 1358, alors que le roi est prisonnier des Anglais, des paysans excédés par les impôts, les pillages des gens de guerre et l'impuissance de la noblesse se soulèvent et attaquent des châteaux. Le mouvement, mené par Guillaume Carle, est écrasé en juin par Charles le Mauvais, roi de Navarre, près de Mello. La répression menée par les nobles est d'une grande brutalité.",
+      "anecdote": "Le nom vient de « Jacques Bonhomme », sobriquet méprisant que les nobles donnaient aux paysans.",
+      "source": "Wikipédia (fr) — « Grande Jacquerie »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-09-9",
+      "categorie": "histoire",
+      "niveau": 9,
+      "question": "Quel souverain inca du XVe siècle a transformé le royaume de Cuzco en empire et aurait fait bâtir le Machu Picchu ?",
+      "reponse": "Pachacútec",
+      "variantes": [
+        "Pachacuti",
+        "Pachacutec",
+        "Pachacuti Inca Yupanqui",
+        "Pachakutiq"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Atahualpa",
+          "Huayna Capac",
+          "Manco Capac",
+          "Túpac Yupanqui",
+          "Huascar"
+        ]
+      },
+      "explication": "Vainqueur des Chancas qui menaçaient Cuzco, vers 1438, Pachacútec s'empare du pouvoir et lance une expansion fulgurante dans les Andes. Il réorganise l'État, fait reconstruire Cuzco et renforce le culte du Soleil. Son fils Túpac Yupanqui poursuit les conquêtes, étendant l'empire vers les territoires des actuels Équateur et Chili. Le Machu Picchu aurait été l'un de ses domaines royaux.",
+      "anecdote": "Son nom signifie en quechua « celui qui bouleverse le monde ».",
+      "source": "Wikipédia (fr) — « Pachacutec »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-09-10",
+      "categorie": "histoire",
+      "niveau": 9,
+      "question": "Quel prince descendant de Tamerlan a fondé l'Empire moghol après sa victoire de Panipat, en 1526 ?",
+      "reponse": "Babur",
+      "variantes": [
+        "Babour",
+        "Bâbur",
+        "Zahir ud-Din Muhammad Babur"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Akbar",
+          "Humayun",
+          "Tamerlan",
+          "Aurangzeb",
+          "Shah Jahan"
+        ]
+      },
+      "explication": "Chassé de sa Ferghana natale, en Asie centrale, Babur s'installe à Kaboul, puis lance plusieurs expéditions vers l'Inde. À Panipat, au nord de Delhi, son armée, dotée d'artillerie et d'armes à feu, écrase les troupes plus nombreuses du sultan Ibrahim Lodi. Il fonde une dynastie qui régnera, au moins nominalement, jusqu'en 1857, avec des souverains comme Akbar ou Shah Jahan.",
+      "anecdote": "Il a laissé une autobiographie en turc tchaghataï, le « Baburnama », où il décrit avec curiosité la nature et les coutumes de l'Inde.",
+      "source": "Wikipédia (fr) — « Babur »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-09-11",
+      "categorie": "histoire",
+      "niveau": 9,
+      "question": "Quel seigneur de guerre japonais, premier grand unificateur du pays, a péri en 1582 lors de la trahison d'Akechi Mitsuhide ?",
+      "reponse": "Oda Nobunaga",
+      "variantes": [],
+      "validation": {
+        "type": "personne",
+        "pieges": [
+          "Toyotomi Hideyoshi",
+          "Tokugawa Ieyasu",
+          "Akechi Mitsuhide",
+          "Takeda Shingen"
+        ]
+      },
+      "explication": "Parti d'un petit fief de la province d'Owari, Oda Nobunaga soumet une grande partie du Japon central à partir des années 1560. Il fait un usage décisif des arquebuses, notamment à la bataille de Nagashino, en 1575. Surpris par son vassal Akechi Mitsuhide au temple Honnō-ji de Kyoto, il y trouve la mort. Son œuvre d'unification est achevée par Toyotomi Hideyoshi, puis par Tokugawa Ieyasu.",
+      "anecdote": "Il prit à son service un Africain, Yasuke, arrivé au Japon avec des missionnaires jésuites.",
+      "source": "Wikipédia (fr) — « Oda Nobunaga »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-09-12",
+      "categorie": "histoire",
+      "niveau": 9,
+      "question": "Quel traité, signé en 1840 entre la Couronne britannique et des chefs maoris, est considéré comme l'acte fondateur de la Nouvelle-Zélande ?",
+      "reponse": "Traité de Waitangi",
+      "variantes": [
+        "Waitangi"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Traité de Paris",
+          "Traité de Nankin",
+          "Wellington",
+          "Auckland"
+        ]
+      },
+      "explication": "Signé le 6 février 1840 dans la baie des Îles, puis par plus de 500 chefs au fil des mois, le texte place la Nouvelle-Zélande sous souveraineté britannique tout en garantissant aux Maoris la possession de leurs terres. Mais les versions anglaise et maorie divergent sur le sens de la souveraineté cédée, source de conflits fonciers et de guerres au XIXe siècle. Le 6 février est devenu la fête nationale néo-zélandaise.",
+      "anecdote": "Depuis 1975, un tribunal spécial examine les manquements de la Couronne au traité, ouvrant la voie à d'importantes restitutions et indemnisations.",
+      "source": "Wikipédia (fr) — « Traité de Waitangi »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-10-9",
+      "categorie": "histoire",
+      "niveau": 10,
+      "question": "Quel roi du Kongo, converti au catholicisme, écrivit en 1526 au roi du Portugal pour dénoncer les ravages de la traite ?",
+      "reponse": "Afonso Ier",
+      "variantes": [
+        "Alphonse Ier",
+        "Afonso",
+        "Nzinga Mbemba",
+        "Mvemba a Nzinga"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Njinga",
+          "Garcia II",
+          "Kimpa Vita",
+          "Antonio Ier",
+          "Ménélik II"
+        ]
+      },
+      "explication": "Baptisé en 1491 sous le nom portugais d'Afonso, Nzinga Mbemba devient roi vers 1509. Il fait du christianisme la religion du royaume, envoie de jeunes nobles étudier au Portugal et entretient une correspondance suivie avec Lisbonne. Dans ses lettres, il se plaint des marchands portugais qui enlèvent ses sujets, y compris des nobles, pour les réduire en esclavage. Il meurt vers 1542.",
+      "anecdote": "Son fils Henrique, formé au Portugal, a été nommé évêque par le pape en 1518, à une époque où l'Église ne comptait presque aucun prélat africain.",
+      "source": "Wikipédia (fr) — « Afonso Ier (roi du Kongo) »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-10-10",
+      "categorie": "histoire",
+      "niveau": 10,
+      "question": "Quelle bataille de 1260, en Palestine, a vu les Mamelouks d'Égypte stopper l'avancée des Mongols ?",
+      "reponse": "Aïn Djalout",
+      "variantes": [
+        "Aïn Jalout",
+        "Ain Jalut",
+        "Ayn Jalut",
+        "Bataille d'Aïn Djalout"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Hattin",
+          "Mansourah",
+          "Manzikert",
+          "Talas",
+          "Yarmouk"
+        ]
+      },
+      "explication": "Après avoir pris Bagdad en 1258, puis Damas, l'armée mongole de Hülegü semble irrésistible. Mais à la mort du grand khan Möngke, Hülegü se replie avec l'essentiel de ses forces, laissant son général Kitbuqa en Syrie. Le 3 septembre 1260, le sultan mamelouk Qutuz et son général Baybars l'écrasent près d'une source de Palestine. Peu après, Baybars assassine Qutuz et s'empare du sultanat.",
+      "anecdote": "C'est l'une des premières grandes défaites des Mongols en bataille rangée : leur expansion vers l'Égypte s'arrêta là.",
+      "source": "Wikipédia (fr) — « Bataille d'Aïn Djalout »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-10-11",
+      "categorie": "histoire",
+      "niveau": 10,
+      "question": "Quel empereur byzantin a reçu le surnom de « Bulgaroctone », le tueur de Bulgares ?",
+      "reponse": "Basile II",
+      "variantes": [
+        "Basile le Bulgaroctone"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Basile Ier",
+          "Justinien",
+          "Héraclius",
+          "Jean Tzimiskès",
+          "Nicéphore Phocas",
+          "Constantin VII"
+        ]
+      },
+      "explication": "Empereur de 976 à 1025, Basile II mène une guerre de plusieurs décennies contre le tsar bulgare Samuel. En 1014, après la bataille de Kleidion, il aurait fait aveugler des milliers de prisonniers, n'épargnant qu'un œil à un homme sur cent pour guider les autres ; selon les chroniqueurs, Samuel mourut sous le choc. La Bulgarie est annexée en 1018, et l'Empire byzantin atteint alors son apogée territorial.",
+      "anecdote": "Il ne s'est jamais marié et n'a pas eu d'enfants ; les chroniques le décrivent comme un souverain austère, tout entier consacré à l'armée.",
+      "source": "Wikipédia (fr) — « Basile II »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
+    },
+    {
+      "id": "his-10-12",
+      "categorie": "histoire",
+      "niveau": 10,
+      "question": "Quel roi d'Aksoum, au IVe siècle, est le premier souverain du territoire éthiopien à s'être converti au christianisme ?",
+      "reponse": "Ezana",
+      "variantes": [
+        "Ézana",
+        "Ezanas",
+        "Aezanas"
+      ],
+      "validation": {
+        "type": "texte",
+        "pieges": [
+          "Frumence",
+          "Kaleb",
+          "Lalibela",
+          "Ménélik Ier",
+          "Zara Yaqob"
+        ]
+      },
+      "explication": "Le royaume d'Aksoum, au nord de l'Éthiopie actuelle, tirait sa richesse du commerce entre la mer Rouge, l'Arabie et l'Inde. Selon la tradition, Ezana a été converti par Frumence, un chrétien de Tyr devenu le premier évêque d'Aksoum. Ses inscriptions, gravées en guèze, en sabéen et en grec, montrent le passage d'invocations aux dieux traditionnels à des formules chrétiennes. Ses monnaies comptent parmi les premières au monde à porter une croix.",
+      "anecdote": "",
+      "source": "Wikipédia (fr) — « Ezana »",
+      "verification": {
+        "statut": "a_verifier",
+        "note": ""
+      }
     }
   ]
 }
