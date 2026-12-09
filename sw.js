@@ -1,7 +1,7 @@
 // Service worker : met toute l'application et la banque de questions en cache
 // pour un fonctionnement 100 % hors ligne.
 
-const VERSION = 'culturisk-v3';
+const VERSION = 'culturisk-v4';
 const ASSETS = [
   './',
   'index.html',
@@ -65,8 +65,10 @@ const ASSETS = [
   'assets/icons/icon-maskable-512.png',
 ];
 
+// cache: 'reload' contourne le cache HTTP (10 min sur GitHub Pages) : sans cela,
+// une nouvelle version pourrait s'installer avec d'anciens fichiers.
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(ASSETS.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {

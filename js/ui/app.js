@@ -36,7 +36,21 @@ loadBank()
   });
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  // Une nouvelle version prend la main : on recharge pour l'afficher tout de suite
+  // (la partie en cours est sauvegardée et peut être reprise).
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading) return;
+    reloading = true;
+    location.reload();
+  });
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
+      // Sur iPhone, l'app reste souvent en mémoire : on revérifie à chaque retour.
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') reg.update().catch(() => {});
+      });
+    }).catch(() => {});
   });
 }
